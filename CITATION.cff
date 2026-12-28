@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: If you use this repository or the structure browser, please cite it as below. Also cite eulestadt/ebv-tk-browser when you reuse the BXLF1 overlay.
+title: "Herpesvirus proteome structure browser"
+authors:
+  - family-names: Wang
+    given-names: Phoenix
+    email: eulestadt@gmail.com
+license: CC-BY-4.0
+repository-code: https://github.com/eulestadt/herpesvirus-proteome-browser
+date-released: "2026-12-28"
+keywords:
+  - Epstein-Barr virus
+  - Kaposi sarcoma-associated herpesvirus
+  - HSV-1
+  - AlphaFold
+  - BXLF1
+preferred-citation:
+  type: software
+  title: "Herpesvirus proteome structure browser"
+  authors:
+    - family-names: Wang
+      given-names: Phoenix
+  year: 2026
+  url: https://github.com/eulestadt/herpesvirus-proteome-browser
+  notes: "CC BY 4.0. Cite eulestadt/ebv-tk-browser as well when reusing the TK overlay or BXLF1 annotations."
