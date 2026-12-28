@@ -1,0 +1,11 @@
+{
+  "trioId": "vCCL2",
+  "priority": "kshv",
+  "core": [
+    32,
+    93
+  ],
+  "coreSource": "plddt_island",
+  "homologs": {},
+  "note": "No shared globular core \u2014 models are not overlaid."
+}
