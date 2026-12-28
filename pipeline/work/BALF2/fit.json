@@ -1,0 +1,16 @@
+{
+  "trioId": "BALF2",
+  "priority": "ebv",
+  "core": [
+    9,
+    351
+  ],
+  "coreSource": "plddt_island",
+  "homologs": {
+    "kshv": {
+      "n": 309,
+      "rmsd": 0.87
+    }
+  },
+  "note": "Homolog AlphaFold models superimposed on ebv BALF2 core 9\u2013351 (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). Residues outside that window ride along in AlphaFold geometry."
+}
