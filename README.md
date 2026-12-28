@@ -18,9 +18,19 @@ These two files **are** the spec. Paste both.
 
 ## Status
 
-The prompt and pipeline spec are in `docs/`. The Next.js app, `catalog.json`, and lazy-loaded trios are the implementation work in this repo.
+The prompt and pipeline spec are in `docs/`. The overlay **pipeline is running locally** (`pipeline/`, `notebooks/colab_pipeline.ipynb`).
 
-BXLF1 overlay coordinates must be **copied** from the TK browser, not recomputed.
+```bash
+python3 -m pipeline.build_catalog
+python3 -m pipeline.lock_bxlf1          # copies BXLF1 from the TK browser
+python3 -m pipeline.build_trio --gene BGLF4
+```
+
+See [`pipeline/README.md`](pipeline/README.md). BXLF1 overlay coordinates are **copied**, not recomputed.
+
+`public/data/catalog.json` lists every EBV B95-8 and KSHV GK18 UniProt protein (HSV-1 strain 17 attached on curated homologs). `public/data/trios/` and `public/structures/` hold built overlays.
+
+First run notes (RMSD table, HSV-1 AlphaFold gap): [`docs/PIPELINE_RUN.md`](docs/PIPELINE_RUN.md).
 
 ## License
 
