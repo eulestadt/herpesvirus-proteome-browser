@@ -287,7 +287,7 @@ export function ProteomeBrowser() {
       priority={priority}
       visible={visibleProteins}
       onPriority={(next) => setQuery(gene.id, next)}
-      onGene={(next: CatalogGene) => setQuery(next.id, priority)}
+      onGene={(next: CatalogGene) => setQuery(next.id, next.virus)}
       onToggleChain={(virus) =>
         setVisibleProteins((prev) => ({ ...prev, [virus]: !prev[virus] }))
       }
@@ -385,7 +385,7 @@ export function ProteomeBrowser() {
                 onCheckedChange={(value) =>
                   setLigandOn((prev) => ({ ...prev, [id]: value }))
                 }
-                cite={ligandCite(lig)}
+                cite={lig.note || ligandCite(lig)}
               />
             ))}
             {data.hasCore ? (

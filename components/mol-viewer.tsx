@@ -264,9 +264,9 @@ export function MolViewerCanvas({
       viewerRef.current?.clear();
       viewerRef.current = null;
     };
-    // Reload models when the trio PDBs change, not on every hover.
+    // Reload models when the trio PDBs change, not when priority reindexes.
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [pdbKey, data.trioId, data.priority]);
+  }, [pdbKey, data.trioId]);
 
   useEffect(() => {
     const viewer = viewerRef.current;

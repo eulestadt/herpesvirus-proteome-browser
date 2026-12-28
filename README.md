@@ -37,6 +37,8 @@ If a catalog gene has no trio JSON yet, the picker still works and the canvas re
 - **Isolate**, **Show all**, and **Isolate cores** (only when the trio has a shared core).
 - Ligand toggles appear only when that trio ships ligands. For BXLF1 those are HSV-1 crystal thymidine (1KIM) and ADP at the ATP site (1VTK), not docked EBV/KSHV poses.
 
+`npm run build` produces a production bundle. Railway uses the Dockerfile (`PORT`, `npm start`).
+
 ## Run locally
 
 ```bash
