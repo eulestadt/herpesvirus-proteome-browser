@@ -18,19 +18,18 @@ These two files **are** the spec. Paste both.
 
 ## Status
 
-The prompt and pipeline spec are in `docs/`. The overlay **pipeline is running locally** (`pipeline/`, `notebooks/colab_pipeline.ipynb`).
+Catalog, locked BXLF1, and **all 171** trio JSON files are in this repo (`public/data/`, `public/structures/`). HSV-1 strain-17 AlphaFold models are not in the EBI API, so unlocked overlays are EBV→KSHV only.
 
 ```bash
 python3 -m pipeline.build_catalog
 python3 -m pipeline.lock_bxlf1          # copies BXLF1 from the TK browser
 python3 -m pipeline.build_trio --gene BGLF4
+python3 -m pipeline.build_trio --remaining
 ```
 
 See [`pipeline/README.md`](pipeline/README.md). BXLF1 overlay coordinates are **copied**, not recomputed.
 
-`public/data/catalog.json` lists every EBV B95-8 and KSHV GK18 UniProt protein (HSV-1 strain 17 attached on curated homologs). `public/data/trios/` and `public/structures/` hold built overlays.
-
-First run notes (RMSD table, HSV-1 AlphaFold gap): [`docs/PIPELINE_RUN.md`](docs/PIPELINE_RUN.md).
+Run notes (RMSD table, HSV-1 AlphaFold gap): [`docs/PIPELINE_RUN.md`](docs/PIPELINE_RUN.md).
 
 ## License
 

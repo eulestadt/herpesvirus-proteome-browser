@@ -91,15 +91,15 @@ def trio_members(catalog: dict, gene_id: str) -> dict[str, dict]:
 UA = "herpesvirus-proteome-browser/0.1 (https://github.com/eulestadt/herpesvirus-proteome-browser)"
 
 
-def download(url: str, dest: Path) -> bool:
+def download(url: str, dest: Path, min_size: int = 40) -> bool:
     dest.parent.mkdir(parents=True, exist_ok=True)
-    if dest.exists() and dest.stat().st_size > 200:
+    if dest.exists() and dest.stat().st_size >= min_size:
         return True
     try:
         req = urllib.request.Request(url, headers={"User-Agent": UA})
         with urllib.request.urlopen(req, timeout=120) as resp:
             dest.write_bytes(resp.read())
-        return dest.exists() and dest.stat().st_size > 200
+        return dest.exists() and dest.stat().st_size >= min_size
     except Exception as exc:
         print("download failed", url, exc)
         if dest.exists():
@@ -629,10 +629,27 @@ def build_one(catalog: dict, gene_id: str, force: bool = False) -> None:
     )
 
 
+def remaining_ids(catalog: dict) -> list[str]:
+    done = {p.stem for p in TRIOS.glob("*.json")}
+    ids = []
+    for trio in catalog["trios"]:
+        tid = trio["id"]
+        if tid in done or tid in LOCKED:
+            continue
+        ids.append(tid)
+    return ids
+
+
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--gene", help="Catalog gene id (e.g. BGLF4, BALF5)")
     parser.add_argument("--genes", nargs="*", help="Several genes")
+    parser.add_argument(
+        "--remaining",
+        action="store_true",
+        help="Build every catalog trio that does not yet have public/data/trios/{id}.json",
+    )
+    parser.add_argument("--limit", type=int, default=0, help="Stop after N genes (0 = all)")
     parser.add_argument("--force", action="store_true", help="Allow overwriting a locked trio (do not use for BXLF1)")
     args = parser.parse_args()
     catalog = load_catalog()
@@ -641,11 +658,28 @@ def main() -> None:
         genes.append(args.gene)
     if args.genes:
         genes.extend(args.genes)
+    if args.remaining:
+        genes.extend(remaining_ids(catalog))
     if not genes:
-        raise SystemExit("pass --gene BGLF4")
+        raise SystemExit("pass --gene BGLF4 or --remaining")
+    if args.limit:
+        genes = genes[: args.limit]
+    failed = []
     for gene in genes:
         print("===", gene)
-        build_one(catalog, gene, force=args.force)
+        try:
+            build_one(catalog, gene, force=args.force)
+        except SystemExit as exc:
+            print("FAILED", gene, exc)
+            failed.append((gene, str(exc)))
+        except Exception as exc:
+            print("FAILED", gene, type(exc).__name__, exc)
+            failed.append((gene, f"{type(exc).__name__}: {exc}"))
+    if failed:
+        print("failures", len(failed))
+        for gene, msg in failed:
+            print(" -", gene, msg)
+        raise SystemExit(1)
 
 
 if __name__ == "__main__":

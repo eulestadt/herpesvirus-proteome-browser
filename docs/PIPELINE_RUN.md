@@ -10,7 +10,9 @@ Executed locally from [`docs/COLAB_PIPELINE.md`](COLAB_PIPELINE.md) (`python3 -m
 | KSHV | GK18 | UP000000942 | 85 |
 | HSV-1 | 17 | UP000009294 | 73 |
 
-Homolog edges: identical UniProt recommended names (HAMAP) plus ViralZone / Kuny 2010 extras. **Not BLAST.** EBNA1 and LANA/ORF73 are unique (not overlaid). 39 three-way core-gene trios.
+Homolog edges: identical UniProt recommended names (HAMAP) plus ViralZone / Kuny 2010 extras. **Not BLAST.** EBNA1 and LANA/ORF73 are unique (not overlaid). 39 three-way core-gene trios. 171 catalog entries (every EBV, every KSHV, HSV-unique genes that are not already attached as homologs).
+
+`public/data/trios/{id}.json` exists for **all 171** catalog ids.
 
 ## Locked BXLF1
 
@@ -23,27 +25,66 @@ Copied from `eulestadt/ebv-tk-browser` `public/structures/`. **Not recomputed.**
 
 Core EBV 291–561, 3.5 Å iterative cutoff. Ligands: 1KIM thymidine, 1VTK ADP.
 
-## First-wave unlocked trios
+## HSV-1 AlphaFold gap
 
-AlphaFold models from the EBI prediction API (`pdbUrl`). HSV-1 strain-17 Swiss-Prot accessions currently **404** on that API (no AF model), so HSV ribbons are omitted for unlocked trios; MSA still includes the HSV sequence when a homolog exists. Overlay is EBV→KSHV on a high-pLDDT island (not yet a literature domain cut).
+HSV-1 strain-17 Swiss-Prot accessions currently **404** on the EBI prediction API. Unlocked overlays are EBV→KSHV only. MSA still includes the HSV sequence when a homolog exists. HSV-unique genes have trio JSON and no `priority.pdb`.
 
-| Trio | Core (priority) | Source | KSHV n | KSHV RMSD (Å) | HSV AF |
-| --- | --- | --- | ---: | ---: | --- |
-| BGLF4 / ORF36 / UL13 | 37–425 | pLDDT island | 330 | 1.16 | missing |
-| BALF5 / ORF9 / UL30 | 179–417 | pLDDT island | 236 | 0.86 | missing |
-| BALF4 / ORF8 / UL27 | 477–622 | pLDDT island | 145 | 0.73 | missing |
-| BcLF1 / ORF25 / UL19 | 849–1077 | pLDDT island | 229 | 0.71 | missing |
-| BMRF1 / ORF59 / UL42 | 120–298 | pLDDT island | 135 | 1.38 | missing |
-| BXLF2 / ORF22 / UL22 | 51–386 | pLDDT island | 250 | 1.69 | missing |
-| BBLF4 / ORF44 / UL5 | 569–670 | pLDDT island | 99 | 0.65 | missing |
-| BKRF3 / ORF46 / UL2 | 27–255 | pLDDT island | 226 | 0.56 | missing |
-| EBNA1 | none | singleton | — | — | — |
-| ORF73 | 619–881 | pLDDT island | — | — | — |
+## Short UniProt FASTA
 
-Section `function` strings are **empty** on unlocked trios (UniProt/pLDDT seeds only). BXLF1 keeps literature copy.
+Nine genes failed on the first pass because their FASTA files are 165–199 bytes (BNLF2a, K12, ICP47, …) and `download()` required `> 200` bytes. Threshold is now `>= 40`. Those nine were rebuilt.
+
+## Structural overlays (iterative 3.5 Å Cα Kabsch)
+
+Cores are pLDDT islands (median ≥ 70, length ≥ 60) except locked BXLF1 (literature 291–561). Function strings on unlocked trios are **empty**.
+
+| Trio | Core (priority) | Source | KSHV n | KSHV RMSD (Å) | HSV n | HSV RMSD (Å) |
+| --- | --- | --- | ---: | ---: | ---: | ---: |
+| BXLF1 | 291–561 | literature | 263 | 0.93 | 170 | 1.44 |
+| BALF2 | 9–351 | pLDDT island | 309 | 0.87 | — | — |
+| BALF3 | 543–636 | pLDDT island | 90 | 0.52 | — | — |
+| BALF4 | 477–622 | pLDDT island | 145 | 0.73 | — | — |
+| BALF5 | 179–417 | pLDDT island | 236 | 0.86 | — | — |
+| BBLF4 | 569–670 | pLDDT island | 99 | 0.65 | — | — |
+| BBRF1 | 477–574 | pLDDT island | 96 | 0.83 | — | — |
+| BBRF2 | 23–232 | pLDDT island | 172 | 0.94 | — | — |
+| BBRF3 | 114–294 | pLDDT island | 181 | 0.57 | — | — |
+| BDLF1 | 2–230 | pLDDT island | 214 | 1.01 | — | — |
+| BFLF1 | 44–211 | pLDDT island | 162 | 0.98 | — | — |
+| BFLF2 | 154–277 | pLDDT island | 113 | 0.72 | — | — |
+| BFRF1 | 27–101 | pLDDT island | 73 | 0.91 | — | — |
+| BGLF2 | 7–186 | pLDDT island | 140 | 1.20 | — | — |
+| BGLF4 | 37–425 | pLDDT island | 330 | 1.16 | — | — |
+| BGLF5 | 184–372 | pLDDT island | 180 | 0.76 | — | — |
+| BGRF1 | 524–628 | pLDDT island | 105 | 0.40 | — | — |
+| BKRF3 | 27–255 | pLDDT island | 226 | 0.56 | — | — |
+| BLLF3 | 3–223 | pLDDT island | 203 | 1.17 | — | — |
+| BMLF1 | 207–463 | pLDDT island | 208 | 1.46 | — | — |
+| BMRF1 | 120–298 | pLDDT island | 135 | 1.38 | — | — |
+| BOLF1 | 836–936 | pLDDT island | 83 | 1.50 | — | — |
+| BORF1 | 163–238 | pLDDT island | 69 | 0.87 | — | — |
+| BORF2 | 62–422 | pLDDT island | 329 | 0.82 | — | — |
+| BRLF1 | 162–230 | pLDDT island | 50 | 1.03 | — | — |
+| BSLF1 | 125–298 | pLDDT island | 158 | 0.96 | — | — |
+| BVRF1 | 489–566 | pLDDT island | 78 | 0.69 | — | — |
+| BXLF2 | 51–386 | pLDDT island | 250 | 1.69 | — | — |
+| BXRF1 | 104–196 | pLDDT island | 86 | 1.05 | — | — |
+| BaRF1 | 4–275 | pLDDT island | 272 | 0.69 | — | — |
+| BcLF1 | 849–1077 | pLDDT island | 229 | 0.71 | — | — |
+
+Homolog pairs without a ≥60-residue pLDDT island were not overlaid (`fit: null`); priority (and KSHV, when present) models are still written. ORF73 (LANA) is a KSHV singleton with its own island; it is not fitted to EBNA1.
+
+## Counts
+
+| Artifact | n |
+| --- | ---: |
+| Trio JSON | 171 |
+| Overlay / singleton PDBs | 182 |
+| `pipeline/work/` gene dirs | 171 |
+| KSHV overlays (n Cα > 0) | 31 |
+| HSV overlays (n Cα > 0) | 1 (locked BXLF1 only) |
 
 ## Next
 
-1. Literature cores for polymerase, MCP, gB, CHPK.
+1. Literature cores for polymerase, MCP, gB, CHPK, and other enzymes.
 2. HSV-1 models from ColabFold or an AF accession that exists (strain 17 is absent from the current EBI prediction API).
 3. Function sentences + DOIs — not this pipeline.
