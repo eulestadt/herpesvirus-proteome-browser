@@ -1,0 +1,11 @@
+{
+  "trioId": "BZLF1",
+  "priority": "ebv",
+  "core": [
+    163,
+    233
+  ],
+  "coreSource": "plddt_island",
+  "homologs": {},
+  "note": "No shared globular core \u2014 models are not overlaid."
+}
