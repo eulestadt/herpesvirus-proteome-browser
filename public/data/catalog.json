@@ -1638,7 +1638,9 @@
       "core": [
         291,
         561
-      ]
+      ],
+      "functionHint": "thymidine kinase",
+      "search": "BXLF1 Thymidine kinase P03177 TK centriole centrosome nucleoside ORF21 UL23"
     },
     {
       "virus": "ebv",
@@ -2470,7 +2472,8 @@
       "ligands": [],
       "locked": false,
       "trioId": "BXLF1",
-      "homologSource": "UniProt recommended name identity: thymidine kinase"
+      "homologSource": "UniProt recommended name identity: thymidine kinase",
+      "functionHint": "thymidine kinase"
     },
     {
       "virus": "hsv",
@@ -4126,7 +4129,8 @@
       "ligands": [],
       "locked": false,
       "trioId": "BXLF1",
-      "homologSource": "UniProt recommended name identity: thymidine kinase"
+      "homologSource": "UniProt recommended name identity: thymidine kinase",
+      "functionHint": "thymidine kinase"
     },
     {
       "virus": "kshv",
