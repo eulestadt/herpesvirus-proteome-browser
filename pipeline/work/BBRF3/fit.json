@@ -1,0 +1,16 @@
+{
+  "trioId": "BBRF3",
+  "priority": "ebv",
+  "core": [
+    114,
+    294
+  ],
+  "coreSource": "plddt_island",
+  "homologs": {
+    "kshv": {
+      "n": 181,
+      "rmsd": 0.57
+    }
+  },
+  "note": "Homolog AlphaFold models superimposed on ebv BBRF3 core 114\u2013294 (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). Residues outside that window ride along in AlphaFold geometry."
+}
