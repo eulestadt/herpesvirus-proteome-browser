@@ -8,7 +8,7 @@ import {
   PopoverTrigger,
 } from "@/components/ui/popover";
 import { PROTEIN_COLORS } from "@/lib/colors";
-import { genesForPriority, homologChip, VIRUS_LABEL } from "@/lib/catalog";
+import { homologChip, searchGenes, VIRUS_LABEL } from "@/lib/catalog";
 import type { Catalog, CatalogGene, VirusId } from "@/lib/types";
 
 const VIRUSES: VirusId[] = ["ebv", "kshv", "hsv"];
@@ -34,12 +34,9 @@ export function GenePicker({
 }: Props) {
   const [open, setOpen] = useState(false);
   const [query, setQuery] = useState("");
+  const [active, setActive] = useState(0);
   const rows = useMemo(() => {
-    const q = query.trim().toLowerCase();
-    const pool = genesForPriority(catalog, priority);
-    const filtered = q
-      ? pool.filter((g) => (g.search ?? `${g.id} ${g.proteinName} ${g.uniprot}`).toLowerCase().includes(q))
-      : pool;
+    const filtered = searchGenes(catalog, query, priority);
     return catalog.groups
       .map((group) => ({
         group,
@@ -47,6 +44,7 @@ export function GenePicker({
       }))
       .filter((row) => row.genes.length > 0);
   }, [catalog, priority, query]);
+  const flat = useMemo(() => rows.flatMap((row) => row.genes), [rows]);
 
   return (
     <div className="flex min-w-0 flex-wrap items-center gap-1.5">
@@ -73,15 +71,29 @@ export function GenePicker({
           <input
             autoFocus
             value={query}
-            onChange={(event) => setQuery(event.target.value)}
+            onChange={(event) => {
+              setQuery(event.target.value);
+              setActive(0);
+            }}
             onKeyDown={(event) => {
+              if (event.key === "ArrowDown") {
+                event.preventDefault();
+                setActive((n) => Math.min(flat.length - 1, n + 1));
+                return;
+              }
+              if (event.key === "ArrowUp") {
+                event.preventDefault();
+                setActive((n) => Math.max(0, n - 1));
+                return;
+              }
               if (event.key !== "Enter") return;
-              const first = rows[0]?.genes[0];
-              if (!first) return;
+              const pick = flat[active] ?? flat[0];
+              if (!pick) return;
               event.preventDefault();
-              onGene(first);
+              onGene(pick);
               setOpen(false);
               setQuery("");
+              setActive(0);
             }}
             placeholder="Search gene, function, UniProt…"
             className="mb-2 h-8 w-full rounded-md border border-input bg-background px-2 text-xs outline-none"
@@ -96,15 +108,19 @@ export function GenePicker({
                     {group.label}
                   </p>
                   <ul>
-                    {genes.map((row) => (
+                    {genes.map((row) => {
+                      const index = flat.indexOf(row);
+                      return (
                       <li key={`${row.virus}:${row.id}`}>
                         <button
                           type="button"
-                          className="flex w-full items-baseline gap-2 rounded-md px-1 py-1 text-left hover:bg-muted"
+                          className={`flex w-full items-baseline gap-2 rounded-md px-1 py-1 text-left hover:bg-muted ${index === active ? "bg-muted" : ""}`}
+                          onMouseEnter={() => setActive(index)}
                           onClick={() => {
                             onGene(row);
                             setOpen(false);
                             setQuery("");
+                            setActive(0);
                           }}
                         >
                           <span className="w-24 shrink-0 font-mono text-[11px] font-medium">
@@ -123,7 +139,8 @@ export function GenePicker({
                           </span>
                         </button>
                       </li>
-                    ))}
+                      );
+                    })}
                   </ul>
                 </div>
               ))

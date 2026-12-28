@@ -140,6 +140,20 @@ export function genesForPriority(catalog: Catalog, priority: VirusId): CatalogGe
   return catalog.genes.filter((g) => g.virus === "ebv" || g.virus === "kshv");
 }
 
+/** Empty query: genes of the priority virus. Non-empty query: whole catalog. */
+export function searchGenes(
+  catalog: Catalog,
+  query: string,
+  priority: VirusId,
+): CatalogGene[] {
+  const q = query.trim().toLowerCase();
+  const pool = q ? catalog.genes : genesForPriority(catalog, priority);
+  if (!q) return pool;
+  return pool.filter((g) =>
+    (g.search ?? `${g.id} ${g.gene} ${g.proteinName} ${g.uniprot}`).toLowerCase().includes(q),
+  );
+}
+
 export function homologChip(
   catalog: Catalog,
   gene: CatalogGene,

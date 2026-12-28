@@ -1,9 +1,11 @@
+import { blosum, reasonFor, similar } from "./blosum";
 import { PROTEIN_COLORS } from "./colors";
 import type {
   FitInfo,
   HomologyStats,
   PartnerResidue,
   ProteinMeta,
+  RadicalSub,
   Residue,
   Segment,
   TrioFile,
@@ -29,8 +31,9 @@ function statsFromResidues(
 ): HomologyStats {
   let n = 0;
   let identical = 0;
-  let similar = 0;
+  let similarCount = 0;
   let inserts = 0;
+  const radical: RadicalSub[] = [];
   for (const residue of residues) {
     if (residue.segment !== segmentId) continue;
     const partner = residue.partners[virus];
@@ -40,48 +43,24 @@ function statsFromResidues(
     }
     n += 1;
     if (partner.identical) identical += 1;
-    if (partner.similar) similar += 1;
+    if (partner.similar) similarCount += 1;
+    if (partner.aa !== residue.aa) {
+      radical.push({
+        priority: residue.i,
+        priorityAa: residue.aa,
+        partner: partner.i,
+        partnerAa: partner.aa,
+        score: partner.score,
+        reason: reasonFor(residue.aa, partner.aa),
+      });
+    }
   }
   return {
     identity: n > 0 ? (100 * identical) / n : null,
-    similarity: n > 0 ? (100 * similar) / n : null,
+    similarity: n > 0 ? (100 * similarCount) / n : null,
     n,
     inserts,
-    radical: [],
-  };
-}
-
-function convertRadical(
-  stats: HomologyStats | undefined,
-  swap: boolean,
-): HomologyStats {
-  if (!stats) return emptyStats();
-  return {
-    ...stats,
-    radical: (stats.radical ?? []).map((r) => {
-      const raw = r as HomologyStats["radical"][number] & {
-        ebv?: number;
-        ebvAa?: string;
-      };
-      if (swap) {
-        return {
-          priority: raw.partner,
-          priorityAa: raw.partnerAa,
-          partner: raw.priority ?? raw.ebv ?? 0,
-          partnerAa: raw.priorityAa ?? raw.ebvAa ?? "",
-          score: raw.score,
-          reason: raw.reason,
-        };
-      }
-      return {
-        priority: raw.priority ?? raw.ebv ?? 0,
-        priorityAa: raw.priorityAa ?? raw.ebvAa ?? "",
-        partner: raw.partner,
-        partnerAa: raw.partnerAa,
-        score: raw.score,
-        reason: raw.reason,
-      };
-    }),
+    radical,
   };
 }
 
@@ -107,7 +86,17 @@ function partnerFromStored(
   virus: VirusId,
 ): PartnerResidue | null {
   const raw = stored[virus] as PartnerResidue | null | undefined;
-  return raw ?? null;
+  if (!raw) return null;
+  const aa = String(raw.aa ?? "");
+  const priAa = String(stored.aa ?? "");
+  return {
+    i: Number(raw.i),
+    aa,
+    plddt: Number(raw.plddt ?? 0),
+    identical: Boolean(raw.identical ?? (priAa === aa)),
+    similar: Boolean(raw.similar ?? similar(priAa, aa)),
+    score: typeof raw.score === "number" ? raw.score : blosum(priAa, aa),
+  };
 }
 
 export function materialize(trio: TrioFile, priority: VirusId): ViewerData {
@@ -137,17 +126,13 @@ export function materialize(trio: TrioFile, priority: VirusId): ViewerData {
     }
     const functionBy = raw.functionByPriority as Partial<Record<VirusId, string>> | undefined;
     const noteBy = raw.homologNoteByPriority as Partial<Record<VirusId, string>> | undefined;
-    const homologyRaw = (raw.homology as Record<string, HomologyStats>) ?? {};
+    const storedFunction = String(raw.function ?? "");
+    const storedNote = String(raw.homologNote ?? "");
+    const swapped = priority !== storedPriority && !functionBy;
     const homology: Segment["homology"] = {};
     for (const virus of VIRUSES) {
       if (virus === priority) continue;
-      if (priority === storedPriority) {
-        homology[virus] = convertRadical(homologyRaw[virus], false);
-      } else if (virus === storedPriority) {
-        homology[virus] = convertRadical(homologyRaw[priority], true);
-      } else {
-        homology[virus] = emptyStats();
-      }
+      homology[virus] = emptyStats();
     }
     const partnerResidues: Segment["partnerResidues"] = {};
     for (const virus of VIRUSES) {
@@ -162,8 +147,10 @@ export function materialize(trio: TrioFile, priority: VirusId): ViewerData {
       color: String(raw.color),
       range,
       ranges,
-      function: functionBy?.[priority] ?? String(raw.function ?? ""),
-      homologNote: noteBy?.[priority] ?? String(raw.homologNote ?? ""),
+      function:
+        functionBy?.[priority] ?? (swapped ? storedNote : storedFunction),
+      homologNote:
+        noteBy?.[priority] ?? (swapped ? storedFunction : storedNote),
       confidence: raw.confidence ? String(raw.confidence) : undefined,
       partnerResidues,
       homology,
@@ -201,9 +188,8 @@ export function materialize(trio: TrioFile, priority: VirusId): ViewerData {
         .map((r) => r.partners[virus]?.i)
         .filter((n): n is number => n != null);
       if (nums.length > 0) seg.partnerResidues[virus] = nums;
-      if (seg.homology[virus]?.n === 0) {
-        seg.homology[virus] = statsFromResidues(residues, seg.id, virus);
-      }
+      // Full mismatch list for Residue Δ (do not keep a stored slice of 6/14).
+      seg.homology[virus] = statsFromResidues(residues, seg.id, virus);
     }
   }
 
@@ -372,8 +358,8 @@ function reindex(
         aa,
         plddt: otherPlddt,
         identical: priAa === aa,
-        similar: priAa === aa,
-        score: priAa === aa ? 4 : 0,
+        similar: similar(priAa, aa),
+        score: blosum(priAa, aa),
       };
     }
     const segment =
