@@ -1,0 +1,74 @@
+Entry	Gene Names	Protein names	Length	Organism	Reviewed
+P03170	US12	ICP47 protein (Immediate-early protein IE12) (Immediate-early-5) (Infected cell protein 47) (US12 protein) (Vmw12)	88	Human herpesvirus 1 (strain 17) (HHV-1) (Human herpes simplex virus 1)	reviewed
+P04289	UL11	Cytoplasmic envelopment protein 3	96	Human herpesvirus 1 (strain 17) (HHV-1) (Human herpes simplex virus 1)	reviewed
+P04290	UL13	Serine/threonine-protein kinase UL13 (EC 2.7.11.1) (Virion protein VMW57)	518	Human herpesvirus 1 (strain 17) (HHV-1) (Human herpes simplex virus 1)	reviewed
+P04293	UL30	DNA polymerase catalytic subunit (EC 2.7.7.7) (EC 3.1.26.4)	1235	Human herpesvirus 1 (strain 17) (HHV-1) (Human herpes simplex virus 1)	reviewed
+P04294	UL12	Alkaline nuclease (EC 3.1.-.-)	626	Human herpesvirus 1 (strain 17) (HHV-1) (Human herpes simplex virus 1)	reviewed
+P04296	DBP ICP8 UL29	Major DNA-binding protein	1196	Human herpesvirus 1 (strain 17) (HHV-1) (Human herpes simplex virus 1)	reviewed
+P04413	US3	Serine/threonine-protein kinase US3 (EC 2.7.11.1)	481	Human herpesvirus 1 (strain 17) (HHV-1) (Human herpes simplex virus 1)	reviewed
+P04485	ICP22 US1	Transcriptional regulator ICP22 (Immediate-early protein IE68) (Infected cell protein 22) (ICP22)	420	Human herpesvirus 1 (strain 17) (HHV-1) (Human herpes simplex virus 1)	reviewed
+P04487	US11	Accessory factor US11 (Vmw21)	161	Human herpesvirus 1 (strain 17) (HHV-1) (Human herpes simplex virus 1)	reviewed
+P04488	gE US8	Envelope glycoprotein E (gE) (gE-1)	550	Human herpesvirus 1 (strain 17) (HHV-1) (Human herpes simplex virus 1)	reviewed
+P06487	gI US7	Envelope glycoprotein I (gI)	390	Human herpesvirus 1 (strain 17) (HHV-1) (Human herpes simplex virus 1)	reviewed
+P06492	UL48	Tegument protein VP16 (Alpha trans-inducing protein) (Alpha-TIF) (ICP25) (Vmw65)	490	Human herpesvirus 1 (strain 17) (HHV-1) (Human herpes simplex virus 1)	reviewed
+P08392	ICP4 IE175 RS1	Major viral transcription factor ICP4 (Alpha-4 protein) (Infected cell protein 4) (Transcriptional activator IE175)	1298	Human herpesvirus 1 (strain 17) (HHV-1) (Human herpes simplex virus 1)	reviewed
+P08393	ICP0 IE110	E3 ubiquitin-protein ligase ICP0 (EC 2.3.2.27) (Alpha-0 protein) (Immediate-early protein IE110) (RING-type E3 ubiquitin transferase ICP0) (Trans-acting transcriptional protein ICP0) (VMW110)	775	Human herpesvirus 1 (strain 17) (HHV-1) (Human herpes simplex virus 1)	reviewed
+P08543	RIR1 ICP6 UL39	Ribonucleoside-diphosphate reductase large subunit (R1) (EC 1.17.4.1) (Ribonucleotide reductase large subunit)	1137	Human herpesvirus 1 (strain 17) (HHV-1) (Human herpes simplex virus 1)	reviewed
+P10185	gL UL1	Envelope glycoprotein L (gL)	224	Human herpesvirus 1 (strain 17) (HHV-1) (Human herpes simplex virus 1)	reviewed
+P10186	UL2	Uracil-DNA glycosylase (UDG) (EC 3.2.2.27) (UNG)	334	Human herpesvirus 1 (strain 17) (HHV-1) (Human herpes simplex virus 1)	reviewed
+P10210	UL26	Capsid scaffolding protein (Capsid protein P40) (Protease precursor) (pPR) (Virion structural protein UL26) [Cleaved into: Assemblin (EC 3.4.21.97) (Protease) (Pr); Assembly protein (AP) (Capsid assembly protein)]	635	Human herpesvirus 1 (strain 17) (HHV-1) (Human herpes simplex virus 1)	reviewed
+P10211	gB UL27	Envelope glycoprotein B (gB)	904	Human herpesvirus 1 (strain 17) (HHV-1) (Human herpes simplex virus 1)	reviewed
+P10220	UL36	Large tegument protein deneddylase (EC 3.4.19.12) (EC 3.4.22.-)	3164	Human herpesvirus 1 (strain 17) (HHV-1) (Human herpes simplex virus 1)	reviewed
+P10221	UL37	Inner tegument protein (EC 3.5.1.-) (EC 3.5.1.44) (Viral deamidase UL37)	1123	Human herpesvirus 1 (strain 17) (HHV-1) (Human herpes simplex virus 1)	reviewed
+P10226	UL42	DNA polymerase processivity factor (DNA-binding protein UL42) (Polymerase accessory protein) (PAP)	488	Human herpesvirus 1 (strain 17) (HHV-1) (Human herpes simplex virus 1)	reviewed
+P10233	UL49	Tegument protein VP22	301	Human herpesvirus 1 (strain 17) (HHV-1) (Human herpes simplex virus 1)	reviewed
+P10238	UL54	mRNA export factor (Immediate-early protein IE63) (Infected cell protein 27) (ICP27) (VMW63)	512	Human herpesvirus 1 (strain 17) (HHV-1) (Human herpes simplex virus 1)	reviewed
+P68331	gK UL53	Envelope glycoprotein K (Syncytial protein)	338	Human herpesvirus 1 (strain 17) (HHV-1) (Human herpes simplex virus 1)	reviewed
+Q69091	gD US6	Envelope glycoprotein D (gD)	394	Human herpesvirus 1 (strain 17) (HHV-1) (Human herpes simplex virus 1)	reviewed
+O09800	gN UL49.5 UL49A	Envelope glycoprotein N	91	Human herpesvirus 1 (strain 17) (HHV-1) (Human herpes simplex virus 1)	reviewed
+P04288	gM UL10	Envelope glycoprotein M (gM)	473	Human herpesvirus 1 (strain 17) (HHV-1) (Human herpes simplex virus 1)	reviewed
+P04291	UL14	Tegument protein UL14	219	Human herpesvirus 1 (strain 17) (HHV-1) (Human herpes simplex virus 1)	reviewed
+P04295	TRM3 UL15	Tripartite terminase subunit 3 (EC 3.1.-.-) (Terminase large subunit)	735	Human herpesvirus 1 (strain 17) (HHV-1) (Human herpes simplex virus 1)	reviewed
+P06477	gH UL22	Envelope glycoprotein H (gH)	838	Human herpesvirus 1 (strain 17) (HHV-1) (Human herpes simplex virus 1)	reviewed
+P06481	US9	Envelope protein US9 (10 kDa protein)	90	Human herpesvirus 1 (strain 17) (HHV-1) (Human herpes simplex virus 1)	reviewed
+P10190	UL6	Portal protein	676	Human herpesvirus 1 (strain 17) (HHV-1) (Human herpes simplex virus 1)	reviewed
+P10192	UL8	DNA helicase/primase complex-associated protein (HEPA) (Primase-associated factor)	750	Human herpesvirus 1 (strain 17) (HHV-1) (Human herpes simplex virus 1)	reviewed
+P10193	UL9	Replication origin-binding protein (OBP) (OriBP)	851	Human herpesvirus 1 (strain 17) (HHV-1) (Human herpes simplex virus 1)	reviewed
+P10200	UL16	Cytoplasmic envelopment protein 2	373	Human herpesvirus 1 (strain 17) (HHV-1) (Human herpes simplex virus 1)	reviewed
+P10209	CVC2 UL25	Capsid vertex component 2	580	Human herpesvirus 1 (strain 17) (HHV-1) (Human herpes simplex virus 1)	reviewed
+P10212	TRM1 UL28	Tripartite terminase subunit 1	785	Human herpesvirus 1 (strain 17) (HHV-1) (Human herpes simplex virus 1)	reviewed
+P10215	NEC1 UL31	Nuclear egress protein 1	306	Human herpesvirus 1 (strain 17) (HHV-1) (Human herpes simplex virus 1)	reviewed
+P10218	NEC2 UL34	Nuclear egress protein 2	275	Human herpesvirus 1 (strain 17) (HHV-1) (Human herpes simplex virus 1)	reviewed
+P10225	UL41	Virion host shutoff protein (Vhs) (EC 3.1.27.-)	489	Human herpesvirus 1 (strain 17) (HHV-1) (Human herpes simplex virus 1)	reviewed
+P10228	gC UL44	Envelope glycoprotein C	511	Human herpesvirus 1 (strain 17) (HHV-1) (Human herpes simplex virus 1)	reviewed
+P10230	UL46	Tegument protein UL46 (Tegument protein VP11/12)	718	Human herpesvirus 1 (strain 17) (HHV-1) (Human herpes simplex virus 1)	reviewed
+P10231	UL47	Tegument protein UL47 (82/81 kDa tegument protein) (VMW82/81) (VP13/14)	693	Human herpesvirus 1 (strain 17) (HHV-1) (Human herpes simplex virus 1)	reviewed
+P10235	UL51	Tegument protein UL51	244	Human herpesvirus 1 (strain 17) (HHV-1) (Human herpes simplex virus 1)	reviewed
+P10236	UL52	DNA primase (EC 2.7.7.-)	1058	Human herpesvirus 1 (strain 17) (HHV-1) (Human herpes simplex virus 1)	reviewed
+P36313	ICP34.5 RL1	Neurovirulence factor ICP34.5 (Infected cell protein 34.5) (protein gamma(1)34.5)	248	Human herpesvirus 1 (strain 17) (HHV-1) (Human herpes simplex virus 1)	reviewed
+P06480	gJ US5	Envelope glycoprotein J	92	Human herpesvirus 1 (strain 17) (HHV-1) (Human herpes simplex virus 1)	reviewed
+P06484	gG US4	Envelope glycoprotein G (gG) (gG-1)	238	Human herpesvirus 1 (strain 17) (HHV-1) (Human herpes simplex virus 1)	reviewed
+P06485	US2	Protein US2	291	Human herpesvirus 1 (strain 17) (HHV-1) (Human herpes simplex virus 1)	reviewed
+P06491	MCP	Major capsid protein (MCP)	1374	Human herpesvirus 1 (strain 17) (HHV-1) (Human herpes simplex virus 1)	reviewed
+P0DTH5	TK UL23	Thymidine kinase (EC 2.7.1.21)	376	Human herpesvirus 1 (strain 17) (HHV-1) (Human herpes simplex virus 1)	reviewed
+P10189	HELI UL5	DNA replication helicase (EC 3.6.4.-)	882	Human herpesvirus 1 (strain 17) (HHV-1) (Human herpes simplex virus 1)	reviewed
+P10191	UL7	Cytoplasmic envelopment protein 1	296	Human herpesvirus 1 (strain 17) (HHV-1) (Human herpes simplex virus 1)	reviewed
+P10201	CVC1 UL17	Capsid vertex component 1	703	Human herpesvirus 1 (strain 17) (HHV-1) (Human herpes simplex virus 1)	reviewed
+P10204	UL20	Protein UL20	222	Human herpesvirus 1 (strain 17) (HHV-1) (Human herpes simplex virus 1)	reviewed
+P10205	UL21	Tegument protein UL21	535	Human herpesvirus 1 (strain 17) (HHV-1) (Human herpes simplex virus 1)	reviewed
+P10208	UL24	Protein UL24	269	Human herpesvirus 1 (strain 17) (HHV-1) (Human herpes simplex virus 1)	reviewed
+P10216	UL32	Packaging protein UL32	596	Human herpesvirus 1 (strain 17) (HHV-1) (Human herpes simplex virus 1)	reviewed
+P10217	TRM2 UL33	Tripartite terminase subunit 2	130	Human herpesvirus 1 (strain 17) (HHV-1) (Human herpes simplex virus 1)	reviewed
+P10219	SCP UL35	Small capsomere-interacting protein	112	Human herpesvirus 1 (strain 17) (HHV-1) (Human herpes simplex virus 1)	reviewed
+P10224	RIR2 UL40	Ribonucleoside-diphosphate reductase small subunit (EC 1.17.4.1) (Ribonucleotide reductase small subunit)	340	Human herpesvirus 1 (strain 17) (HHV-1) (Human herpes simplex virus 1)	reviewed
+P10239	UL55	Tegument protein UL55	186	Human herpesvirus 1 (strain 17) (HHV-1) (Human herpes simplex virus 1)	reviewed
+P10240	UL56	Protein UL56	234	Human herpesvirus 1 (strain 17) (HHV-1) (Human herpes simplex virus 1)	reviewed
+P32888	TRX1 UL38	Triplex capsid protein 1	465	Human herpesvirus 1 (strain 17) (HHV-1) (Human herpes simplex virus 1)	reviewed
+O09802	US8.5	Protein US8.5	159	Human herpesvirus 1 (strain 17) (HHV-1) (Human herpes simplex virus 1)	reviewed
+P06486	US10	Virion protein US10	312	Human herpesvirus 1 (strain 17) (HHV-1) (Human herpes simplex virus 1)	reviewed
+P10187	UL3	Nuclear phosphoprotein UL3	235	Human herpesvirus 1 (strain 17) (HHV-1) (Human herpes simplex virus 1)	reviewed
+P10202	TRX2 UL18	Triplex capsid protein 2	318	Human herpesvirus 1 (strain 17) (HHV-1) (Human herpes simplex virus 1)	reviewed
+P10227	UL43	Membrane protein UL43	417	Human herpesvirus 1 (strain 17) (HHV-1) (Human herpes simplex virus 1)	reviewed
+P10229	UL45	Envelope protein UL45 (18 kDa protein)	172	Human herpesvirus 1 (strain 17) (HHV-1) (Human herpes simplex virus 1)	reviewed
+P10234	DUT UL50	Deoxyuridine 5'-triphosphate nucleotidohydrolase (dUTPase) (EC 3.6.1.23) (dUTP pyrophosphatase)	371	Human herpesvirus 1 (strain 17) (HHV-1) (Human herpes simplex virus 1)	reviewed
+P10188	UL4	Nuclear protein UL4	199	Human herpesvirus 1 (strain 17) (HHV-1) (Human herpes simplex virus 1)	reviewed

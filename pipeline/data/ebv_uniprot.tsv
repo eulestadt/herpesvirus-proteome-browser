@@ -1,0 +1,93 @@
+Entry	Gene Names	Protein names	Length	Organism	Reviewed
+P03186	BPLF1	Large tegument protein deneddylase (EC 3.4.19.12) (EC 3.4.22.-)	3149	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	reviewed
+P03188	gB BALF4	Envelope glycoprotein B (gB)	857	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	reviewed
+P03191	BMRF1	DNA polymerase processivity factor BMRF1 (Early Antigen Diffused) (EA-D) (Polymerase accessory subunit)	404	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	reviewed
+P03200	BLLF1	Envelope glycoprotein GP350 (Membrane antigen) (MA)	907	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	reviewed
+P03205	BZLF2	Glycoprotein 42 (gp42) [Cleaved into: Soluble gp42]	223	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	reviewed
+P03206	BZLF1	Lytic switch protein BZLF1 (EB1) (Protein Z) (Trans-activator protein BZLF1) (Zta) (bZIP transcription factor ZEBRA)	245	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	reviewed
+P03211	EBNA1 BKRF1	Epstein-Barr nuclear antigen 1 (EBNA-1) (EBV nuclear antigen 1) (EC 3.1.21.-)	641	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	reviewed
+P03228	BARF1	Secreted protein BARF1 (33 kDa early protein) (p33)	221	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	reviewed
+P03230	LMP1 BNLF1	Latent membrane protein 1 (LMP-1) (Protein p63) [Cleaved into: Protein p25]	386	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	reviewed
+P03231	gH BXLF2	Envelope glycoprotein H (gH)	706	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	reviewed
+P03234	BVRF2/BdRF1	Capsid scaffolding protein (Capsid protein P40) (Protease precursor) (pPR) (Protein EC-RF3/EC-RF3A) (Virion structural protein BVRF2) [Cleaved into: Assemblin (EC 3.4.21.97) (Protease) (Pr); Assembly protein (AP) (Capsid assembly protein)]	605	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	reviewed
+P0DXO9	BILF1	G protein-coupled receptor BILF1 (GPCR BILF1)	312	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	reviewed
+P12978	EBNA2 BYRF1	Epstein-Barr nuclear antigen 2 (EBNA-2) (EBV nuclear antigen 2)	487	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	reviewed
+P13285	LMP2	Latent membrane protein 2 (Terminal protein)	497	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	reviewed
+P13288	BGLF4	Serine/threonine-protein kinase BGLF4 (EC 2.7.11.1)	429	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	reviewed
+Q04360	BMLF1; BSLF2	mRNA export factor ICP27 homolog (Mta) (ORF57 protein homolog) (Protein EB2) (Protein SM)	479	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	reviewed
+Q8AZK7	EBNA-LP EBNA5	Epstein-Barr nuclear antigen leader protein (EBNA-LP) (EBV nuclear antigen leader protein) (Epstein-Barr nuclear antigen 5) (EBNA-5) (EBV nuclear antigen 5)	506	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	reviewed
+P03180	BCRF1	Viral interleukin-10 homolog (vIL-10) (20 kDa protein) (Protein BCRF1)	170	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	reviewed
+P03182	BHRF1	Apoptosis regulator BHRF1 (Early antigen protein R) (EA-R) (Nuclear antigen)	191	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	reviewed
+P03185	NEC2 BFRF1	Nuclear egress protein 2	336	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	reviewed
+P03192	BMRF2	Protein BMRF2	357	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	reviewed
+P03195	DUT BLLF3	Deoxyuridine 5'-triphosphate nucleotidohydrolase (dUTPase) (EC 3.6.1.23) (dUTP pyrophosphatase)	278	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	reviewed
+P03198	BALF5	DNA polymerase catalytic subunit (EC 2.7.7.7)	1015	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	reviewed
+P03204	EBNA6 BERF3-BERF4	Epstein-Barr nuclear antigen 6 (EBNA-6) (EBV nuclear antigen 6) (Epstein-Barr nuclear antigen 3C) (EBNA-3C) (EBV nuclear antigen 3C) (Epstein-Barr nuclear antigen 4B) (EBNA-4B) (EBV nuclear antigen 4B)	992	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	reviewed
+P03209	BRLF1	Replication and transcription activator (Rta) (Immediate-early protein Rta) (Protein R)	605	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	reviewed
+P03210	BRRF2	Tegument protein BRRF2	537	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	reviewed
+P03212	gL BKRF2	Envelope glycoprotein L (gL)	137	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	reviewed
+P03215	gM BBRF3	Envelope glycoprotein M (gM)	405	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	reviewed
+P03217	BGLF5	Shutoff alkaline exonuclease (SOX) (EC 3.1.-.-)	470	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	reviewed
+P0C739	BNLF2a	Protein BNLF2a	60	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	reviewed
+P0CK51	BBLF1	Cytoplasmic envelopment protein 3	75	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	reviewed
+P0CK53	BGLF2	Cytoplasmic envelopment protein 2 (Tegument protein BGLF2)	336	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	reviewed
+P12977	EBNA3 BLRF3-BERF1	Epstein-Barr nuclear antigen 3 (EBNA-3) (EBV nuclear antigen 3) (Epstein-Barr nuclear antigen 3A) (EBNA-3A) (EBV nuclear antigen 3A)	944	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	reviewed
+P30117	BKRF4	Tegument protein BKRF4	217	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	reviewed
+P03177	TK BXLF1	Thymidine kinase (EC 2.7.1.21)	607	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	reviewed
+P03179	BNRF1	Major tegument protein (MTP) (Protein p140)	1318	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	reviewed
+P03189	BOLF1	Inner tegument protein	1239	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	reviewed
+P03190	RIR1 BORF2	Ribonucleoside-diphosphate reductase large subunit (R1) (EC 1.17.4.1) (Ribonucleotide reductase large subunit)	826	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	reviewed
+P03193	BSLF1	DNA primase (EC 2.7.7.-)	874	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	reviewed
+P03196	gN BLRF1	Envelope glycoprotein N	102	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	reviewed
+P03203	EBNA4 BERF2A-BERF2B	Epstein-Barr nuclear antigen 4 (EBNA-4) (EBV nuclear antigen 4) (Epstein-Barr nuclear antigen 3B) (EBNA-3B) (EBV nuclear antigen 3B)	938	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	reviewed
+P03213	BBRF1	Portal protein	613	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	reviewed
+P03214	HELI BBLF4	DNA replication helicase (EC 3.6.4.-)	809	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	reviewed
+P03219	TRM3 BGRF1/BDRF1	Tripartite terminase subunit 3 (EC 3.1.-.-) (Terminase large subunit)	690	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	reviewed
+P03220	BGLF3	Late gene expression regulator BGLF3	332	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	reviewed
+P03225	BDLF2	Protein BDLF2	420	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	reviewed
+P03227	DBP BALF2	Major DNA-binding protein	1128	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	reviewed
+P0C725	LF2	Protein LF2	429	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	reviewed
+P0CAP6	RIR2 BaRF1	Ribonucleoside-diphosphate reductase small subunit (EC 1.17.4.1) (Ribonucleotide reductase small subunit)	302	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	reviewed
+P0CK47	NEC1 BFLF2	Nuclear egress protein 1	318	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	reviewed
+P0CK49	BSRF1	Tegument protein UL51 homolog	218	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	reviewed
+P0CK58	BALF1	Apoptosis regulator BALF1	220	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	reviewed
+P25215	BcRF1	Late gene expression regulator BcRF1 (TBP-like protein BcRF1)	575	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	reviewed
+P25939	TRM1 BALF3	Tripartite terminase subunit 1	685	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	reviewed
+A0A1P7U110	BFRF1A TRM2	Tripartite terminase subunit 2	135	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	unreviewed
+P03184	BFLF1	Packaging protein UL32 homolog	525	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	reviewed
+P03187	TRX1 BORF1	Triplex capsid protein 1	364	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	reviewed
+P03197	BLRF2	Tegument protein BLRF2	162	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	reviewed
+P03207	BRRF1	Transcriptional activator BRRF1	310	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	reviewed
+P03218	BILF2	Glycoprotein BILF2	248	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	reviewed
+P03222	CVC1 BGLF1	Capsid vertex component 1	507	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	reviewed
+P03224	BDLF3	Glycoprotein BDLF3	234	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	reviewed
+P03226	MCP BcLF1	Major capsid protein (MCP)	1381	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	reviewed
+P03232	BXRF1	Protein UL24 homolog	248	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	reviewed
+P03233	CVC2 BVRF1	Capsid vertex component 2	570	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	reviewed
+P0CK56	BDLF4	Late gene expression regulator BDLF4	225	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	reviewed
+P0DXO7	BDLF3.5	Late gene expression regulator BDLF3.5	77	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	reviewed
+P12888	UNG BKRF3	Uracil-DNA glycosylase (UDG) (EC 3.2.2.27) (UNG)	255	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	reviewed
+P14347	BFRF2	Late gene expression regulator BFRF2	591	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	reviewed
+P14348	SCP BFRF3	Small capsomere-interacting protein	176	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	reviewed
+P25214	TRX2 BDLF1	Triplex capsid protein 2	301	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	reviewed
+P29882	BBRF2	Cytoplasmic envelopment protein 1	278	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	reviewed
+P30118	BBLF2/BBLF3	DNA helicase/primase complex-associated protein (HEPA) (Primase-associated factor)	709	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	reviewed
+Q2MG95	BVLF1	Late gene expression regulator BVLF1	272	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	reviewed
+A0A1P7U1U3	A73	A73 protein	126	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	unreviewed
+A0ACM8RH27	BWRF1	Uncharacterized protein	383	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	unreviewed
+A0ACM8RH28	BWRF1	Uncharacterized protein	383	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	unreviewed
+A0ACM8RH29	BWRF1	Uncharacterized protein	383	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	unreviewed
+A0ACM8RH30	BWRF1	Uncharacterized protein	383	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	unreviewed
+A0ACM8RH31	BWRF1	Uncharacterized protein	383	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	unreviewed
+A0ACM8RH32	BWRF1	Uncharacterized protein	383	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	unreviewed
+A0ACM8RH33	BWRF1	Uncharacterized protein	383	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	unreviewed
+P03181	BHLF1	Uncharacterized protein BHLF1	660	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	reviewed
+P03199	BLLF2	Uncharacterized protein BLLF2	148	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	reviewed
+P0C727	LF3	Uncharacterized protein LF3	924	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	reviewed
+P30119	BTRF1	Uncharacterized protein BTRF1	404	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	reviewed
+Q2MG96	BGLF3.5	BGLF3.5 protein	153	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	unreviewed
+Q8AZJ3	BNLF2b	Uncharacterized protein BNLF2b	98	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	reviewed
+Q8AZJ4	BARF0	BARF0 protein	471	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	unreviewed
+Q8AZJ5	LF1	Uncharacterized LF1 protein	469	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	reviewed
+Q8AZK8	BCRF2	Uncharacterized protein	383	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	unreviewed
+Q9Q2P0	RPMS1	Uncharacterized protein RPMS1	103	Epstein-Barr virus (strain B95-8) (HHV-4) (Human herpesvirus 4)	reviewed
