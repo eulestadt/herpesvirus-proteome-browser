@@ -1,0 +1,11 @@
+{
+  "trioId": "vIRF-4",
+  "priority": "kshv",
+  "core": [
+    779,
+    869
+  ],
+  "coreSource": "plddt_island",
+  "homologs": {},
+  "note": "No shared globular core \u2014 models are not overlaid."
+}
