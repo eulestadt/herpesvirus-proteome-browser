@@ -1,0 +1,22 @@
+{
+  "trioId": "BXLF1",
+  "priority": "ebv",
+  "core": [
+    291,
+    561
+  ],
+  "coreSource": "literature",
+  "locked": true,
+  "homologs": {
+    "kshv": {
+      "n": 263,
+      "rmsd": 0.93
+    },
+    "hsv": {
+      "n": 170,
+      "rmsd": 1.44
+    }
+  },
+  "note": "KSHV and HSV-1 AlphaFold models are superimposed on the EBV kinase core (C\u03b1 of MSA-paired residues 291\u2013561, iterative 3.5 \u00c5 cutoff). The gammaherpesvirus N-termini are omitted from that superposition, so they are not aligned to one another or to HSV-1\u2019s short N-terminal segment.",
+  "copiedFrom": "eulestadt/ebv-tk-browser public/structures (not recomputed)"
+}

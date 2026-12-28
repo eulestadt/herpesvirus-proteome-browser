@@ -1,0 +1,7317 @@
+{
+  "generated": "2026-12-28T20:31:57Z",
+  "proteomes": {
+    "ebv": {
+      "id": "UP000153037",
+      "strain": "B95-8",
+      "organism": "EBV (HHV-4)",
+      "taxon": 10377
+    },
+    "kshv": {
+      "id": "UP000000942",
+      "strain": "GK18",
+      "organism": "KSHV (HHV-8)",
+      "taxon": 868565
+    },
+    "hsv": {
+      "id": "UP000009294",
+      "strain": "17",
+      "organism": "HSV-1 (HHV-1)",
+      "taxon": 10299
+    }
+  },
+  "homolog_source": "ViralZone capsid/glycoprotein/tegument tables; identical UniProt recommended names (HAMAP); Kuny 2010 CHPKs (PMC2936540). Not BLAST. EBNA1 and LANA/ORF73 are listed as unique genes (not overlaid).",
+  "counts": {
+    "ebv": 92,
+    "kshv": 85,
+    "hsv": 73,
+    "trios": 171,
+    "with_homolog": 119
+  },
+  "genes": [
+    {
+      "virus": "ebv",
+      "id": "A73",
+      "gene": "A73",
+      "uniprot": "A0A1P7U1U3",
+      "proteinName": "A73 protein",
+      "length": 126,
+      "strain": "B95-8",
+      "reviewed": false,
+      "geneNames": "A73",
+      "group": "other",
+      "homologs": {
+        "ebv": "A73"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "A73",
+      "homologSource": null
+    },
+    {
+      "virus": "ebv",
+      "id": "BALF1",
+      "gene": "BALF1",
+      "uniprot": "P0CK58",
+      "proteinName": "Apoptosis regulator BALF1",
+      "length": 220,
+      "strain": "B95-8",
+      "reviewed": true,
+      "geneNames": "BALF1",
+      "group": "other",
+      "homologs": {
+        "ebv": "BALF1"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BALF1",
+      "homologSource": null
+    },
+    {
+      "virus": "ebv",
+      "id": "BALF2",
+      "gene": "BALF2",
+      "uniprot": "P03227",
+      "proteinName": "Major DNA-binding protein",
+      "length": 1128,
+      "strain": "B95-8",
+      "reviewed": true,
+      "geneNames": "DBP BALF2",
+      "group": "replication",
+      "homologs": {
+        "ebv": "BALF2",
+        "kshv": "ORF6",
+        "hsv": "UL29"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BALF2",
+      "homologSource": "UniProt recommended name identity: major dna-binding protein"
+    },
+    {
+      "virus": "ebv",
+      "id": "BALF3",
+      "gene": "BALF3",
+      "uniprot": "P25939",
+      "proteinName": "Tripartite terminase subunit 1",
+      "length": 685,
+      "strain": "B95-8",
+      "reviewed": true,
+      "geneNames": "TRM1 BALF3",
+      "group": "capsid",
+      "homologs": {
+        "ebv": "BALF3",
+        "kshv": "ORF7",
+        "hsv": "UL28"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BALF3",
+      "homologSource": "UniProt recommended name identity: tripartite terminase subunit 1"
+    },
+    {
+      "virus": "ebv",
+      "id": "BALF4",
+      "gene": "BALF4",
+      "uniprot": "P03188",
+      "proteinName": "Envelope glycoprotein B",
+      "length": 857,
+      "strain": "B95-8",
+      "reviewed": true,
+      "geneNames": "gB BALF4",
+      "group": "envelope",
+      "homologs": {
+        "ebv": "BALF4",
+        "kshv": "ORF8",
+        "hsv": "UL27"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BALF4",
+      "homologSource": "UniProt recommended name identity: envelope glycoprotein b"
+    },
+    {
+      "virus": "ebv",
+      "id": "BALF5",
+      "gene": "BALF5",
+      "uniprot": "P03198",
+      "proteinName": "DNA polymerase catalytic subunit",
+      "length": 1015,
+      "strain": "B95-8",
+      "reviewed": true,
+      "geneNames": "BALF5",
+      "group": "replication",
+      "homologs": {
+        "ebv": "BALF5",
+        "kshv": "ORF9",
+        "hsv": "UL30"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BALF5",
+      "homologSource": "UniProt recommended name identity: dna polymerase catalytic subunit"
+    },
+    {
+      "virus": "ebv",
+      "id": "BARF0",
+      "gene": "BARF0",
+      "uniprot": "Q8AZJ4",
+      "proteinName": "BARF0 protein",
+      "length": 471,
+      "strain": "B95-8",
+      "reviewed": false,
+      "geneNames": "BARF0",
+      "group": "other",
+      "homologs": {
+        "ebv": "BARF0"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BARF0",
+      "homologSource": null
+    },
+    {
+      "virus": "ebv",
+      "id": "BARF1",
+      "gene": "BARF1",
+      "uniprot": "P03228",
+      "proteinName": "Secreted protein BARF1",
+      "length": 221,
+      "strain": "B95-8",
+      "reviewed": true,
+      "geneNames": "BARF1",
+      "group": "other",
+      "homologs": {
+        "ebv": "BARF1"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BARF1",
+      "homologSource": null
+    },
+    {
+      "virus": "ebv",
+      "id": "BBLF1",
+      "gene": "BBLF1",
+      "uniprot": "P0CK51",
+      "proteinName": "Cytoplasmic envelopment protein 3",
+      "length": 75,
+      "strain": "B95-8",
+      "reviewed": true,
+      "geneNames": "BBLF1",
+      "group": "tegument",
+      "homologs": {
+        "ebv": "BBLF1",
+        "kshv": "ORF38",
+        "hsv": "UL11"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BBLF1",
+      "homologSource": "UniProt recommended name identity: cytoplasmic envelopment protein 3"
+    },
+    {
+      "virus": "ebv",
+      "id": "BBLF2",
+      "gene": "BBLF2",
+      "uniprot": "P30118",
+      "proteinName": "DNA helicase/primase complex-associated protein",
+      "length": 709,
+      "strain": "B95-8",
+      "reviewed": true,
+      "geneNames": "BBLF2/BBLF3",
+      "group": "replication",
+      "homologs": {
+        "ebv": "BBLF2",
+        "kshv": "ORF40",
+        "hsv": "UL8"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BBLF2",
+      "homologSource": "UniProt recommended name identity: dna helicase/primase complex-associated protein"
+    },
+    {
+      "virus": "ebv",
+      "id": "BBLF4",
+      "gene": "BBLF4",
+      "uniprot": "P03214",
+      "proteinName": "DNA replication helicase",
+      "length": 809,
+      "strain": "B95-8",
+      "reviewed": true,
+      "geneNames": "HELI BBLF4",
+      "group": "replication",
+      "homologs": {
+        "ebv": "BBLF4",
+        "kshv": "ORF44",
+        "hsv": "UL5"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BBLF4",
+      "homologSource": "UniProt recommended name identity: dna replication helicase"
+    },
+    {
+      "virus": "ebv",
+      "id": "BBRF1",
+      "gene": "BBRF1",
+      "uniprot": "P03213",
+      "proteinName": "Portal protein",
+      "length": 613,
+      "strain": "B95-8",
+      "reviewed": true,
+      "geneNames": "BBRF1",
+      "group": "ie",
+      "homologs": {
+        "ebv": "BBRF1",
+        "kshv": "ORF43",
+        "hsv": "UL6"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BBRF1",
+      "homologSource": "UniProt recommended name identity: portal protein"
+    },
+    {
+      "virus": "ebv",
+      "id": "BBRF2",
+      "gene": "BBRF2",
+      "uniprot": "P29882",
+      "proteinName": "Cytoplasmic envelopment protein 1",
+      "length": 278,
+      "strain": "B95-8",
+      "reviewed": true,
+      "geneNames": "BBRF2",
+      "group": "tegument",
+      "homologs": {
+        "ebv": "BBRF2",
+        "kshv": "ORF42",
+        "hsv": "UL7"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BBRF2",
+      "homologSource": "UniProt recommended name identity: cytoplasmic envelopment protein 1"
+    },
+    {
+      "virus": "ebv",
+      "id": "BBRF3",
+      "gene": "BBRF3",
+      "uniprot": "P03215",
+      "proteinName": "Envelope glycoprotein M",
+      "length": 405,
+      "strain": "B95-8",
+      "reviewed": true,
+      "geneNames": "gM BBRF3",
+      "group": "envelope",
+      "homologs": {
+        "ebv": "BBRF3",
+        "kshv": "ORF39",
+        "hsv": "UL10"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BBRF3",
+      "homologSource": "UniProt recommended name identity: envelope glycoprotein m"
+    },
+    {
+      "virus": "ebv",
+      "id": "BCRF1",
+      "gene": "BCRF1",
+      "uniprot": "P03180",
+      "proteinName": "Viral interleukin-10 homolog",
+      "length": 170,
+      "strain": "B95-8",
+      "reviewed": true,
+      "geneNames": "BCRF1",
+      "group": "other",
+      "homologs": {
+        "ebv": "BCRF1"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BCRF1",
+      "homologSource": null
+    },
+    {
+      "virus": "ebv",
+      "id": "BCRF2",
+      "gene": "BCRF2",
+      "uniprot": "Q8AZK8",
+      "proteinName": "Uncharacterized protein",
+      "length": 383,
+      "strain": "B95-8",
+      "reviewed": false,
+      "geneNames": "BCRF2",
+      "group": "other",
+      "homologs": {
+        "ebv": "BCRF2"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BCRF2",
+      "homologSource": null
+    },
+    {
+      "virus": "ebv",
+      "id": "BDLF1",
+      "gene": "BDLF1",
+      "uniprot": "P25214",
+      "proteinName": "Triplex capsid protein 2",
+      "length": 301,
+      "strain": "B95-8",
+      "reviewed": true,
+      "geneNames": "TRX2 BDLF1",
+      "group": "capsid",
+      "homologs": {
+        "ebv": "BDLF1",
+        "kshv": "ORF26",
+        "hsv": "UL18"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BDLF1",
+      "homologSource": "UniProt recommended name identity: triplex capsid protein 2"
+    },
+    {
+      "virus": "ebv",
+      "id": "BDLF2",
+      "gene": "BDLF2",
+      "uniprot": "P03225",
+      "proteinName": "Protein BDLF2",
+      "length": 420,
+      "strain": "B95-8",
+      "reviewed": true,
+      "geneNames": "BDLF2",
+      "group": "other",
+      "homologs": {
+        "ebv": "BDLF2"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BDLF2",
+      "homologSource": null
+    },
+    {
+      "virus": "ebv",
+      "id": "BDLF3",
+      "gene": "BDLF3",
+      "uniprot": "P03224",
+      "proteinName": "Glycoprotein BDLF3",
+      "length": 234,
+      "strain": "B95-8",
+      "reviewed": true,
+      "geneNames": "BDLF3",
+      "group": "envelope",
+      "homologs": {
+        "ebv": "BDLF3"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BDLF3",
+      "homologSource": null
+    },
+    {
+      "virus": "ebv",
+      "id": "BDLF3_P0DXO7",
+      "gene": "BDLF3_P0DXO7",
+      "uniprot": "P0DXO7",
+      "proteinName": "Late gene expression regulator BDLF3.5",
+      "length": 77,
+      "strain": "B95-8",
+      "reviewed": true,
+      "geneNames": "BDLF3.5",
+      "group": "other",
+      "homologs": {
+        "ebv": "BDLF3_P0DXO7"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BDLF3_P0DXO7",
+      "homologSource": null
+    },
+    {
+      "virus": "ebv",
+      "id": "BDLF4",
+      "gene": "BDLF4",
+      "uniprot": "P0CK56",
+      "proteinName": "Late gene expression regulator BDLF4",
+      "length": 225,
+      "strain": "B95-8",
+      "reviewed": true,
+      "geneNames": "BDLF4",
+      "group": "other",
+      "homologs": {
+        "ebv": "BDLF4"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BDLF4",
+      "homologSource": null
+    },
+    {
+      "virus": "ebv",
+      "id": "BFLF1",
+      "gene": "BFLF1",
+      "uniprot": "P03184",
+      "proteinName": "Packaging protein UL32 homolog",
+      "length": 525,
+      "strain": "B95-8",
+      "reviewed": true,
+      "geneNames": "BFLF1",
+      "group": "capsid",
+      "homologs": {
+        "ebv": "BFLF1",
+        "kshv": "ORF68",
+        "hsv": "UL32"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BFLF1",
+      "homologSource": "UniProt packaging protein UL32 homolog"
+    },
+    {
+      "virus": "ebv",
+      "id": "BFLF2",
+      "gene": "BFLF2",
+      "uniprot": "P0CK47",
+      "proteinName": "Nuclear egress protein 1",
+      "length": 318,
+      "strain": "B95-8",
+      "reviewed": true,
+      "geneNames": "NEC1 BFLF2",
+      "group": "other",
+      "homologs": {
+        "ebv": "BFLF2",
+        "kshv": "ORF69",
+        "hsv": "UL31"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BFLF2",
+      "homologSource": "UniProt recommended name identity: nuclear egress protein 1"
+    },
+    {
+      "virus": "ebv",
+      "id": "BFRF1",
+      "gene": "BFRF1",
+      "uniprot": "P03185",
+      "proteinName": "Nuclear egress protein 2",
+      "length": 336,
+      "strain": "B95-8",
+      "reviewed": true,
+      "geneNames": "NEC2 BFRF1",
+      "group": "other",
+      "homologs": {
+        "ebv": "BFRF1",
+        "kshv": "ORF67",
+        "hsv": "UL34"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BFRF1",
+      "homologSource": "UniProt recommended name identity: nuclear egress protein 2"
+    },
+    {
+      "virus": "ebv",
+      "id": "BFRF1A",
+      "gene": "BFRF1A",
+      "uniprot": "A0A1P7U110",
+      "proteinName": "Tripartite terminase subunit 2",
+      "length": 135,
+      "strain": "B95-8",
+      "reviewed": false,
+      "geneNames": "BFRF1A TRM2",
+      "group": "capsid",
+      "homologs": {
+        "ebv": "BFRF1A",
+        "kshv": "ORF67A",
+        "hsv": "UL33"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BFRF1A",
+      "homologSource": "UniProt recommended name identity: tripartite terminase subunit 2"
+    },
+    {
+      "virus": "ebv",
+      "id": "BFRF2",
+      "gene": "BFRF2",
+      "uniprot": "P14347",
+      "proteinName": "Late gene expression regulator BFRF2",
+      "length": 591,
+      "strain": "B95-8",
+      "reviewed": true,
+      "geneNames": "BFRF2",
+      "group": "other",
+      "homologs": {
+        "ebv": "BFRF2"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BFRF2",
+      "homologSource": null
+    },
+    {
+      "virus": "ebv",
+      "id": "BFRF3",
+      "gene": "BFRF3",
+      "uniprot": "P14348",
+      "proteinName": "Small capsomere-interacting protein",
+      "length": 176,
+      "strain": "B95-8",
+      "reviewed": true,
+      "geneNames": "SCP BFRF3",
+      "group": "other",
+      "homologs": {
+        "ebv": "BFRF3",
+        "kshv": "ORF65",
+        "hsv": "UL35"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BFRF3",
+      "homologSource": "UniProt recommended name identity: small capsomere-interacting protein"
+    },
+    {
+      "virus": "ebv",
+      "id": "BGLF1",
+      "gene": "BGLF1",
+      "uniprot": "P03222",
+      "proteinName": "Capsid vertex component 1",
+      "length": 507,
+      "strain": "B95-8",
+      "reviewed": true,
+      "geneNames": "CVC1 BGLF1",
+      "group": "capsid",
+      "homologs": {
+        "ebv": "BGLF1",
+        "kshv": "ORF32",
+        "hsv": "UL17"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BGLF1",
+      "homologSource": "UniProt recommended name identity: capsid vertex component 1"
+    },
+    {
+      "virus": "ebv",
+      "id": "BGLF2",
+      "gene": "BGLF2",
+      "uniprot": "P0CK53",
+      "proteinName": "Cytoplasmic envelopment protein 2",
+      "length": 336,
+      "strain": "B95-8",
+      "reviewed": true,
+      "geneNames": "BGLF2",
+      "group": "tegument",
+      "homologs": {
+        "ebv": "BGLF2",
+        "kshv": "ORF33",
+        "hsv": "UL16"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BGLF2",
+      "homologSource": "UniProt recommended name identity: cytoplasmic envelopment protein 2"
+    },
+    {
+      "virus": "ebv",
+      "id": "BGLF3",
+      "gene": "BGLF3",
+      "uniprot": "P03220",
+      "proteinName": "Late gene expression regulator BGLF3",
+      "length": 332,
+      "strain": "B95-8",
+      "reviewed": true,
+      "geneNames": "BGLF3",
+      "group": "other",
+      "homologs": {
+        "ebv": "BGLF3"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BGLF3",
+      "homologSource": null
+    },
+    {
+      "virus": "ebv",
+      "id": "BGLF3_Q2MG96",
+      "gene": "BGLF3_Q2MG96",
+      "uniprot": "Q2MG96",
+      "proteinName": "BGLF3.5 protein",
+      "length": 153,
+      "strain": "B95-8",
+      "reviewed": false,
+      "geneNames": "BGLF3.5",
+      "group": "other",
+      "homologs": {
+        "ebv": "BGLF3_Q2MG96"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BGLF3_Q2MG96",
+      "homologSource": null
+    },
+    {
+      "virus": "ebv",
+      "id": "BGLF4",
+      "gene": "BGLF4",
+      "uniprot": "P13288",
+      "proteinName": "Serine/threonine-protein kinase BGLF4",
+      "length": 429,
+      "strain": "B95-8",
+      "reviewed": true,
+      "geneNames": "BGLF4",
+      "group": "tegument",
+      "homologs": {
+        "ebv": "BGLF4",
+        "kshv": "ORF36",
+        "hsv": "UL13"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BGLF4",
+      "homologSource": "ViralZone tegument; Kuny 2010 CHPK"
+    },
+    {
+      "virus": "ebv",
+      "id": "BGLF5",
+      "gene": "BGLF5",
+      "uniprot": "P03217",
+      "proteinName": "Shutoff alkaline exonuclease",
+      "length": 470,
+      "strain": "B95-8",
+      "reviewed": true,
+      "geneNames": "BGLF5",
+      "group": "nucleotide",
+      "homologs": {
+        "ebv": "BGLF5",
+        "kshv": "ORF37",
+        "hsv": "UL12"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BGLF5",
+      "homologSource": "Shutoff alkaline exonuclease / HSV UL12 alkaline nuclease"
+    },
+    {
+      "virus": "ebv",
+      "id": "BGRF1",
+      "gene": "BGRF1",
+      "uniprot": "P03219",
+      "proteinName": "Tripartite terminase subunit 3",
+      "length": 690,
+      "strain": "B95-8",
+      "reviewed": true,
+      "geneNames": "TRM3 BGRF1/BDRF1",
+      "group": "capsid",
+      "homologs": {
+        "ebv": "BGRF1",
+        "kshv": "ORF29",
+        "hsv": "UL15"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BGRF1",
+      "homologSource": "UniProt recommended name identity: tripartite terminase subunit 3"
+    },
+    {
+      "virus": "ebv",
+      "id": "BHLF1",
+      "gene": "BHLF1",
+      "uniprot": "P03181",
+      "proteinName": "Uncharacterized protein BHLF1",
+      "length": 660,
+      "strain": "B95-8",
+      "reviewed": true,
+      "geneNames": "BHLF1",
+      "group": "other",
+      "homologs": {
+        "ebv": "BHLF1"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BHLF1",
+      "homologSource": null
+    },
+    {
+      "virus": "ebv",
+      "id": "BHRF1",
+      "gene": "BHRF1",
+      "uniprot": "P03182",
+      "proteinName": "Apoptosis regulator BHRF1",
+      "length": 191,
+      "strain": "B95-8",
+      "reviewed": true,
+      "geneNames": "BHRF1",
+      "group": "other",
+      "homologs": {
+        "ebv": "BHRF1"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BHRF1",
+      "homologSource": null
+    },
+    {
+      "virus": "ebv",
+      "id": "BILF1",
+      "gene": "BILF1",
+      "uniprot": "P0DXO9",
+      "proteinName": "G protein-coupled receptor BILF1",
+      "length": 312,
+      "strain": "B95-8",
+      "reviewed": true,
+      "geneNames": "BILF1",
+      "group": "other",
+      "homologs": {
+        "ebv": "BILF1"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BILF1",
+      "homologSource": null
+    },
+    {
+      "virus": "ebv",
+      "id": "BILF2",
+      "gene": "BILF2",
+      "uniprot": "P03218",
+      "proteinName": "Glycoprotein BILF2",
+      "length": 248,
+      "strain": "B95-8",
+      "reviewed": true,
+      "geneNames": "BILF2",
+      "group": "envelope",
+      "homologs": {
+        "ebv": "BILF2"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BILF2",
+      "homologSource": null
+    },
+    {
+      "virus": "ebv",
+      "id": "BKRF2",
+      "gene": "BKRF2",
+      "uniprot": "P03212",
+      "proteinName": "Envelope glycoprotein L",
+      "length": 137,
+      "strain": "B95-8",
+      "reviewed": true,
+      "geneNames": "gL BKRF2",
+      "group": "envelope",
+      "homologs": {
+        "ebv": "BKRF2",
+        "kshv": "ORF47",
+        "hsv": "UL1"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BKRF2",
+      "homologSource": "UniProt recommended name identity: envelope glycoprotein l"
+    },
+    {
+      "virus": "ebv",
+      "id": "BKRF3",
+      "gene": "BKRF3",
+      "uniprot": "P12888",
+      "proteinName": "Uracil-DNA glycosylase",
+      "length": 255,
+      "strain": "B95-8",
+      "reviewed": true,
+      "geneNames": "UNG BKRF3",
+      "group": "nucleotide",
+      "homologs": {
+        "ebv": "BKRF3",
+        "kshv": "ORF46",
+        "hsv": "UL2"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BKRF3",
+      "homologSource": "UniProt recommended name identity: uracil-dna glycosylase"
+    },
+    {
+      "virus": "ebv",
+      "id": "BKRF4",
+      "gene": "BKRF4",
+      "uniprot": "P30117",
+      "proteinName": "Tegument protein BKRF4",
+      "length": 217,
+      "strain": "B95-8",
+      "reviewed": true,
+      "geneNames": "BKRF4",
+      "group": "tegument",
+      "homologs": {
+        "ebv": "BKRF4"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BKRF4",
+      "homologSource": null
+    },
+    {
+      "virus": "ebv",
+      "id": "BLLF1",
+      "gene": "BLLF1",
+      "uniprot": "P03200",
+      "proteinName": "Envelope glycoprotein GP350",
+      "length": 907,
+      "strain": "B95-8",
+      "reviewed": true,
+      "geneNames": "BLLF1",
+      "group": "envelope",
+      "homologs": {
+        "ebv": "BLLF1"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BLLF1",
+      "homologSource": null
+    },
+    {
+      "virus": "ebv",
+      "id": "BLLF2",
+      "gene": "BLLF2",
+      "uniprot": "P03199",
+      "proteinName": "Uncharacterized protein BLLF2",
+      "length": 148,
+      "strain": "B95-8",
+      "reviewed": true,
+      "geneNames": "BLLF2",
+      "group": "other",
+      "homologs": {
+        "ebv": "BLLF2"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BLLF2",
+      "homologSource": null
+    },
+    {
+      "virus": "ebv",
+      "id": "BLLF3",
+      "gene": "BLLF3",
+      "uniprot": "P03195",
+      "proteinName": "Deoxyuridine 5'-triphosphate nucleotidohydrolase",
+      "length": 278,
+      "strain": "B95-8",
+      "reviewed": true,
+      "geneNames": "DUT BLLF3",
+      "group": "nucleotide",
+      "homologs": {
+        "ebv": "BLLF3",
+        "kshv": "ORF54",
+        "hsv": "UL50"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BLLF3",
+      "homologSource": "dUTPase (UniProt DUT); ViralZone marks UL50 alpha-wide, gammas keep DUT"
+    },
+    {
+      "virus": "ebv",
+      "id": "BLRF1",
+      "gene": "BLRF1",
+      "uniprot": "P03196",
+      "proteinName": "Envelope glycoprotein N",
+      "length": 102,
+      "strain": "B95-8",
+      "reviewed": true,
+      "geneNames": "gN BLRF1",
+      "group": "envelope",
+      "homologs": {
+        "ebv": "BLRF1",
+        "kshv": "ORF53",
+        "hsv": "UL49.5"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BLRF1",
+      "homologSource": "UniProt recommended name identity: envelope glycoprotein n"
+    },
+    {
+      "virus": "ebv",
+      "id": "BLRF2",
+      "gene": "BLRF2",
+      "uniprot": "P03197",
+      "proteinName": "Tegument protein BLRF2",
+      "length": 162,
+      "strain": "B95-8",
+      "reviewed": true,
+      "geneNames": "BLRF2",
+      "group": "tegument",
+      "homologs": {
+        "ebv": "BLRF2"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BLRF2",
+      "homologSource": null
+    },
+    {
+      "virus": "ebv",
+      "id": "BMLF1",
+      "gene": "BMLF1",
+      "uniprot": "Q04360",
+      "proteinName": "mRNA export factor ICP27 homolog",
+      "length": 479,
+      "strain": "B95-8",
+      "reviewed": true,
+      "geneNames": "BMLF1; BSLF2",
+      "group": "ie",
+      "homologs": {
+        "ebv": "BMLF1",
+        "kshv": "ORF57",
+        "hsv": "UL54"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BMLF1",
+      "homologSource": "UniProt ICP27 homolog / MTA"
+    },
+    {
+      "virus": "ebv",
+      "id": "BMRF1",
+      "gene": "BMRF1",
+      "uniprot": "P03191",
+      "proteinName": "DNA polymerase processivity factor BMRF1",
+      "length": 404,
+      "strain": "B95-8",
+      "reviewed": true,
+      "geneNames": "BMRF1",
+      "group": "replication",
+      "homologs": {
+        "ebv": "BMRF1",
+        "kshv": "ORF59",
+        "hsv": "UL42"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BMRF1",
+      "homologSource": "UniProt processivity factor; ViralZone replication fork"
+    },
+    {
+      "virus": "ebv",
+      "id": "BMRF2",
+      "gene": "BMRF2",
+      "uniprot": "P03192",
+      "proteinName": "Protein BMRF2",
+      "length": 357,
+      "strain": "B95-8",
+      "reviewed": true,
+      "geneNames": "BMRF2",
+      "group": "other",
+      "homologs": {
+        "ebv": "BMRF2"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BMRF2",
+      "homologSource": null
+    },
+    {
+      "virus": "ebv",
+      "id": "BNLF2a",
+      "gene": "BNLF2a",
+      "uniprot": "P0C739",
+      "proteinName": "Protein BNLF2a",
+      "length": 60,
+      "strain": "B95-8",
+      "reviewed": true,
+      "geneNames": "BNLF2a",
+      "group": "other",
+      "homologs": {
+        "ebv": "BNLF2a"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BNLF2a",
+      "homologSource": null
+    },
+    {
+      "virus": "ebv",
+      "id": "BNLF2b",
+      "gene": "BNLF2b",
+      "uniprot": "Q8AZJ3",
+      "proteinName": "Uncharacterized protein BNLF2b",
+      "length": 98,
+      "strain": "B95-8",
+      "reviewed": true,
+      "geneNames": "BNLF2b",
+      "group": "other",
+      "homologs": {
+        "ebv": "BNLF2b"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BNLF2b",
+      "homologSource": null
+    },
+    {
+      "virus": "ebv",
+      "id": "BNRF1",
+      "gene": "BNRF1",
+      "uniprot": "P03179",
+      "proteinName": "Major tegument protein",
+      "length": 1318,
+      "strain": "B95-8",
+      "reviewed": true,
+      "geneNames": "BNRF1",
+      "group": "tegument",
+      "homologs": {
+        "ebv": "BNRF1"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BNRF1",
+      "homologSource": null
+    },
+    {
+      "virus": "ebv",
+      "id": "BOLF1",
+      "gene": "BOLF1",
+      "uniprot": "P03189",
+      "proteinName": "Inner tegument protein",
+      "length": 1239,
+      "strain": "B95-8",
+      "reviewed": true,
+      "geneNames": "BOLF1",
+      "group": "tegument",
+      "homologs": {
+        "ebv": "BOLF1",
+        "kshv": "ORF63",
+        "hsv": "UL37"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BOLF1",
+      "homologSource": "UniProt recommended name identity: inner tegument protein"
+    },
+    {
+      "virus": "ebv",
+      "id": "BORF1",
+      "gene": "BORF1",
+      "uniprot": "P03187",
+      "proteinName": "Triplex capsid protein 1",
+      "length": 364,
+      "strain": "B95-8",
+      "reviewed": true,
+      "geneNames": "TRX1 BORF1",
+      "group": "capsid",
+      "homologs": {
+        "ebv": "BORF1",
+        "kshv": "ORF62",
+        "hsv": "UL38"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BORF1",
+      "homologSource": "UniProt recommended name identity: triplex capsid protein 1"
+    },
+    {
+      "virus": "ebv",
+      "id": "BORF2",
+      "gene": "BORF2",
+      "uniprot": "P03190",
+      "proteinName": "Ribonucleoside-diphosphate reductase large subunit",
+      "length": 826,
+      "strain": "B95-8",
+      "reviewed": true,
+      "geneNames": "RIR1 BORF2",
+      "group": "nucleotide",
+      "homologs": {
+        "ebv": "BORF2",
+        "kshv": "ORF61",
+        "hsv": "UL39"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BORF2",
+      "homologSource": "UniProt recommended name identity: ribonucleoside-diphosphate reductase large subunit"
+    },
+    {
+      "virus": "ebv",
+      "id": "BPLF1",
+      "gene": "BPLF1",
+      "uniprot": "P03186",
+      "proteinName": "Large tegument protein deneddylase",
+      "length": 3149,
+      "strain": "B95-8",
+      "reviewed": true,
+      "geneNames": "BPLF1",
+      "group": "tegument",
+      "homologs": {
+        "ebv": "BPLF1",
+        "kshv": "ORF64",
+        "hsv": "UL36"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BPLF1",
+      "homologSource": "UniProt recommended name identity: large tegument protein deneddylase"
+    },
+    {
+      "virus": "ebv",
+      "id": "BRLF1",
+      "gene": "BRLF1",
+      "uniprot": "P03209",
+      "proteinName": "Replication and transcription activator",
+      "length": 605,
+      "strain": "B95-8",
+      "reviewed": true,
+      "geneNames": "BRLF1",
+      "group": "ie",
+      "homologs": {
+        "ebv": "BRLF1",
+        "kshv": "ORF50"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BRLF1",
+      "homologSource": "UniProt RTA; gammaherpesvirus-only"
+    },
+    {
+      "virus": "ebv",
+      "id": "BRRF1",
+      "gene": "BRRF1",
+      "uniprot": "P03207",
+      "proteinName": "Transcriptional activator BRRF1",
+      "length": 310,
+      "strain": "B95-8",
+      "reviewed": true,
+      "geneNames": "BRRF1",
+      "group": "other",
+      "homologs": {
+        "ebv": "BRRF1"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BRRF1",
+      "homologSource": null
+    },
+    {
+      "virus": "ebv",
+      "id": "BRRF2",
+      "gene": "BRRF2",
+      "uniprot": "P03210",
+      "proteinName": "Tegument protein BRRF2",
+      "length": 537,
+      "strain": "B95-8",
+      "reviewed": true,
+      "geneNames": "BRRF2",
+      "group": "tegument",
+      "homologs": {
+        "ebv": "BRRF2"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BRRF2",
+      "homologSource": null
+    },
+    {
+      "virus": "ebv",
+      "id": "BSLF1",
+      "gene": "BSLF1",
+      "uniprot": "P03193",
+      "proteinName": "DNA primase",
+      "length": 874,
+      "strain": "B95-8",
+      "reviewed": true,
+      "geneNames": "BSLF1",
+      "group": "replication",
+      "homologs": {
+        "ebv": "BSLF1",
+        "kshv": "ORF56",
+        "hsv": "UL52"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BSLF1",
+      "homologSource": "UniProt recommended name identity: dna primase"
+    },
+    {
+      "virus": "ebv",
+      "id": "BSRF1",
+      "gene": "BSRF1",
+      "uniprot": "P0CK49",
+      "proteinName": "Tegument protein UL51 homolog",
+      "length": 218,
+      "strain": "B95-8",
+      "reviewed": true,
+      "geneNames": "BSRF1",
+      "group": "tegument",
+      "homologs": {
+        "ebv": "BSRF1"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BSRF1",
+      "homologSource": null
+    },
+    {
+      "virus": "ebv",
+      "id": "BTRF1",
+      "gene": "BTRF1",
+      "uniprot": "P30119",
+      "proteinName": "Uncharacterized protein BTRF1",
+      "length": 404,
+      "strain": "B95-8",
+      "reviewed": true,
+      "geneNames": "BTRF1",
+      "group": "other",
+      "homologs": {
+        "ebv": "BTRF1"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BTRF1",
+      "homologSource": null
+    },
+    {
+      "virus": "ebv",
+      "id": "BVLF1",
+      "gene": "BVLF1",
+      "uniprot": "Q2MG95",
+      "proteinName": "Late gene expression regulator BVLF1",
+      "length": 272,
+      "strain": "B95-8",
+      "reviewed": true,
+      "geneNames": "BVLF1",
+      "group": "other",
+      "homologs": {
+        "ebv": "BVLF1"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BVLF1",
+      "homologSource": null
+    },
+    {
+      "virus": "ebv",
+      "id": "BVRF1",
+      "gene": "BVRF1",
+      "uniprot": "P03233",
+      "proteinName": "Capsid vertex component 2",
+      "length": 570,
+      "strain": "B95-8",
+      "reviewed": true,
+      "geneNames": "CVC2 BVRF1",
+      "group": "capsid",
+      "homologs": {
+        "ebv": "BVRF1",
+        "kshv": "ORF19",
+        "hsv": "UL25"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BVRF1",
+      "homologSource": "UniProt recommended name identity: capsid vertex component 2"
+    },
+    {
+      "virus": "ebv",
+      "id": "BVRF2",
+      "gene": "BVRF2",
+      "uniprot": "P03234",
+      "proteinName": "Capsid scaffolding protein",
+      "length": 605,
+      "strain": "B95-8",
+      "reviewed": true,
+      "geneNames": "BVRF2/BdRF1",
+      "group": "capsid",
+      "homologs": {
+        "ebv": "BVRF2",
+        "kshv": "ORF17",
+        "hsv": "UL26"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BVRF2",
+      "homologSource": "UniProt recommended name identity: capsid scaffolding protein"
+    },
+    {
+      "virus": "ebv",
+      "id": "BWRF1",
+      "gene": "BWRF1",
+      "uniprot": "A0ACM8RH27",
+      "proteinName": "Uncharacterized protein",
+      "length": 383,
+      "strain": "B95-8",
+      "reviewed": false,
+      "geneNames": "BWRF1",
+      "group": "other",
+      "homologs": {
+        "ebv": "BWRF1"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BWRF1",
+      "homologSource": null
+    },
+    {
+      "virus": "ebv",
+      "id": "BWRF1_A0ACM8RH28",
+      "gene": "BWRF1_A0ACM8RH28",
+      "uniprot": "A0ACM8RH28",
+      "proteinName": "Uncharacterized protein",
+      "length": 383,
+      "strain": "B95-8",
+      "reviewed": false,
+      "geneNames": "BWRF1",
+      "group": "other",
+      "homologs": {
+        "ebv": "BWRF1_A0ACM8RH28"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BWRF1_A0ACM8RH28",
+      "homologSource": null
+    },
+    {
+      "virus": "ebv",
+      "id": "BWRF1_A0ACM8RH29",
+      "gene": "BWRF1_A0ACM8RH29",
+      "uniprot": "A0ACM8RH29",
+      "proteinName": "Uncharacterized protein",
+      "length": 383,
+      "strain": "B95-8",
+      "reviewed": false,
+      "geneNames": "BWRF1",
+      "group": "other",
+      "homologs": {
+        "ebv": "BWRF1_A0ACM8RH29"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BWRF1_A0ACM8RH29",
+      "homologSource": null
+    },
+    {
+      "virus": "ebv",
+      "id": "BWRF1_A0ACM8RH30",
+      "gene": "BWRF1_A0ACM8RH30",
+      "uniprot": "A0ACM8RH30",
+      "proteinName": "Uncharacterized protein",
+      "length": 383,
+      "strain": "B95-8",
+      "reviewed": false,
+      "geneNames": "BWRF1",
+      "group": "other",
+      "homologs": {
+        "ebv": "BWRF1_A0ACM8RH30"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BWRF1_A0ACM8RH30",
+      "homologSource": null
+    },
+    {
+      "virus": "ebv",
+      "id": "BWRF1_A0ACM8RH31",
+      "gene": "BWRF1_A0ACM8RH31",
+      "uniprot": "A0ACM8RH31",
+      "proteinName": "Uncharacterized protein",
+      "length": 383,
+      "strain": "B95-8",
+      "reviewed": false,
+      "geneNames": "BWRF1",
+      "group": "other",
+      "homologs": {
+        "ebv": "BWRF1_A0ACM8RH31"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BWRF1_A0ACM8RH31",
+      "homologSource": null
+    },
+    {
+      "virus": "ebv",
+      "id": "BWRF1_A0ACM8RH32",
+      "gene": "BWRF1_A0ACM8RH32",
+      "uniprot": "A0ACM8RH32",
+      "proteinName": "Uncharacterized protein",
+      "length": 383,
+      "strain": "B95-8",
+      "reviewed": false,
+      "geneNames": "BWRF1",
+      "group": "other",
+      "homologs": {
+        "ebv": "BWRF1_A0ACM8RH32"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BWRF1_A0ACM8RH32",
+      "homologSource": null
+    },
+    {
+      "virus": "ebv",
+      "id": "BWRF1_A0ACM8RH33",
+      "gene": "BWRF1_A0ACM8RH33",
+      "uniprot": "A0ACM8RH33",
+      "proteinName": "Uncharacterized protein",
+      "length": 383,
+      "strain": "B95-8",
+      "reviewed": false,
+      "geneNames": "BWRF1",
+      "group": "other",
+      "homologs": {
+        "ebv": "BWRF1_A0ACM8RH33"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BWRF1_A0ACM8RH33",
+      "homologSource": null
+    },
+    {
+      "virus": "ebv",
+      "id": "BXLF1",
+      "gene": "BXLF1",
+      "uniprot": "P03177",
+      "proteinName": "Thymidine kinase",
+      "length": 607,
+      "strain": "B95-8",
+      "reviewed": true,
+      "geneNames": "TK BXLF1",
+      "group": "nucleotide",
+      "homologs": {
+        "ebv": "BXLF1",
+        "kshv": "ORF21",
+        "hsv": "UL23"
+      },
+      "hasCore": true,
+      "annotation": "literature",
+      "ligands": [
+        "thymidine",
+        "atp"
+      ],
+      "locked": true,
+      "trioId": "BXLF1",
+      "homologSource": "UniProt recommended name identity: thymidine kinase",
+      "core": [
+        291,
+        561
+      ]
+    },
+    {
+      "virus": "ebv",
+      "id": "BXLF2",
+      "gene": "BXLF2",
+      "uniprot": "P03231",
+      "proteinName": "Envelope glycoprotein H",
+      "length": 706,
+      "strain": "B95-8",
+      "reviewed": true,
+      "geneNames": "gH BXLF2",
+      "group": "envelope",
+      "homologs": {
+        "ebv": "BXLF2",
+        "kshv": "ORF22",
+        "hsv": "UL22"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BXLF2",
+      "homologSource": "UniProt recommended name identity: envelope glycoprotein h"
+    },
+    {
+      "virus": "ebv",
+      "id": "BXRF1",
+      "gene": "BXRF1",
+      "uniprot": "P03232",
+      "proteinName": "Protein UL24 homolog",
+      "length": 248,
+      "strain": "B95-8",
+      "reviewed": true,
+      "geneNames": "BXRF1",
+      "group": "other",
+      "homologs": {
+        "ebv": "BXRF1",
+        "kshv": "ORF20",
+        "hsv": "UL24"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BXRF1",
+      "homologSource": "UniProt protein UL24 homolog"
+    },
+    {
+      "virus": "ebv",
+      "id": "BZLF1",
+      "gene": "BZLF1",
+      "uniprot": "P03206",
+      "proteinName": "Lytic switch protein BZLF1",
+      "length": 245,
+      "strain": "B95-8",
+      "reviewed": true,
+      "geneNames": "BZLF1",
+      "group": "ie",
+      "homologs": {
+        "ebv": "BZLF1"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BZLF1",
+      "homologSource": null
+    },
+    {
+      "virus": "ebv",
+      "id": "BZLF2",
+      "gene": "BZLF2",
+      "uniprot": "P03205",
+      "proteinName": "Glycoprotein 42",
+      "length": 223,
+      "strain": "B95-8",
+      "reviewed": true,
+      "geneNames": "BZLF2",
+      "group": "ie",
+      "homologs": {
+        "ebv": "BZLF2"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BZLF2",
+      "homologSource": null
+    },
+    {
+      "virus": "ebv",
+      "id": "BaRF1",
+      "gene": "BaRF1",
+      "uniprot": "P0CAP6",
+      "proteinName": "Ribonucleoside-diphosphate reductase small subunit",
+      "length": 302,
+      "strain": "B95-8",
+      "reviewed": true,
+      "geneNames": "RIR2 BaRF1",
+      "group": "nucleotide",
+      "homologs": {
+        "ebv": "BaRF1",
+        "kshv": "ORF60",
+        "hsv": "UL40"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BaRF1",
+      "homologSource": "UniProt recommended name identity: ribonucleoside-diphosphate reductase small subunit"
+    },
+    {
+      "virus": "ebv",
+      "id": "BcLF1",
+      "gene": "BcLF1",
+      "uniprot": "P03226",
+      "proteinName": "Major capsid protein",
+      "length": 1381,
+      "strain": "B95-8",
+      "reviewed": true,
+      "geneNames": "MCP BcLF1",
+      "group": "capsid",
+      "homologs": {
+        "ebv": "BcLF1",
+        "kshv": "ORF25",
+        "hsv": "UL19"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BcLF1",
+      "homologSource": "UniProt recommended name identity: major capsid protein"
+    },
+    {
+      "virus": "ebv",
+      "id": "BcRF1",
+      "gene": "BcRF1",
+      "uniprot": "P25215",
+      "proteinName": "Late gene expression regulator BcRF1",
+      "length": 575,
+      "strain": "B95-8",
+      "reviewed": true,
+      "geneNames": "BcRF1",
+      "group": "other",
+      "homologs": {
+        "ebv": "BcRF1"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BcRF1",
+      "homologSource": null
+    },
+    {
+      "virus": "ebv",
+      "id": "EBNA-LP",
+      "gene": "EBNA-LP",
+      "uniprot": "Q8AZK7",
+      "proteinName": "Epstein-Barr nuclear antigen leader protein",
+      "length": 506,
+      "strain": "B95-8",
+      "reviewed": true,
+      "geneNames": "EBNA-LP EBNA5",
+      "group": "latency",
+      "homologs": {
+        "ebv": "EBNA-LP"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "EBNA-LP",
+      "homologSource": null
+    },
+    {
+      "virus": "ebv",
+      "id": "EBNA1",
+      "gene": "EBNA1",
+      "uniprot": "P03211",
+      "proteinName": "Epstein-Barr nuclear antigen 1",
+      "length": 641,
+      "strain": "B95-8",
+      "reviewed": true,
+      "geneNames": "EBNA1 BKRF1",
+      "group": "latency",
+      "homologs": {
+        "ebv": "EBNA1"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "EBNA1",
+      "homologSource": null
+    },
+    {
+      "virus": "ebv",
+      "id": "EBNA2",
+      "gene": "EBNA2",
+      "uniprot": "P12978",
+      "proteinName": "Epstein-Barr nuclear antigen 2",
+      "length": 487,
+      "strain": "B95-8",
+      "reviewed": true,
+      "geneNames": "EBNA2 BYRF1",
+      "group": "latency",
+      "homologs": {
+        "ebv": "EBNA2"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "EBNA2",
+      "homologSource": null
+    },
+    {
+      "virus": "ebv",
+      "id": "EBNA3",
+      "gene": "EBNA3",
+      "uniprot": "P12977",
+      "proteinName": "Epstein-Barr nuclear antigen 3",
+      "length": 944,
+      "strain": "B95-8",
+      "reviewed": true,
+      "geneNames": "EBNA3 BLRF3-BERF1",
+      "group": "latency",
+      "homologs": {
+        "ebv": "EBNA3"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "EBNA3",
+      "homologSource": null
+    },
+    {
+      "virus": "ebv",
+      "id": "EBNA4",
+      "gene": "EBNA4",
+      "uniprot": "P03203",
+      "proteinName": "Epstein-Barr nuclear antigen 4",
+      "length": 938,
+      "strain": "B95-8",
+      "reviewed": true,
+      "geneNames": "EBNA4 BERF2A-BERF2B",
+      "group": "latency",
+      "homologs": {
+        "ebv": "EBNA4"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "EBNA4",
+      "homologSource": null
+    },
+    {
+      "virus": "ebv",
+      "id": "EBNA6",
+      "gene": "EBNA6",
+      "uniprot": "P03204",
+      "proteinName": "Epstein-Barr nuclear antigen 6",
+      "length": 992,
+      "strain": "B95-8",
+      "reviewed": true,
+      "geneNames": "EBNA6 BERF3-BERF4",
+      "group": "latency",
+      "homologs": {
+        "ebv": "EBNA6"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "EBNA6",
+      "homologSource": null
+    },
+    {
+      "virus": "ebv",
+      "id": "LF1",
+      "gene": "LF1",
+      "uniprot": "Q8AZJ5",
+      "proteinName": "Uncharacterized LF1 protein",
+      "length": 469,
+      "strain": "B95-8",
+      "reviewed": true,
+      "geneNames": "LF1",
+      "group": "other",
+      "homologs": {
+        "ebv": "LF1"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "LF1",
+      "homologSource": null
+    },
+    {
+      "virus": "ebv",
+      "id": "LF2",
+      "gene": "LF2",
+      "uniprot": "P0C725",
+      "proteinName": "Protein LF2",
+      "length": 429,
+      "strain": "B95-8",
+      "reviewed": true,
+      "geneNames": "LF2",
+      "group": "other",
+      "homologs": {
+        "ebv": "LF2"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "LF2",
+      "homologSource": null
+    },
+    {
+      "virus": "ebv",
+      "id": "LF3",
+      "gene": "LF3",
+      "uniprot": "P0C727",
+      "proteinName": "Uncharacterized protein LF3",
+      "length": 924,
+      "strain": "B95-8",
+      "reviewed": true,
+      "geneNames": "LF3",
+      "group": "other",
+      "homologs": {
+        "ebv": "LF3"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "LF3",
+      "homologSource": null
+    },
+    {
+      "virus": "ebv",
+      "id": "LMP1",
+      "gene": "LMP1",
+      "uniprot": "P03230",
+      "proteinName": "Latent membrane protein 1",
+      "length": 386,
+      "strain": "B95-8",
+      "reviewed": true,
+      "geneNames": "LMP1 BNLF1",
+      "group": "latency",
+      "homologs": {
+        "ebv": "LMP1"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "LMP1",
+      "homologSource": null
+    },
+    {
+      "virus": "ebv",
+      "id": "LMP2",
+      "gene": "LMP2",
+      "uniprot": "P13285",
+      "proteinName": "Latent membrane protein 2",
+      "length": 497,
+      "strain": "B95-8",
+      "reviewed": true,
+      "geneNames": "LMP2",
+      "group": "latency",
+      "homologs": {
+        "ebv": "LMP2"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "LMP2",
+      "homologSource": null
+    },
+    {
+      "virus": "ebv",
+      "id": "RPMS1",
+      "gene": "RPMS1",
+      "uniprot": "Q9Q2P0",
+      "proteinName": "Uncharacterized protein RPMS1",
+      "length": 103,
+      "strain": "B95-8",
+      "reviewed": true,
+      "geneNames": "RPMS1",
+      "group": "other",
+      "homologs": {
+        "ebv": "RPMS1"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "RPMS1",
+      "homologSource": null
+    },
+    {
+      "virus": "hsv",
+      "id": "RL1",
+      "gene": "RL1",
+      "uniprot": "P36313",
+      "proteinName": "Neurovirulence factor ICP34.5",
+      "length": 248,
+      "strain": "17",
+      "reviewed": true,
+      "geneNames": "ICP34.5 RL1",
+      "group": "other",
+      "homologs": {
+        "hsv": "RL1"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "RL1",
+      "homologSource": null
+    },
+    {
+      "virus": "hsv",
+      "id": "RL2",
+      "gene": "RL2",
+      "uniprot": "P08393",
+      "proteinName": "E3 ubiquitin-protein ligase ICP0",
+      "length": 775,
+      "strain": "17",
+      "reviewed": true,
+      "geneNames": "ICP0 IE110",
+      "group": "other",
+      "homologs": {
+        "hsv": "RL2"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "RL2",
+      "homologSource": null
+    },
+    {
+      "virus": "hsv",
+      "id": "RS1",
+      "gene": "RS1",
+      "uniprot": "P08392",
+      "proteinName": "Major viral transcription factor ICP4",
+      "length": 1298,
+      "strain": "17",
+      "reviewed": true,
+      "geneNames": "ICP4 IE175 RS1",
+      "group": "other",
+      "homologs": {
+        "hsv": "RS1"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "RS1",
+      "homologSource": null
+    },
+    {
+      "virus": "hsv",
+      "id": "UL1",
+      "gene": "UL1",
+      "uniprot": "P10185",
+      "proteinName": "Envelope glycoprotein L",
+      "length": 224,
+      "strain": "17",
+      "reviewed": true,
+      "geneNames": "gL UL1",
+      "group": "envelope",
+      "homologs": {
+        "ebv": "BKRF2",
+        "kshv": "ORF47",
+        "hsv": "UL1"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BKRF2",
+      "homologSource": "UniProt recommended name identity: envelope glycoprotein l"
+    },
+    {
+      "virus": "hsv",
+      "id": "UL10",
+      "gene": "UL10",
+      "uniprot": "P04288",
+      "proteinName": "Envelope glycoprotein M",
+      "length": 473,
+      "strain": "17",
+      "reviewed": true,
+      "geneNames": "gM UL10",
+      "group": "envelope",
+      "homologs": {
+        "ebv": "BBRF3",
+        "kshv": "ORF39",
+        "hsv": "UL10"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BBRF3",
+      "homologSource": "UniProt recommended name identity: envelope glycoprotein m"
+    },
+    {
+      "virus": "hsv",
+      "id": "UL11",
+      "gene": "UL11",
+      "uniprot": "P04289",
+      "proteinName": "Cytoplasmic envelopment protein 3",
+      "length": 96,
+      "strain": "17",
+      "reviewed": true,
+      "geneNames": "UL11",
+      "group": "tegument",
+      "homologs": {
+        "ebv": "BBLF1",
+        "kshv": "ORF38",
+        "hsv": "UL11"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BBLF1",
+      "homologSource": "UniProt recommended name identity: cytoplasmic envelopment protein 3"
+    },
+    {
+      "virus": "hsv",
+      "id": "UL12",
+      "gene": "UL12",
+      "uniprot": "P04294",
+      "proteinName": "Alkaline nuclease",
+      "length": 626,
+      "strain": "17",
+      "reviewed": true,
+      "geneNames": "UL12",
+      "group": "nucleotide",
+      "homologs": {
+        "ebv": "BGLF5",
+        "kshv": "ORF37",
+        "hsv": "UL12"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BGLF5",
+      "homologSource": "Shutoff alkaline exonuclease / HSV UL12 alkaline nuclease"
+    },
+    {
+      "virus": "hsv",
+      "id": "UL13",
+      "gene": "UL13",
+      "uniprot": "P04290",
+      "proteinName": "Serine/threonine-protein kinase UL13",
+      "length": 518,
+      "strain": "17",
+      "reviewed": true,
+      "geneNames": "UL13",
+      "group": "tegument",
+      "homologs": {
+        "ebv": "BGLF4",
+        "kshv": "ORF36",
+        "hsv": "UL13"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BGLF4",
+      "homologSource": "ViralZone tegument; Kuny 2010 CHPK"
+    },
+    {
+      "virus": "hsv",
+      "id": "UL14",
+      "gene": "UL14",
+      "uniprot": "P04291",
+      "proteinName": "Tegument protein UL14",
+      "length": 219,
+      "strain": "17",
+      "reviewed": true,
+      "geneNames": "UL14",
+      "group": "tegument",
+      "homologs": {
+        "hsv": "UL14"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "UL14",
+      "homologSource": null
+    },
+    {
+      "virus": "hsv",
+      "id": "UL15",
+      "gene": "UL15",
+      "uniprot": "P04295",
+      "proteinName": "Tripartite terminase subunit 3",
+      "length": 735,
+      "strain": "17",
+      "reviewed": true,
+      "geneNames": "TRM3 UL15",
+      "group": "capsid",
+      "homologs": {
+        "ebv": "BGRF1",
+        "kshv": "ORF29",
+        "hsv": "UL15"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BGRF1",
+      "homologSource": "UniProt recommended name identity: tripartite terminase subunit 3"
+    },
+    {
+      "virus": "hsv",
+      "id": "UL16",
+      "gene": "UL16",
+      "uniprot": "P10200",
+      "proteinName": "Cytoplasmic envelopment protein 2",
+      "length": 373,
+      "strain": "17",
+      "reviewed": true,
+      "geneNames": "UL16",
+      "group": "tegument",
+      "homologs": {
+        "ebv": "BGLF2",
+        "kshv": "ORF33",
+        "hsv": "UL16"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BGLF2",
+      "homologSource": "UniProt recommended name identity: cytoplasmic envelopment protein 2"
+    },
+    {
+      "virus": "hsv",
+      "id": "UL17",
+      "gene": "UL17",
+      "uniprot": "P10201",
+      "proteinName": "Capsid vertex component 1",
+      "length": 703,
+      "strain": "17",
+      "reviewed": true,
+      "geneNames": "CVC1 UL17",
+      "group": "capsid",
+      "homologs": {
+        "ebv": "BGLF1",
+        "kshv": "ORF32",
+        "hsv": "UL17"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BGLF1",
+      "homologSource": "UniProt recommended name identity: capsid vertex component 1"
+    },
+    {
+      "virus": "hsv",
+      "id": "UL18",
+      "gene": "UL18",
+      "uniprot": "P10202",
+      "proteinName": "Triplex capsid protein 2",
+      "length": 318,
+      "strain": "17",
+      "reviewed": true,
+      "geneNames": "TRX2 UL18",
+      "group": "capsid",
+      "homologs": {
+        "ebv": "BDLF1",
+        "kshv": "ORF26",
+        "hsv": "UL18"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BDLF1",
+      "homologSource": "UniProt recommended name identity: triplex capsid protein 2"
+    },
+    {
+      "virus": "hsv",
+      "id": "UL19",
+      "gene": "UL19",
+      "uniprot": "P06491",
+      "proteinName": "Major capsid protein",
+      "length": 1374,
+      "strain": "17",
+      "reviewed": true,
+      "geneNames": "MCP",
+      "group": "capsid",
+      "homologs": {
+        "ebv": "BcLF1",
+        "kshv": "ORF25",
+        "hsv": "UL19"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BcLF1",
+      "homologSource": "UniProt recommended name identity: major capsid protein"
+    },
+    {
+      "virus": "hsv",
+      "id": "UL2",
+      "gene": "UL2",
+      "uniprot": "P10186",
+      "proteinName": "Uracil-DNA glycosylase",
+      "length": 334,
+      "strain": "17",
+      "reviewed": true,
+      "geneNames": "UL2",
+      "group": "nucleotide",
+      "homologs": {
+        "ebv": "BKRF3",
+        "kshv": "ORF46",
+        "hsv": "UL2"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BKRF3",
+      "homologSource": "UniProt recommended name identity: uracil-dna glycosylase"
+    },
+    {
+      "virus": "hsv",
+      "id": "UL20",
+      "gene": "UL20",
+      "uniprot": "P10204",
+      "proteinName": "Protein UL20",
+      "length": 222,
+      "strain": "17",
+      "reviewed": true,
+      "geneNames": "UL20",
+      "group": "other",
+      "homologs": {
+        "hsv": "UL20"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "UL20",
+      "homologSource": null
+    },
+    {
+      "virus": "hsv",
+      "id": "UL21",
+      "gene": "UL21",
+      "uniprot": "P10205",
+      "proteinName": "Tegument protein UL21",
+      "length": 535,
+      "strain": "17",
+      "reviewed": true,
+      "geneNames": "UL21",
+      "group": "tegument",
+      "homologs": {
+        "hsv": "UL21"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "UL21",
+      "homologSource": null
+    },
+    {
+      "virus": "hsv",
+      "id": "UL22",
+      "gene": "UL22",
+      "uniprot": "P06477",
+      "proteinName": "Envelope glycoprotein H",
+      "length": 838,
+      "strain": "17",
+      "reviewed": true,
+      "geneNames": "gH UL22",
+      "group": "envelope",
+      "homologs": {
+        "ebv": "BXLF2",
+        "kshv": "ORF22",
+        "hsv": "UL22"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BXLF2",
+      "homologSource": "UniProt recommended name identity: envelope glycoprotein h"
+    },
+    {
+      "virus": "hsv",
+      "id": "UL23",
+      "gene": "UL23",
+      "uniprot": "P0DTH5",
+      "proteinName": "Thymidine kinase",
+      "length": 376,
+      "strain": "17",
+      "reviewed": true,
+      "geneNames": "TK UL23",
+      "group": "nucleotide",
+      "homologs": {
+        "ebv": "BXLF1",
+        "kshv": "ORF21",
+        "hsv": "UL23"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BXLF1",
+      "homologSource": "UniProt recommended name identity: thymidine kinase"
+    },
+    {
+      "virus": "hsv",
+      "id": "UL24",
+      "gene": "UL24",
+      "uniprot": "P10208",
+      "proteinName": "Protein UL24",
+      "length": 269,
+      "strain": "17",
+      "reviewed": true,
+      "geneNames": "UL24",
+      "group": "other",
+      "homologs": {
+        "ebv": "BXRF1",
+        "kshv": "ORF20",
+        "hsv": "UL24"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BXRF1",
+      "homologSource": "UniProt protein UL24 homolog"
+    },
+    {
+      "virus": "hsv",
+      "id": "UL25",
+      "gene": "UL25",
+      "uniprot": "P10209",
+      "proteinName": "Capsid vertex component 2",
+      "length": 580,
+      "strain": "17",
+      "reviewed": true,
+      "geneNames": "CVC2 UL25",
+      "group": "capsid",
+      "homologs": {
+        "ebv": "BVRF1",
+        "kshv": "ORF19",
+        "hsv": "UL25"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BVRF1",
+      "homologSource": "UniProt recommended name identity: capsid vertex component 2"
+    },
+    {
+      "virus": "hsv",
+      "id": "UL26",
+      "gene": "UL26",
+      "uniprot": "P10210",
+      "proteinName": "Capsid scaffolding protein",
+      "length": 635,
+      "strain": "17",
+      "reviewed": true,
+      "geneNames": "UL26",
+      "group": "capsid",
+      "homologs": {
+        "ebv": "BVRF2",
+        "kshv": "ORF17",
+        "hsv": "UL26"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BVRF2",
+      "homologSource": "UniProt recommended name identity: capsid scaffolding protein"
+    },
+    {
+      "virus": "hsv",
+      "id": "UL27",
+      "gene": "UL27",
+      "uniprot": "P10211",
+      "proteinName": "Envelope glycoprotein B",
+      "length": 904,
+      "strain": "17",
+      "reviewed": true,
+      "geneNames": "gB UL27",
+      "group": "envelope",
+      "homologs": {
+        "ebv": "BALF4",
+        "kshv": "ORF8",
+        "hsv": "UL27"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BALF4",
+      "homologSource": "UniProt recommended name identity: envelope glycoprotein b"
+    },
+    {
+      "virus": "hsv",
+      "id": "UL28",
+      "gene": "UL28",
+      "uniprot": "P10212",
+      "proteinName": "Tripartite terminase subunit 1",
+      "length": 785,
+      "strain": "17",
+      "reviewed": true,
+      "geneNames": "TRM1 UL28",
+      "group": "capsid",
+      "homologs": {
+        "ebv": "BALF3",
+        "kshv": "ORF7",
+        "hsv": "UL28"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BALF3",
+      "homologSource": "UniProt recommended name identity: tripartite terminase subunit 1"
+    },
+    {
+      "virus": "hsv",
+      "id": "UL29",
+      "gene": "UL29",
+      "uniprot": "P04296",
+      "proteinName": "Major DNA-binding protein",
+      "length": 1196,
+      "strain": "17",
+      "reviewed": true,
+      "geneNames": "DBP ICP8 UL29",
+      "group": "replication",
+      "homologs": {
+        "ebv": "BALF2",
+        "kshv": "ORF6",
+        "hsv": "UL29"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BALF2",
+      "homologSource": "UniProt recommended name identity: major dna-binding protein"
+    },
+    {
+      "virus": "hsv",
+      "id": "UL3",
+      "gene": "UL3",
+      "uniprot": "P10187",
+      "proteinName": "Nuclear phosphoprotein UL3",
+      "length": 235,
+      "strain": "17",
+      "reviewed": true,
+      "geneNames": "UL3",
+      "group": "other",
+      "homologs": {
+        "hsv": "UL3"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "UL3",
+      "homologSource": null
+    },
+    {
+      "virus": "hsv",
+      "id": "UL30",
+      "gene": "UL30",
+      "uniprot": "P04293",
+      "proteinName": "DNA polymerase catalytic subunit",
+      "length": 1235,
+      "strain": "17",
+      "reviewed": true,
+      "geneNames": "UL30",
+      "group": "replication",
+      "homologs": {
+        "ebv": "BALF5",
+        "kshv": "ORF9",
+        "hsv": "UL30"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BALF5",
+      "homologSource": "UniProt recommended name identity: dna polymerase catalytic subunit"
+    },
+    {
+      "virus": "hsv",
+      "id": "UL31",
+      "gene": "UL31",
+      "uniprot": "P10215",
+      "proteinName": "Nuclear egress protein 1",
+      "length": 306,
+      "strain": "17",
+      "reviewed": true,
+      "geneNames": "NEC1 UL31",
+      "group": "other",
+      "homologs": {
+        "ebv": "BFLF2",
+        "kshv": "ORF69",
+        "hsv": "UL31"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BFLF2",
+      "homologSource": "UniProt recommended name identity: nuclear egress protein 1"
+    },
+    {
+      "virus": "hsv",
+      "id": "UL32",
+      "gene": "UL32",
+      "uniprot": "P10216",
+      "proteinName": "Packaging protein UL32",
+      "length": 596,
+      "strain": "17",
+      "reviewed": true,
+      "geneNames": "UL32",
+      "group": "capsid",
+      "homologs": {
+        "ebv": "BFLF1",
+        "kshv": "ORF68",
+        "hsv": "UL32"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BFLF1",
+      "homologSource": "UniProt packaging protein UL32 homolog"
+    },
+    {
+      "virus": "hsv",
+      "id": "UL33",
+      "gene": "UL33",
+      "uniprot": "P10217",
+      "proteinName": "Tripartite terminase subunit 2",
+      "length": 130,
+      "strain": "17",
+      "reviewed": true,
+      "geneNames": "TRM2 UL33",
+      "group": "capsid",
+      "homologs": {
+        "ebv": "BFRF1A",
+        "kshv": "ORF67A",
+        "hsv": "UL33"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BFRF1A",
+      "homologSource": "UniProt recommended name identity: tripartite terminase subunit 2"
+    },
+    {
+      "virus": "hsv",
+      "id": "UL34",
+      "gene": "UL34",
+      "uniprot": "P10218",
+      "proteinName": "Nuclear egress protein 2",
+      "length": 275,
+      "strain": "17",
+      "reviewed": true,
+      "geneNames": "NEC2 UL34",
+      "group": "other",
+      "homologs": {
+        "ebv": "BFRF1",
+        "kshv": "ORF67",
+        "hsv": "UL34"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BFRF1",
+      "homologSource": "UniProt recommended name identity: nuclear egress protein 2"
+    },
+    {
+      "virus": "hsv",
+      "id": "UL35",
+      "gene": "UL35",
+      "uniprot": "P10219",
+      "proteinName": "Small capsomere-interacting protein",
+      "length": 112,
+      "strain": "17",
+      "reviewed": true,
+      "geneNames": "SCP UL35",
+      "group": "other",
+      "homologs": {
+        "ebv": "BFRF3",
+        "kshv": "ORF65",
+        "hsv": "UL35"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BFRF3",
+      "homologSource": "UniProt recommended name identity: small capsomere-interacting protein"
+    },
+    {
+      "virus": "hsv",
+      "id": "UL36",
+      "gene": "UL36",
+      "uniprot": "P10220",
+      "proteinName": "Large tegument protein deneddylase",
+      "length": 3164,
+      "strain": "17",
+      "reviewed": true,
+      "geneNames": "UL36",
+      "group": "tegument",
+      "homologs": {
+        "ebv": "BPLF1",
+        "kshv": "ORF64",
+        "hsv": "UL36"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BPLF1",
+      "homologSource": "UniProt recommended name identity: large tegument protein deneddylase"
+    },
+    {
+      "virus": "hsv",
+      "id": "UL37",
+      "gene": "UL37",
+      "uniprot": "P10221",
+      "proteinName": "Inner tegument protein",
+      "length": 1123,
+      "strain": "17",
+      "reviewed": true,
+      "geneNames": "UL37",
+      "group": "tegument",
+      "homologs": {
+        "ebv": "BOLF1",
+        "kshv": "ORF63",
+        "hsv": "UL37"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BOLF1",
+      "homologSource": "UniProt recommended name identity: inner tegument protein"
+    },
+    {
+      "virus": "hsv",
+      "id": "UL38",
+      "gene": "UL38",
+      "uniprot": "P32888",
+      "proteinName": "Triplex capsid protein 1",
+      "length": 465,
+      "strain": "17",
+      "reviewed": true,
+      "geneNames": "TRX1 UL38",
+      "group": "capsid",
+      "homologs": {
+        "ebv": "BORF1",
+        "kshv": "ORF62",
+        "hsv": "UL38"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BORF1",
+      "homologSource": "UniProt recommended name identity: triplex capsid protein 1"
+    },
+    {
+      "virus": "hsv",
+      "id": "UL39",
+      "gene": "UL39",
+      "uniprot": "P08543",
+      "proteinName": "Ribonucleoside-diphosphate reductase large subunit",
+      "length": 1137,
+      "strain": "17",
+      "reviewed": true,
+      "geneNames": "RIR1 ICP6 UL39",
+      "group": "nucleotide",
+      "homologs": {
+        "ebv": "BORF2",
+        "kshv": "ORF61",
+        "hsv": "UL39"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BORF2",
+      "homologSource": "UniProt recommended name identity: ribonucleoside-diphosphate reductase large subunit"
+    },
+    {
+      "virus": "hsv",
+      "id": "UL4",
+      "gene": "UL4",
+      "uniprot": "P10188",
+      "proteinName": "Nuclear protein UL4",
+      "length": 199,
+      "strain": "17",
+      "reviewed": true,
+      "geneNames": "UL4",
+      "group": "other",
+      "homologs": {
+        "hsv": "UL4"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "UL4",
+      "homologSource": null
+    },
+    {
+      "virus": "hsv",
+      "id": "UL40",
+      "gene": "UL40",
+      "uniprot": "P10224",
+      "proteinName": "Ribonucleoside-diphosphate reductase small subunit",
+      "length": 340,
+      "strain": "17",
+      "reviewed": true,
+      "geneNames": "RIR2 UL40",
+      "group": "nucleotide",
+      "homologs": {
+        "ebv": "BaRF1",
+        "kshv": "ORF60",
+        "hsv": "UL40"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BaRF1",
+      "homologSource": "UniProt recommended name identity: ribonucleoside-diphosphate reductase small subunit"
+    },
+    {
+      "virus": "hsv",
+      "id": "UL41",
+      "gene": "UL41",
+      "uniprot": "P10225",
+      "proteinName": "Virion host shutoff protein",
+      "length": 489,
+      "strain": "17",
+      "reviewed": true,
+      "geneNames": "UL41",
+      "group": "other",
+      "homologs": {
+        "hsv": "UL41"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "UL41",
+      "homologSource": null
+    },
+    {
+      "virus": "hsv",
+      "id": "UL42",
+      "gene": "UL42",
+      "uniprot": "P10226",
+      "proteinName": "DNA polymerase processivity factor",
+      "length": 488,
+      "strain": "17",
+      "reviewed": true,
+      "geneNames": "UL42",
+      "group": "replication",
+      "homologs": {
+        "ebv": "BMRF1",
+        "kshv": "ORF59",
+        "hsv": "UL42"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BMRF1",
+      "homologSource": "UniProt processivity factor; ViralZone replication fork"
+    },
+    {
+      "virus": "hsv",
+      "id": "UL43",
+      "gene": "UL43",
+      "uniprot": "P10227",
+      "proteinName": "Membrane protein UL43",
+      "length": 417,
+      "strain": "17",
+      "reviewed": true,
+      "geneNames": "UL43",
+      "group": "other",
+      "homologs": {
+        "hsv": "UL43"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "UL43",
+      "homologSource": null
+    },
+    {
+      "virus": "hsv",
+      "id": "UL44",
+      "gene": "UL44",
+      "uniprot": "P10228",
+      "proteinName": "Envelope glycoprotein C",
+      "length": 511,
+      "strain": "17",
+      "reviewed": true,
+      "geneNames": "gC UL44",
+      "group": "envelope",
+      "homologs": {
+        "hsv": "UL44"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "UL44",
+      "homologSource": null
+    },
+    {
+      "virus": "hsv",
+      "id": "UL45",
+      "gene": "UL45",
+      "uniprot": "P10229",
+      "proteinName": "Envelope protein UL45",
+      "length": 172,
+      "strain": "17",
+      "reviewed": true,
+      "geneNames": "UL45",
+      "group": "other",
+      "homologs": {
+        "hsv": "UL45"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "UL45",
+      "homologSource": null
+    },
+    {
+      "virus": "hsv",
+      "id": "UL46",
+      "gene": "UL46",
+      "uniprot": "P10230",
+      "proteinName": "Tegument protein UL46",
+      "length": 718,
+      "strain": "17",
+      "reviewed": true,
+      "geneNames": "UL46",
+      "group": "tegument",
+      "homologs": {
+        "hsv": "UL46"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "UL46",
+      "homologSource": null
+    },
+    {
+      "virus": "hsv",
+      "id": "UL47",
+      "gene": "UL47",
+      "uniprot": "P10231",
+      "proteinName": "Tegument protein UL47",
+      "length": 693,
+      "strain": "17",
+      "reviewed": true,
+      "geneNames": "UL47",
+      "group": "tegument",
+      "homologs": {
+        "hsv": "UL47"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "UL47",
+      "homologSource": null
+    },
+    {
+      "virus": "hsv",
+      "id": "UL48",
+      "gene": "UL48",
+      "uniprot": "P06492",
+      "proteinName": "Tegument protein VP16",
+      "length": 490,
+      "strain": "17",
+      "reviewed": true,
+      "geneNames": "UL48",
+      "group": "tegument",
+      "homologs": {
+        "hsv": "UL48"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "UL48",
+      "homologSource": null
+    },
+    {
+      "virus": "hsv",
+      "id": "UL49",
+      "gene": "UL49",
+      "uniprot": "P10233",
+      "proteinName": "Tegument protein VP22",
+      "length": 301,
+      "strain": "17",
+      "reviewed": true,
+      "geneNames": "UL49",
+      "group": "tegument",
+      "homologs": {
+        "hsv": "UL49"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "UL49",
+      "homologSource": null
+    },
+    {
+      "virus": "hsv",
+      "id": "UL49.5",
+      "gene": "UL49.5",
+      "uniprot": "O09800",
+      "proteinName": "Envelope glycoprotein N",
+      "length": 91,
+      "strain": "17",
+      "reviewed": true,
+      "geneNames": "gN UL49.5 UL49A",
+      "group": "envelope",
+      "homologs": {
+        "ebv": "BLRF1",
+        "kshv": "ORF53",
+        "hsv": "UL49.5"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BLRF1",
+      "homologSource": "UniProt recommended name identity: envelope glycoprotein n"
+    },
+    {
+      "virus": "hsv",
+      "id": "UL5",
+      "gene": "UL5",
+      "uniprot": "P10189",
+      "proteinName": "DNA replication helicase",
+      "length": 882,
+      "strain": "17",
+      "reviewed": true,
+      "geneNames": "HELI UL5",
+      "group": "replication",
+      "homologs": {
+        "ebv": "BBLF4",
+        "kshv": "ORF44",
+        "hsv": "UL5"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BBLF4",
+      "homologSource": "UniProt recommended name identity: dna replication helicase"
+    },
+    {
+      "virus": "hsv",
+      "id": "UL50",
+      "gene": "UL50",
+      "uniprot": "P10234",
+      "proteinName": "Deoxyuridine 5'-triphosphate nucleotidohydrolase",
+      "length": 371,
+      "strain": "17",
+      "reviewed": true,
+      "geneNames": "DUT UL50",
+      "group": "nucleotide",
+      "homologs": {
+        "ebv": "BLLF3",
+        "kshv": "ORF54",
+        "hsv": "UL50"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BLLF3",
+      "homologSource": "dUTPase (UniProt DUT); ViralZone marks UL50 alpha-wide, gammas keep DUT"
+    },
+    {
+      "virus": "hsv",
+      "id": "UL51",
+      "gene": "UL51",
+      "uniprot": "P10235",
+      "proteinName": "Tegument protein UL51",
+      "length": 244,
+      "strain": "17",
+      "reviewed": true,
+      "geneNames": "UL51",
+      "group": "tegument",
+      "homologs": {
+        "hsv": "UL51"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "UL51",
+      "homologSource": null
+    },
+    {
+      "virus": "hsv",
+      "id": "UL52",
+      "gene": "UL52",
+      "uniprot": "P10236",
+      "proteinName": "DNA primase",
+      "length": 1058,
+      "strain": "17",
+      "reviewed": true,
+      "geneNames": "UL52",
+      "group": "replication",
+      "homologs": {
+        "ebv": "BSLF1",
+        "kshv": "ORF56",
+        "hsv": "UL52"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BSLF1",
+      "homologSource": "UniProt recommended name identity: dna primase"
+    },
+    {
+      "virus": "hsv",
+      "id": "UL53",
+      "gene": "UL53",
+      "uniprot": "P68331",
+      "proteinName": "Envelope glycoprotein K",
+      "length": 338,
+      "strain": "17",
+      "reviewed": true,
+      "geneNames": "gK UL53",
+      "group": "envelope",
+      "homologs": {
+        "hsv": "UL53"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "UL53",
+      "homologSource": null
+    },
+    {
+      "virus": "hsv",
+      "id": "UL54",
+      "gene": "UL54",
+      "uniprot": "P10238",
+      "proteinName": "mRNA export factor",
+      "length": 512,
+      "strain": "17",
+      "reviewed": true,
+      "geneNames": "UL54",
+      "group": "ie",
+      "homologs": {
+        "ebv": "BMLF1",
+        "kshv": "ORF57",
+        "hsv": "UL54"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BMLF1",
+      "homologSource": "UniProt ICP27 homolog / MTA"
+    },
+    {
+      "virus": "hsv",
+      "id": "UL55",
+      "gene": "UL55",
+      "uniprot": "P10239",
+      "proteinName": "Tegument protein UL55",
+      "length": 186,
+      "strain": "17",
+      "reviewed": true,
+      "geneNames": "UL55",
+      "group": "tegument",
+      "homologs": {
+        "hsv": "UL55"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "UL55",
+      "homologSource": null
+    },
+    {
+      "virus": "hsv",
+      "id": "UL56",
+      "gene": "UL56",
+      "uniprot": "P10240",
+      "proteinName": "Protein UL56",
+      "length": 234,
+      "strain": "17",
+      "reviewed": true,
+      "geneNames": "UL56",
+      "group": "other",
+      "homologs": {
+        "hsv": "UL56"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "UL56",
+      "homologSource": null
+    },
+    {
+      "virus": "hsv",
+      "id": "UL6",
+      "gene": "UL6",
+      "uniprot": "P10190",
+      "proteinName": "Portal protein",
+      "length": 676,
+      "strain": "17",
+      "reviewed": true,
+      "geneNames": "UL6",
+      "group": "ie",
+      "homologs": {
+        "ebv": "BBRF1",
+        "kshv": "ORF43",
+        "hsv": "UL6"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BBRF1",
+      "homologSource": "UniProt recommended name identity: portal protein"
+    },
+    {
+      "virus": "hsv",
+      "id": "UL7",
+      "gene": "UL7",
+      "uniprot": "P10191",
+      "proteinName": "Cytoplasmic envelopment protein 1",
+      "length": 296,
+      "strain": "17",
+      "reviewed": true,
+      "geneNames": "UL7",
+      "group": "tegument",
+      "homologs": {
+        "ebv": "BBRF2",
+        "kshv": "ORF42",
+        "hsv": "UL7"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BBRF2",
+      "homologSource": "UniProt recommended name identity: cytoplasmic envelopment protein 1"
+    },
+    {
+      "virus": "hsv",
+      "id": "UL8",
+      "gene": "UL8",
+      "uniprot": "P10192",
+      "proteinName": "DNA helicase/primase complex-associated protein",
+      "length": 750,
+      "strain": "17",
+      "reviewed": true,
+      "geneNames": "UL8",
+      "group": "replication",
+      "homologs": {
+        "ebv": "BBLF2",
+        "kshv": "ORF40",
+        "hsv": "UL8"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BBLF2",
+      "homologSource": "UniProt recommended name identity: dna helicase/primase complex-associated protein"
+    },
+    {
+      "virus": "hsv",
+      "id": "UL9",
+      "gene": "UL9",
+      "uniprot": "P10193",
+      "proteinName": "Replication origin-binding protein",
+      "length": 851,
+      "strain": "17",
+      "reviewed": true,
+      "geneNames": "UL9",
+      "group": "replication",
+      "homologs": {
+        "hsv": "UL9"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "UL9",
+      "homologSource": null
+    },
+    {
+      "virus": "hsv",
+      "id": "US1",
+      "gene": "US1",
+      "uniprot": "P04485",
+      "proteinName": "Transcriptional regulator ICP22",
+      "length": 420,
+      "strain": "17",
+      "reviewed": true,
+      "geneNames": "ICP22 US1",
+      "group": "other",
+      "homologs": {
+        "hsv": "US1"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "US1",
+      "homologSource": null
+    },
+    {
+      "virus": "hsv",
+      "id": "US10",
+      "gene": "US10",
+      "uniprot": "P06486",
+      "proteinName": "Virion protein US10",
+      "length": 312,
+      "strain": "17",
+      "reviewed": true,
+      "geneNames": "US10",
+      "group": "other",
+      "homologs": {
+        "hsv": "US10"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "US10",
+      "homologSource": null
+    },
+    {
+      "virus": "hsv",
+      "id": "US11",
+      "gene": "US11",
+      "uniprot": "P04487",
+      "proteinName": "Accessory factor US11",
+      "length": 161,
+      "strain": "17",
+      "reviewed": true,
+      "geneNames": "US11",
+      "group": "other",
+      "homologs": {
+        "hsv": "US11"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "US11",
+      "homologSource": null
+    },
+    {
+      "virus": "hsv",
+      "id": "US12",
+      "gene": "US12",
+      "uniprot": "P03170",
+      "proteinName": "ICP47 protein",
+      "length": 88,
+      "strain": "17",
+      "reviewed": true,
+      "geneNames": "US12",
+      "group": "other",
+      "homologs": {
+        "hsv": "US12"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "US12",
+      "homologSource": null
+    },
+    {
+      "virus": "hsv",
+      "id": "US2",
+      "gene": "US2",
+      "uniprot": "P06485",
+      "proteinName": "Protein US2",
+      "length": 291,
+      "strain": "17",
+      "reviewed": true,
+      "geneNames": "US2",
+      "group": "other",
+      "homologs": {
+        "hsv": "US2"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "US2",
+      "homologSource": null
+    },
+    {
+      "virus": "hsv",
+      "id": "US3",
+      "gene": "US3",
+      "uniprot": "P04413",
+      "proteinName": "Serine/threonine-protein kinase US3",
+      "length": 481,
+      "strain": "17",
+      "reviewed": true,
+      "geneNames": "US3",
+      "group": "other",
+      "homologs": {
+        "hsv": "US3"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "US3",
+      "homologSource": null
+    },
+    {
+      "virus": "hsv",
+      "id": "US4",
+      "gene": "US4",
+      "uniprot": "P06484",
+      "proteinName": "Envelope glycoprotein G",
+      "length": 238,
+      "strain": "17",
+      "reviewed": true,
+      "geneNames": "gG US4",
+      "group": "envelope",
+      "homologs": {
+        "hsv": "US4"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "US4",
+      "homologSource": null
+    },
+    {
+      "virus": "hsv",
+      "id": "US5",
+      "gene": "US5",
+      "uniprot": "P06480",
+      "proteinName": "Envelope glycoprotein J",
+      "length": 92,
+      "strain": "17",
+      "reviewed": true,
+      "geneNames": "gJ US5",
+      "group": "envelope",
+      "homologs": {
+        "hsv": "US5"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "US5",
+      "homologSource": null
+    },
+    {
+      "virus": "hsv",
+      "id": "US6",
+      "gene": "US6",
+      "uniprot": "Q69091",
+      "proteinName": "Envelope glycoprotein D",
+      "length": 394,
+      "strain": "17",
+      "reviewed": true,
+      "geneNames": "gD US6",
+      "group": "envelope",
+      "homologs": {
+        "hsv": "US6"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "US6",
+      "homologSource": null
+    },
+    {
+      "virus": "hsv",
+      "id": "US7",
+      "gene": "US7",
+      "uniprot": "P06487",
+      "proteinName": "Envelope glycoprotein I",
+      "length": 390,
+      "strain": "17",
+      "reviewed": true,
+      "geneNames": "gI US7",
+      "group": "envelope",
+      "homologs": {
+        "hsv": "US7"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "US7",
+      "homologSource": null
+    },
+    {
+      "virus": "hsv",
+      "id": "US8",
+      "gene": "US8",
+      "uniprot": "P04488",
+      "proteinName": "Envelope glycoprotein E",
+      "length": 550,
+      "strain": "17",
+      "reviewed": true,
+      "geneNames": "gE US8",
+      "group": "envelope",
+      "homologs": {
+        "hsv": "US8"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "US8",
+      "homologSource": null
+    },
+    {
+      "virus": "hsv",
+      "id": "US8.5",
+      "gene": "US8.5",
+      "uniprot": "O09802",
+      "proteinName": "Protein US8.5",
+      "length": 159,
+      "strain": "17",
+      "reviewed": true,
+      "geneNames": "US8.5",
+      "group": "other",
+      "homologs": {
+        "hsv": "US8.5"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "US8.5",
+      "homologSource": null
+    },
+    {
+      "virus": "hsv",
+      "id": "US9",
+      "gene": "US9",
+      "uniprot": "P06481",
+      "proteinName": "Envelope protein US9",
+      "length": 90,
+      "strain": "17",
+      "reviewed": true,
+      "geneNames": "US9",
+      "group": "other",
+      "homologs": {
+        "hsv": "US9"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "US9",
+      "homologSource": null
+    },
+    {
+      "virus": "kshv",
+      "id": "K1",
+      "gene": "K1",
+      "uniprot": "Q2HRD5",
+      "proteinName": "Protein K1",
+      "length": 279,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "K1",
+      "group": "immune",
+      "homologs": {
+        "kshv": "K1"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "K1",
+      "homologSource": null
+    },
+    {
+      "virus": "kshv",
+      "id": "K12",
+      "gene": "K12",
+      "uniprot": "Q77Q38",
+      "proteinName": "Protein K12",
+      "length": 60,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "K12",
+      "group": "immune",
+      "homologs": {
+        "kshv": "K12"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "K12",
+      "homologSource": null
+    },
+    {
+      "virus": "kshv",
+      "id": "K14",
+      "gene": "K14",
+      "uniprot": "P0C788",
+      "proteinName": "OX-2 membrane glycoprotein homolog",
+      "length": 271,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "K14",
+      "group": "immune",
+      "homologs": {
+        "kshv": "K14"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "K14",
+      "homologSource": null
+    },
+    {
+      "virus": "kshv",
+      "id": "K15",
+      "gene": "K15",
+      "uniprot": "Q9QR69",
+      "proteinName": "Protein K15",
+      "length": 489,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "K15",
+      "group": "immune",
+      "homologs": {
+        "kshv": "K15"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "K15",
+      "homologSource": null
+    },
+    {
+      "virus": "kshv",
+      "id": "K2",
+      "gene": "K2",
+      "uniprot": "Q2HRC7",
+      "proteinName": "Viral interleukin-6 homolog",
+      "length": 204,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "K2",
+      "group": "other",
+      "homologs": {
+        "kshv": "K2"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "K2",
+      "homologSource": null
+    },
+    {
+      "virus": "kshv",
+      "id": "K3",
+      "gene": "K3",
+      "uniprot": "P90495",
+      "proteinName": "E3 ubiquitin-protein ligase MIR1",
+      "length": 333,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "K3",
+      "group": "immune",
+      "homologs": {
+        "kshv": "K3"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "K3",
+      "homologSource": null
+    },
+    {
+      "virus": "kshv",
+      "id": "K4",
+      "gene": "K4",
+      "uniprot": "F5HCJ2",
+      "proteinName": "Protein vCCL3",
+      "length": 114,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "K4.1",
+      "group": "other",
+      "homologs": {
+        "kshv": "K4"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "K4",
+      "homologSource": null
+    },
+    {
+      "virus": "kshv",
+      "id": "K4_F5HF36",
+      "gene": "K4_F5HF36",
+      "uniprot": "F5HF36",
+      "proteinName": "Protein K4.2",
+      "length": 182,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "K4.2",
+      "group": "other",
+      "homologs": {
+        "kshv": "K4_F5HF36"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "K4_F5HF36",
+      "homologSource": null
+    },
+    {
+      "virus": "kshv",
+      "id": "K5",
+      "gene": "K5",
+      "uniprot": "P90489",
+      "proteinName": "E3 ubiquitin-protein ligase MIR2",
+      "length": 256,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "K5",
+      "group": "immune",
+      "homologs": {
+        "kshv": "K5"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "K5",
+      "homologSource": null
+    },
+    {
+      "virus": "kshv",
+      "id": "K6",
+      "gene": "K6",
+      "uniprot": "F5HET8",
+      "proteinName": "Protein K6",
+      "length": 95,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "K6",
+      "group": "other",
+      "homologs": {
+        "kshv": "K6"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "K6",
+      "homologSource": null
+    },
+    {
+      "virus": "kshv",
+      "id": "K7",
+      "gene": "K7",
+      "uniprot": "F5HDA4",
+      "proteinName": "Protein K7",
+      "length": 126,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "K7",
+      "group": "other",
+      "homologs": {
+        "kshv": "K7"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "K7",
+      "homologSource": null
+    },
+    {
+      "virus": "kshv",
+      "id": "K8",
+      "gene": "K8",
+      "uniprot": "Q2HR82",
+      "proteinName": "E3 SUMO-protein ligase K-bZIP",
+      "length": 286,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "K8",
+      "group": "ie",
+      "homologs": {
+        "kshv": "K8"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "K8",
+      "homologSource": null
+    },
+    {
+      "virus": "kshv",
+      "id": "K8_F5HB98",
+      "gene": "K8_F5HB98",
+      "uniprot": "F5HB98",
+      "proteinName": "Protein K8.1",
+      "length": 228,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "K8.1",
+      "group": "other",
+      "homologs": {
+        "kshv": "K8_F5HB98"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "K8_F5HB98",
+      "homologSource": null
+    },
+    {
+      "virus": "kshv",
+      "id": "ORF10",
+      "gene": "ORF10",
+      "uniprot": "Q2HRC9",
+      "proteinName": "Protein ORF10",
+      "length": 418,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "ORF10",
+      "group": "other",
+      "homologs": {
+        "kshv": "ORF10"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "ORF10",
+      "homologSource": null
+    },
+    {
+      "virus": "kshv",
+      "id": "ORF11",
+      "gene": "ORF11",
+      "uniprot": "Q2HRC8",
+      "proteinName": "Protein ORF11",
+      "length": 407,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "ORF11",
+      "group": "other",
+      "homologs": {
+        "kshv": "ORF11"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "ORF11",
+      "homologSource": null
+    },
+    {
+      "virus": "kshv",
+      "id": "ORF16",
+      "gene": "ORF16",
+      "uniprot": "F5HGJ3",
+      "proteinName": "Apoptosis regulator Bcl-2 homolog",
+      "length": 175,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "vBCL2 ORF16",
+      "group": "other",
+      "homologs": {
+        "kshv": "ORF16"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "ORF16",
+      "homologSource": null
+    },
+    {
+      "virus": "kshv",
+      "id": "ORF17",
+      "gene": "ORF17",
+      "uniprot": "Q2HRB6",
+      "proteinName": "Capsid scaffolding protein",
+      "length": 534,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "ORF17",
+      "group": "capsid",
+      "homologs": {
+        "ebv": "BVRF2",
+        "kshv": "ORF17",
+        "hsv": "UL26"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BVRF2",
+      "homologSource": "UniProt recommended name identity: capsid scaffolding protein"
+    },
+    {
+      "virus": "kshv",
+      "id": "ORF18",
+      "gene": "ORF18",
+      "uniprot": "Q2HRB4",
+      "proteinName": "Protein UL79 homolog",
+      "length": 257,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "ORF18",
+      "group": "other",
+      "homologs": {
+        "kshv": "ORF18"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "ORF18",
+      "homologSource": null
+    },
+    {
+      "virus": "kshv",
+      "id": "ORF19",
+      "gene": "ORF19",
+      "uniprot": "Q2HRB3",
+      "proteinName": "Capsid vertex component 2",
+      "length": 549,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "CVC2 ORF19",
+      "group": "capsid",
+      "homologs": {
+        "ebv": "BVRF1",
+        "kshv": "ORF19",
+        "hsv": "UL25"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BVRF1",
+      "homologSource": "UniProt recommended name identity: capsid vertex component 2"
+    },
+    {
+      "virus": "kshv",
+      "id": "ORF2",
+      "gene": "ORF2",
+      "uniprot": "Q2HRC6",
+      "proteinName": "Putative Dihydrofolate reductase",
+      "length": 210,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "ORF2",
+      "group": "other",
+      "homologs": {
+        "kshv": "ORF2"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "ORF2",
+      "homologSource": null
+    },
+    {
+      "virus": "kshv",
+      "id": "ORF20",
+      "gene": "ORF20",
+      "uniprot": "Q2HRB2",
+      "proteinName": "Protein UL24 homolog",
+      "length": 257,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "ORF20",
+      "group": "other",
+      "homologs": {
+        "ebv": "BXRF1",
+        "kshv": "ORF20",
+        "hsv": "UL24"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BXRF1",
+      "homologSource": "UniProt protein UL24 homolog"
+    },
+    {
+      "virus": "kshv",
+      "id": "ORF21",
+      "gene": "ORF21",
+      "uniprot": "F5HB62",
+      "proteinName": "Thymidine kinase",
+      "length": 580,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "TK ORF21",
+      "group": "nucleotide",
+      "homologs": {
+        "ebv": "BXLF1",
+        "kshv": "ORF21",
+        "hsv": "UL23"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BXLF1",
+      "homologSource": "UniProt recommended name identity: thymidine kinase"
+    },
+    {
+      "virus": "kshv",
+      "id": "ORF22",
+      "gene": "ORF22",
+      "uniprot": "F5HAK9",
+      "proteinName": "Envelope glycoprotein H",
+      "length": 730,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "gH ORF22",
+      "group": "envelope",
+      "homologs": {
+        "ebv": "BXLF2",
+        "kshv": "ORF22",
+        "hsv": "UL22"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BXLF2",
+      "homologSource": "UniProt recommended name identity: envelope glycoprotein h"
+    },
+    {
+      "virus": "kshv",
+      "id": "ORF23",
+      "gene": "ORF23",
+      "uniprot": "F5HIM6",
+      "proteinName": "Protein ORF23",
+      "length": 404,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "ORF23",
+      "group": "other",
+      "homologs": {
+        "kshv": "ORF23"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "ORF23",
+      "homologSource": null
+    },
+    {
+      "virus": "kshv",
+      "id": "ORF24",
+      "gene": "ORF24",
+      "uniprot": "F5HFD2",
+      "proteinName": "Protein ORF24",
+      "length": 752,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "ORF24",
+      "group": "other",
+      "homologs": {
+        "kshv": "ORF24"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "ORF24",
+      "homologSource": null
+    },
+    {
+      "virus": "kshv",
+      "id": "ORF25",
+      "gene": "ORF25",
+      "uniprot": "Q2HRA7",
+      "proteinName": "Major capsid protein",
+      "length": 1376,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "MCP ORF25",
+      "group": "capsid",
+      "homologs": {
+        "ebv": "BcLF1",
+        "kshv": "ORF25",
+        "hsv": "UL19"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BcLF1",
+      "homologSource": "UniProt recommended name identity: major capsid protein"
+    },
+    {
+      "virus": "kshv",
+      "id": "ORF26",
+      "gene": "ORF26",
+      "uniprot": "F5HGN8",
+      "proteinName": "Triplex capsid protein 2",
+      "length": 305,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "TRX2 ORF26",
+      "group": "capsid",
+      "homologs": {
+        "ebv": "BDLF1",
+        "kshv": "ORF26",
+        "hsv": "UL18"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BDLF1",
+      "homologSource": "UniProt recommended name identity: triplex capsid protein 2"
+    },
+    {
+      "virus": "kshv",
+      "id": "ORF27",
+      "gene": "ORF27",
+      "uniprot": "F5HDY6",
+      "proteinName": "Protein ORF27",
+      "length": 290,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "ORF27",
+      "group": "other",
+      "homologs": {
+        "kshv": "ORF27"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "ORF27",
+      "homologSource": null
+    },
+    {
+      "virus": "kshv",
+      "id": "ORF28",
+      "gene": "ORF28",
+      "uniprot": "F5HI25",
+      "proteinName": "Protein ORF28",
+      "length": 102,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "ORF28",
+      "group": "other",
+      "homologs": {
+        "kshv": "ORF28"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "ORF28",
+      "homologSource": null
+    },
+    {
+      "virus": "kshv",
+      "id": "ORF29",
+      "gene": "ORF29",
+      "uniprot": "F5HGB6",
+      "proteinName": "Tripartite terminase subunit 3",
+      "length": 687,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "TRM3 ORF29",
+      "group": "capsid",
+      "homologs": {
+        "ebv": "BGRF1",
+        "kshv": "ORF29",
+        "hsv": "UL15"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BGRF1",
+      "homologSource": "UniProt recommended name identity: tripartite terminase subunit 3"
+    },
+    {
+      "virus": "kshv",
+      "id": "ORF30",
+      "gene": "ORF30",
+      "uniprot": "F5HES7",
+      "proteinName": "Protein ORF30",
+      "length": 77,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "ORF30",
+      "group": "other",
+      "homologs": {
+        "kshv": "ORF30"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "ORF30",
+      "homologSource": null
+    },
+    {
+      "virus": "kshv",
+      "id": "ORF31",
+      "gene": "ORF31",
+      "uniprot": "Q2HRA1",
+      "proteinName": "Protein ORF31",
+      "length": 194,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "ORF31",
+      "group": "other",
+      "homologs": {
+        "kshv": "ORF31"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "ORF31",
+      "homologSource": null
+    },
+    {
+      "virus": "kshv",
+      "id": "ORF32",
+      "gene": "ORF32",
+      "uniprot": "F5HB39",
+      "proteinName": "Capsid vertex component 1",
+      "length": 454,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "CVC1 ORF32",
+      "group": "capsid",
+      "homologs": {
+        "ebv": "BGLF1",
+        "kshv": "ORF32",
+        "hsv": "UL17"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BGLF1",
+      "homologSource": "UniProt recommended name identity: capsid vertex component 1"
+    },
+    {
+      "virus": "kshv",
+      "id": "ORF33",
+      "gene": "ORF33",
+      "uniprot": "F5HEF2",
+      "proteinName": "Cytoplasmic envelopment protein 2",
+      "length": 334,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "ORF33",
+      "group": "tegument",
+      "homologs": {
+        "ebv": "BGLF2",
+        "kshv": "ORF33",
+        "hsv": "UL16"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BGLF2",
+      "homologSource": "UniProt recommended name identity: cytoplasmic envelopment protein 2"
+    },
+    {
+      "virus": "kshv",
+      "id": "ORF34",
+      "gene": "ORF34",
+      "uniprot": "Q2HR98",
+      "proteinName": "Protein UL95 homolog",
+      "length": 327,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "ORF34",
+      "group": "other",
+      "homologs": {
+        "kshv": "ORF34"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "ORF34",
+      "homologSource": null
+    },
+    {
+      "virus": "kshv",
+      "id": "ORF35",
+      "gene": "ORF35",
+      "uniprot": "F5HCD4",
+      "proteinName": "Protein ORF35",
+      "length": 150,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "ORF35",
+      "group": "other",
+      "homologs": {
+        "kshv": "ORF35"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "ORF35",
+      "homologSource": null
+    },
+    {
+      "virus": "kshv",
+      "id": "ORF36",
+      "gene": "ORF36",
+      "uniprot": "F5HGH5",
+      "proteinName": "Viral protein kinase",
+      "length": 444,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "vPK ORF36",
+      "group": "tegument",
+      "homologs": {
+        "ebv": "BGLF4",
+        "kshv": "ORF36",
+        "hsv": "UL13"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BGLF4",
+      "homologSource": "ViralZone tegument; Kuny 2010 CHPK"
+    },
+    {
+      "virus": "kshv",
+      "id": "ORF37",
+      "gene": "ORF37",
+      "uniprot": "Q2HR95",
+      "proteinName": "Shutoff alkaline exonuclease",
+      "length": 486,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "ORF37",
+      "group": "nucleotide",
+      "homologs": {
+        "ebv": "BGLF5",
+        "kshv": "ORF37",
+        "hsv": "UL12"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BGLF5",
+      "homologSource": "Shutoff alkaline exonuclease / HSV UL12 alkaline nuclease"
+    },
+    {
+      "virus": "kshv",
+      "id": "ORF38",
+      "gene": "ORF38",
+      "uniprot": "F5HHY1",
+      "proteinName": "Cytoplasmic envelopment protein 3",
+      "length": 61,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "ORF38",
+      "group": "tegument",
+      "homologs": {
+        "ebv": "BBLF1",
+        "kshv": "ORF38",
+        "hsv": "UL11"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BBLF1",
+      "homologSource": "UniProt recommended name identity: cytoplasmic envelopment protein 3"
+    },
+    {
+      "virus": "kshv",
+      "id": "ORF39",
+      "gene": "ORF39",
+      "uniprot": "F5HDD0",
+      "proteinName": "Envelope glycoprotein M",
+      "length": 400,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "gM ORF39",
+      "group": "envelope",
+      "homologs": {
+        "ebv": "BBRF3",
+        "kshv": "ORF39",
+        "hsv": "UL10"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BBRF3",
+      "homologSource": "UniProt recommended name identity: envelope glycoprotein m"
+    },
+    {
+      "virus": "kshv",
+      "id": "ORF4",
+      "gene": "ORF4",
+      "uniprot": "Q2HRD4",
+      "proteinName": "Complement control protein",
+      "length": 550,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "ORF4",
+      "group": "immune",
+      "homologs": {
+        "kshv": "ORF4"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "ORF4",
+      "homologSource": null
+    },
+    {
+      "virus": "kshv",
+      "id": "ORF40",
+      "gene": "ORF40",
+      "uniprot": "Q2HR92",
+      "proteinName": "DNA helicase/primase complex-associated protein",
+      "length": 669,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "ORF40",
+      "group": "replication",
+      "homologs": {
+        "ebv": "BBLF2",
+        "kshv": "ORF40",
+        "hsv": "UL8"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BBLF2",
+      "homologSource": "UniProt recommended name identity: dna helicase/primase complex-associated protein"
+    },
+    {
+      "virus": "kshv",
+      "id": "ORF42",
+      "gene": "ORF42",
+      "uniprot": "F5HAI6",
+      "proteinName": "Cytoplasmic envelopment protein 1",
+      "length": 278,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "ORF42",
+      "group": "tegument",
+      "homologs": {
+        "ebv": "BBRF2",
+        "kshv": "ORF42",
+        "hsv": "UL7"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BBRF2",
+      "homologSource": "UniProt recommended name identity: cytoplasmic envelopment protein 1"
+    },
+    {
+      "virus": "kshv",
+      "id": "ORF43",
+      "gene": "ORF43",
+      "uniprot": "F5HGK9",
+      "proteinName": "Portal protein",
+      "length": 605,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "ORF43",
+      "group": "ie",
+      "homologs": {
+        "ebv": "BBRF1",
+        "kshv": "ORF43",
+        "hsv": "UL6"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BBRF1",
+      "homologSource": "UniProt recommended name identity: portal protein"
+    },
+    {
+      "virus": "kshv",
+      "id": "ORF44",
+      "gene": "ORF44",
+      "uniprot": "Q2HR89",
+      "proteinName": "DNA replication helicase",
+      "length": 788,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "HELI ORF44",
+      "group": "replication",
+      "homologs": {
+        "ebv": "BBLF4",
+        "kshv": "ORF44",
+        "hsv": "UL5"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BBLF4",
+      "homologSource": "UniProt recommended name identity: dna replication helicase"
+    },
+    {
+      "virus": "kshv",
+      "id": "ORF45",
+      "gene": "ORF45",
+      "uniprot": "F5HDE4",
+      "proteinName": "Protein ORF45",
+      "length": 407,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "ORF45",
+      "group": "other",
+      "homologs": {
+        "kshv": "ORF45"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "ORF45",
+      "homologSource": null
+    },
+    {
+      "virus": "kshv",
+      "id": "ORF46",
+      "gene": "ORF46",
+      "uniprot": "F5HFA1",
+      "proteinName": "Uracil-DNA glycosylase",
+      "length": 255,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "ORF46",
+      "group": "nucleotide",
+      "homologs": {
+        "ebv": "BKRF3",
+        "kshv": "ORF46",
+        "hsv": "UL2"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BKRF3",
+      "homologSource": "UniProt recommended name identity: uracil-dna glycosylase"
+    },
+    {
+      "virus": "kshv",
+      "id": "ORF47",
+      "gene": "ORF47",
+      "uniprot": "F5HDB7",
+      "proteinName": "Envelope glycoprotein L",
+      "length": 167,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "gL 47",
+      "group": "envelope",
+      "homologs": {
+        "ebv": "BKRF2",
+        "kshv": "ORF47",
+        "hsv": "UL1"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BKRF2",
+      "homologSource": "UniProt recommended name identity: envelope glycoprotein l"
+    },
+    {
+      "virus": "kshv",
+      "id": "ORF48",
+      "gene": "ORF48",
+      "uniprot": "Q2HR85",
+      "proteinName": "Tegument protein ORF48",
+      "length": 402,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "ORF48",
+      "group": "tegument",
+      "homologs": {
+        "kshv": "ORF48"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "ORF48",
+      "homologSource": null
+    },
+    {
+      "virus": "kshv",
+      "id": "ORF49",
+      "gene": "ORF49",
+      "uniprot": "Q2HR83",
+      "proteinName": "Protein ORF49",
+      "length": 302,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "ORF49",
+      "group": "other",
+      "homologs": {
+        "kshv": "ORF49"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "ORF49",
+      "homologSource": null
+    },
+    {
+      "virus": "kshv",
+      "id": "ORF50",
+      "gene": "ORF50",
+      "uniprot": "F5HCV3",
+      "proteinName": "Replication and transcription activator",
+      "length": 691,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "ORF50",
+      "group": "ie",
+      "homologs": {
+        "ebv": "BRLF1",
+        "kshv": "ORF50"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BRLF1",
+      "homologSource": "UniProt RTA; gammaherpesvirus-only"
+    },
+    {
+      "virus": "kshv",
+      "id": "ORF52",
+      "gene": "ORF52",
+      "uniprot": "Q2HR80",
+      "proteinName": "Tegument protein ORF52",
+      "length": 131,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "ORF52",
+      "group": "tegument",
+      "homologs": {
+        "kshv": "ORF52"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "ORF52",
+      "homologSource": null
+    },
+    {
+      "virus": "kshv",
+      "id": "ORF53",
+      "gene": "ORF53",
+      "uniprot": "F5HFQ0",
+      "proteinName": "Envelope glycoprotein N",
+      "length": 110,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "gN ORF53",
+      "group": "envelope",
+      "homologs": {
+        "ebv": "BLRF1",
+        "kshv": "ORF53",
+        "hsv": "UL49.5"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BLRF1",
+      "homologSource": "UniProt recommended name identity: envelope glycoprotein n"
+    },
+    {
+      "virus": "kshv",
+      "id": "ORF54",
+      "gene": "ORF54",
+      "uniprot": "Q2HR78",
+      "proteinName": "Deoxyuridine 5'-triphosphate nucleotidohydrolase",
+      "length": 295,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "DUT ORF54",
+      "group": "nucleotide",
+      "homologs": {
+        "ebv": "BLLF3",
+        "kshv": "ORF54",
+        "hsv": "UL50"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BLLF3",
+      "homologSource": "dUTPase (UniProt DUT); ViralZone marks UL50 alpha-wide, gammas keep DUT"
+    },
+    {
+      "virus": "kshv",
+      "id": "ORF55",
+      "gene": "ORF55",
+      "uniprot": "F5H9W9",
+      "proteinName": "Tegument protein ORF55",
+      "length": 227,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "ORF55",
+      "group": "tegument",
+      "homologs": {
+        "kshv": "ORF55"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "ORF55",
+      "homologSource": null
+    },
+    {
+      "virus": "kshv",
+      "id": "ORF56",
+      "gene": "ORF56",
+      "uniprot": "F5HIN0",
+      "proteinName": "DNA primase",
+      "length": 843,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "ORF56",
+      "group": "replication",
+      "homologs": {
+        "ebv": "BSLF1",
+        "kshv": "ORF56",
+        "hsv": "UL52"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BSLF1",
+      "homologSource": "UniProt recommended name identity: dna primase"
+    },
+    {
+      "virus": "kshv",
+      "id": "ORF57",
+      "gene": "ORF57",
+      "uniprot": "Q2HR75",
+      "proteinName": "Post-transcriptional regulator MTA",
+      "length": 455,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "ORF57",
+      "group": "ie",
+      "homologs": {
+        "ebv": "BMLF1",
+        "kshv": "ORF57",
+        "hsv": "UL54"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BMLF1",
+      "homologSource": "UniProt ICP27 homolog / MTA"
+    },
+    {
+      "virus": "kshv",
+      "id": "ORF58",
+      "gene": "ORF58",
+      "uniprot": "F5HAD1",
+      "proteinName": "Protein ORF58",
+      "length": 357,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "ORF58",
+      "group": "other",
+      "homologs": {
+        "kshv": "ORF58"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "ORF58",
+      "homologSource": null
+    },
+    {
+      "virus": "kshv",
+      "id": "ORF59",
+      "gene": "ORF59",
+      "uniprot": "F5HID2",
+      "proteinName": "DNA polymerase processivity factor",
+      "length": 396,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "ORF59",
+      "group": "replication",
+      "homologs": {
+        "ebv": "BMRF1",
+        "kshv": "ORF59",
+        "hsv": "UL42"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BMRF1",
+      "homologSource": "UniProt processivity factor; ViralZone replication fork"
+    },
+    {
+      "virus": "kshv",
+      "id": "ORF6",
+      "gene": "ORF6",
+      "uniprot": "Q2HRD3",
+      "proteinName": "Major DNA-binding protein",
+      "length": 1132,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "DBP ORF6",
+      "group": "replication",
+      "homologs": {
+        "ebv": "BALF2",
+        "kshv": "ORF6",
+        "hsv": "UL29"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BALF2",
+      "homologSource": "UniProt recommended name identity: major dna-binding protein"
+    },
+    {
+      "virus": "kshv",
+      "id": "ORF60",
+      "gene": "ORF60",
+      "uniprot": "F5HAW0",
+      "proteinName": "Ribonucleoside-diphosphate reductase small subunit",
+      "length": 305,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "RIR2 ORF60",
+      "group": "nucleotide",
+      "homologs": {
+        "ebv": "BaRF1",
+        "kshv": "ORF60",
+        "hsv": "UL40"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BaRF1",
+      "homologSource": "UniProt recommended name identity: ribonucleoside-diphosphate reductase small subunit"
+    },
+    {
+      "virus": "kshv",
+      "id": "ORF61",
+      "gene": "ORF61",
+      "uniprot": "Q2HR67",
+      "proteinName": "Ribonucleoside-diphosphate reductase large subunit",
+      "length": 792,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "RIR1 ORF61",
+      "group": "nucleotide",
+      "homologs": {
+        "ebv": "BORF2",
+        "kshv": "ORF61",
+        "hsv": "UL39"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BORF2",
+      "homologSource": "UniProt recommended name identity: ribonucleoside-diphosphate reductase large subunit"
+    },
+    {
+      "virus": "kshv",
+      "id": "ORF62",
+      "gene": "ORF62",
+      "uniprot": "F5H8Y5",
+      "proteinName": "Triplex capsid protein 1",
+      "length": 331,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "TRX1 ORF62",
+      "group": "capsid",
+      "homologs": {
+        "ebv": "BORF1",
+        "kshv": "ORF62",
+        "hsv": "UL38"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BORF1",
+      "homologSource": "UniProt recommended name identity: triplex capsid protein 1"
+    },
+    {
+      "virus": "kshv",
+      "id": "ORF63",
+      "gene": "ORF63",
+      "uniprot": "F5HEU7",
+      "proteinName": "Inner tegument protein",
+      "length": 928,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "ORF63",
+      "group": "tegument",
+      "homologs": {
+        "ebv": "BOLF1",
+        "kshv": "ORF63",
+        "hsv": "UL37"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BOLF1",
+      "homologSource": "UniProt recommended name identity: inner tegument protein"
+    },
+    {
+      "virus": "kshv",
+      "id": "ORF64",
+      "gene": "ORF64",
+      "uniprot": "Q2HR64",
+      "proteinName": "Large tegument protein deneddylase",
+      "length": 2635,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "ORF64",
+      "group": "tegument",
+      "homologs": {
+        "ebv": "BPLF1",
+        "kshv": "ORF64",
+        "hsv": "UL36"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BPLF1",
+      "homologSource": "UniProt recommended name identity: large tegument protein deneddylase"
+    },
+    {
+      "virus": "kshv",
+      "id": "ORF65",
+      "gene": "ORF65",
+      "uniprot": "Q2HR63",
+      "proteinName": "Small capsomere-interacting protein",
+      "length": 170,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "SCP ORF65",
+      "group": "other",
+      "homologs": {
+        "ebv": "BFRF3",
+        "kshv": "ORF65",
+        "hsv": "UL35"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BFRF3",
+      "homologSource": "UniProt recommended name identity: small capsomere-interacting protein"
+    },
+    {
+      "virus": "kshv",
+      "id": "ORF66",
+      "gene": "ORF66",
+      "uniprot": "F5HG20",
+      "proteinName": "Protein ORF66",
+      "length": 429,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "ORF66",
+      "group": "other",
+      "homologs": {
+        "kshv": "ORF66"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "ORF66",
+      "homologSource": null
+    },
+    {
+      "virus": "kshv",
+      "id": "ORF67",
+      "gene": "ORF67",
+      "uniprot": "F5HA27",
+      "proteinName": "Nuclear egress protein 2",
+      "length": 271,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "NEC2 ORF67",
+      "group": "other",
+      "homologs": {
+        "ebv": "BFRF1",
+        "kshv": "ORF67",
+        "hsv": "UL34"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BFRF1",
+      "homologSource": "UniProt recommended name identity: nuclear egress protein 2"
+    },
+    {
+      "virus": "kshv",
+      "id": "ORF67A",
+      "gene": "ORF67A",
+      "uniprot": "F5H9W4",
+      "proteinName": "Tripartite terminase subunit 2",
+      "length": 80,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "TRM2 ORF67A",
+      "group": "capsid",
+      "homologs": {
+        "ebv": "BFRF1A",
+        "kshv": "ORF67A",
+        "hsv": "UL33"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BFRF1A",
+      "homologSource": "UniProt recommended name identity: tripartite terminase subunit 2"
+    },
+    {
+      "virus": "kshv",
+      "id": "ORF68",
+      "gene": "ORF68",
+      "uniprot": "F5HF47",
+      "proteinName": "Packaging protein UL32 homolog",
+      "length": 467,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "ORF68",
+      "group": "capsid",
+      "homologs": {
+        "ebv": "BFLF1",
+        "kshv": "ORF68",
+        "hsv": "UL32"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BFLF1",
+      "homologSource": "UniProt packaging protein UL32 homolog"
+    },
+    {
+      "virus": "kshv",
+      "id": "ORF69",
+      "gene": "ORF69",
+      "uniprot": "F5H982",
+      "proteinName": "Nuclear egress protein 1",
+      "length": 302,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "NEC1 ORF69",
+      "group": "other",
+      "homologs": {
+        "ebv": "BFLF2",
+        "kshv": "ORF69",
+        "hsv": "UL31"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BFLF2",
+      "homologSource": "UniProt recommended name identity: nuclear egress protein 1"
+    },
+    {
+      "virus": "kshv",
+      "id": "ORF7",
+      "gene": "ORF7",
+      "uniprot": "Q2HRD2",
+      "proteinName": "Tripartite terminase subunit 1",
+      "length": 695,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "TRM1 ORF7",
+      "group": "capsid",
+      "homologs": {
+        "ebv": "BALF3",
+        "kshv": "ORF7",
+        "hsv": "UL28"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BALF3",
+      "homologSource": "UniProt recommended name identity: tripartite terminase subunit 1"
+    },
+    {
+      "virus": "kshv",
+      "id": "ORF70",
+      "gene": "ORF70",
+      "uniprot": "P90463",
+      "proteinName": "Thymidylate synthase",
+      "length": 337,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "70",
+      "group": "nucleotide",
+      "homologs": {
+        "kshv": "ORF70"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "ORF70",
+      "homologSource": null
+    },
+    {
+      "virus": "kshv",
+      "id": "ORF71",
+      "gene": "ORF71",
+      "uniprot": "F5HEZ4",
+      "proteinName": "Viral FLICE protein",
+      "length": 188,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "ORF71",
+      "group": "other",
+      "homologs": {
+        "kshv": "ORF71"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "ORF71",
+      "homologSource": null
+    },
+    {
+      "virus": "kshv",
+      "id": "ORF72",
+      "gene": "ORF72",
+      "uniprot": "Q77Q36",
+      "proteinName": "viral cyclin homolog",
+      "length": 257,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "ORF72",
+      "group": "other",
+      "homologs": {
+        "kshv": "ORF72"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "ORF72",
+      "homologSource": null
+    },
+    {
+      "virus": "kshv",
+      "id": "ORF73",
+      "gene": "ORF73",
+      "uniprot": "Q9QR71",
+      "proteinName": "Protein LANA1",
+      "length": 1129,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "LANA1 ORF73",
+      "group": "latency",
+      "homologs": {
+        "kshv": "ORF73"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "ORF73",
+      "homologSource": null
+    },
+    {
+      "virus": "kshv",
+      "id": "ORF74",
+      "gene": "ORF74",
+      "uniprot": "Q98146",
+      "proteinName": "viral G protein-coupled receptor",
+      "length": 342,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "ORF74",
+      "group": "other",
+      "homologs": {
+        "kshv": "ORF74"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "ORF74",
+      "homologSource": null
+    },
+    {
+      "virus": "kshv",
+      "id": "ORF75",
+      "gene": "ORF75",
+      "uniprot": "Q9QR70",
+      "proteinName": "Protein ORF75",
+      "length": 1296,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "ORF75",
+      "group": "other",
+      "homologs": {
+        "kshv": "ORF75"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "ORF75",
+      "homologSource": null
+    },
+    {
+      "virus": "kshv",
+      "id": "ORF8",
+      "gene": "ORF8",
+      "uniprot": "F5HB81",
+      "proteinName": "Envelope glycoprotein B",
+      "length": 845,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "gB ORF8",
+      "group": "envelope",
+      "homologs": {
+        "ebv": "BALF4",
+        "kshv": "ORF8",
+        "hsv": "UL27"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BALF4",
+      "homologSource": "UniProt recommended name identity: envelope glycoprotein b"
+    },
+    {
+      "virus": "kshv",
+      "id": "ORF9",
+      "gene": "ORF9",
+      "uniprot": "Q2HRD0",
+      "proteinName": "DNA polymerase catalytic subunit",
+      "length": 1012,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "ORF9",
+      "group": "replication",
+      "homologs": {
+        "ebv": "BALF5",
+        "kshv": "ORF9",
+        "hsv": "UL30"
+      },
+      "hasCore": true,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "BALF5",
+      "homologSource": "UniProt recommended name identity: dna polymerase catalytic subunit"
+    },
+    {
+      "virus": "kshv",
+      "id": "vCCL2",
+      "gene": "vCCL2",
+      "uniprot": "Q98157",
+      "proteinName": "Viral macrophage inflammatory protein 2",
+      "length": 94,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "vCCL2",
+      "group": "other",
+      "homologs": {
+        "kshv": "vCCL2"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "vCCL2",
+      "homologSource": null
+    },
+    {
+      "virus": "kshv",
+      "id": "vIRF-1",
+      "gene": "vIRF-1",
+      "uniprot": "F5HF68",
+      "proteinName": "VIRF-1",
+      "length": 449,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "vIRF-1",
+      "group": "immune",
+      "homologs": {
+        "kshv": "vIRF-1"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "vIRF-1",
+      "homologSource": null
+    },
+    {
+      "virus": "kshv",
+      "id": "vIRF-2",
+      "gene": "vIRF-2",
+      "uniprot": "Q2HR71",
+      "proteinName": "Viral IRF2-like protein",
+      "length": 680,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "vIRF-2",
+      "group": "immune",
+      "homologs": {
+        "kshv": "vIRF-2"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "vIRF-2",
+      "homologSource": null
+    },
+    {
+      "virus": "kshv",
+      "id": "vIRF-3",
+      "gene": "vIRF-3",
+      "uniprot": "F5HIC6",
+      "proteinName": "Viral IRF3-like protein",
+      "length": 566,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "vIRF-3",
+      "group": "immune",
+      "homologs": {
+        "kshv": "vIRF-3"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "vIRF-3",
+      "homologSource": null
+    },
+    {
+      "virus": "kshv",
+      "id": "vIRF-4",
+      "gene": "vIRF-4",
+      "uniprot": "Q2HR73",
+      "proteinName": "Viral IRF4-like protein",
+      "length": 911,
+      "strain": "GK18",
+      "reviewed": true,
+      "geneNames": "vIRF-4",
+      "group": "immune",
+      "homologs": {
+        "kshv": "vIRF-4"
+      },
+      "hasCore": false,
+      "annotation": "uniprot",
+      "ligands": [],
+      "locked": false,
+      "trioId": "vIRF-4",
+      "homologSource": null
+    }
+  ],
+  "trios": [
+    {
+      "id": "A73",
+      "members": {
+        "ebv": "A73"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "other",
+      "source": null
+    },
+    {
+      "id": "BALF1",
+      "members": {
+        "ebv": "BALF1"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "other",
+      "source": null
+    },
+    {
+      "id": "BALF2",
+      "members": {
+        "ebv": "BALF2",
+        "kshv": "ORF6",
+        "hsv": "UL29"
+      },
+      "locked": false,
+      "hasCore": true,
+      "group": "replication",
+      "source": "UniProt recommended name identity: major dna-binding protein"
+    },
+    {
+      "id": "BALF3",
+      "members": {
+        "ebv": "BALF3",
+        "kshv": "ORF7",
+        "hsv": "UL28"
+      },
+      "locked": false,
+      "hasCore": true,
+      "group": "capsid",
+      "source": "UniProt recommended name identity: tripartite terminase subunit 1"
+    },
+    {
+      "id": "BALF4",
+      "members": {
+        "ebv": "BALF4",
+        "kshv": "ORF8",
+        "hsv": "UL27"
+      },
+      "locked": false,
+      "hasCore": true,
+      "group": "envelope",
+      "source": "UniProt recommended name identity: envelope glycoprotein b"
+    },
+    {
+      "id": "BALF5",
+      "members": {
+        "ebv": "BALF5",
+        "kshv": "ORF9",
+        "hsv": "UL30"
+      },
+      "locked": false,
+      "hasCore": true,
+      "group": "replication",
+      "source": "UniProt recommended name identity: dna polymerase catalytic subunit"
+    },
+    {
+      "id": "BARF0",
+      "members": {
+        "ebv": "BARF0"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "other",
+      "source": null
+    },
+    {
+      "id": "BARF1",
+      "members": {
+        "ebv": "BARF1"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "other",
+      "source": null
+    },
+    {
+      "id": "BBLF1",
+      "members": {
+        "ebv": "BBLF1",
+        "kshv": "ORF38",
+        "hsv": "UL11"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "tegument",
+      "source": "UniProt recommended name identity: cytoplasmic envelopment protein 3"
+    },
+    {
+      "id": "BBLF2",
+      "members": {
+        "ebv": "BBLF2",
+        "kshv": "ORF40",
+        "hsv": "UL8"
+      },
+      "locked": false,
+      "hasCore": true,
+      "group": "replication",
+      "source": "UniProt recommended name identity: dna helicase/primase complex-associated protein"
+    },
+    {
+      "id": "BBLF4",
+      "members": {
+        "ebv": "BBLF4",
+        "kshv": "ORF44",
+        "hsv": "UL5"
+      },
+      "locked": false,
+      "hasCore": true,
+      "group": "replication",
+      "source": "UniProt recommended name identity: dna replication helicase"
+    },
+    {
+      "id": "BBRF1",
+      "members": {
+        "ebv": "BBRF1",
+        "kshv": "ORF43",
+        "hsv": "UL6"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "ie",
+      "source": "UniProt recommended name identity: portal protein"
+    },
+    {
+      "id": "BBRF2",
+      "members": {
+        "ebv": "BBRF2",
+        "kshv": "ORF42",
+        "hsv": "UL7"
+      },
+      "locked": false,
+      "hasCore": true,
+      "group": "tegument",
+      "source": "UniProt recommended name identity: cytoplasmic envelopment protein 1"
+    },
+    {
+      "id": "BBRF3",
+      "members": {
+        "ebv": "BBRF3",
+        "kshv": "ORF39",
+        "hsv": "UL10"
+      },
+      "locked": false,
+      "hasCore": true,
+      "group": "envelope",
+      "source": "UniProt recommended name identity: envelope glycoprotein m"
+    },
+    {
+      "id": "BCRF1",
+      "members": {
+        "ebv": "BCRF1"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "other",
+      "source": null
+    },
+    {
+      "id": "BCRF2",
+      "members": {
+        "ebv": "BCRF2"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "other",
+      "source": null
+    },
+    {
+      "id": "BDLF1",
+      "members": {
+        "ebv": "BDLF1",
+        "kshv": "ORF26",
+        "hsv": "UL18"
+      },
+      "locked": false,
+      "hasCore": true,
+      "group": "capsid",
+      "source": "UniProt recommended name identity: triplex capsid protein 2"
+    },
+    {
+      "id": "BDLF2",
+      "members": {
+        "ebv": "BDLF2"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "other",
+      "source": null
+    },
+    {
+      "id": "BDLF3",
+      "members": {
+        "ebv": "BDLF3"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "envelope",
+      "source": null
+    },
+    {
+      "id": "BDLF3_P0DXO7",
+      "members": {
+        "ebv": "BDLF3_P0DXO7"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "other",
+      "source": null
+    },
+    {
+      "id": "BDLF4",
+      "members": {
+        "ebv": "BDLF4"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "other",
+      "source": null
+    },
+    {
+      "id": "BFLF1",
+      "members": {
+        "ebv": "BFLF1",
+        "kshv": "ORF68",
+        "hsv": "UL32"
+      },
+      "locked": false,
+      "hasCore": true,
+      "group": "capsid",
+      "source": "UniProt packaging protein UL32 homolog"
+    },
+    {
+      "id": "BFLF2",
+      "members": {
+        "ebv": "BFLF2",
+        "kshv": "ORF69",
+        "hsv": "UL31"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "other",
+      "source": "UniProt recommended name identity: nuclear egress protein 1"
+    },
+    {
+      "id": "BFRF1",
+      "members": {
+        "ebv": "BFRF1",
+        "kshv": "ORF67",
+        "hsv": "UL34"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "other",
+      "source": "UniProt recommended name identity: nuclear egress protein 2"
+    },
+    {
+      "id": "BFRF1A",
+      "members": {
+        "ebv": "BFRF1A",
+        "kshv": "ORF67A",
+        "hsv": "UL33"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "capsid",
+      "source": "UniProt recommended name identity: tripartite terminase subunit 2"
+    },
+    {
+      "id": "BFRF2",
+      "members": {
+        "ebv": "BFRF2"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "other",
+      "source": null
+    },
+    {
+      "id": "BFRF3",
+      "members": {
+        "ebv": "BFRF3",
+        "kshv": "ORF65",
+        "hsv": "UL35"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "other",
+      "source": "UniProt recommended name identity: small capsomere-interacting protein"
+    },
+    {
+      "id": "BGLF1",
+      "members": {
+        "ebv": "BGLF1",
+        "kshv": "ORF32",
+        "hsv": "UL17"
+      },
+      "locked": false,
+      "hasCore": true,
+      "group": "capsid",
+      "source": "UniProt recommended name identity: capsid vertex component 1"
+    },
+    {
+      "id": "BGLF2",
+      "members": {
+        "ebv": "BGLF2",
+        "kshv": "ORF33",
+        "hsv": "UL16"
+      },
+      "locked": false,
+      "hasCore": true,
+      "group": "tegument",
+      "source": "UniProt recommended name identity: cytoplasmic envelopment protein 2"
+    },
+    {
+      "id": "BGLF3",
+      "members": {
+        "ebv": "BGLF3"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "other",
+      "source": null
+    },
+    {
+      "id": "BGLF3_Q2MG96",
+      "members": {
+        "ebv": "BGLF3_Q2MG96"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "other",
+      "source": null
+    },
+    {
+      "id": "BGLF4",
+      "members": {
+        "ebv": "BGLF4",
+        "kshv": "ORF36",
+        "hsv": "UL13"
+      },
+      "locked": false,
+      "hasCore": true,
+      "group": "tegument",
+      "source": "ViralZone tegument; Kuny 2010 CHPK"
+    },
+    {
+      "id": "BGLF5",
+      "members": {
+        "ebv": "BGLF5",
+        "kshv": "ORF37",
+        "hsv": "UL12"
+      },
+      "locked": false,
+      "hasCore": true,
+      "group": "nucleotide",
+      "source": "Shutoff alkaline exonuclease / HSV UL12 alkaline nuclease"
+    },
+    {
+      "id": "BGRF1",
+      "members": {
+        "ebv": "BGRF1",
+        "kshv": "ORF29",
+        "hsv": "UL15"
+      },
+      "locked": false,
+      "hasCore": true,
+      "group": "capsid",
+      "source": "UniProt recommended name identity: tripartite terminase subunit 3"
+    },
+    {
+      "id": "BHLF1",
+      "members": {
+        "ebv": "BHLF1"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "other",
+      "source": null
+    },
+    {
+      "id": "BHRF1",
+      "members": {
+        "ebv": "BHRF1"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "other",
+      "source": null
+    },
+    {
+      "id": "BILF1",
+      "members": {
+        "ebv": "BILF1"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "other",
+      "source": null
+    },
+    {
+      "id": "BILF2",
+      "members": {
+        "ebv": "BILF2"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "envelope",
+      "source": null
+    },
+    {
+      "id": "BKRF2",
+      "members": {
+        "ebv": "BKRF2",
+        "kshv": "ORF47",
+        "hsv": "UL1"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "envelope",
+      "source": "UniProt recommended name identity: envelope glycoprotein l"
+    },
+    {
+      "id": "BKRF3",
+      "members": {
+        "ebv": "BKRF3",
+        "kshv": "ORF46",
+        "hsv": "UL2"
+      },
+      "locked": false,
+      "hasCore": true,
+      "group": "nucleotide",
+      "source": "UniProt recommended name identity: uracil-dna glycosylase"
+    },
+    {
+      "id": "BKRF4",
+      "members": {
+        "ebv": "BKRF4"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "tegument",
+      "source": null
+    },
+    {
+      "id": "BLLF1",
+      "members": {
+        "ebv": "BLLF1"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "envelope",
+      "source": null
+    },
+    {
+      "id": "BLLF2",
+      "members": {
+        "ebv": "BLLF2"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "other",
+      "source": null
+    },
+    {
+      "id": "BLLF3",
+      "members": {
+        "ebv": "BLLF3",
+        "kshv": "ORF54",
+        "hsv": "UL50"
+      },
+      "locked": false,
+      "hasCore": true,
+      "group": "nucleotide",
+      "source": "dUTPase (UniProt DUT); ViralZone marks UL50 alpha-wide, gammas keep DUT"
+    },
+    {
+      "id": "BLRF1",
+      "members": {
+        "ebv": "BLRF1",
+        "kshv": "ORF53",
+        "hsv": "UL49.5"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "envelope",
+      "source": "UniProt recommended name identity: envelope glycoprotein n"
+    },
+    {
+      "id": "BLRF2",
+      "members": {
+        "ebv": "BLRF2"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "tegument",
+      "source": null
+    },
+    {
+      "id": "BMLF1",
+      "members": {
+        "ebv": "BMLF1",
+        "kshv": "ORF57",
+        "hsv": "UL54"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "ie",
+      "source": "UniProt ICP27 homolog / MTA"
+    },
+    {
+      "id": "BMRF1",
+      "members": {
+        "ebv": "BMRF1",
+        "kshv": "ORF59",
+        "hsv": "UL42"
+      },
+      "locked": false,
+      "hasCore": true,
+      "group": "replication",
+      "source": "UniProt processivity factor; ViralZone replication fork"
+    },
+    {
+      "id": "BMRF2",
+      "members": {
+        "ebv": "BMRF2"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "other",
+      "source": null
+    },
+    {
+      "id": "BNLF2a",
+      "members": {
+        "ebv": "BNLF2a"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "other",
+      "source": null
+    },
+    {
+      "id": "BNLF2b",
+      "members": {
+        "ebv": "BNLF2b"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "other",
+      "source": null
+    },
+    {
+      "id": "BNRF1",
+      "members": {
+        "ebv": "BNRF1"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "tegument",
+      "source": null
+    },
+    {
+      "id": "BOLF1",
+      "members": {
+        "ebv": "BOLF1",
+        "kshv": "ORF63",
+        "hsv": "UL37"
+      },
+      "locked": false,
+      "hasCore": true,
+      "group": "tegument",
+      "source": "UniProt recommended name identity: inner tegument protein"
+    },
+    {
+      "id": "BORF1",
+      "members": {
+        "ebv": "BORF1",
+        "kshv": "ORF62",
+        "hsv": "UL38"
+      },
+      "locked": false,
+      "hasCore": true,
+      "group": "capsid",
+      "source": "UniProt recommended name identity: triplex capsid protein 1"
+    },
+    {
+      "id": "BORF2",
+      "members": {
+        "ebv": "BORF2",
+        "kshv": "ORF61",
+        "hsv": "UL39"
+      },
+      "locked": false,
+      "hasCore": true,
+      "group": "nucleotide",
+      "source": "UniProt recommended name identity: ribonucleoside-diphosphate reductase large subunit"
+    },
+    {
+      "id": "BPLF1",
+      "members": {
+        "ebv": "BPLF1",
+        "kshv": "ORF64",
+        "hsv": "UL36"
+      },
+      "locked": false,
+      "hasCore": true,
+      "group": "tegument",
+      "source": "UniProt recommended name identity: large tegument protein deneddylase"
+    },
+    {
+      "id": "BRLF1",
+      "members": {
+        "ebv": "BRLF1",
+        "kshv": "ORF50"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "ie",
+      "source": "UniProt RTA; gammaherpesvirus-only"
+    },
+    {
+      "id": "BRRF1",
+      "members": {
+        "ebv": "BRRF1"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "other",
+      "source": null
+    },
+    {
+      "id": "BRRF2",
+      "members": {
+        "ebv": "BRRF2"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "tegument",
+      "source": null
+    },
+    {
+      "id": "BSLF1",
+      "members": {
+        "ebv": "BSLF1",
+        "kshv": "ORF56",
+        "hsv": "UL52"
+      },
+      "locked": false,
+      "hasCore": true,
+      "group": "replication",
+      "source": "UniProt recommended name identity: dna primase"
+    },
+    {
+      "id": "BSRF1",
+      "members": {
+        "ebv": "BSRF1"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "tegument",
+      "source": null
+    },
+    {
+      "id": "BTRF1",
+      "members": {
+        "ebv": "BTRF1"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "other",
+      "source": null
+    },
+    {
+      "id": "BVLF1",
+      "members": {
+        "ebv": "BVLF1"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "other",
+      "source": null
+    },
+    {
+      "id": "BVRF1",
+      "members": {
+        "ebv": "BVRF1",
+        "kshv": "ORF19",
+        "hsv": "UL25"
+      },
+      "locked": false,
+      "hasCore": true,
+      "group": "capsid",
+      "source": "UniProt recommended name identity: capsid vertex component 2"
+    },
+    {
+      "id": "BVRF2",
+      "members": {
+        "ebv": "BVRF2",
+        "kshv": "ORF17",
+        "hsv": "UL26"
+      },
+      "locked": false,
+      "hasCore": true,
+      "group": "capsid",
+      "source": "UniProt recommended name identity: capsid scaffolding protein"
+    },
+    {
+      "id": "BWRF1",
+      "members": {
+        "ebv": "BWRF1"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "other",
+      "source": null
+    },
+    {
+      "id": "BWRF1_A0ACM8RH28",
+      "members": {
+        "ebv": "BWRF1_A0ACM8RH28"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "other",
+      "source": null
+    },
+    {
+      "id": "BWRF1_A0ACM8RH29",
+      "members": {
+        "ebv": "BWRF1_A0ACM8RH29"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "other",
+      "source": null
+    },
+    {
+      "id": "BWRF1_A0ACM8RH30",
+      "members": {
+        "ebv": "BWRF1_A0ACM8RH30"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "other",
+      "source": null
+    },
+    {
+      "id": "BWRF1_A0ACM8RH31",
+      "members": {
+        "ebv": "BWRF1_A0ACM8RH31"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "other",
+      "source": null
+    },
+    {
+      "id": "BWRF1_A0ACM8RH32",
+      "members": {
+        "ebv": "BWRF1_A0ACM8RH32"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "other",
+      "source": null
+    },
+    {
+      "id": "BWRF1_A0ACM8RH33",
+      "members": {
+        "ebv": "BWRF1_A0ACM8RH33"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "other",
+      "source": null
+    },
+    {
+      "id": "BXLF1",
+      "members": {
+        "ebv": "BXLF1",
+        "kshv": "ORF21",
+        "hsv": "UL23"
+      },
+      "locked": true,
+      "hasCore": true,
+      "group": "nucleotide",
+      "source": "UniProt recommended name identity: thymidine kinase"
+    },
+    {
+      "id": "BXLF2",
+      "members": {
+        "ebv": "BXLF2",
+        "kshv": "ORF22",
+        "hsv": "UL22"
+      },
+      "locked": false,
+      "hasCore": true,
+      "group": "envelope",
+      "source": "UniProt recommended name identity: envelope glycoprotein h"
+    },
+    {
+      "id": "BXRF1",
+      "members": {
+        "ebv": "BXRF1",
+        "kshv": "ORF20",
+        "hsv": "UL24"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "other",
+      "source": "UniProt protein UL24 homolog"
+    },
+    {
+      "id": "BZLF1",
+      "members": {
+        "ebv": "BZLF1"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "ie",
+      "source": null
+    },
+    {
+      "id": "BZLF2",
+      "members": {
+        "ebv": "BZLF2"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "ie",
+      "source": null
+    },
+    {
+      "id": "BaRF1",
+      "members": {
+        "ebv": "BaRF1",
+        "kshv": "ORF60",
+        "hsv": "UL40"
+      },
+      "locked": false,
+      "hasCore": true,
+      "group": "nucleotide",
+      "source": "UniProt recommended name identity: ribonucleoside-diphosphate reductase small subunit"
+    },
+    {
+      "id": "BcLF1",
+      "members": {
+        "ebv": "BcLF1",
+        "kshv": "ORF25",
+        "hsv": "UL19"
+      },
+      "locked": false,
+      "hasCore": true,
+      "group": "capsid",
+      "source": "UniProt recommended name identity: major capsid protein"
+    },
+    {
+      "id": "BcRF1",
+      "members": {
+        "ebv": "BcRF1"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "other",
+      "source": null
+    },
+    {
+      "id": "EBNA-LP",
+      "members": {
+        "ebv": "EBNA-LP"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "latency",
+      "source": null
+    },
+    {
+      "id": "EBNA1",
+      "members": {
+        "ebv": "EBNA1"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "latency",
+      "source": null
+    },
+    {
+      "id": "EBNA2",
+      "members": {
+        "ebv": "EBNA2"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "latency",
+      "source": null
+    },
+    {
+      "id": "EBNA3",
+      "members": {
+        "ebv": "EBNA3"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "latency",
+      "source": null
+    },
+    {
+      "id": "EBNA4",
+      "members": {
+        "ebv": "EBNA4"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "latency",
+      "source": null
+    },
+    {
+      "id": "EBNA6",
+      "members": {
+        "ebv": "EBNA6"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "latency",
+      "source": null
+    },
+    {
+      "id": "K1",
+      "members": {
+        "kshv": "K1"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "immune",
+      "source": null
+    },
+    {
+      "id": "K12",
+      "members": {
+        "kshv": "K12"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "immune",
+      "source": null
+    },
+    {
+      "id": "K14",
+      "members": {
+        "kshv": "K14"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "immune",
+      "source": null
+    },
+    {
+      "id": "K15",
+      "members": {
+        "kshv": "K15"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "immune",
+      "source": null
+    },
+    {
+      "id": "K2",
+      "members": {
+        "kshv": "K2"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "other",
+      "source": null
+    },
+    {
+      "id": "K3",
+      "members": {
+        "kshv": "K3"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "immune",
+      "source": null
+    },
+    {
+      "id": "K4",
+      "members": {
+        "kshv": "K4"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "other",
+      "source": null
+    },
+    {
+      "id": "K4_F5HF36",
+      "members": {
+        "kshv": "K4_F5HF36"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "other",
+      "source": null
+    },
+    {
+      "id": "K5",
+      "members": {
+        "kshv": "K5"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "immune",
+      "source": null
+    },
+    {
+      "id": "K6",
+      "members": {
+        "kshv": "K6"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "other",
+      "source": null
+    },
+    {
+      "id": "K7",
+      "members": {
+        "kshv": "K7"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "other",
+      "source": null
+    },
+    {
+      "id": "K8",
+      "members": {
+        "kshv": "K8"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "ie",
+      "source": null
+    },
+    {
+      "id": "K8_F5HB98",
+      "members": {
+        "kshv": "K8_F5HB98"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "other",
+      "source": null
+    },
+    {
+      "id": "LF1",
+      "members": {
+        "ebv": "LF1"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "other",
+      "source": null
+    },
+    {
+      "id": "LF2",
+      "members": {
+        "ebv": "LF2"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "other",
+      "source": null
+    },
+    {
+      "id": "LF3",
+      "members": {
+        "ebv": "LF3"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "other",
+      "source": null
+    },
+    {
+      "id": "LMP1",
+      "members": {
+        "ebv": "LMP1"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "latency",
+      "source": null
+    },
+    {
+      "id": "LMP2",
+      "members": {
+        "ebv": "LMP2"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "latency",
+      "source": null
+    },
+    {
+      "id": "ORF10",
+      "members": {
+        "kshv": "ORF10"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "other",
+      "source": null
+    },
+    {
+      "id": "ORF11",
+      "members": {
+        "kshv": "ORF11"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "other",
+      "source": null
+    },
+    {
+      "id": "ORF16",
+      "members": {
+        "kshv": "ORF16"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "other",
+      "source": null
+    },
+    {
+      "id": "ORF18",
+      "members": {
+        "kshv": "ORF18"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "other",
+      "source": null
+    },
+    {
+      "id": "ORF2",
+      "members": {
+        "kshv": "ORF2"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "other",
+      "source": null
+    },
+    {
+      "id": "ORF23",
+      "members": {
+        "kshv": "ORF23"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "other",
+      "source": null
+    },
+    {
+      "id": "ORF24",
+      "members": {
+        "kshv": "ORF24"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "other",
+      "source": null
+    },
+    {
+      "id": "ORF27",
+      "members": {
+        "kshv": "ORF27"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "other",
+      "source": null
+    },
+    {
+      "id": "ORF28",
+      "members": {
+        "kshv": "ORF28"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "other",
+      "source": null
+    },
+    {
+      "id": "ORF30",
+      "members": {
+        "kshv": "ORF30"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "other",
+      "source": null
+    },
+    {
+      "id": "ORF31",
+      "members": {
+        "kshv": "ORF31"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "other",
+      "source": null
+    },
+    {
+      "id": "ORF34",
+      "members": {
+        "kshv": "ORF34"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "other",
+      "source": null
+    },
+    {
+      "id": "ORF35",
+      "members": {
+        "kshv": "ORF35"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "other",
+      "source": null
+    },
+    {
+      "id": "ORF4",
+      "members": {
+        "kshv": "ORF4"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "immune",
+      "source": null
+    },
+    {
+      "id": "ORF45",
+      "members": {
+        "kshv": "ORF45"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "other",
+      "source": null
+    },
+    {
+      "id": "ORF48",
+      "members": {
+        "kshv": "ORF48"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "tegument",
+      "source": null
+    },
+    {
+      "id": "ORF49",
+      "members": {
+        "kshv": "ORF49"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "other",
+      "source": null
+    },
+    {
+      "id": "ORF52",
+      "members": {
+        "kshv": "ORF52"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "tegument",
+      "source": null
+    },
+    {
+      "id": "ORF55",
+      "members": {
+        "kshv": "ORF55"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "tegument",
+      "source": null
+    },
+    {
+      "id": "ORF58",
+      "members": {
+        "kshv": "ORF58"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "other",
+      "source": null
+    },
+    {
+      "id": "ORF66",
+      "members": {
+        "kshv": "ORF66"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "other",
+      "source": null
+    },
+    {
+      "id": "ORF70",
+      "members": {
+        "kshv": "ORF70"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "nucleotide",
+      "source": null
+    },
+    {
+      "id": "ORF71",
+      "members": {
+        "kshv": "ORF71"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "other",
+      "source": null
+    },
+    {
+      "id": "ORF72",
+      "members": {
+        "kshv": "ORF72"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "other",
+      "source": null
+    },
+    {
+      "id": "ORF73",
+      "members": {
+        "kshv": "ORF73"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "latency",
+      "source": null
+    },
+    {
+      "id": "ORF74",
+      "members": {
+        "kshv": "ORF74"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "other",
+      "source": null
+    },
+    {
+      "id": "ORF75",
+      "members": {
+        "kshv": "ORF75"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "other",
+      "source": null
+    },
+    {
+      "id": "RL1",
+      "members": {
+        "hsv": "RL1"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "other",
+      "source": null
+    },
+    {
+      "id": "RL2",
+      "members": {
+        "hsv": "RL2"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "other",
+      "source": null
+    },
+    {
+      "id": "RPMS1",
+      "members": {
+        "ebv": "RPMS1"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "other",
+      "source": null
+    },
+    {
+      "id": "RS1",
+      "members": {
+        "hsv": "RS1"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "other",
+      "source": null
+    },
+    {
+      "id": "UL14",
+      "members": {
+        "hsv": "UL14"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "tegument",
+      "source": null
+    },
+    {
+      "id": "UL20",
+      "members": {
+        "hsv": "UL20"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "other",
+      "source": null
+    },
+    {
+      "id": "UL21",
+      "members": {
+        "hsv": "UL21"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "tegument",
+      "source": null
+    },
+    {
+      "id": "UL3",
+      "members": {
+        "hsv": "UL3"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "other",
+      "source": null
+    },
+    {
+      "id": "UL4",
+      "members": {
+        "hsv": "UL4"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "other",
+      "source": null
+    },
+    {
+      "id": "UL41",
+      "members": {
+        "hsv": "UL41"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "other",
+      "source": null
+    },
+    {
+      "id": "UL43",
+      "members": {
+        "hsv": "UL43"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "other",
+      "source": null
+    },
+    {
+      "id": "UL44",
+      "members": {
+        "hsv": "UL44"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "envelope",
+      "source": null
+    },
+    {
+      "id": "UL45",
+      "members": {
+        "hsv": "UL45"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "other",
+      "source": null
+    },
+    {
+      "id": "UL46",
+      "members": {
+        "hsv": "UL46"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "tegument",
+      "source": null
+    },
+    {
+      "id": "UL47",
+      "members": {
+        "hsv": "UL47"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "tegument",
+      "source": null
+    },
+    {
+      "id": "UL48",
+      "members": {
+        "hsv": "UL48"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "tegument",
+      "source": null
+    },
+    {
+      "id": "UL49",
+      "members": {
+        "hsv": "UL49"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "tegument",
+      "source": null
+    },
+    {
+      "id": "UL51",
+      "members": {
+        "hsv": "UL51"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "tegument",
+      "source": null
+    },
+    {
+      "id": "UL53",
+      "members": {
+        "hsv": "UL53"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "envelope",
+      "source": null
+    },
+    {
+      "id": "UL55",
+      "members": {
+        "hsv": "UL55"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "tegument",
+      "source": null
+    },
+    {
+      "id": "UL56",
+      "members": {
+        "hsv": "UL56"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "other",
+      "source": null
+    },
+    {
+      "id": "UL9",
+      "members": {
+        "hsv": "UL9"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "replication",
+      "source": null
+    },
+    {
+      "id": "US1",
+      "members": {
+        "hsv": "US1"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "other",
+      "source": null
+    },
+    {
+      "id": "US10",
+      "members": {
+        "hsv": "US10"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "other",
+      "source": null
+    },
+    {
+      "id": "US11",
+      "members": {
+        "hsv": "US11"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "other",
+      "source": null
+    },
+    {
+      "id": "US12",
+      "members": {
+        "hsv": "US12"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "other",
+      "source": null
+    },
+    {
+      "id": "US2",
+      "members": {
+        "hsv": "US2"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "other",
+      "source": null
+    },
+    {
+      "id": "US3",
+      "members": {
+        "hsv": "US3"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "other",
+      "source": null
+    },
+    {
+      "id": "US4",
+      "members": {
+        "hsv": "US4"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "envelope",
+      "source": null
+    },
+    {
+      "id": "US5",
+      "members": {
+        "hsv": "US5"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "envelope",
+      "source": null
+    },
+    {
+      "id": "US6",
+      "members": {
+        "hsv": "US6"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "envelope",
+      "source": null
+    },
+    {
+      "id": "US7",
+      "members": {
+        "hsv": "US7"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "envelope",
+      "source": null
+    },
+    {
+      "id": "US8",
+      "members": {
+        "hsv": "US8"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "envelope",
+      "source": null
+    },
+    {
+      "id": "US8.5",
+      "members": {
+        "hsv": "US8.5"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "other",
+      "source": null
+    },
+    {
+      "id": "US9",
+      "members": {
+        "hsv": "US9"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "other",
+      "source": null
+    },
+    {
+      "id": "vCCL2",
+      "members": {
+        "kshv": "vCCL2"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "other",
+      "source": null
+    },
+    {
+      "id": "vIRF-1",
+      "members": {
+        "kshv": "vIRF-1"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "immune",
+      "source": null
+    },
+    {
+      "id": "vIRF-2",
+      "members": {
+        "kshv": "vIRF-2"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "immune",
+      "source": null
+    },
+    {
+      "id": "vIRF-3",
+      "members": {
+        "kshv": "vIRF-3"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "immune",
+      "source": null
+    },
+    {
+      "id": "vIRF-4",
+      "members": {
+        "kshv": "vIRF-4"
+      },
+      "locked": false,
+      "hasCore": false,
+      "group": "immune",
+      "source": null
+    }
+  ]
+}
