@@ -1,0 +1,11 @@
+{
+  "trioId": "ORF10",
+  "priority": "kshv",
+  "core": [
+    210,
+    303
+  ],
+  "coreSource": "plddt_island",
+  "homologs": {},
+  "note": "No shared globular core \u2014 models are not overlaid."
+}
