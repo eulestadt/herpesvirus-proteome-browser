@@ -1,0 +1,47 @@
+"""Curated homolog edges that UniProt recommended names do not already equate.
+
+Sources (not BLAST):
+- ViralZone tegument table https://viralzone.expasy.org/5636
+- ViralZone capsid table https://viralzone.expasy.org/5796
+- ViralZone glycoprotein table https://viralzone.expasy.org/5816
+- Kuny et al. 2010 CHPK table (UL13 / BGLF4 / ORF36), PMC2936540
+- UniProt recommended names that already match 1:1 are applied in build_catalog.py
+- RTA BRLF1–ORF50 is gamma-only (no HSV-1 ortholog)
+- EBNA1 and LANA/ORF73 are genome-maintenance analogs, NOT sequence orthologs — omitted
+"""
+
+from __future__ import annotations
+
+# (ebv, kshv, hsv, group, source) — None if that virus has no ortholog.
+EXTRA_TRIADS: list[tuple[str | None, str | None, str | None, str, str]] = [
+    ("BGLF4", "ORF36", "UL13", "tegument", "ViralZone tegument; Kuny 2010 CHPK"),
+    ("BMRF1", "ORF59", "UL42", "replication", "UniProt processivity factor; ViralZone replication fork"),
+    ("BMLF1", "ORF57", "UL54", "ie", "UniProt ICP27 homolog / MTA"),
+    ("BGLF5", "ORF37", "UL12", "nucleotide", "Shutoff alkaline exonuclease / HSV UL12 alkaline nuclease"),
+    ("BFLF1", "ORF68", "UL32", "capsid", "UniProt packaging protein UL32 homolog"),
+    ("BXRF1", "ORF20", "UL24", "other", "UniProt protein UL24 homolog"),
+    ("BRLF1", "ORF50", None, "ie", "UniProt RTA; gammaherpesvirus-only"),
+    ("BLLF3", "ORF54", "UL50", "nucleotide", "dUTPase (UniProt DUT); ViralZone marks UL50 alpha-wide, gammas keep DUT"),
+]
+
+# Literature core windows on the EBV (or singleton) sequence, 1-based inclusive.
+LITERATURE_CORES: dict[str, list[int]] = {
+    "BXLF1": [291, 561],
+}
+
+LOCKED = {"BXLF1"}
+
+LIGANDS: dict[str, list[str]] = {
+    "BXLF1": ["thymidine", "atp"],
+}
+
+GROUP_KEYWORDS: list[tuple[str, tuple[str, ...]]] = [
+    ("latency", ("nuclear antigen", "latent membrane", "lana", "ebna", "lmp", "vflip", "vcyclin")),
+    ("immune", ("vIRF", "interferon", "chemokine", "complement", "MHC", "TAP", "K3", "K5", "K1", "K15")),
+    ("ie", ("replication and transcription activator", "lytic switch", "immediate-early", "RTA", "BZLF")),
+    ("nucleotide", ("thymidine kinase", "dUTPase", "ribonucleoside", "thymidylate", "UNG", "uracil")),
+    ("replication", ("dna polymerase", "helicase", "primase", "dna-binding", "processivity", "origin-binding")),
+    ("capsid", ("capsid", "portal", "terminase", "scaffolding", "triplex", "packaging")),
+    ("envelope", ("envelope glycoprotein", "glycoprotein", "virion spike")),
+    ("tegument", ("tegument", "envelopment protein", "deneddylase", "inner tegument")),
+]
