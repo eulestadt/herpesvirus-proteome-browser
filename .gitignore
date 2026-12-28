@@ -7,3 +7,13 @@ node_modules/
 pipeline/cache/
 *.egg-info/
 .DS_Store
+
+# next.js / node
+/node_modules
+/.next/
+/out/
+/build
+/coverage
+*.tsbuildinfo
+next-env.d.ts
+.env*
