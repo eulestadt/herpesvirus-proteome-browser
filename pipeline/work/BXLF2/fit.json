@@ -1,0 +1,16 @@
+{
+  "trioId": "BXLF2",
+  "priority": "ebv",
+  "core": [
+    51,
+    386
+  ],
+  "coreSource": "plddt_island",
+  "homologs": {
+    "kshv": {
+      "n": 250,
+      "rmsd": 1.69
+    }
+  },
+  "note": "Homolog AlphaFold models superimposed on ebv BXLF2 core 51\u2013386 (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). Residues outside that window ride along in AlphaFold geometry."
+}
