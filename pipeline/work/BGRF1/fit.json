@@ -16,5 +16,5 @@
       "rmsd": null
     }
   },
-  "note": "Homolog models superimposed on EBV BGRF1 524\u2013628, a pLDDT island (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). No published EBV BGRF1 domain cut was read, so the island is kept. HSV-1 Yang et al. 2020 UL15 domains were not copied onto BGRF1. HSV-1 UL15 has no strain-17 model in this overlay yet."
+  "note": "Homolog models superimposed on EBV BGRF1 524\u2013628, a pLDDT island (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). Pavlova et al. 2013 deleted BGRF1/BDRF1 as a gene; no published EBV BGRF1 domain cut or experimental structure exists, so the island is kept. HSV-1 Yang et al. 2020 UL15 domains were not copied onto BGRF1. HSV-1 UL15 has no strain-17 model in this overlay yet."
 }

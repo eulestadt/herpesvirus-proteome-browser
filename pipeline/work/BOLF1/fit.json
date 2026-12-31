@@ -12,5 +12,5 @@
       "rmsd": 1.5
     }
   },
-  "note": "Homolog AlphaFold models superimposed on ebv BOLF1 core 836\u2013936 (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). Residues outside that window ride along in AlphaFold geometry."
+  "note": "No published BOLF1 domain cut exists. Masud et al. 2019 knocked out BOLF1 without a truncation series. UniProt region 618\u20131239 is a HAMAP LTP-interaction annotation, not an EBV paper cut. Homolog models remain superimposed on the pipeline pLDDT island 836\u2013936 (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). HSV-1 UL37N 22\u2013575 is an HSV-1 crystal cut and was not transferred onto BOLF1. HSV-1 UL37 has no strain-17 model in this overlay yet."
 }

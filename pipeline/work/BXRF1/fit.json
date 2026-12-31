@@ -16,5 +16,5 @@
       "rmsd": 1.22
     }
   },
-  "note": "Homolog AlphaFold models superimposed on ebv BXRF1 core 104\u2013196 (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). Residues outside that window ride along in AlphaFold geometry."
+  "note": "No published EBV BXRF1 domain cut exists. Cai et al. 2017 reported nucleolus-like localization of full-length BXRF1; Salsman et al. 2008 is a localization screen without a BXRF1 residue cut. Homolog models remain superimposed on the pipeline pLDDT island 104\u2013196 (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). That window is not a literature boundary. HSV-1 UL24 strain-17 ColabFold model included."
 }
