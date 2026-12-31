@@ -381,7 +381,7 @@ export const CITATIONS: Citation[] = [
   },
   {
     id: "filatov-1992",
-    patterns: ["Filatov et al. 1992", "Filatov 1992"],
+    patterns: ["Filatov, Ingemarson, Gräslund & Thelander 1992", "Filatov, Ingemarson, Graslund & Thelander 1992", "Filatov et al. 1992", "Filatov 1992"],
     full: "Filatov D, Ingemarson R, Gräslund A, Thelander L. The role of herpes simplex virus ribonucleotide reductase small subunit carboxyl terminus in subunit interaction and formation of iron-tyrosyl center structure. J Biol Chem. 1992;267:15816–15822.",
     doi: "10.1016/S0021-9258(19)49608-7",
   },
@@ -4939,6 +4939,18 @@ export const CITATIONS: Citation[] = [
     patterns: ["Izumiya et al. 2013", "Izumiya 2013"],
     full: "Izumiya Y, Kobayashi K, Kim KY, Pochampalli M, Izumiya C, Shevchenko B, Wang DH, Huerta SB, Martinez A, Campbell M, Kung HJ. Kaposi's Sarcoma-Associated Herpesvirus K-Rta Exhibits SUMO-Targeting Ubiquitin Ligase (STUbL) Like Activity and Is Essential for Viral Reactivation. PLoS Pathog. 2013;9:e1003506.",
     doi: "10.1371/journal.ppat.1003506",
+  },
+  {
+    id: "gaudreau-1987",
+    patterns: ["Gaudreau, Michaud, Cohen, Langelier & Brazeau 1987", "Gaudreau, Michaud, Cohen, Langelier and Brazeau 1987", "Gaudreau et al. 1987", "Gaudreau 1987"],
+    full: "Gaudreau P, Michaud J, Cohen EA, Langelier Y, Brazeau P. Structure-activity studies on synthetic peptides inhibiting herpes simplex virus ribonucleotide reductase. J Biol Chem. 1987;262:12413–12416.",
+    doi: "10.1016/S0021-9258(18)45218-0",
+  },
+  {
+    id: "schmitzberger-2012-retraction",
+    patterns: ["Schmitzberger et al. 2012", "Schmitzberger 2012"],
+    full: "Schmitzberger F, Gurmu D, Dahlroth SL, Nordlund P. Retraction of Mechanistic Basis for Epstein-Barr Virus Ribonucleotide-reductase Small-Subunit Function. ACS Chem Biol. 2012;7:1764.",
+    doi: "10.1021/cb300098t",
   },
 ];
 
