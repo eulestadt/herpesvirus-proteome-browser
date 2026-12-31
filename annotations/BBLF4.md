@@ -63,13 +63,13 @@ function: Fixman, Hayward & Hayward 1992 place BBLF4 in the oriLyt replication s
 
 ### walker 72–79 and k78 78
 
-function: UniProt P03214 lists ATP binding site 72–79. Sequence is GTAGAGKS, K78. Thierry et al. 2015 measured ATPase of the complex, not a K78 mutant. Yokoyama et al. 1999 named six SF1 motifs without residue numbers.
+function: UniProt P03214 lists ATP binding site 72–79 by HAMAP. Sequence is GTAGAGKS, K78. Thierry et al. 2015 measured ATPase of the complex, not a K78 mutant. Yokoyama et al. 1999 named six SF1 motifs without residue numbers. Confidence stays UniProt.
 
 homologNote: MSA pairs EBV K78 with KSHV K79 and HSV K103. Dong et al. 2021 mutated KSHV K79 in a ubiquitination assay, not an ATPase assay. Zhu & Weller 1992 mutated UL5 motif residues including the Walker lysine; that is HSV numbering.
 
 ### motif2 202–203
 
-function: No EBV mutant. Asp202 and Glu203 are the MSA partners of HSV-1 UL5 D249 and E250. Predicted homology map.
+function: No EBV mutant. Asp202 and Glu203 are the MSA partners of HSV-1 UL5 D249 and E250 named by Baranovskiy et al. 2025. Predicted homology map. Yokoyama et al. 1999 named six SF1 motifs without residue numbers.
 
 ## Gaps
 
@@ -80,6 +80,9 @@ function: No EBV mutant. Asp202 and Glu203 are the MSA partners of HSV-1 UL5 D24
 
 ## Citations
 
+- Baranovskiy et al. 2025. DOI 10.1126/sciadv.adz1989. HSV comparator only.
+- Chen et al. 2023. DOI 10.1128/spectrum.02254-23. PMID 37874136. KSHV comparator only.
+- Dong et al. 2021. PLoS Pathog 17:e1009645. DOI 10.1371/journal.ppat.1009645. PMID 34077484. KSHV comparator only.
 - Fixman, Hayward & Hayward 1992. DOI 10.1128/jvi.66.8.5030-5039.1992.
 - Fujii et al. 2000. DOI 10.1128/JVI.74.6.2550-2557.2000. PMID 10684269.
 - Gao et al. 1998. J Virol 72:8559–8567. DOI 10.1128/JVI.72.11.8559-8567.1998.

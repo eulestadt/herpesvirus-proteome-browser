@@ -43,7 +43,7 @@ Published experimental facts on BaRF1:
 Database cuts:
 
 - UniProt P0CAP6 HAMAP: active site 98; Fe binding sites 61, 91, 94, 154, 188, 191; transmembrane helix 147–167. Evidence codes are ECO:0000255 HAMAP-Rule MF_04028, not an EBV crystal. No paper read here supports a transmembrane assignment.
-- B95-8 sequence: Glu61, Glu91, His94, Tyr98, Glu154, Glu188, His191. C-terminus MLVVDDL.
+- B95-8 sequence: Glu61, Glu91, His94, Tyr98, Glu154, Glu188, His191. C-terminus YTMLVVDDL.
 - AlphaFold of P0CAP6: longest pLDDT ≥ 70 island 4–275. Pipeline core is 4–275, labeled pLDDT island.
 
 Overlay core stays EBV 4–275. No published BaRF1 domain cut exists. Do not refit.
@@ -64,8 +64,8 @@ None. No current RCSB complex. Do not seat iron, hydroxyurea, or a retracted cry
 | y98 | 98 | Tyr98, UniProt active site | uniprot |
 | fe2 | 154 | UniProt Fe ligand Glu154 | uniprot |
 | fe3 | 188–191 | UniProt Fe ligands Glu188 and His191 | uniprot |
-| ctail | 276–302 | Low-pLDDT C-terminal tail | predicted |
-| r1bind | 296–302 | C-terminal seven residues | predicted |
+| ctail | 276–293 | Low-pLDDT C-terminal stretch before the nonapeptide | predicted |
+| r1bind | 294–302 | C-terminal nonapeptide YTMLVVDDL | literature |
 
 ### chain 1–302
 
@@ -81,11 +81,11 @@ homologNote: MSA pairs EBV Glu61 with KSHV Glu64 and HSV Asp94. The HSV aspartat
 
 function: UniProt P0CAP6 lists Tyr98 as the active site (HAMAP). Sequence at 98 is Y. Tomter et al. 2011 measured the EBV R2 tyrosyl radical without naming Tyr98 in the text read here.
 
-### r1bind 296–302
+### r1bind 294–302
 
-function: No published BaRF1 C-terminal truncation was found. BaRF1 ends MLVVDDL.
+function: Gaudreau et al. 1987: a nonapeptide corresponding to the EBV R2 COOH terminus inhibited HSV-1 ribonucleotide reductase, 3.1-fold less potently than the HSV nonapeptide YAGAVVNDL. The abstract read here does not print the EBV peptide sequence. Catalog BaRF1 ends YTMLVVDDL. No BaRF1 truncation of this nonapeptide was found.
 
-homologNote: Filatov et al. 1992: deleting HSV R2 C-terminal GAVVNDL abolishes R1 binding and enzyme activity while radical formation remains. That cut is HSV numbering. ORF60 ends CVTDDL.
+homologNote: The Gaudreau assay used the EBV peptide against HSV-1 reductase. Filatov et al. 1992 deleted HSV GAVVNDL. ORF60 ends YTTCVTDDL. Do not copy either homolog sequence onto BaRF1.
 
 ## Gaps
 
@@ -93,6 +93,7 @@ homologNote: Filatov et al. 1992: deleting HSV R2 C-terminal GAVVNDL abolishes R
 - Retracted 2012 crystal paper and unavailable PDB entries are excluded.
 - UniProt transmembrane 147–167 is unsupported by the papers read here.
 - Tomter et al. 2011 named Glu61 and did not name Tyr98.
+- Gaudreau et al. 1987 tested an EBV C-terminal nonapeptide; the abstract does not print the peptide sequence. Catalog residues 294–302 are YTMLVVDDL.
 - No published BaRF1 C-terminal truncation.
 - Pipeline core 4–275 is a pLDDT island.
 
@@ -100,6 +101,7 @@ homologNote: Filatov et al. 1992: deleting HSV R2 C-terminal GAVVNDL abolishes R
 
 - Cheng et al. 2019. Nat Microbiol 4:78–88. DOI 10.1038/s41564-018-0284-6. PMID 30420783.
 - Filatov, Ingemarson, Gräslund & Thelander 1992. J Biol Chem 267:15816–15822. DOI 10.1016/S0021-9258(19)49608-7. PMID 1322407. HSV comparator only.
+- Gaudreau, Michaud, Cohen, Langelier & Brazeau 1987. J Biol Chem 262:12413–12416. DOI 10.1016/S0021-9258(18)45218-0. PMID 3040743.
 - Gatherer et al. 2021. DOI 10.1099/jgv.0.001673.
 - Gibson, Stockwell, Ginsburg & Barrell 1984. DOI 10.1093/nar/12.12.5087. PMID 6330697.
 - Schmitzberger et al. 2012. Retraction notice. DOI 10.1021/cb300098t. Cited only as a retracted structure report.

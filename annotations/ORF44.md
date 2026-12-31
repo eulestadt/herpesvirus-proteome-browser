@@ -36,7 +36,7 @@ None. Do not seat HSV-1 pritelivir or ADP on ORF44.
 | k79 | 79 | K79, Dong et al. 2021 ubiquitination site | literature |
 | k368 | 368 | K368, Dong et al. 2021 ubiquitination site | literature |
 
-function: Wu et al. 2001 and Chen et al. 2023 are interaction and localization papers. Dong et al. 2021 name K79 and K368 as ubiquitination sites that control ORF44 stability. No ORF44 ATPase mutant was read.
+function: Wu et al. 2001: ORF44 is the KSHV helicase component with ORF56 and ORF40/41. Chen et al. 2023: ORF44 and ORF40/41 are both required for ORF56 nuclear transport. Dong et al. 2021: NDRG1 reduces polyubiquitination of K79 and K368. Walker A 73–80 stays UniProt because Dong et al. 2021 mutated K79 for ubiquitination, not ATPase. No ORF44 ATPase mutant was read.
 
 homologNote: MSA pairs KSHV K79 with EBV K78 and HSV K103. Those homolog lysines were not mutated in Dong et al. 2021. HSV UL5 structures stay on UL5.md.
 
