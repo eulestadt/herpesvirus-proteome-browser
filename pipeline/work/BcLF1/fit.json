@@ -2,15 +2,15 @@
   "trioId": "BcLF1",
   "priority": "ebv",
   "core": [
-    849,
-    1077
+    484,
+    1042
   ],
-  "coreSource": "plddt_island",
+  "coreSource": "literature",
   "homologs": {
     "kshv": {
-      "n": 229,
-      "rmsd": 0.71
+      "n": 553,
+      "rmsd": 0.69
     }
   },
-  "note": "Homolog AlphaFold models superimposed on ebv BcLF1 core 849\u20131077 (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). Residues outside that window ride along in AlphaFold geometry."
+  "note": "Homolog AlphaFold models superimposed on ebv BcLF1 core 484\u20131042 (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). Residues outside that window ride along in AlphaFold geometry."
 }
