@@ -33,8 +33,8 @@ LITERATURE_CORES: dict[str, list[int]] = {
     "BMRF1": [1, 299],
     # BLLF3 ordered crystal span (Tarbouriech 2005); motif V tail omitted from the fit.
     "BLLF3": [4, 256],
-    # BKRF3 Géoui crystal construct.
-    "BKRF3": [25, 255],
+    # BKRF3 Géoui 2J8X chain A modeled Cα 26–255; residue 25 has no Cα. DBREF construct is 25–255.
+    "BKRF3": [26, 255],
     # BcLF1 upper domain (Liu et al. 2020).
     "BcLF1": [484, 1042],
     # BALF4 modeled ectodomain (Backovic 2009 3FVC).

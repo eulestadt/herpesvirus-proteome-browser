@@ -2,7 +2,7 @@
   "trioId": "BKRF3",
   "priority": "ebv",
   "core": [
-    25,
+    26,
     255
   ],
   "coreSource": "literature",
@@ -12,5 +12,5 @@
       "rmsd": 0.56
     }
   },
-  "note": "Homolog AlphaFold models superimposed on ebv BKRF3 core 25\u2013255 (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). Residues outside that window ride along in AlphaFold geometry."
+  "note": "Homolog AlphaFold models superimposed on the Géoui et al. 2007 PDB 2J8X chain A modeled Cα set, EBV BKRF3 26–255 (Cα of MSA-paired residues, iterative 3.5 Å cutoff). This core is the 2J8X modeled Cα set, not the DBREF construct span 25–255. Residue 25 has no Cα. Residues outside that window ride along in AlphaFold geometry."
 }
