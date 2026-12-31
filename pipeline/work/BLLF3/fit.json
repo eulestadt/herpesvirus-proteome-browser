@@ -10,7 +10,11 @@
     "kshv": {
       "n": 225,
       "rmsd": 1.22
+    },
+    "hsv": {
+      "n": 119,
+      "rmsd": 1.54
     }
   },
-  "note": "Homolog AlphaFold models superimposed on ebv BLLF3 core 4\u2013256 (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). Residues outside that window ride along in AlphaFold geometry."
+  "note": "Homolog models superimposed on the Tarbouriech et al. 2005 ordered crystal span, EBV BLLF3 4\u2013256 (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). Motif V residues 257\u2013278 are outside that fit. HSV-1 UL50 strain-17 ColabFold 1.6.3 model P10234 is superimposed on that core."
 }
