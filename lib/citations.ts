@@ -4310,6 +4310,90 @@ export const CITATIONS: Citation[] = [
     full: "Orzalli MH, DeLuca NA, Knipe DM. Nuclear IFI16 induction of IRF-3 signaling during herpesviral infection. Proc Natl Acad Sci U S A. 2012;109:E3008–E3017.",
     doi: "10.1073/pnas.1211302109",
   },
+  {
+    id: "gibson-stockwell-1984",
+    patterns: ["Gibson, Stockwell, Ginsburg & Barrell 1984", "Gibson, Stockwell, Ginsburg and Barrell 1984", "Gibson et al. 1984", "Gibson 1984"],
+    full: "Gibson T, Stockwell P, Ginsburg M, Barrell B. Homology between two EBV early genes and HSV ribonucleotide reductase and 38K genes. Nucleic Acids Res. 1984;12:5087–5099.",
+    doi: "10.1093/nar/12.12.5087",
+  },
+  {
+    id: "gurmu-2010",
+    patterns: ["Gurmu, Dahlroth, Haas, Nordlund & Erlandsen 2010", "Gurmu et al. 2010", "Gurmu 2010"],
+    full: "Gurmu D, Dahlroth SL, Haas J, Nordlund P, Erlandsen H. Expression, purification, crystallization and preliminary X-ray analysis of ORF60, the small subunit (R2) of ribonucleotide reductase from Kaposi's sarcoma-associated herpesvirus (KSHV). Acta Crystallogr Sect F Struct Biol Cryst Commun. 2010;66:734–737.",
+    doi: "10.1107/S1744309110016052",
+  },
+  {
+    id: "wang-chen-2010-orf60",
+    patterns: ["Wang, Chen, Chen et al. 2010", "Wang et al. 2010", "Wang 2010"],
+    full: "Wang SS, Chen LW, Chen LY, Tsai HH, Shih YC, Yang CT, Chang PJ. Transcriptional regulation of the ORF61 and ORF60 genes of Kaposi's sarcoma-associated herpesvirus. Virology. 2010;397:311–321.",
+    doi: "10.1016/j.virol.2009.11.031",
+  },
+  {
+    id: "gao-hayward-1998",
+    patterns: ["Gao et al. 1998", "Gao 1998"],
+    full: "Gao Z, Krithivas A, Finan JE, Semmes OJ, Zhou S, Wang Y, Hayward SD. The Epstein-Barr virus lytic transactivator Zta interacts with the helicase-primase replication proteins. J Virol. 1998;72:8559–8567.",
+    doi: "10.1128/JVI.72.11.8559-8567.1998",
+  },
+  {
+    id: "liao-wu-hayward-2001",
+    patterns: ["Liao, Wu & Hayward 2001", "Liao, Wu and Hayward 2001", "Liao et al. 2001", "Liao 2001"],
+    full: "Liao G, Wu FY, Hayward SD. Interaction with the Epstein-Barr virus helicase targets Zta to DNA replication compartments. J Virol. 2001;75:8792–8802.",
+    doi: "10.1128/JVI.75.18.8792-8802.2001",
+  },
+  {
+    id: "fujii-2000",
+    patterns: ["Fujii et al. 2000", "Fujii 2000"],
+    full: "Fujii K, Yokoyama N, Kiyono T, Kuzushima K, Homma M, Nishiyama Y, Fujita M, Tsurumi T. The Epstein-Barr virus Pol catalytic subunit physically interacts with the BBLF4-BSLF1-BBLF2/3 complex. J Virol. 2000;74:2550–2557.",
+    doi: "10.1128/JVI.74.6.2550-2557.2000",
+  },
+  {
+    id: "sompallae-2008",
+    patterns: ["Sompallae et al. 2008", "Sompallae 2008"],
+    full: "Sompallae R, Gastaldello S, Hildebrand S, Zinin N, Hassink G, Lindsten K, Haas J, Persson B, Masucci MG. Epstein-Barr virus encodes three bona fide ubiquitin-specific proteases. J Virol. 2008;82:10477–10486.",
+    doi: "10.1128/JVI.01113-08",
+  },
+  {
+    id: "dong-2021-ndrg1",
+    patterns: ["Dong et al. 2021", "Dong 2021"],
+    full: "Dong L, Dong J, Xiang M, Lei P, Li Z, Zhang F, Sun X, Niu D, Bai L, Lan K. NDRG1 facilitates lytic replication of Kaposi's sarcoma-associated herpesvirus by maintaining the stability of the KSHV helicase. PLoS Pathog. 2021;17:e1009645.",
+    doi: "10.1371/journal.ppat.1009645",
+  },
+  {
+    id: "sun-2026-pfn1",
+    patterns: ["Sun et al. 2026", "Sun 2026"],
+    full: "Sun et al. 2026. PFN1 inhibits lytic replication of Kaposi sarcoma-associated herpesvirus through SQSTM1/p62-mediated selective autophagy targeting the KSHV helicase. Autophagy.",
+    doi: "10.1080/15548627.2026.2686417",
+  },
+  {
+    id: "graves-woodward-1996",
+    patterns: ["Graves-Woodward & Weller 1996", "Graves-Woodward and Weller 1996", "Graves-Woodward 1996"],
+    full: "Graves-Woodward KL, Weller SK. Replacement of gly815 in helicase motif V alters the single-stranded DNA-dependent ATPase activity of the herpes simplex virus type 1 helicase-primase. J Biol Chem. 1996;271:13629–13635.",
+    doi: "10.1074/jbc.271.23.13629",
+  },
+  {
+    id: "wu-dong-2025",
+    patterns: ["Wu et al. 2025", "Wu 2025"],
+    full: "Wu, Jiang, Chen, Li, Zhang & Dong 2025. Cell Discov. PDB 9VLQ.",
+    doi: "10.1038/s41421-025-00855-4",
+  },
+  {
+    id: "gatherer-2021",
+    patterns: ["Gatherer et al. 2021", "Gatherer 2021"],
+    full: "Gatherer D, Depledge DP, Hartley CA, Szpara ML, Vaz PK, Benkő M, et al. ICTV Virus Taxonomy Profile: Herpesviridae 2021. J Gen Virol. 2021;102:001673.",
+    doi: "10.1099/jgv.0.001673",
+  },
+  {
+    id: "fixman-1995",
+    patterns: ["Fixman, Hayward & Hayward 1995", "Fixman, Hayward and Hayward 1995", "Fixman et al. 1995", "Fixman 1995"],
+    full: "Fixman ED, Hayward GS, Hayward SD. Replication of Epstein-Barr virus oriLyt: lack of a dedicated virally encoded origin-binding protein and dependence on Zta in cotransfection assays. J Virol. 1995;69:2998–3006.",
+    doi: "10.1128/JVI.69.5.2998-3006.1995",
+  },
+  {
+    id: "biswas-weller-1999",
+    patterns: ["Biswas & Weller 1999", "Biswas and Weller 1999", "Biswas 1999"],
+    full: "Biswas N, Weller SK. A mutation in the C-terminal putative Zn2+ finger motif of UL52 severely affects the biochemical activities of the HSV-1 helicase-primase subcomplex. J Biol Chem. 1999;274:8068–8076.",
+    doi: "10.1074/jbc.274.12.8068",
+  },
 ];
 
 export function doiHref(doi: string): string {
