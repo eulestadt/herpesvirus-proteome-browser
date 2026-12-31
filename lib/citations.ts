@@ -21,9 +21,15 @@ export const CITATIONS: Citation[] = [
   },
   {
     id: "gustafson-1998",
-    patterns: ["Gustafson 1998"],
+    patterns: ["Gustafson 1998/2000", "Gustafson 1998"],
     full: "Gustafson EA, Chillemi AC, Sage DR, Fingeroth JD. The Epstein-Barr virus thymidine kinase does not phosphorylate ganciclovir or acyclovir and demonstrates a narrow substrate specificity compared to the herpes simplex virus type 1 thymidine kinase. Antimicrob Agents Chemother. 1998;42:2923–2931.",
     doi: "10.1128/AAC.42.11.2923",
+  },
+  {
+    id: "gustafson-2000",
+    patterns: ["Gustafson et al. 2000", "Gustafson 2000"],
+    full: "Gustafson EA, Schinazi RF, Fingeroth JD. Human herpesvirus 8 open reading frame 21 is a thymidine and thymidylate kinase of narrow substrate specificity that efficiently phosphorylates zidovudine but not ganciclovir. J Virol. 2000;74:684–692.",
+    doi: "10.1128/jvi.74.2.684-692.2000",
   },
   {
     id: "gill-2007",
@@ -3844,7 +3850,7 @@ export const CITATIONS: Citation[] = [
   },
   {
     id: "reynolds-et-al-2001",
-    patterns: ["Reynolds et al. 2001", "Reynolds 2001"],
+    patterns: ["Reynolds 2001, 2002, 2004", "Reynolds et al. 2001", "Reynolds 2001"],
     full: "Reynolds AE, Ryckman BJ, Baines JD, Zhou Y, Liang L, Roller RJ. U L 31 and U L 34 Proteins of Herpes Simplex Virus Type 1 Form a Complex That Accumulates at the Nuclear Rim and Is Required for Envelopment of Nucleocapsids. Journal of Virology. 2001; 75: 8803-8817.",
     doi: "10.1128/jvi.75.18.8803-8817.2001",
   },
@@ -3859,6 +3865,12 @@ export const CITATIONS: Citation[] = [
     patterns: ["Reynolds et al. 2002", "Reynolds 2002"],
     full: "Reynolds AE, Wills EG, Roller RJ, Ryckman BJ, Baines JD. Ultrastructural Localization of the Herpes Simplex Virus Type 1 U L 31, U L 34, and U S 3 Proteins Suggests Specific Roles in Primary Envelopment and Egress of Nucleocapsids. Journal of Virology. 2002; 76: 8939-8952.",
     doi: "10.1128/jvi.76.17.8939-8952.2002",
+  },
+  {
+    id: "reynolds-liang-baines-2004",
+    patterns: ["Reynolds, Liang & Baines 2004", "Reynolds et al. 2004", "Reynolds 2004"],
+    full: "Reynolds AE, Liang L, Baines JD. Conformational changes in the nuclear lamina induced by herpes simplex virus type 1 require genes UL31 and UL34. J Virol. 2004;78:5564–5575.",
+    doi: "10.1128/JVI.78.11.5564-5575.2004",
   },
   {
     id: "chen-sciabica-sandri-goldin-2002",
@@ -4096,9 +4108,15 @@ export const CITATIONS: Citation[] = [
   },
   {
     id: "purves-roizman-1992",
-    patterns: ["Purves & Roizman 1992", "Purves 1992"],
+    patterns: ["Purves & Roizman 1992", "Purves 1992/1993", "Purves 1992"],
     full: "Purves & Roizman 1992. Proc Natl Acad Sci USA 89:7310–7314.",
     doi: "10.1073/pnas.89.16.7310",
+  },
+  {
+    id: "purves-ogle-roizman-1993",
+    patterns: ["Purves, Ogle & Roizman 1993", "Purves et al. 1993", "Purves 1993"],
+    full: "Purves FC, Ogle WO, Roizman B. Processing of the herpes simplex virus regulatory protein alpha 22 mediated by the UL13 protein kinase determines the accumulation of a subset of alpha and gamma mRNAs and proteins in infected cells. Proc Natl Acad Sci USA. 1993;90:6701–6705.",
+    doi: "10.1073/pnas.90.14.6701",
   },
   {
     id: "majerciak-et-al-2010",
@@ -4938,6 +4956,59 @@ function escapeRe(value: string): string {
   return value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&").replace(/ +/g, "\\s+");
 }
 
+function citationForAuthorYear(author: string, year: string): Citation | undefined {
+  const first = author.trim().split(/\s+/)[0];
+  if (!first) return undefined;
+  const exact = new Set(
+    [`${author.trim()} ${year}`, `${first} ${year}`, `${first} et al. ${year}`, `${first} et al ${year}`].map(
+      (value) => value.toLowerCase(),
+    ),
+  );
+  for (const cite of CITATIONS) {
+    if (cite.patterns.some((pattern) => exact.has(pattern.toLowerCase()))) return cite;
+  }
+  const firstLower = first.toLowerCase();
+  for (const cite of CITATIONS) {
+    if (
+      cite.patterns.some((pattern) => {
+        const lower = pattern.toLowerCase();
+        return lower.startsWith(firstLower) && lower.endsWith(year) && !/[/,]/.test(pattern);
+      })
+    ) {
+      return cite;
+    }
+  }
+  return undefined;
+}
+
+function expandYearListMention(
+  start: number,
+  matched: string,
+  fallback: Citation,
+): CitationMention[] {
+  const list = matched.match(/^(.*?)(\d{4})((?:\s*[/,]\s*\d{4})+)$/);
+  if (!list) return [{ start, end: start + matched.length, cite: fallback }];
+  const years: { year: string; relStart: number; relEnd: number }[] = [];
+  const yearRe = /\d{4}/g;
+  let yearMatch: RegExpExecArray | null;
+  while ((yearMatch = yearRe.exec(matched))) {
+    years.push({
+      year: yearMatch[0],
+      relStart: yearMatch.index,
+      relEnd: yearMatch.index + 4,
+    });
+  }
+  const resolved = years.map((entry) => citationForAuthorYear(list[1], entry.year));
+  if (resolved.some((cite) => !cite)) {
+    return [{ start, end: start + matched.length, cite: fallback }];
+  }
+  return years.map((entry, index) => ({
+    start: index === 0 ? start : start + entry.relStart,
+    end: start + entry.relEnd,
+    cite: resolved[index]!,
+  }));
+}
+
 export function findCitationMentions(text: string): CitationMention[] {
   const used = new Array<boolean>(text.length).fill(false);
   const mentions: CitationMention[] = [];
@@ -4960,7 +5031,7 @@ export function findCitationMentions(text: string): CitationMention[] {
       }
       if (taken) continue;
       for (let i = start; i < end; i++) used[i] = true;
-      mentions.push({ start, end, cite });
+      mentions.push(...expandYearListMention(start, m[0], cite));
     }
   }
   return mentions.sort((a, b) => a.start - b.start);
