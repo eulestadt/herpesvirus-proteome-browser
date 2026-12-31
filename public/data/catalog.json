@@ -44,7 +44,7 @@
         "ebv": "A73"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "A73",
@@ -197,7 +197,7 @@
         "ebv": "BARF0"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BARF0",
@@ -458,7 +458,7 @@
         "ebv": "BDLF2"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BDLF2",
@@ -500,7 +500,7 @@
         "ebv": "BDLF3_P0DXO7"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BDLF3_P0DXO7",
@@ -521,7 +521,7 @@
         "ebv": "BDLF4"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BDLF4",
@@ -634,7 +634,7 @@
         "ebv": "BFRF2"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BFRF2",
@@ -724,7 +724,7 @@
         "ebv": "BGLF3"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BGLF3",
@@ -745,7 +745,7 @@
         "ebv": "BGLF3_Q2MG96"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BGLF3_Q2MG96",
@@ -843,7 +843,7 @@
         "ebv": "BHLF1"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BHLF1",
@@ -1025,7 +1025,7 @@
         "ebv": "BLLF2"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BLLF2",
@@ -1169,7 +1169,7 @@
         "ebv": "BMRF2"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BMRF2",
@@ -1379,7 +1379,7 @@
         "ebv": "BRRF1"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BRRF1",
@@ -1465,7 +1465,7 @@
         "ebv": "BTRF1"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BTRF1",
@@ -1486,7 +1486,7 @@
         "ebv": "BVLF1"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BVLF1",
@@ -1559,7 +1559,7 @@
         "ebv": "BWRF1"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BWRF1",
@@ -1880,7 +1880,7 @@
         "ebv": "BcRF1"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BcRF1",
@@ -2048,7 +2048,7 @@
         "ebv": "LF2"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "LF2",
@@ -2069,7 +2069,7 @@
         "ebv": "LF3"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "LF3",
@@ -2132,7 +2132,7 @@
         "ebv": "RPMS1"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "RPMS1",
