@@ -135,7 +135,7 @@ EBV gL (gp25) chaperones gH to the cell surface and forms the gH/gL complex requ
 - MSA cysteine pairing to HSV is poor; UniProt disulfide lists are the safer homolog comparison.
 - No EBV gL point-mutant paper was read in this pass.
 - C-tail 129–137 stays predicted. 5T1D maps gL 24–135; this note does not upgrade that cut.
-- ORF47.md still names Light et al. 2021 / 7B7N and Wan et al. 2026 / 9Z3Q without a modeled UniProt start–end. No KSHV priority table was added.
+- ORF47 KSHV priority table is on `BKRF2.json` `segmentsByPriority.kshv`. Light et al. 2021 paper cut is gL 21–128. EBV 3PHF 24–131 is not pasted onto ORF47.
 
 ## Citations
 

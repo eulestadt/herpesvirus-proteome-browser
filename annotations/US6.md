@@ -62,10 +62,14 @@ Published cuts, converted to UniProt Q69091 where the paper used mature numberin
 | --- | --- | --- | --- |
 | signal | 1–25 | Signal peptide | uniprot |
 | hvem | 26–57 | HVEM-binding N-terminus | literature |
+| nectin | 48–278 | 3U82 visible nectin-1 interface window | literature |
+| gap58 | 58–62 | Linker after the HVEM hairpin | literature |
 | y63 | 63 | Tyr63 / mature Y38 nectin-1 hot spot | literature |
+| gap64 | 64–80 | Linker before the Ig-like core | literature |
 | ig | 81–209 | Ig-like core | literature |
 | cys | 91–214 | Disulfide 91–214 | literature |
-| nectin | 48–278 | 3U82 visible nectin-1 interface window | literature |
+| gap210 | 210–278 | Ectodomain through the 3U82 C-edge | literature |
+| gap279 | 279–285 | Ectodomain after the 3U82 C-edge | uniprot |
 | pfd | 286–330 | Profusion domain, Cocchi mature 261–305 | literature |
 | stem | 331–340 | Remaining ectodomain | uniprot |
 | tm | 341–361 | Transmembrane helix | uniprot |
@@ -85,7 +89,15 @@ homologNote: none.
 
 ### 3U82 window
 
-function: Zhang 2011 strain 17 complex. Visible mature 23–253.
+function: Zhang 2011 strain 17 complex. Visible mature 23–253 = UniProt 48–278. Measured 3U82 chain A author Cα 23–253, 231 residues, no gaps. Offset +25 maps exactly onto catalog Q69091 48–278.
+
+### gap58 58–62, gap64 64–80, gap210 210–278
+
+function: These windows sit entirely inside measured 3U82 UniProt 48–278. Confidence `literature` on that modeled-span rule. Patton crystals mapped to P57083 are not seated.
+
+### gap279 279–285
+
+function: Outside measured 3U82 UniProt 48–278. Confidence stays `uniprot`. Stem, TM, and C-tail stay outside 3U82.
 
 ## Whole-protein HSV-1 function
 
