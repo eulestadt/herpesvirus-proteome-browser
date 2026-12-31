@@ -10,7 +10,11 @@
     "kshv": {
       "n": 272,
       "rmsd": 0.69
+    },
+    "hsv": {
+      "n": 263,
+      "rmsd": 0.99
     }
   },
-  "note": "Homolog AlphaFold models superimposed on EBV BaRF1 core 4\u2013275 (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). Residues outside that window ride along in AlphaFold geometry. No current experimental RNR small-subunit structure or published BaRF1 domain cut exists. Tomter et al. 2011 used full-length BaRF1. The retracted Schmitzberger crystal and obsolete PDB 4A5F were not used. The 4\u2013275 window is the pLDDT island. HSV-1 UL40 was not seated in this pass."
+  "note": "Homolog AlphaFold models superimposed on EBV BaRF1 core 4\u2013275 (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). Residues outside that window ride along in AlphaFold geometry. No current experimental RNR small-subunit structure or published BaRF1 domain cut exists. Tomter et al. 2011 used full-length BaRF1. The retracted Schmitzberger crystal and obsolete PDB 4A5F were not used. The 4\u2013275 window is the pLDDT island. HSV-1 UL40 strain-17 ColabFold 1.6.3 model P10224 is superimposed on that core."
 }
