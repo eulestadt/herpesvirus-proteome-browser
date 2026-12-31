@@ -37,7 +37,7 @@ LITERATURE_CORES: dict[str, list[int]] = {
     "BKRF3": [26, 255],
     # BcLF1 upper domain (Liu et al. 2020).
     "BcLF1": [484, 1042],
-    # BALF4 modeled ectodomain (Backovic 2009 3FVC).
+    # BALF4 3FVC chain A deposited Cα envelope 42–679 (Backovic 2009); gaps 72–74, 391–447, 544–549, 562–564, and 580–589 omitted from Kabsch.
     "BALF4": [42, 679],
     # BORF2 7RW6 modeled span (Shaban et al. 2022); 1–5 and 731–826 omitted.
     "BORF2": [6, 730],
