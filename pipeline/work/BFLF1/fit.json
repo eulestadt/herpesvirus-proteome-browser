@@ -2,19 +2,19 @@
   "trioId": "BFLF1",
   "priority": "ebv",
   "core": [
-    42,
+    44,
     525
   ],
   "coreSource": "literature",
   "homologs": {
     "kshv": {
-      "n": 393,
-      "rmsd": 1.11
+      "n": 388,
+      "rmsd": 1.1
     },
     "hsv": {
-      "n": 291,
+      "n": 289,
       "rmsd": 1.69
     }
   },
-  "note": "Homolog models superimposed on the Didychuk et al. 2021 cryo-EM chain, EBV BFLF1 42\u2013525 (PDB 6XFA; C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). Residues 1\u201341 are missing from that chain and ride outside the fit. The previous 44\u2013211 window was a pLDDT island. HSV-1 UL32 strain-17 ColabFold 1.6.3 model P10216 is superimposed on that core."
+  "note": "Homolog models superimposed on EBV BFLF1 residues with deposited C\u03b1 on Didychuk et al. 2021 PDB 6XFA (406 C\u03b1; envelope 44\u2013525; C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). Unmodeled gaps 221\u2013281 and 305\u2013319 are omitted from the Kabsch fit. Residues 1\u201343 have no deposited C\u03b1. UniProt 42\u201343 have no C\u03b1. Author numbering is UniProt minus 41. DBREF lists 42\u2013525, so the previous 42\u2013525 core treated the DBREF chain as modeled. 44\u2013525 is the envelope, not a fully modeled chain. Residues outside the deposited modeled set ride along in AlphaFold geometry. HSV-1 UL32 strain-17 ColabFold 1.6.3 model P10216 is superimposed on the 6XFA modeled set."
 }
