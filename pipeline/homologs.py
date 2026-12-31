@@ -71,8 +71,8 @@ LITERATURE_CORES: dict[str, list[int]] = {
     "BGLF1": [1, 504],
     # Li et al. 2020 CATC upper-copy modeled N-terminal fragment; 7BQX chain G Cα 10–93.
     "BVRF1": [10, 93],
-    # Thorsen et al. 2022 7T7I crystal chain.
-    "BFLF2": [66, 318],
+    # Thorsen et al. 2022 7T7I chain D deposited Cα span 77–318; 66–76 have no Cα.
+    "BFLF2": [77, 318],
     # Thorsen et al. 2022 7T7I soluble NEC2 domain.
     "BFRF1": [1, 195],
     # MSA map of HSV-1 UL54 241–512 / KSHV ORF57 crystal body.

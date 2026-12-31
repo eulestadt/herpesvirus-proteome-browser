@@ -2,7 +2,7 @@
   "trioId": "BFLF2",
   "priority": "ebv",
   "core": [
-    66,
+    77,
     318
   ],
   "coreSource": "literature",
@@ -16,5 +16,5 @@
       "rmsd": 1.38
     }
   },
-  "note": "Homolog models superimposed on the Thorsen et al. 2022 crystal chain, EBV BFLF2 66\u2013318 (PDB 7T7I; C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). N-terminal 1\u201365 is missing from that crystal. The previous 154\u2013277 window sat inside this crystal body. HSV-1 UL31 strain-17 ColabFold 1.6.3 model P10215 is superimposed on that core."
+  "note": "Homolog models superimposed on EBV BFLF2 residues with deposited C\u03b1 on Thorsen et al. 2022 PDB 7T7I chain D (242 C\u03b1; modeled span 77\u2013318; C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). Residues 66\u201376 are in the DBREF/construct and have no deposited C\u03b1. Residues 1\u201365 remain outside. Author numbering equals catalog P0CK47. DBREF lists 66\u2013318, so the previous 66\u2013318 core treated the DBREF chain as modeled. 77\u2013318 is the modeled chain D span, continuous, with no internal gaps. Residues outside the deposited modeled set ride along in AlphaFold geometry. HSV-1 UL31 strain-17 ColabFold 1.6.3 model P10215 is superimposed on the 7T7I chain D modeled set."
 }
