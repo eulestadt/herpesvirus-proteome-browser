@@ -60,7 +60,7 @@ HLA-DR and antibodies are protein partners. NAG is an experimental glycan on sev
 | nt1 | 37–56 | NT1 gH/gL-proximal stretch | literature |
 | link | 57–66 | Between NT1 and NT2 | literature |
 | nt2 | 67–96 | NT2 | literature |
-| stalk | 97–110 | Approach to the lectin domain | predicted |
+| stalk | 97–110 | Approach to the lectin domain | literature |
 | ctld | 111–217 | C-type lectin domain | literature |
 | hla | 104–107 | HLA-contact loop, Y107 (nested) | literature |
 | loop158 | 156–161 | 158 loop (nested) | literature |
@@ -106,7 +106,7 @@ homologNote: No homolog window.
 
 ### stalk 97–110 — Approach to the lectin domain
 
-function: UniProt C-type lectin starts at 111. 3FD4 modeled density starts near 83. No published point mutant limited to 97–110 was required for the HLA call. Confidence `predicted` for the cut.
+function: UniProt C-type lectin starts at 111. Measured 1KG0 chain C Cα 86–221 and 3FD4 chain A 83–222 / chain B 76–222 have no gaps. Stalk 97–110 sits inside both crystals. No published point mutant limited to 97–110 was required for the HLA call.
 
 homologNote: No homolog window.
 
@@ -142,7 +142,7 @@ homologNote: No homolog window.
 
 ### ctail 218–223 — C-terminus after the lectin domain
 
-function: UniProt chain ends at 223. 1KG0 modeled Cα ends at 221. No published point mutant of 221–223 was read here.
+function: UniProt chain ends at 223. 1KG0 modeled Cα ends at 221. 3FD4 modeled Cα ends at 222. Residue 223 is outside both crystals. The window stays mixed. No published point mutant of 221–223 was read here. Cyto and TM stay UniProt.
 
 homologNote: No homolog window.
 
