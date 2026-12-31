@@ -3435,6 +3435,36 @@ export const CITATIONS: Citation[] = [
     doi: "10.1016/0042-6822(90)90302-8",
   },
   {
+    id: "davison-stow-2005",
+    patterns: ["Davison & Stow 2005", "Davison and Stow 2005"],
+    full: "Davison AJ, Stow ND. New genes from old: redeployment of dUTPase by herpesviruses. J Virol. 2005;79:12880–12892.",
+    doi: "10.1128/JVI.79.20.12880-12892.2005",
+  },
+  {
+    id: "traylen-2015",
+    patterns: ["Traylen et al. 2015", "Traylen 2015"],
+    full: "Traylen C, Ramasubramanyan S, Zuo J, Rowe M, Almohammad R, Heesom K, Sweet SM, Matthews DA, Sinclair AJ. Identification of Epstein-Barr virus replication proteins in Burkitt's lymphoma cells. Pathogens. 2015;4:739–751.",
+    doi: "10.3390/pathogens4040739",
+  },
+  {
+    id: "bencun-2018",
+    patterns: ["Bencun et al. 2018", "Bencun 2018"],
+    full: "Bencun M, Klinke O, Hotz-Wagenblatt A, Klaus S, Tsai MH, Poirey R, Delecluse HJ. Translational profiling of B cells infected with the Epstein-Barr virus reveals 5′ leader ribosome recruitment through upstream open reading frames. Nucleic Acids Res. 2018;46:2802–2819.",
+    doi: "10.1093/nar/gky129",
+  },
+  {
+    id: "coghill-2021",
+    patterns: ["Coghill et al. 2021", "Coghill 2021"],
+    full: "Coghill AE, Fang J, Liu Z, Chen CJ, Jarrett RF, Hjalgrim H, Proietti C, Yu KJ, Hsu WL, Lou PJ, Wang CP, Zhao Y, Doolan DL, Hildesheim A. Identifying Epstein-Barr virus peptide sequences associated with differential IgG antibody response. Int J Infect Dis. 2022;114:65–71.",
+    doi: "10.1016/j.ijid.2021.10.054",
+  },
+  {
+    id: "bridges-2019",
+    patterns: ["Bridges et al. 2019", "Bridges 2019"],
+    full: "Bridges R, Correia S, Wegner F, Venturini C, Palser A, White RE, Kellam P, Breuer J, Farrell PJ. Essential role of inverted repeat in Epstein-Barr virus IR-1 in B cell transformation; geographical variation of the viral genome. Philos Trans R Soc Lond B Biol Sci. 2019;374:20180299.",
+    doi: "10.1098/rstb.2018.0299",
+  },
+  {
     id: "tierney-2015",
     patterns: ["Tierney et al. 2015", "Tierney 2015"],
     full: "Tierney RJ, Shannon-Lowe CD, Fitzsimmons L, Bell AI, Rowe M. Unexpected patterns of Epstein-Barr virus transcription revealed by a high-throughput PCR array for absolute quantification of viral mRNA. Virology. 2015;474:117–130.",
