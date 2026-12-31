@@ -4952,6 +4952,26 @@ export const CITATIONS: Citation[] = [
     full: "Schmitzberger F, Gurmu D, Dahlroth SL, Nordlund P. Retraction of Mechanistic Basis for Epstein-Barr Virus Ribonucleotide-reductase Small-Subunit Function. ACS Chem Biol. 2012;7:1764.",
     doi: "10.1021/cb300098t",
   },
+  {
+    id: "majerciak-nls-2006",
+    patterns: [
+      "Majerciak, Yamanegi, Nie & Zheng 2006",
+      "Majerciak, Yamanegi, Nie and Zheng 2006",
+    ],
+    full: "Majerciak V, Yamanegi K, Nie SH, Zheng ZM. Structural and functional analyses of Kaposi sarcoma-associated herpesvirus ORF57 nuclear localization signals in living cells. J Biol Chem. 2006;281:28365–28378.",
+    doi: "10.1074/jbc.M603095200",
+  },
+  {
+    id: "mears-lam-rice-1995",
+    patterns: [
+      "Mears, Lam & Rice 1995",
+      "Mears, Lam and Rice 1995",
+      "Mears et al. 1995",
+      "Mears 1995",
+    ],
+    full: "Mears WE, Lam V, Rice SA. Identification of nuclear and nucleolar localization signals in the herpes simplex virus regulatory protein ICP27. J Virol. 1995;69:935–947.",
+    doi: "10.1128/jvi.69.2.935-947.1995",
+  },
 ];
 
 export function doiHref(doi: string): string {
