@@ -2,19 +2,19 @@
   "trioId": "BBRF1",
   "priority": "ebv",
   "core": [
-    253,
-    515
+    18,
+    571
   ],
   "coreSource": "literature",
   "homologs": {
     "kshv": {
-      "n": 84,
-      "rmsd": 1.35
+      "n": 345,
+      "rmsd": 1.11
     },
     "hsv": {
-      "n": 73,
-      "rmsd": 0.75
+      "n": 304,
+      "rmsd": 1.56
     }
   },
-  "note": "Homolog models superimposed on the Li et al. 2020 stem plus clip plus \u03b2-hairpin, EBV BBRF1 253\u2013515 (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). The previous 477\u2013574 window was a pLDDT island. Clip 285\u2013432 is unmodeled in 7BQT and is omitted from the Kabsch fit. 6RVR/6RVS map to GD1 Q3KSR9 and were not used as the B95-8 overlay. HSV-1 UL6 strain-17 ColabFold 1.6.3 model P10190 is superimposed on that core."
+  "note": "Homolog models superimposed on EBV BBRF1 residues with deposited C\u03b1 on Li et al. 2020 PDB 7BQT chain A (405 C\u03b1; envelope 18\u2013571; C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). Unmodeled gaps 93\u201395 and 288\u2013433 are omitted from the Kabsch fit. Residues 1\u201317 and 572\u2013613 are absent from that chain. Crown 572\u2013577 is not modeled. DBREF lists 1\u2013613. 18\u2013571 is the envelope, not a fully modeled chain. The previous 253\u2013515 core omitted clip 285\u2013432; residues 285\u2013287 have deposited C\u03b1 and residue 433 has no C\u03b1. 6RVR/6RVS map to GD1 Q3KSR9 and were not used as the B95-8 overlay. HSV-1 UL6 9OP4, 9OP5, 9OP8, 9OPB, 9OPC, and 9OPV map to H9E912, not catalog P10190, and were not seated. Residues outside the deposited modeled set ride along in AlphaFold geometry. HSV-1 UL6 strain-17 ColabFold 1.6.3 model P10190 is superimposed on the 7BQT chain A modeled set."
 }
