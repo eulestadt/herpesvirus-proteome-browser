@@ -12,5 +12,5 @@
       "rmsd": 0.57
     }
   },
-  "note": "Homolog AlphaFold models superimposed on ebv BBRF3 core 114\u2013294 (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). Residues outside that window ride along in AlphaFold geometry."
+  "note": "Homolog models superimposed on EBV BBRF3 pLDDT island 114\u2013294. Not a paper domain cut. HSV-1 UL10 has no strain-17 model."
 }
