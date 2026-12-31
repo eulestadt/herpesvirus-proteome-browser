@@ -79,6 +79,8 @@ LITERATURE_CORES: dict[str, list[int]] = {
     "BMLF1": [207, 478],
     # Didychuk et al. 2021 6XFA deposited Cα envelope 44–525; gaps 221–281 and 305–319 omitted from Kabsch.
     "BFLF1": [44, 525],
+    # He et al. 2020 6LQN chain A deposited Cα envelope 17–277; gap 174–178 omitted from Kabsch. Residue 278 has no Cα.
+    "BBRF2": [17, 277],
 }
 
 LOCKED = {"BXLF1"}
