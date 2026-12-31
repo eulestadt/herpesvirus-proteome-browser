@@ -2,15 +2,19 @@
   "trioId": "BVRF1",
   "priority": "ebv",
   "core": [
-    489,
-    566
+    1,
+    570
   ],
-  "coreSource": "plddt_island",
+  "coreSource": "literature",
   "homologs": {
     "kshv": {
-      "n": 78,
-      "rmsd": 0.69
+      "n": 386,
+      "rmsd": 1.21
+    },
+    "hsv": {
+      "n": 260,
+      "rmsd": 1.66
     }
   },
-  "note": "Homolog AlphaFold models superimposed on ebv BVRF1 core 489\u2013566 (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). Residues outside that window ride along in AlphaFold geometry."
+  "note": "Homolog models superimposed on full-length EBV BVRF1 1\u2013570, the chain modeled in the Liu et al. 2020 and Li et al. 2020 capsid maps (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). The previous 489\u2013566 window was a C-terminal pLDDT island. HSV-1 UL25 2F5U maps to catalog P10209, but 6CGR UL25 is G8HBD8 and was not seated. HSV-1 UL25 strain-17 ColabFold 1.6.3 model P10209 is superimposed on that core."
 }
