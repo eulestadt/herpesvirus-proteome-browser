@@ -124,8 +124,8 @@
       "trioId": "BALF3",
       "homologSource": "UniProt recommended name identity: tripartite terminase subunit 1",
       "core": [
-        543,
-        636
+        2,
+        679
       ]
     },
     {
@@ -848,8 +848,8 @@
       "trioId": "BGRF1",
       "homologSource": "UniProt recommended name identity: tripartite terminase subunit 3",
       "core": [
-        524,
-        628
+        24,
+        685
       ]
     },
     {
