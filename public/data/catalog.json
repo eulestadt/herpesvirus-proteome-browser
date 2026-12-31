@@ -118,11 +118,15 @@
         "hsv": "UL28"
       },
       "hasCore": true,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BALF3",
-      "homologSource": "UniProt recommended name identity: tripartite terminase subunit 1"
+      "homologSource": "UniProt recommended name identity: tripartite terminase subunit 1",
+      "core": [
+        543,
+        636
+      ]
     },
     {
       "virus": "ebv",
@@ -309,12 +313,16 @@
         "kshv": "ORF43",
         "hsv": "UL6"
       },
-      "hasCore": false,
-      "annotation": "uniprot",
+      "hasCore": true,
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BBRF1",
-      "homologSource": "UniProt recommended name identity: portal protein"
+      "homologSource": "UniProt recommended name identity: portal protein",
+      "core": [
+        253,
+        515
+      ]
     },
     {
       "virus": "ebv",
@@ -421,11 +429,15 @@
         "hsv": "UL18"
       },
       "hasCore": true,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BDLF1",
-      "homologSource": "UniProt recommended name identity: triplex capsid protein 2"
+      "homologSource": "UniProt recommended name identity: triplex capsid protein 2",
+      "core": [
+        1,
+        191
+      ]
     },
     {
       "virus": "ebv",
@@ -597,7 +609,7 @@
         "hsv": "UL33"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BFRF1A",
@@ -641,7 +653,7 @@
         "hsv": "UL35"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BFRF3",
@@ -802,11 +814,15 @@
         "hsv": "UL15"
       },
       "hasCore": true,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BGRF1",
-      "homologSource": "UniProt recommended name identity: tripartite terminase subunit 3"
+      "homologSource": "UniProt recommended name identity: tripartite terminase subunit 3",
+      "core": [
+        524,
+        628
+      ]
     },
     {
       "virus": "ebv",
@@ -1256,11 +1272,15 @@
         "hsv": "UL38"
       },
       "hasCore": true,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BORF1",
-      "homologSource": "UniProt recommended name identity: triplex capsid protein 1"
+      "homologSource": "UniProt recommended name identity: triplex capsid protein 1",
+      "core": [
+        89,
+        228
+      ]
     },
     {
       "virus": "ebv",
@@ -1506,11 +1526,17 @@
         "hsv": "UL26"
       },
       "hasCore": true,
-      "annotation": "uniprot",
-      "ligands": [],
+      "annotation": "literature",
+      "ligands": [
+        "isp"
+      ],
       "locked": false,
       "trioId": "BVRF2",
-      "homologSource": "UniProt recommended name identity: capsid scaffolding protein"
+      "homologSource": "UniProt recommended name identity: capsid scaffolding protein",
+      "core": [
+        1,
+        235
+      ]
     },
     {
       "virus": "ebv",
@@ -2322,7 +2348,7 @@
         "hsv": "UL15"
       },
       "hasCore": true,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BGRF1",
@@ -2391,7 +2417,7 @@
         "hsv": "UL18"
       },
       "hasCore": true,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BDLF1",
@@ -2595,7 +2621,7 @@
         "hsv": "UL26"
       },
       "hasCore": true,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BVRF2",
@@ -2641,7 +2667,7 @@
         "hsv": "UL28"
       },
       "hasCore": true,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BALF3",
@@ -2777,7 +2803,7 @@
         "hsv": "UL33"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BFRF1A",
@@ -2823,7 +2849,7 @@
         "hsv": "UL35"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BFRF3",
@@ -2892,7 +2918,7 @@
         "hsv": "UL38"
       },
       "hasCore": true,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BORF1",
@@ -3371,8 +3397,8 @@
         "kshv": "ORF43",
         "hsv": "UL6"
       },
-      "hasCore": false,
-      "annotation": "uniprot",
+      "hasCore": true,
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BBRF1",
@@ -4071,7 +4097,7 @@
         "hsv": "UL26"
       },
       "hasCore": true,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BVRF2",
@@ -4294,7 +4320,7 @@
         "hsv": "UL18"
       },
       "hasCore": true,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BDLF1",
@@ -4359,7 +4385,7 @@
         "hsv": "UL15"
       },
       "hasCore": true,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BGRF1",
@@ -4670,8 +4696,8 @@
         "kshv": "ORF43",
         "hsv": "UL6"
       },
-      "hasCore": false,
-      "annotation": "uniprot",
+      "hasCore": true,
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BBRF1",
@@ -5095,7 +5121,7 @@
         "hsv": "UL38"
       },
       "hasCore": true,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BORF1",
@@ -5164,7 +5190,7 @@
         "hsv": "UL35"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BFRF3",
@@ -5231,7 +5257,7 @@
         "hsv": "UL33"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BFRF1A",
@@ -5300,7 +5326,7 @@
         "hsv": "UL28"
       },
       "hasCore": true,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BALF3",
@@ -5717,7 +5743,7 @@
         "hsv": "UL6"
       },
       "locked": false,
-      "hasCore": false,
+      "hasCore": true,
       "group": "ie",
       "source": "UniProt recommended name identity: portal protein"
     },

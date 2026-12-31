@@ -122,18 +122,61 @@ def fetch_uniprot(acc: str) -> dict:
     return json.loads(path.read_text())
 
 
+def _af_matches_fasta(path: Path, acc: str) -> bool:
+    fasta = CACHE / "fasta" / f"{acc}.fasta"
+    if not path.exists() or path.stat().st_size <= 500:
+        return False
+    if not fasta.exists():
+        return True
+    seq = "".join(
+        line.strip()
+        for line in fasta.read_text().splitlines()
+        if line and not line.startswith(">")
+    ).replace("U", "C")
+    residues = sum(
+        1
+        for line in path.read_text().splitlines()
+        if line.startswith("ATOM") and line[12:16].strip() == "CA"
+    )
+    return residues == len(seq)
+
+
 def fetch_af(acc: str) -> Path | None:
     dest = CACHE / "af" / f"AF-{acc}.pdb"
-    if dest.exists() and dest.stat().st_size > 500:
+    if dest.exists() and dest.stat().st_size > 500 and _af_matches_fasta(dest, acc):
         return dest
     api_path = CACHE / "afmeta" / f"{acc}.json"
     if not download(f"https://alphafold.ebi.ac.uk/api/prediction/{acc}", api_path):
         return None
+    fasta = CACHE / "fasta" / f"{acc}.fasta"
+    want = ""
+    if fasta.exists():
+        want = "".join(
+            line.strip()
+            for line in fasta.read_text().splitlines()
+            if line and not line.startswith(">")
+        ).replace("U", "C")
+    pdb_url = None
     try:
-        meta = json.loads(api_path.read_text())
-        pdb_url = meta[0].get("pdbUrl") if meta else None
+        meta = json.loads(api_path.read_text()) or []
+        chosen = None
+        for row in meta:
+            seq = (row.get("uniprotSequence") or "").replace("U", "C")
+            start = row.get("uniprotStart") or row.get("sequenceStart") or 1
+            if want and seq == want and int(start) == 1:
+                chosen = row
+                break
+        if chosen is None and meta:
+            # Prefer a full-length model over an isoform fragment.
+            chosen = max(
+                meta,
+                key=lambda row: len(row.get("uniprotSequence") or ""),
+            )
+        pdb_url = chosen.get("pdbUrl") if chosen else None
     except Exception:
         pdb_url = None
+    if dest.exists():
+        dest.unlink()
     if pdb_url and download(pdb_url, dest):
         raw = dest.read_bytes()
         if raw[:2] == b"\x1f\x8b":

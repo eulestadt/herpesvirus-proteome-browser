@@ -2,15 +2,19 @@
   "trioId": "BBRF1",
   "priority": "ebv",
   "core": [
-    477,
-    574
+    253,
+    515
   ],
-  "coreSource": "plddt_island",
+  "coreSource": "literature",
   "homologs": {
     "kshv": {
-      "n": 96,
-      "rmsd": 0.83
+      "n": 84,
+      "rmsd": 1.35
+    },
+    "hsv": {
+      "n": 0,
+      "rmsd": null
     }
   },
-  "note": "Homolog AlphaFold models superimposed on ebv BBRF1 core 477\u2013574 (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). Residues outside that window ride along in AlphaFold geometry."
+  "note": "Homolog models superimposed on the Li et al. 2020 stem plus clip plus \u03b2-hairpin, EBV BBRF1 253\u2013515 (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). The previous 477\u2013574 window was a pLDDT island. Clip 285\u2013432 is unmodeled in 7BQT and is omitted from the Kabsch fit. 6RVR/6RVS map to GD1 Q3KSR9 and were not used as the B95-8 overlay. HSV-1 UL6 has no strain-17 model in this overlay yet."
 }
