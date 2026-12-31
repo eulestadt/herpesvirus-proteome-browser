@@ -102,6 +102,7 @@ LIGANDS: dict[str, list[str]] = {
     "EBNA1": ["dna"],
     "BZLF1": ["dna"],
     "ORF73": ["dna"],
+    "UL9": ["dna"],
     "BARF1": ["csf1"],
     "BBRF2": ["bsrf1"],
     "ORF74": ["cxcl1"],
