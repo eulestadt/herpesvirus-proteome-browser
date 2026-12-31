@@ -10,7 +10,12 @@
     "kshv": {
       "n": 230,
       "rmsd": 1.3
+    },
+    "hsv": {
+      "n": 0,
+      "rmsd": null,
+      "error": "MSA-paired iterative fit on literature core 1-299 gave 140 C\u03b1 / 25.17 \u00c5 with 1 pair under 3.5 \u00c5; failed transform discarded"
     }
   },
-  "note": "Homolog AlphaFold models superimposed on the Murayama et al. 2009 processivity-factor fold, EBV BMRF1 1\u2013299 (PDB 2Z0L; C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). The crystal construct was 1\u2013314; residues 300\u2013314 were missing from the model. The C-terminal tail 300\u2013404 rides along outside the fit. HSV-1 UL42 has no strain-17 model in this overlay yet."
+  "note": "Homolog AlphaFold models superimposed on the Murayama et al. 2009 processivity-factor fold, EBV BMRF1 1\u2013299 (PDB 2Z0L; C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). The crystal construct was 1\u2013314; residues 300\u2013314 were missing from the model. The C-terminal tail 300\u2013404 rides along outside the fit. HSV-1 UL42 strain-17 ColabFold 1.6.3 model P10226 was available, but the MSA-paired C\u03b1 fit on literature core 1\u2013299 did not yield a usable overlay (iterative 140 C\u03b1 / 25.17 \u00c5, with 1 pair under 3.5 \u00c5). Narrower raw-cache windows also failed a usable overlay: 1\u2013148 gave 95 C\u03b1 / 21.84 \u00c5 with 0 pairs under 3.5 \u00c5; 20\u2013148 gave 8 C\u03b1 / 1.84 \u00c5; 50\u2013250 gave 6 C\u03b1 / 1.81 \u00c5. The literature core was not replaced. The failed transform was discarded, homolog_hsv.pdb was not written, and the HSV pdb path remains empty."
 }
