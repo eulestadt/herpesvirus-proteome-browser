@@ -63,8 +63,8 @@ LITERATURE_CORES: dict[str, list[int]] = {
     # Catalog stores [1, 191] because LITERATURE_CORES is one contiguous pair;
     # 1–299 would include embracing arm 192–281, which stays outside the fit.
     "BDLF1": [1, 191],
-    # BVRF2 assemblin crystal (Buisson et al. 2002 1O6E).
-    "BVRF2": [1, 235],
+    # Buisson et al. 2002 1O6E chain A deposited Cα envelope 4–235; residues 1–3 have no Cα; gap 187–193 omitted from Kabsch.
+    "BVRF2": [4, 235],
     # Li et al. 2020 7BQT chain A deposited Cα envelope 18–571; gaps 93–95 and 288–433 omitted from Kabsch.
     "BBRF1": [18, 571],
     # Li et al. 2020 7BQX chain C deposited Cα envelope 1–504; gaps omitted from Kabsch.

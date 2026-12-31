@@ -1594,7 +1594,7 @@
       "trioId": "BVRF2",
       "homologSource": "UniProt recommended name identity: capsid scaffolding protein",
       "core": [
-        1,
+        4,
         235
       ]
     },
