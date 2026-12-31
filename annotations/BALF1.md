@@ -22,7 +22,7 @@ Why the call is none:
 - Marshall et al. 1999 identify BALF1 as a Bcl-2-family sequence homolog of cellular Bcl-2 and of viral Bcl-2 proteins. That is host-family homology, not a KSHV or HSV-1 ortholog edge. DOI 10.1128/jvi.73.6.5181-5185.1999
 - Bellows et al. 2002 compare BALF1 with BHRF1 and with KSHV KSBcl-2 in transfection assays. KSBcl-2 is not a catalog homolog of BALF1 and is not overlaid. DOI 10.1128/jvi.76.5.2469-2479.2002
 
-Current trio JSON `BALF1.json`: `fit.core` is `[122, 220]` with note “No shared globular core — models are not overlaid.” That window is a pLDDT island, not a crystal cut. This pass does not rewrite that JSON or any PDB.
+Current trio JSON `BALF1.json`: `fit` is null. Models are not overlaid. This pass does not rewrite that JSON or any PDB.
 
 ## Published domain / core cut
 
@@ -36,7 +36,7 @@ Published experimental facts on P0CK58:
 - Cabras et al. 2005: BALF1 transcripts in Burkitt lymphoma lines and nasopharyngeal carcinoma biopsies. DOI 10.1016/j.jcv.2004.12.016
 - UniProt P0CK58 lists no BH1/BH2 motifs, no transmembrane helix, and no PDB cross-reference.
 
-Recommended overlay core for a later rebuild: none. Pipeline island 122–220 is pLDDT, not a published domain. No experimental BALF1 structure was found on UniProt P0CK58 or by RCSB UniProt search.
+Recommended overlay core for a later rebuild: none. Live trio JSON `fit` is null. No experimental BALF1 structure was found on UniProt P0CK58 or by RCSB UniProt search.
 
 ## Ligands
 
@@ -59,7 +59,7 @@ homologNote: No KSHV or HSV-1 homolog. Do not map BALF1 1–121 onto BHRF1 BH mo
 
 ### island 122–220 — C-terminal pLDDT island
 
-function: Pipeline `fit.core` 122–220. No published BALF1 crystal, NMR, or BH3-groove map was found. Bellows et al. 2002: BALF1 antagonizes BHRF1 survival function. Marshall et al. 1999: BALF1 associates with Bax and Bak. Those are whole-protein results, not residue cuts inside 122–220.
+function: Live trio JSON `fit` is null. No published BALF1 crystal, NMR, or BH3-groove map was found. Bellows et al. 2002: BALF1 antagonizes BHRF1 survival function. Marshall et al. 1999: BALF1 associates with Bax and Bak. Those are whole-protein results, not residue cuts inside 122–220.
 
 homologNote: No homolog window.
 
@@ -72,7 +72,7 @@ BALF1 is the second EBV Bcl-2 homolog. Marshall et al. 1999 report antiapoptotic
 - Homolog call is none. Bcl-2 family membership is host-family homology.
 - No experimental BALF1 structure. UniProt lists no BH motifs.
 - Marshall 1999 antiapoptotic reading versus Bellows 2002 antagonist reading remains unresolved in this pass.
-- Pipeline core 122–220 is a pLDDT island.
+- Trio JSON `fit` is null. Models are not overlaid.
 - Current trio JSON sections are a single predicted island with empty function text. This file does not rewrite `public/data/trios/BALF1.json`.
 - Cabras 2005 is expression evidence, not a residue map.
 

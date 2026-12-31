@@ -62,7 +62,7 @@ Homology mapping of the Liu et al. 2006 HSV domain cut onto BALF5, using this tr
 
 HSV 638–652 has no EBV partner in this MSA. The mapped NH2-return therefore ends at EBV 553 (HSV 637), and the short linker starts at EBV 554 (HSV 653).
 
-**Recommended overlay core:** BALF5 **88–1013** (mapped NH2 domain through the last residue paired with HSV thumb 1197). Do not use the current pipeline pLDDT island 179–417 as a literature core.
+**Live overlay core:** BALF5 **88–1013** (mapped NH2 domain through the last residue paired with HSV thumb 1197). The previous 179–417 window was a pLDDT island.
 
 Bennett & Götte 2013 Table 1 lists BALF5 as 1016 aa and gives motif windows that are one residue off UniProt P03198 (1015 aa). Residue calls below follow UniProt P03198 and the EBV papers, not that table.
 
@@ -173,7 +173,7 @@ None. No experimental BALF5 polymerase–ligand complex is on RCSB. PDB 1H15 con
 - Tsurumi 1991 Virology exonuclease paper was read only as an abstract (DOI 10.1016/0042-6822(91)90685-5).
 - Narita et al. 2013 Pin1 paper was re-read for this deepen: T178A, the four deletion windows, and the seven named Ser/Thr-Pro motifs are the EBV cuts used for the nested literature segments.
 - Liu et al. 2006 full text was not re-opened in this verification (JBC PDF returned 403). HSV domain bounds used for the map are those quoted from Liu by Weller & Coen 2012 and those stated by Gustavsson et al. 2024, plus 2GV9 TLS ranges 141–362 and 594–639.
-- Pipeline core 179–417 is not a published cut. HSV overlay n = 0 in current `BALF5.json`.
+- Pipeline core 88–1013 is the homolog-map of HSV-1 UL30 NH2 through thumb. HSV overlay n = 0 in current `BALF5.json`.
 - InterPro residue ranges were not retrieved.
 
 ## Citations (DOI or PubMed verified)

@@ -40,9 +40,9 @@ Published experimental cuts on B95-8 BALF2 (P03227 numbering):
 
 Numbering note: Chao et al. 2023 print the C-terminal 29-mer as AGLLLGGGGQGSGG**RRKRR**LATVLPGLEV and call the pentapeptide 1113RRKRR1117. On UniProt P03227 the same 29-mer is residues 1100–1128, and RRKRR is residues 1114–1118 (1113 is Gly). Residue calls below follow P03227 sequence; the paper’s 1113–1117 numbers are quoted as published.
 
-Pipeline `fit.json` currently uses core 9–351 from a pLDDT island (`coreSource: plddt_island`). That window is not a published BALF2 domain cut. HSV overlay n = 0 in current `BALF2.json`. This pass does not rewrite that JSON or any PDB.
+Pipeline `fit.json` currently uses core 9–981, the Tolun, Nicholls & Brewster 2025 N-terminal domain. The previous 9–351 window was a pLDDT island. HSV overlay n = 0 in current `BALF2.json`. This pass does not rewrite that JSON or any PDB.
 
-Recommended overlay core for a later rebuild: BALF2 9–981, the Nicholls NTD that carries the OB-fold and zinc loop, with CTD 988–1090 and tail 1091–1128 omitted from the Kabsch fit. Label the current 9–351 window as a pLDDT island.
+Live overlay core is BALF2 9–981, the Nicholls NTD that carries the OB-fold and zinc loop, with CTD 988–1090 and tail 1091–1128 omitted from the Kabsch fit. The previous 9–351 window was a pLDDT island.
 
 ## Ligands
 
@@ -159,7 +159,7 @@ BALF2 is the EBV lytic ssDNA-binding protein. Tsurumi et al. 1996 purified it fr
 - Nicholls / Tolun / Brewster structures are published as a Research Square preprint; RCSB primary citations for 9BYP / 9BYQ / 9BYR have no journal DOI.
 - 9RU0 RCSB citation is “To Be Published”; Crossref did not resolve the listed Nature Communications DOI. Apte 2025 bioRxiv describes BALF2–ssDNA cryo-EM and mutagenesis; PDB ID match to 9RU0 was not confirmed.
 - Chao et al. 2023 residue numbers 1113–1117 do not match P03227 for the RRKRR pentapeptide (P03227 1114–1118). The printed 29-mer sequence matches P03227 1100–1128.
-- Pipeline core 9–351 is a pLDDT island, not a paper cut. HSV overlay n = 0.
+- Pipeline core 9–981 is the Tolun, Nicholls & Brewster 2025 N-terminal domain. HSV overlay n = 0.
 - UniProt FUNCTION text on P03227 is HAMAP family copy shared with ORF6 and UL29. Virus-specific sentences above come from EBV papers.
 - No experimental KSHV ORF6 structure on RCSB for Q2HRD3.
 - Current trio JSON sections are UniProt / pLDDT seeds. This file does not rewrite `public/data/trios/BALF2.json`.

@@ -57,9 +57,9 @@ Published experimental cuts:
 - Reimer et al. 2009: 28 linker insertions; insertions between 561 and 620 disrupt oligomerization; only gB30, gB421, and gB832 retained fusion, and only gB421 and gB832 complemented gB-null virus. DOI 10.1128/jvi.01817-08. PMID 18987135.
 - Haan, Lee & Longnecker 2001: cytoplasmic tail 802–816 required for fusion; 817–841 negatively regulates fusion. DOI 10.1006/viro.2001.1141. PMID 11882994.
 
-Pipeline `fit.json` core 477–622 is a pLDDT island. That window overlaps domain III and domain IV and is not a Backovic 2009 domain bound.
+Pipeline `fit.json` core 42–679 is the Backovic et al. 2009 3FVC modeled ectodomain envelope. The previous 477–622 window was a pLDDT island.
 
-Recommended overlay core for a later rebuild: EBV 42–679, the 3FVC modeled ectodomain, omitting unresolved 391–447 from the Kabsch fit if those residues are missing from a rebuilt model. If the pipeline keeps 477–622, the fit note must say pLDDT island.
+Live overlay core is EBV 42–679, the 3FVC modeled ectodomain envelope, with unmodeled gaps omitted from the Kabsch fit. The previous 477–622 window was a pLDDT island.
 
 ## Ligands
 
@@ -155,7 +155,7 @@ UniProt P03188 FUNCTION: envelope spike; attachment to heparan sulfate; fusion w
 - 3FVC is a fusion-loop mutant. Wild-type fusion-loop side chains are not in that crystal.
 - 9ZUF has no published paper DOI on RCSB.
 - 7FBI, 9OAL, and 9YKA use UniProt P0C762, not B95-8 P03188.
-- Pipeline core 477–622 is a pLDDT island.
+- Pipeline core 42–679 is the 3FVC modeled ectodomain envelope. HSV overlay n = 306, RMSD 1.55 Å.
 - UniProt lists two overlapping MPR windows, 678–730 and 709–729.
 - Reimer 2009 abstract oligomerization window 561–620 is wider than the 597–620 sentence in the results. Both are recorded.
 - McCool et al. 2026 prefusion EBV gB paper DOI 10.1038/s41467-025-67969-x reports PDB 9OAL / 9YKA on P0C762.
