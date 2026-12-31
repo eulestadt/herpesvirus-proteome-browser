@@ -1561,8 +1561,8 @@
       "trioId": "BVRF1",
       "homologSource": "UniProt recommended name identity: capsid vertex component 2",
       "core": [
-        1,
-        570
+        10,
+        93
       ]
     },
     {

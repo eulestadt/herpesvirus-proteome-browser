@@ -65,7 +65,7 @@ Cores are pLDDT islands (median ≥ 70, length ≥ 60) except locked BXLF1 (lite
 | BORF2 | 62–422 | pLDDT island | 329 | 0.82 | — | — |
 | BRLF1 | 162–230 | pLDDT island | 50 | 1.03 | — | — |
 | BSLF1 | 125–298 | pLDDT island | 158 | 0.96 | — | — |
-| BVRF1 | 489–566 | pLDDT island | 78 | 0.69 | — | — |
+| BVRF1 | 10–93 | literature CATC | 64 | 1.05 | 37 | 1.51 |
 | BXLF2 | 51–386 | pLDDT island | 250 | 1.69 | — | — |
 | BXRF1 | 104–196 | pLDDT island | 86 | 1.05 | — | — |
 | BaRF1 | 4–275 | pLDDT island | 272 | 0.69 | — | — |
@@ -498,3 +498,7 @@ These poses are experimental complexes, not docked poses. Rejected complexes inc
 1. Literature cores are already recorded in trio `fit.note` for several overlays, including polymerase BALF5, MCP BcLF1, and gB BALF4. Remaining overlay windows whose notes still say no published cut include BGLF4 (CHPK), BaRF1, BGLF2, BXRF1, BOLF1, BGRF1, BALF3, and BBRF3.
 2. HSV-1 strain-17 models are still missing for the 21 genes listed above. UL42 remains on that empty-PDB list because the BMRF1 overlay failed.
 3. Function sentences are already present on all 171 trios. Further literature refinement is annotation work, not this pipeline.
+
+## BVRF1 CATC core refit — 2026-12-31
+
+The BVRF1 overlay core was moved from full-length 1–570 to EBV 10–93. Liu et al. 2020 and Li et al. 2020 DBREF lists 1–570, but deposited Cα is only the N-terminal CATC fragment: 7BQX chains G/K Cα 10–93 and 20–87; 6W2D chains w/x Cα 35–102. Li et al. 2020 names the upper-copy modeled span 10–93. HSV-1 UL25 2F5U is catalog P10209, DBREF 134–580, modeled Cα 134–577 with gaps, and was not seated. The existing BVRF1 MSA plus iterative 3.5 Å Cα Kabsch on 10–93 produced KSHV ORF19 64 Cα / 1.05 Å and HSV-1 UL25 37 Cα / 1.51 Å. Previous 1–570 fits were KSHV 386 / 1.21 and HSV 260 / 1.66. Literature segments, function text, annotation badge, and empty ligands were kept. `annotations/*.md` and `lib/citations.ts` were not edited. BXLF1 was not rebuilt. Locked BXLF1 remains KSHV 263 / 0.93 and HSV 170 / 1.44.
