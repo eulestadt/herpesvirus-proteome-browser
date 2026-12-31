@@ -349,6 +349,66 @@ export const CITATIONS: Citation[] = [
     full: "Kato A, Harima H, Tsunekawa Y, Igarashi M, Kitamura K, Wakae K, Nishiyama T, Morimoto S, Suzuki T, Kozuka-Hata H, Oyama M, Motooka D, Watanabe M, Takeshima K, Maruzuru Y, Koyanagi N, Okano H, Inada T, Okada T, Muramatsu M, Kawaguchi Y. Herpes simplex virus 1 evades APOBEC1-mediated immunity via its uracil-DNA glycosylase in mice. Nat Microbiol. 2025;10:1758–1774.",
     doi: "10.1038/s41564-025-02026-3",
   },
+  {
+    id: "shaban-2022",
+    patterns: ["Shaban et al. 2022", "Shaban 2022"],
+    full: "Shaban NM, Yan R, Shi K, Moraes SN, Cheng AZ, Carpenter MA, McLellan JS, Yu Z, Harris RS. Cryo-EM structure of the EBV ribonucleotide reductase BORF2 and mechanism of APOBEC3B inhibition. Sci Adv. 2022;8:eabm2827.",
+    doi: "10.1126/sciadv.abm2827",
+  },
+  {
+    id: "cheng-2019-natmicro",
+    patterns: ["Cheng et al. 2019", "Cheng 2019"],
+    full: "Cheng AZ, Yockteng-Melgar J, Jarvis MC, Malik-Soni N, Borozan I, Carpenter MA, McCann JL, Ebrahimi D, Shaban NM, Marcon E, Greenblatt J, Brown WL, Frappier L, Harris RS. Epstein–Barr virus BORF2 inhibits cellular APOBEC3B to preserve viral genome integrity. Nat Microbiol. 2019;4:78–88.",
+    doi: "10.1038/s41564-018-0284-6",
+  },
+  {
+    id: "tomter-2011",
+    patterns: ["Tomter et al. 2011", "Tomter 2011"],
+    full: "Tomter AB, Zoppellaro G, Schmitzberger F, Andersen NH, Barra AL, Engman H, Nordlund P, Andersson KK. HF-EPR, Raman, UV/VIS light spectroscopic, and DFT studies of the ribonucleotide reductase R2 tyrosyl radical from Epstein-Barr virus. PLoS One. 2011;6:e25022.",
+    doi: "10.1371/journal.pone.0025022",
+  },
+  {
+    id: "filatov-1992",
+    patterns: ["Filatov et al. 1992", "Filatov 1992"],
+    full: "Filatov D, Ingemarson R, Gräslund A, Thelander L. The role of herpes simplex virus ribonucleotide reductase small subunit carboxyl terminus in subunit interaction and formation of iron-tyrosyl center structure. J Biol Chem. 1992;267:15816–15822.",
+    doi: "10.1016/S0021-9258(19)49608-7",
+  },
+  {
+    id: "thierry-2015",
+    patterns: ["Thierry et al. 2015", "Thierry 2015"],
+    full: "Thierry E, Brennich M, Round A, Buisson M, Burmeister WP, Hutin S. Production and characterisation of Epstein–Barr virus helicase–primase complex and its accessory protein BBLF2/3. Virus Genes. 2015;51:171–181.",
+    doi: "10.1007/s11262-015-1233-6",
+  },
+  {
+    id: "zhu-weller-1992",
+    patterns: ["Zhu & Weller 1992", "Zhu and Weller 1992", "Zhu 1992"],
+    full: "Zhu LA, Weller SK. The six conserved helicase motifs of the UL5 gene product, a component of the herpes simplex virus type 1 helicase-primase, are essential for its function. J Virol. 1992;66:469–479.",
+    doi: "10.1128/jvi.66.1.469-479.1992",
+  },
+  {
+    id: "bermek-williams-2021",
+    patterns: ["Bermek & Williams 2021", "Bermek and Williams 2021", "Bermek 2021"],
+    full: "Bermek O, Williams RS. The three-component helicase/primase complex of herpes simplex virus-1. Open Biol. 2021;11:210011.",
+    doi: "10.1098/rsob.210011",
+  },
+  {
+    id: "klinedinst-challberg-1994",
+    patterns: ["Klinedinst & Challberg 1994", "Klinedinst and Challberg 1994", "Klinedinst 1994"],
+    full: "Klinedinst DK, Challberg MD. Helicase-primase complex of herpes simplex virus type 1: a mutation in the UL52 subunit abolishes primase activity. J Virol. 1994;68:3693–3701.",
+    doi: "10.1128/jvi.68.6.3693-3701.1994",
+  },
+  {
+    id: "dracheva-1995",
+    patterns: ["Dracheva et al. 1995", "Dracheva 1995"],
+    full: "Dracheva S, Koonin EV, Crute JJ. Identification of the primase active site of the herpes simplex virus type 1 helicase-primase. J Biol Chem. 1995;270:14148–14153.",
+    doi: "10.1074/jbc.270.23.14148",
+  },
+  {
+    id: "baranovskiy-2025",
+    patterns: ["Baranovskiy et al. 2025", "Baranovskiy 2025"],
+    full: "Baranovskiy AG, He Q, Suwa Y, Morstadt LM, Babayeva ND, Lim CJ, Tahirov TH. Structural basis of herpesvirus helicase-primase inhibition by pritelivir and amenamevir. Sci Adv. 2025;11:eadz1989.",
+    doi: "10.1126/sciadv.adz1989",
+  },
 ];
 
 export function doiHref(doi: string): string {

@@ -39,6 +39,10 @@ LITERATURE_CORES: dict[str, list[int]] = {
     "BcLF1": [484, 1042],
     # BALF4 modeled ectodomain (Backovic 2009 3FVC).
     "BALF4": [42, 679],
+    # BORF2 7RW6 modeled span (Shaban et al. 2022); 1–5 and 731–826 omitted.
+    "BORF2": [6, 730],
+    # BBLF4 MSA map of HSV-1 UL5 33–882; homolog structure map, not an EBV crystal.
+    "BBLF4": [13, 809],
 }
 
 LOCKED = {"BXLF1"}
