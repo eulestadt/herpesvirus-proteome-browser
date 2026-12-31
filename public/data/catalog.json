@@ -3910,7 +3910,7 @@
         "kshv": "K4_F5HF36"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "K4_F5HF36",
@@ -4036,7 +4036,7 @@
         "kshv": "ORF10"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "ORF10",
@@ -4057,7 +4057,7 @@
         "kshv": "ORF11"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "ORF11",
@@ -4078,8 +4078,8 @@
         "kshv": "ORF16"
       },
       "hasCore": false,
-      "annotation": "uniprot",
-      "ligands": [],
+      "annotation": "literature",
+      "ligands": ["bid", "puma"],
       "locked": false,
       "trioId": "ORF16",
       "homologSource": null
@@ -4122,7 +4122,7 @@
         "kshv": "ORF18"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "ORF18",
@@ -4166,7 +4166,7 @@
         "kshv": "ORF2"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "ORF2",
@@ -4257,7 +4257,7 @@
         "kshv": "ORF23"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "ORF23",
@@ -4278,7 +4278,7 @@
         "kshv": "ORF24"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "ORF24",
@@ -4345,7 +4345,7 @@
         "kshv": "ORF27"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "ORF27",
@@ -4366,7 +4366,7 @@
         "kshv": "ORF28"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "ORF28",
@@ -4410,7 +4410,7 @@
         "kshv": "ORF30"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "ORF30",
@@ -4431,7 +4431,7 @@
         "kshv": "ORF31"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "ORF31",
@@ -4498,7 +4498,7 @@
         "kshv": "ORF34"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "ORF34",
@@ -4519,7 +4519,7 @@
         "kshv": "ORF35"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "ORF35",
@@ -4833,7 +4833,7 @@
         "kshv": "ORF49"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "ORF49",
@@ -5010,7 +5010,7 @@
         "kshv": "ORF58"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "ORF58",
@@ -5215,7 +5215,7 @@
         "kshv": "ORF66"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "ORF66",
@@ -5456,7 +5456,7 @@
         "kshv": "ORF75"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "ORF75",
