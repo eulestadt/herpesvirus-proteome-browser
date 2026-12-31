@@ -12,5 +12,5 @@
       "rmsd": 1.16
     }
   },
-  "note": "Homolog AlphaFold models superimposed on ebv BGLF4 core 37\u2013425 (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). Residues outside that window ride along in AlphaFold geometry."
+  "note": "Homolog AlphaFold models superimposed on EBV BGLF4 core 37\u2013425 (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). Residues outside that window ride along in AlphaFold geometry. No experimental CHPK crystal or published domain cut exists for BGLF4, ORF36, or UL13. Chang et al. 2012 placed catalytic domains at 85\u2013315 from a PS\u00b2 homology model on CK2\u03b1, not from a crystal, so that window was not used. The 37\u2013425 window is the pLDDT island. HSV-1 UL13 has no strain-17 model in this overlay yet."
 }

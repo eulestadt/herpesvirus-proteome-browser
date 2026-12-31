@@ -1451,7 +1451,11 @@
       "ligands": [],
       "locked": false,
       "trioId": "BSLF1",
-      "homologSource": "UniProt recommended name identity: dna primase"
+      "homologSource": "UniProt recommended name identity: dna primase",
+      "core": [
+        2,
+        835
+      ]
     },
     {
       "virus": "ebv",
