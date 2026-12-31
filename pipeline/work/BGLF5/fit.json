@@ -10,7 +10,11 @@
     "kshv": {
       "n": 409,
       "rmsd": 1.23
+    },
+    "hsv": {
+      "n": 257,
+      "rmsd": 1.38
     }
   },
-  "note": "Homolog models superimposed on the Buisson et al. 2009 modeled crystal body, EBV BGLF5 7\u2013466 (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). Residues 1\u20136 and 467\u2013470 are outside that fit. The previous 184\u2013372 window was a pLDDT island. HSV-1 UL12 has no strain-17 model in this overlay yet."
+  "note": "Homolog models superimposed on the Buisson et al. 2009 modeled crystal body, EBV BGLF5 7\u2013466 (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). Residues 1\u20136 and 467\u2013470 are outside that fit. The previous 184\u2013372 window was a pLDDT island. HSV-1 UL12 strain-17 ColabFold 1.6.3 model P04294 is superimposed on that core."
 }
