@@ -2,15 +2,15 @@
   "trioId": "BORF2",
   "priority": "ebv",
   "core": [
-    62,
-    422
+    6,
+    730
   ],
-  "coreSource": "plddt_island",
+  "coreSource": "literature",
   "homologs": {
     "kshv": {
-      "n": 329,
-      "rmsd": 0.82
+      "n": 648,
+      "rmsd": 0.87
     }
   },
-  "note": "Homolog AlphaFold models superimposed on ebv BORF2 core 62\u2013422 (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). Residues outside that window ride along in AlphaFold geometry."
+  "note": "Homolog models superimposed on the Shaban et al. 2022 / 7RW6 modeled span, EBV BORF2 6\u2013730 (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). Residues 1\u20135 and 731\u2013826 are outside that fit. HSV-1 UL39 has no strain-17 model in this overlay yet."
 }

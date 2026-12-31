@@ -12,5 +12,5 @@
       "rmsd": 0.69
     }
   },
-  "note": "Homolog AlphaFold models superimposed on ebv BaRF1 core 4\u2013275 (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). Residues outside that window ride along in AlphaFold geometry."
+  "note": "Homolog AlphaFold models superimposed on ebv BaRF1 core 4\u2013275 (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). Residues outside that window ride along in AlphaFold geometry. Current core 4\u2013275 is a pLDDT island, not a published cut."
 }
