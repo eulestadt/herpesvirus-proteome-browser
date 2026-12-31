@@ -47,6 +47,9 @@ No experimental vIRF-3 complex.
 | mid | 171–175 | Short linker between disordered stretches | predicted |
 | dis2 | 176–236 | Second disordered stretch | uniprot |
 | cbody | 237–566 | C-terminal body | predicted |
+| irf240 | 240–280 | IRF7-binding window 240–280 | literature |
+| bind346 | 346–455 | c-Myc and Skp2 binding window 346–455 | literature |
+| nls366 | 366–383 | Bipartite NLS remapped to catalog 366–383 | literature |
 
 ### nterm 1–150 — N-terminus before the first disordered stretch
 
@@ -74,7 +77,25 @@ homologNote: No homolog window.
 
 ### cbody 237–566 — C-terminal body
 
-function: Baresova et al. 2012 Skp2 binding, Zuo et al. 2013 MHC-II modulation, and Xiang et al. 2018 USP7 interaction are whole-protein results. No published point mutant of a named residue in 237–566 was read here.
+function: Baresova et al. 2012 Skp2 binding, Zuo et al. 2013 MHC-II modulation, and Xiang et al. 2018 USP7 interaction include whole-protein results. Nested literature windows record Joo et al. 2007 240–280, Baresova et al. 2012 346–455, and the Muñoz-Fontela et al. 2003 NLS remapped to catalog 366–383.
+
+### irf240 240–280 — IRF7-binding window
+
+function: Joo et al. 2007 mapped IRF7 binding to vIRF3 residues 240–280. Residues 240–280 bound IRF7, and deletion of 240–280 abolished IRF7 binding and IRF7 suppression. Catalog F5HIC6 240–280 is DDLTLLDKESACALMYHVGQEMDMLMRAMCDEDLFDLLGIP.
+
+homologNote: Do not paste vIRF-1 DBD bounds onto vIRF-3.
+
+### bind346 346–455 — c-Myc and Skp2 binding window
+
+function: Baresova et al. 2012 mapped c-Myc and Skp2 binding to vIRF-3 residues 346–455. Catalog F5HIC6 346–455 starts LPPASRRRPVVGEFL and ends DDNNTG. Full-length vIRF-3 in that paper is 1–566, matching catalog length.
+
+homologNote: Skp2 F-box residues 94–140 are host Skp2 numbers, not vIRF-3 numbers.
+
+### nls366 366–383 — Bipartite NLS remapped to catalog numbering
+
+function: Muñoz-Fontela et al. 2003 printed the LANA2 NLS as 367RRHERPTTRRIRHRKLRS384 and mutated basic residues in that sequence. On catalog F5HIC6 the printed sequence RRHERPTTRRIRHRKLRS occupies 366–383, one residue earlier than the paper numbers. This window uses the printed sequence on catalog numbering.
+
+homologNote: ORF73/LANA1 is a different protein and is not overlaid.
 
 homologNote: No homolog window. Confidence `predicted`.
 
@@ -86,13 +107,16 @@ vIRF-3 / LANA2 interferes with IRF3/IRF7 transactivation and MHC class II presen
 
 - Homolog call is none.
 - No experimental structure.
-- No residue-level Skp2 or USP7 map was read here.
+- Baresova et al. 2012 named the c-Myc/Skp2 window 346–455. No USP7 residue map was read here.
+- Muñoz-Fontela et al. 2003 paper numbers 367–384 are one residue later than the printed NLS sequence on catalog F5HIC6.
 - Thin residue literature.
 - Current trio JSON sections are UniProt seeds with empty function text.
 
 ## Citations
 
 - Baresova et al. 2012. Kaposi sarcoma-associated herpesvirus vIRF-3 protein binds to F-box of Skp2 protein and acts as a regulator of c-Myc protein function and stability. J Biol Chem 287:16199–16208. DOI 10.1074/jbc.m111.335216. PMID 22453922.
+- Joo et al. 2007. Inhibition of interferon regulatory factor 7 (IRF7)-mediated interferon signal transduction by the Kaposi's sarcoma-associated herpesvirus viral IRF homolog vIRF3. J Virol 81:8282–8292. DOI 10.1128/jvi.00235-07. PMID 17522209.
+- Muñoz-Fontela et al. 2003. Characterization of the bipartite nuclear localization signal of protein LANA2 from Kaposi's sarcoma-associated herpesvirus. Biochem J 374:545–550. DOI 10.1042/bj20021890. PMID 12767255.
 - Lubyova & Pitha 2000. Characterization of a novel human herpesvirus 8-encoded protein, vIRF-3, that shows homology to viral and cellular interferon regulatory factors. J Virol 74:8194–8201. DOI 10.1128/jvi.74.17.8194-8201.2000. PMID 10933732.
 - Xiang et al. 2018. Human herpesvirus 8 interferon regulatory factors 1 and 3 mediate replication and latency activities via interactions with USP7 deubiquitinase. J Virol 92:e02003-17. DOI 10.1128/jvi.02003-17. PMID 29343584.
 - Zuo et al. 2013. Kaposi's sarcoma-associated herpesvirus-encoded viral IRF3 modulates major histocompatibility complex class II (MHC-II) antigen presentation through MHC-II transactivator-dependent and -independent mechanisms. J Virol 87:5340–5350. DOI 10.1128/jvi.00250-13. PMID 23449805.

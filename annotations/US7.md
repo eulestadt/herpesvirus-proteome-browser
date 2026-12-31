@@ -41,13 +41,18 @@ None on a P06487 structure. Fc is a ligand of the gE–gI complex; 2GJ7 ATOM rec
 | signal | 1–20 | Signal peptide | uniprot |
 | ecto | 21–276 | Virion-surface ectodomain | uniprot |
 | disorder | 200–261 | Disordered ectodomain stretch | uniprot |
+| stalk221 | 221–227 | Stalk repeat 221–227 deleted in the soluble gI construct | literature |
 | tm | 277–297 | Transmembrane helix | uniprot |
 | ctail | 298–390 | Cytoplasmic tail | uniprot |
 | cdis | 334–390 | Disordered cytoplasmic stretch | uniprot |
 
 ### all sections
 
-function: UniProt topology. Whole-protein papers establish gI as the gE partner for Fc binding and cell-junction sorting. No published mutant or structure was found that cuts gI into experimental residue windows.
+function: UniProt topology. Whole-protein papers establish gI as the gE partner for Fc binding and cell-junction sorting. Nested stalk221 records the Sprague et al. 2004 deletion of residues 221–227. Basu et al. 1997 named gI windows 43–192 and 128–145 in the abstract; the full text and strain numbering were not confirmed on catalog P06487, so those windows were not landed.
+
+### stalk221 221–227 — Stalk repeat deleted in the soluble gI construct
+
+function: Sprague et al. 2004 deleted gI residues 221–227, the last copy of a seven-amino-acid XXXPSTT repeat in the putative stalk. The deletion did not affect Fc binding of the gE–gI heterodimer and increased insect-cell expression. The paper describes HSV-1 gI as 390 amino acids, matching catalog P06487. Catalog 221–227 is IPAPSTT. The soluble construct used residues 21–246 of gI.
 
 homologNote: none.
 
@@ -57,7 +62,7 @@ gI heterodimerizes with gE. The complex is an IgG Fc receptor and a cell-junctio
 
 ## Gaps
 
-- Literature is too thin for experimental gI section cuts.
+- Basu et al. 1997 Fc-mapping windows were not landed because the full text and strain numbering were not confirmed on P06487.
 - 2GJ7 paper describes gE–gI/Fc, but deposited coordinates omit gI.
 - No P06487 structure.
 

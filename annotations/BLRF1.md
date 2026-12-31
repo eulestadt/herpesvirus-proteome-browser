@@ -58,13 +58,21 @@ None.
 | --- | --- | --- | --- |
 | signal | 1–32 | Signal peptide | uniprot |
 | ecto | 33–69 | Virion-surface ectodomain | uniprot |
+| pep44 | 44–55 | Anti-gN peptide 44–55 | literature |
 | cys55 | 55 | Cys55, predicted interchain disulfide with gM | uniprot |
+| pep55 | 55–69 | Anti-gN peptide 55–69 | literature |
 | tm | 70–90 | Transmembrane helix | uniprot |
 | ctail | 91–102 | Cytoplasmic tail | uniprot |
 
 ### ecto 33–69 and cys55
 
-function: Lake et al. 1998: mature gN is 15 kDa and carries alpha 2,6-sialic acid; processing requires gM. UniProt Cys55 disulfide is HAMAP. No published EBV Cys55 mutant or glycan-site mutant was found.
+function: Lake et al. 1998: mature gN is 15 kDa and carries alpha 2,6-sialic acid; processing requires gM. The same paper named antipeptide windows 44–55 and 55–69, recorded as nested literature segments. UniProt ectodomain 33–69 and Cys55 disulfide stay UniProt. No published EBV Cys55 mutant or glycan-site mutant was found.
+
+### pep44 44–55 and pep55 55–69
+
+function: Lake et al. 1998 raised anti-gN to synthetic peptides corresponding to predicted BLRF1 residues 44–55 and 55–69. Catalog P03196 44–55 is TEAQDQFYSYTC and 55–69 is CNADTFSPSLTSFAS. Lake & Hutt-Fletcher 2000 later described the combined immunogen as residues 44–69.
+
+homologNote: No KSHV or HSV-1 peptide of this EBV sequence was used in the papers read here.
 
 homologNote: HSV-1 gN is generally not described as a typical N-glycoprotein in the same way as EBV gN; Striebinger 2016 maps HSV-1 Cys46. Koyano 2003: KSHV gN is N-glycosylated. Those are homolog results.
 
