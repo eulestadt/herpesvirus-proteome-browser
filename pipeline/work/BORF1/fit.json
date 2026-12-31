@@ -12,9 +12,9 @@
       "rmsd": 0.91
     },
     "hsv": {
-      "n": 0,
-      "rmsd": null
+      "n": 55,
+      "rmsd": 1.21
     }
   },
-  "note": "Homolog models superimposed on the Liu et al. 2020 trunk, EBV BORF1 89\u2013228 (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). The previous 163\u2013238 window was a pLDDT island. Li et al. 2020 trunk is 88\u2013228. HSV-1 UL38 has no strain-17 model in this overlay yet."
+  "note": "Homolog models superimposed on the Liu et al. 2020 trunk, EBV BORF1 89\u2013228 (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). The previous 163\u2013238 window was a pLDDT island. Li et al. 2020 trunk is 88\u2013228. HSV-1 UL38 strain-17 ColabFold 1.6.3 model P32888 is superimposed on that core."
 }
