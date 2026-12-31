@@ -31,12 +31,21 @@ LITERATURE_CORES: dict[str, list[int]] = {
     "BALF5": [88, 1013],
     # BMRF1 crystal construct 1–299 (Murayama 2009); C-terminal tail omitted from the fit.
     "BMRF1": [1, 299],
+    # BLLF3 ordered crystal span (Tarbouriech 2005); motif V tail omitted from the fit.
+    "BLLF3": [4, 256],
+    # BKRF3 Géoui crystal construct.
+    "BKRF3": [25, 255],
+    # BcLF1 upper domain (Liu et al. 2020).
+    "BcLF1": [484, 1042],
+    # BALF4 modeled ectodomain (Backovic 2009 3FVC).
+    "BALF4": [42, 679],
 }
 
 LOCKED = {"BXLF1"}
 
 LIGANDS: dict[str, list[str]] = {
     "BXLF1": ["thymidine", "atp"],
+    "BLLF3": ["dump"],
 }
 
 GROUP_KEYWORDS: list[tuple[str, tuple[str, ...]]] = [

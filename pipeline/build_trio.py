@@ -614,6 +614,22 @@ def build_one(catalog: dict, gene_id: str, force: bool = False) -> None:
     }
     TRIOS.mkdir(parents=True, exist_ok=True)
     dest = TRIOS / f"{trio_id}.json"
+    if dest.exists():
+        previous = json.loads(dest.read_text())
+        if previous.get("annotation") == "literature":
+            payload["segments"] = previous.get("segments") or payload["segments"]
+            payload["annotation"] = "literature"
+            payload["hasCore"] = previous.get("hasCore", payload.get("hasCore"))
+            payload["coreGroup"] = previous.get("coreGroup", "core")
+            payload["ligands"] = previous.get("ligands") or {}
+            payload["sources"] = previous.get("sources") or payload["sources"]
+            if previous.get("fit") and payload.get("fit") and previous["fit"].get("note"):
+                payload["fit"]["note"] = previous["fit"]["note"]
+            old_seg = {r["i"]: r.get("segment") for r in previous.get("residues") or []}
+            if len(old_seg) == len(payload["residues"]):
+                for rec in payload["residues"]:
+                    if rec["i"] in old_seg and old_seg[rec["i"]]:
+                        rec["segment"] = old_seg[rec["i"]]
     dest.write_text(json.dumps(payload, separators=(",", ":")))
     print(
         "wrote",
