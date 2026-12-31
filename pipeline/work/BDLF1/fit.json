@@ -2,15 +2,19 @@
   "trioId": "BDLF1",
   "priority": "ebv",
   "core": [
-    2,
-    230
+    1,
+    191
   ],
-  "coreSource": "plddt_island",
+  "coreSource": "literature",
   "homologs": {
     "kshv": {
-      "n": 214,
-      "rmsd": 1.01
+      "n": 190,
+      "rmsd": 0.89
+    },
+    "hsv": {
+      "n": 0,
+      "rmsd": null
     }
   },
-  "note": "Homolog AlphaFold models superimposed on ebv BDLF1 core 2\u2013230 (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). Residues outside that window ride along in AlphaFold geometry."
+  "note": "Homolog models superimposed on the Liu et al. 2020 clamp plus trunk N-segment, EBV BDLF1 1\u2013191 (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). The previous 2\u2013230 window was a pLDDT island. Embracing-arm conformers ride along outside the fit. HSV-1 UL18 has no strain-17 model in this overlay yet."
 }
