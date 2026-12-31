@@ -59,7 +59,9 @@ LITERATURE_CORES: dict[str, list[int]] = {
     "BKRF2": [24, 131],
     # BORF1 trunk (Liu et al. 2020).
     "BORF1": [89, 228],
-    # BDLF1 clamp plus trunk N-segment (Liu et al. 2020).
+    # BDLF1 clamp plus trunk (Liu et al. 2020): Kabsch set 1–191 and 282–299.
+    # Catalog stores [1, 191] because LITERATURE_CORES is one contiguous pair;
+    # 1–299 would include embracing arm 192–281, which stays outside the fit.
     "BDLF1": [1, 191],
     # BVRF2 assemblin crystal (Buisson et al. 2002 1O6E).
     "BVRF2": [1, 235],

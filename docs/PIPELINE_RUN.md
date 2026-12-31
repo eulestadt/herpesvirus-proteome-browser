@@ -133,7 +133,7 @@ HSV-1 strain-17 ColabFold 1.6.3 rank-001 model P10202 was ingested with `pipelin
 
 | Gene | UniProt | Trio | Mean pLDDT | Fit n / RMSD |
 | --- | --- | --- | ---: | --- |
-| UL18 | P10202 | BDLF1 | 81.57 | HSV 134 Cα / 1.61 Å (KSHV unchanged 190 / 0.89); literature core 1–191 |
+| UL18 | P10202 | BDLF1 | 81.57 | HSV 141 Cα / 1.68 Å (KSHV 208 / 0.87); literature clamp plus trunk 1–191 and 282–299 |
 
 ## HSV-1 ColabFold ingest — 2026-12-31 (UL53)
 
@@ -546,3 +546,7 @@ The BGLF1 overlay core was moved from full-length 1–507 to the EBV residues wi
 ## BBRF1 portal core refit — 2026-12-31
 
 The BBRF1 overlay core was moved from stem plus clip plus β-hairpin 253–515 to the EBV residues with deposited Cα on Li et al. 2020 PDB 7BQT chain A. That chain has 405 Cα, envelope 18–571, modeled segments 18–92, 96–287, and 434–571, and unmodeled gaps 93–95 and 288–433. Residues 1–17 and 572–613 are absent. Crown 572–577 is not modeled. DBREF lists 1–613. The previous clip omission 285–432 did not match the deposit: residues 285–287 have Cα and residue 433 has no Cα. The Kabsch fit uses the deposited modeled set and omits those gaps. 18–571 is the envelope, not a fully modeled chain. Contiguous 18–571, paper crown through 577, GD1 6RVR/6RVS, and HSV-1 UL6 9OP4/9OP5/9OP8/9OPB/9OPC/9OPV chains were not used. Those 9OP* chains map to H9E912, not catalog P10190. The existing BBRF1 MSA plus iterative 3.5 Å Cα Kabsch on the 7BQT chain A modeled set produced KSHV ORF43 345 Cα / 1.11 Å and HSV-1 UL6 304 Cα / 1.56 Å. Previous 253–515 fits with clip 285–432 omitted were KSHV 84 / 1.35 and HSV 73 / 0.75. The landed HSV-1 UL6 ColabFold model P10190 was kept. Literature segments, function text, annotation badge, and empty ligands were kept. `annotations/*.md` and `lib/citations.ts` were not edited. BFRF3 was not overlaid. BXLF1 was not rebuilt. Locked BXLF1 remains KSHV 263 / 0.93 and HSV 170 / 1.44.
+
+## BDLF1 clamp-plus-trunk core refit — 2026-12-31
+
+The BDLF1 overlay core was moved from Liu et al. 2020 clamp plus trunk N-segment 1–191 to clamp plus trunk 1–191 and 282–299. Liu et al. 2020 names trunk as 90–191 and 282–299. Embracing arm 192–281 is the conformer-variable domain and stayed outside the Kabsch fit. Full-chain 1–299 was not used. Liu 6W2D BDLF1 chains k/m/p/r have 299 Cα, continuous 1–299; DBREF lists 1–301; residues 300–301 are absent and were not added to the core. Catalog and trio `fit.core` still store `[1, 191]` because the schema is one contiguous pair; the note records that the Kabsch set is 1–191 and 282–299, not 1–299. The existing BDLF1 MSA plus iterative 3.5 Å Cα Kabsch on 1–191 and 282–299 produced KSHV ORF26 208 Cα / 0.87 Å and HSV-1 UL18 141 Cα / 1.68 Å. Previous 1–191 fits were KSHV 190 / 0.89 and HSV 134 / 1.61. HSV-1 UL18 6CGR Tri2 maps to G8H8D9, not catalog P10202, and was not copied. The landed UL18 ColabFold model was kept. Literature segments, function text, citations, annotation badge, and empty ligands were kept. `annotations/*.md` and `lib/citations.ts` were not edited. BALF2 remains NTD 9–981. BORF1 remains Liu trunk 89–228. BXLF1 was not rebuilt. Locked BXLF1 remains KSHV 263 / 0.93 and HSV 170 / 1.44.
