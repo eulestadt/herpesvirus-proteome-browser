@@ -135,6 +135,15 @@ HSV-1 strain-17 ColabFold 1.6.3 rank-001 model P10202 was ingested with `pipelin
 | --- | --- | --- | ---: | --- |
 | UL18 | P10202 | BDLF1 | 81.57 | HSV 134 Cα / 1.61 Å (KSHV unchanged 190 / 0.89); literature core 1–191 |
 
+## HSV-1 ColabFold ingest — 2026-12-31 (UL53)
+
+HSV-1 strain-17 ColabFold 1.6.3 rank-001 model P68331 was ingested as a single unfitted chain. The sequence matched the catalog strain-17 FASTA (338 aa, mean Cα pLDDT 69.52). Homolog edges were not changed. BXLF1 was not rebuilt. UL53 envelope literature, citations, segments, and the literature annotation badge were kept. UL23 was not touched.
+
+| Gene | UniProt | Trio | Mean pLDDT | Fit n / RMSD |
+| --- | --- | --- | ---: | --- |
+| UL53 | P68331 | UL53 | 69.52 | no homolog fit (HSV singleton) |
+
+Mean pLDDT is the mean of Cα B-factors. Locked BXLF1 remains KSHV 263 / 0.93 and HSV 170 / 1.44.
 
 ## Next
 
