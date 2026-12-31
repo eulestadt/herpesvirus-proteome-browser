@@ -226,8 +226,62 @@ Unique chains stay unfitted. Overlay coordinates were not recomputed. Published 
 
 Remaining overlay pLDDT islands with no EBV experimental cut were left unchanged: BALF3 543–636 (KSHV 90 / 0.52), BBRF3 114–294 (KSHV 181 / 0.57), BGRF1 524–628 (KSHV 105 / 0.40), BGLF2 7–186 (KSHV 140 / 1.20, HSV 66 / 1.59), BOLF1 836–936 (KSHV 83 / 1.50), BXRF1 104–196 (KSHV 86 / 1.05, HSV 62 / 1.22), BGLF4 37–425 (KSHV 330 / 1.16), BaRF1 4–275 (KSHV 272 / 0.69, HSV 263 / 0.99). HSV homolog crystal cuts were not copied onto those EBV chains.
 
+## Current status — 2026-12-31
+
+Verified from `public/data/catalog.json` and `public/data/trios/*.json` on this tree.
+
+- Catalog: 250 genes, 171 trios. Every trio has non-empty segment function text.
+- Trio annotation badges: 163 `literature`, 8 `uniprot`. Uniprot-badged trios: BCRF2, BWRF1_A0ACM8RH28, BWRF1_A0ACM8RH29, BWRF1_A0ACM8RH30, BWRF1_A0ACM8RH31, BWRF1_A0ACM8RH32, BWRF1_A0ACM8RH33, LF1.
+- Locked BXLF1: KSHV 263 / 0.93 and HSV 170 / 1.44. Ligands: thymidine and ADP. EBNA1 and ORF73/LANA are not overlaid.
+- HSV-1 strain-17 models landed: 38 of 73 catalog HSV genes. Still missing: 35. The proteome model set is not finished.
+
+HSV protein `pdb` path is non-empty on these trios. Source is taken from the trio `sources` string when it names one.
+
+| Trio | HSV gene | PDB | Source if recorded |
+| --- | --- | --- | --- |
+| BBLF1 | UL11 | `/structures/BBLF1/homolog_hsv.pdb` | not named in trio sources |
+| BBRF2 | UL7 | `/structures/BBRF2/homolog_hsv.pdb` | not named in trio sources |
+| BDLF1 | UL18 | `/structures/BDLF1/homolog_hsv.pdb` | not named in trio sources |
+| BFLF2 | UL31 | `/structures/BFLF2/homolog_hsv.pdb` | ColabFold |
+| BFRF1 | UL34 | `/structures/BFRF1/homolog_hsv.pdb` | ColabFold |
+| BFRF1A | UL33 | `/structures/BFRF1A/homolog_hsv.pdb` | not named in trio sources |
+| BFRF3 | UL35 | `/structures/BFRF3/homolog_hsv.pdb` | not named in trio sources |
+| BGLF2 | UL16 | `/structures/BGLF2/homolog_hsv.pdb` | not named in trio sources |
+| BKRF2 | UL1 | `/structures/BKRF2/homolog_hsv.pdb` | not named in trio sources |
+| BLLF3 | UL50 | `/structures/BLLF3/homolog_hsv.pdb` | not named in trio sources |
+| BLRF1 | UL49.5 | `/structures/BLRF1/homolog_hsv.pdb` | ColabFold |
+| BXLF1 | UL23 | `/structures/BXLF1/homolog_hsv.pdb` | locked TK overlay (AlphaFold / Viro3D) |
+| BXRF1 | UL24 | `/structures/BXRF1/homolog_hsv.pdb` | ColabFold |
+| BaRF1 | UL40 | `/structures/BaRF1/homolog_hsv.pdb` | not named in trio sources |
+| RL1 | RL1 | `/structures/RL1/priority.pdb` | AlphaFold DB (EBI) |
+| UL14 | UL14 | `/structures/UL14/priority.pdb` | not named in trio sources |
+| UL20 | UL20 | `/structures/UL20/priority.pdb` | AlphaFold DB (EBI) |
+| UL21 | UL21 | `/structures/UL21/priority.pdb` | not named in trio sources |
+| UL3 | UL3 | `/structures/UL3/priority.pdb` | AlphaFold DB (EBI) |
+| UL4 | UL4 | `/structures/UL4/priority.pdb` | AlphaFold DB (EBI) |
+| UL43 | UL43 | `/structures/UL43/priority.pdb` | ColabFold |
+| UL45 | UL45 | `/structures/UL45/priority.pdb` | AlphaFold DB (EBI) |
+| UL49 | UL49 | `/structures/UL49/priority.pdb` | ColabFold |
+| UL51 | UL51 | `/structures/UL51/priority.pdb` | ColabFold |
+| UL53 | UL53 | `/structures/UL53/priority.pdb` | ColabFold |
+| UL55 | UL55 | `/structures/UL55/priority.pdb` | not named in trio sources |
+| UL56 | UL56 | `/structures/UL56/priority.pdb` | AlphaFold DB (EBI) |
+| US1 | US1 | `/structures/US1/priority.pdb` | ColabFold |
+| US10 | US10 | `/structures/US10/priority.pdb` | AlphaFold DB (EBI) |
+| US11 | US11 | `/structures/US11/priority.pdb` | AlphaFold DB (EBI) |
+| US12 | US12 | `/structures/US12/priority.pdb` | AlphaFold DB (EBI) |
+| US2 | US2 | `/structures/US2/priority.pdb` | AlphaFold DB (EBI) |
+| US4 | US4 | `/structures/US4/priority.pdb` | ColabFold |
+| US5 | US5 | `/structures/US5/priority.pdb` | existing strain-17 model kept |
+| US6 | US6 | `/structures/US6/priority.pdb` | ColabFold |
+| US7 | US7 | `/structures/US7/priority.pdb` | ColabFold |
+| US8.5 | US8.5 | `/structures/US8.5/priority.pdb` | AlphaFold DB (EBI) |
+| US9 | US9 | `/structures/US9/priority.pdb` | AlphaFold DB (EBI) |
+
+HSV genes whose trio HSV `pdb` path is still empty: RL2, RS1, UL2, UL5, UL6, UL8, UL9, UL10, UL12, UL13, UL15, UL17, UL19, UL22, UL25, UL26, UL27, UL28, UL29, UL30, UL32, UL36, UL37, UL38, UL39, UL41, UL42, UL44, UL46, UL47, UL48, UL52, UL54, US3, US8.
+
 ## Next
 
-1. Literature cores for polymerase, MCP, gB, CHPK, and other enzymes.
-2. HSV-1 models from ColabFold or an AF accession that exists (strain 17 is absent from the current EBI prediction API).
-3. Function sentences + DOIs — not this pipeline.
+1. Literature cores are already recorded in trio `fit.note` for several overlays, including polymerase BALF5, MCP BcLF1, and gB BALF4. Remaining overlay windows whose notes still say no published cut include BGLF4 (CHPK), BaRF1, BGLF2, BXRF1, BOLF1, and BGRF1.
+2. HSV-1 strain-17 models are still missing for the 35 genes listed above.
+3. Function sentences are already present on all 171 trios. Further literature refinement is annotation work, not this pipeline.
