@@ -618,6 +618,8 @@ def build_one(catalog: dict, gene_id: str, force: bool = False) -> None:
         previous = json.loads(dest.read_text())
         if previous.get("annotation") == "literature":
             payload["segments"] = previous.get("segments") or payload["segments"]
+            if previous.get("segmentsByPriority"):
+                payload["segmentsByPriority"] = previous["segmentsByPriority"]
             payload["annotation"] = "literature"
             payload["hasCore"] = previous.get("hasCore", payload.get("hasCore"))
             payload["coreGroup"] = previous.get("coreGroup", "core")
