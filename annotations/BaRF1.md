@@ -18,9 +18,9 @@ Reciprocal RNR small-subunit positional orthologs.
 
 Sources for the pairing:
 
-- ICTV Orthoherpesviridae Table 2: ribonucleotide reductase subunit 2 is UL40 (HSV-1), lost in HCMV, ORF60 (KSHV). https://ictv.global/report/chapter/orthoherpesviridae/orthoherpesviridae. DOI 10.1099/jgv.0.001673.
-- Gibson et al. 1984: the EBV 38K-homolog gene is the HSV RNR small-subunit counterpart. DOI 10.1093/nar/12.12.5087.
-- Zmasek et al. 2019 DAIO Table 2 lists the large-subunit SOG UL39 / BORF2 / ORF61. This pass did not find a separate DAIO row for the small subunit in the extracted table. Pairing of BaRF1 / ORF60 / UL40 therefore uses ICTV, Gibson 1984, and UniProt recommended-name identity, not a DAIO small-subunit row.
+- ICTV Orthoherpesviridae Table 2: ribonucleotide reductase subunit 2 is UL40 (HSV-1), lost in HCMV, ORF60 (KSHV). Gatherer et al. 2021. DOI 10.1099/jgv.0.001673.
+- Gibson, Stockwell, Ginsburg & Barrell 1984: two EBV early genes are homologous to the HSV 140K and 38K ribonucleotide-reductase proteins. DOI 10.1093/nar/12.12.5087. PMID 6330697.
+- Zmasek et al. 2019 DAIO Table 2 lists the large-subunit SOG UL39 / BORF2 / ORF61. This pass did not find a separate DAIO row for the small subunit. Pairing of BaRF1 / ORF60 / UL40 uses ICTV, Gibson et al. 1984, and UniProt recommended-name identity.
 
 MSA identity / similarity (`pipeline/work/BaRF1/msa.afa`, ungapped columns, BLOSUM62 > 0):
 
@@ -30,71 +30,71 @@ MSA identity / similarity (`pipeline/work/BaRF1/msa.afa`, ungapped columns, BLOS
 
 ## Domain / core cut
 
-No current experimental structure of BaRF1, ORF60, or UL40. RCSB UniProt searches for P0CAP6, F5HAW0, and P10224 returned no hits. PDBe best-structures returned 404 for all three.
+No current experimental structure of BaRF1, ORF60, or UL40. UniProt PDB cross-references for P0CAP6, F5HAW0, and P10224 are empty. RCSB entry lookups for 4A5E, 4A5F, and 4A5D returned 404.
 
-Retracted / obsolete: Schmitzberger et al. 2012 reported EBV R2 crystals; the paper was retracted (DOI 10.1021/cb300098t) and PDB 4A5F was obsoleted. Those coordinates are not used.
+Retracted / obsolete: Schmitzberger et al. 2012 reported EBV R2 crystals; the paper was retracted (DOI 10.1021/cb300098t) and the related PDB entries are not available. Those coordinates are not used. Residue claims that appear only in the retracted crystal paper are not treated as literature.
 
 Published experimental facts on BaRF1:
 
-- Tomter et al. 2011: recombinant EBV R2 reconstituted with Fe2+ forms a tyrosyl radical, about one radical per dimer; the dimetal/radical site is more accessible and Fe2+ affinity is lower than E. coli R2. DOI 10.1371/journal.pone.0025022. The paper text read here does not name Tyr98; UniProt P0CAP6 lists active site 98.
+- Tomter et al. 2011: recombinant EBV R2 reconstituted with Fe2+ forms a tyrosyl radical, about one radical per dimer; g1 = 2.0080; the dimetal/radical site is more accessible and Fe2+ affinity is lower than E. coli R2; hydroxyurea quenches the radical. The paper names Glu61 as the glutamate that occupies the sequence position of the common iron-coordinating aspartate in HSV-1 and mouse R2. The text read here does not name Tyr98. DOI 10.1371/journal.pone.0025022. PMID 21980375.
 - Cheng et al. 2019: BaRF1 co-IP with BORF2 does not require BORF2 residues 26–50 and is less dependent on BORF2 688–739. That is a BORF2 deletion result, not a BaRF1 residue map. DOI 10.1038/s41564-018-0284-6.
 - Shaban et al. 2022: 7RW6 has no BaRF1; the BaRF1 site is predicted opposite the A3B face. DOI 10.1126/sciadv.abm2827.
 
 Database cuts:
 
-- UniProt P0CAP6: cofactor Fe cation; active site 98; binding sites 61, 91, 94, 154, 188, 191. UniProt also lists transmembrane helix 147–167. No paper read here supports a transmembrane assignment for BaRF1. Treat 147–167 as a UniProt feature only.
-- AlphaFold of P0CAP6: longest pLDDT ≥ 70 island 4–275. Pipeline core is 4–275 (`plddt_island`).
+- UniProt P0CAP6 HAMAP: active site 98; Fe binding sites 61, 91, 94, 154, 188, 191; transmembrane helix 147–167. Evidence codes are ECO:0000255 HAMAP-Rule MF_04028, not an EBV crystal. No paper read here supports a transmembrane assignment.
+- B95-8 sequence: Glu61, Glu91, His94, Tyr98, Glu154, Glu188, His191. C-terminus MLVVDDL.
+- AlphaFold of P0CAP6: longest pLDDT ≥ 70 island 4–275. Pipeline core is 4–275, labeled pLDDT island.
 
-Recommended overlay core for a later rebuild: EBV 4–275, labeled pLDDT island, because no experimental domain cut exists. Omit the C-terminal tail 276–302 from a later Kabsch fit if the tail is the low-pLDDT stretch.
+Overlay core stays EBV 4–275. No published BaRF1 domain cut exists. Do not refit.
 
 ## Ligands
 
-None. No current RCSB complex. Do not seat iron, hydroxyurea, or a retracted crystal ligand.
+None. No current RCSB complex. Do not seat iron, hydroxyurea, or a retracted crystal ligand. Tomter et al. 2011 used hydroxyurea as a radical scavenger in solution, not as a deposited complex.
 
 ## Sections (EBV numbering)
 
 | id | EBV | title | confidence |
 | --- | --- | --- | --- |
+| chain | 1–302 | BaRF1 RNR small subunit | literature |
 | ntip | 1–3 | N-terminal tip before the pLDDT island | predicted |
 | body-n | 4–60 | Core before Glu61 | predicted |
-| e61 | 61 | Glu61, UniProt binding site | uniprot |
-| iron | 62–97 | Approach to the radical tyrosine | uniprot |
+| e61 | 61 | Glu61, named by Tomter et al. 2011 | literature |
+| fe1 | 91–94 | UniProt Fe ligands Glu91 and His94 | uniprot |
 | y98 | 98 | Tyr98, UniProt active site | uniprot |
-| mid | 99–275 | Core after Tyr98 | predicted |
+| fe2 | 154 | UniProt Fe ligand Glu154 | uniprot |
+| fe3 | 188–191 | UniProt Fe ligands Glu188 and His191 | uniprot |
 | ctail | 276–302 | Low-pLDDT C-terminal tail | predicted |
 | r1bind | 296–302 | C-terminal seven residues | predicted |
 
-### ntip 1–3 and body-n 4–60
+### chain 1–302
 
-function: No published BaRF1 point mutant in 1–60 was read. Pipeline island starts at 4. UniProt chain starts at 1.
+function: Gibson, Stockwell, Ginsburg & Barrell 1984 paired the EBV gene with the HSV 38K ribonucleotide-reductase protein. Tomter et al. 2011 reconstituted a tyrosyl radical in recombinant EBV R2 and quenched it with hydroxyurea. Cheng et al. 2019 used BaRF1 as the BORF2 partner. No EBV paper read here measured CDP reduction by a purified BORF2–BaRF1 complex.
 
-homologNote: MSA pairs EBV 1–60 with KSHV 1–63 and HSV 31–93. UL40 has an N-terminal extension relative to BaRF1.
+### e61 61
 
-### e61 61, iron 62–97, y98 98
+function: Tomter et al. 2011: EBV R2 has Glu61 in the sequence position of the common iron-coordinating aspartate of HSV-1 and mouse R2. Sequence at 61 is E. No published Glu61 mutant was read. The retracted 2012 crystal description is not used.
 
-function: UniProt P0CAP6 lists Glu61 as a binding site and Tyr98 as the active site. Sequence at 61 is E and at 98 is Y. Tomter et al. 2011 measured the EBV R2 tyrosyl radical and iron reconstitution without naming those residue numbers in the text read here. Do not import the retracted 2012 crystal description of Glu61.
+homologNote: MSA pairs EBV Glu61 with KSHV Glu64 and HSV Asp94. The HSV aspartate is the comparator named by Tomter et al. 2011, not an EBV residue.
 
-homologNote: MSA pairs EBV Glu61 with KSHV Glu64 and HSV Asp94. EBV Tyr98 pairs with KSHV Tyr101 and HSV Tyr131. Filatov et al. 1992 showed that HSV R2 can form a tyrosyl radical after C-terminal truncation; that is an HSV paper. DOI 10.1016/S0021-9258(19)49608-7.
+### y98 98
 
-### mid 99–275 and ctail 276–302
+function: UniProt P0CAP6 lists Tyr98 as the active site (HAMAP). Sequence at 98 is Y. Tomter et al. 2011 measured the EBV R2 tyrosyl radical without naming Tyr98 in the text read here.
 
-function: UniProt binding sites 154, 188, 191 fall in the mid window. AlphaFold pLDDT drops below 50 from 277. No published BaRF1 C-terminal truncation paper was found.
+### r1bind 296–302
 
-homologNote: Filatov et al. 1992: deleting the seven C-terminal residues GAVVNDL of HSV R2 abolishes R1 binding and enzyme activity while radical formation remains. Strain 17 UL40 ends GAVVNDL. BaRF1 ends MLVVDDL; ORF60 ends CVTDDL. MSA pairs EBV 296–302 with KSHV 299–305 and HSV 334–340. The Filatov result is HSV numbering.
+function: No published BaRF1 C-terminal truncation was found. BaRF1 ends MLVVDDL.
 
-## Whole-protein EBV function
-
-BaRF1 is the EBV RNR small subunit (Gibson et al. 1984; UniProt P0CAP6). Tomter et al. 2011 reconstituted a tyrosyl radical in recombinant EBV R2. Cheng et al. 2019 used BaRF1 as the BORF2 partner in co-IP mapping. No EBV paper read here measured CDP reduction by a purified BORF2–BaRF1 complex.
+homologNote: Filatov et al. 1992: deleting HSV R2 C-terminal GAVVNDL abolishes R1 binding and enzyme activity while radical formation remains. That cut is HSV numbering. ORF60 ends CVTDDL.
 
 ## Gaps
 
 - No current experimental structure.
-- Retracted 2012 crystal paper and obsolete PDB 4A5F are excluded.
+- Retracted 2012 crystal paper and unavailable PDB entries are excluded.
 - UniProt transmembrane 147–167 is unsupported by the papers read here.
-- Tomter 2011 did not name Tyr98 in the extracted text.
+- Tomter et al. 2011 named Glu61 and did not name Tyr98.
 - No published BaRF1 C-terminal truncation.
 - Pipeline core 4–275 is a pLDDT island.
-- Zmasek 2019 extracted table did not list the small-subunit SOG.
 
 ## Citations
 
@@ -102,7 +102,7 @@ BaRF1 is the EBV RNR small subunit (Gibson et al. 1984; UniProt P0CAP6). Tomter 
 - Filatov, Ingemarson, Gräslund & Thelander 1992. J Biol Chem 267:15816–15822. DOI 10.1016/S0021-9258(19)49608-7. PMID 1322407. HSV comparator only.
 - Gatherer et al. 2021. DOI 10.1099/jgv.0.001673.
 - Gibson, Stockwell, Ginsburg & Barrell 1984. DOI 10.1093/nar/12.12.5087. PMID 6330697.
-- Schmitzberger, Gurmu, Dahlroth et al. 2012. Retraction notice. ACS Chem Biol. DOI 10.1021/cb300098t. Cited only as a retracted structure report.
+- Schmitzberger et al. 2012. Retraction notice. DOI 10.1021/cb300098t. Cited only as a retracted structure report.
 - Shaban et al. 2022. DOI 10.1126/sciadv.abm2827. PMID 35476445.
-- Tomter, Zoppellaro, Schmitzberger, Andersen, Barra, Engman, Nordlund & Andersson 2011. PLoS One 6:e25022. DOI 10.1371/journal.pone.0025022. PMID 21980375.
+- Tomter et al. 2011. PLoS One 6:e25022. DOI 10.1371/journal.pone.0025022. PMID 21980375.
 - Zmasek et al. 2019. DOI 10.1016/j.virol.2019.01.005.

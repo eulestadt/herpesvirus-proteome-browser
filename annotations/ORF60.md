@@ -6,7 +6,7 @@ This file is KSHV-priority.
 
 ## Homolog call
 
-Same RNR small-subunit set as BaRF1.md. ICTV Table 2 names ORF60 as gammaherpesvirus RNR subunit 2. Gibson 1984 is the EBV–HSV homology paper. Wang et al. 2010 treat ORF60 as the KSHV RNR small-subunit gene. DOI 10.1099/jgv.0.001673; DOI 10.1093/nar/12.12.5087; DOI 10.1016/j.virol.2009.11.031.
+Same RNR small-subunit set as BaRF1.md. ICTV Table 2 names ORF60 as gammaherpesvirus RNR subunit 2. Gibson, Stockwell, Ginsburg & Barrell 1984 is the EBV–HSV homology paper. Wang et al. 2010 treat ORF60 as the KSHV RNR small-subunit gene. DOI 10.1099/jgv.0.001673; DOI 10.1093/nar/12.12.5087; DOI 10.1016/j.virol.2009.11.031.
 
 MSA identity / similarity:
 
@@ -15,11 +15,13 @@ MSA identity / similarity:
 
 ## Domain / core cut
 
-No deposited ORF60 structure. RCSB search for F5HAW0 returned no hits. Gurmu, Dahlroth, Haas et al. 2010 reported ORF60 crystals diffracting to 2.0 Å and did not deposit a released model in the RCSB search done here. DOI 10.1107/S1744309110016052. Crystallization is not a coordinate set.
+No deposited ORF60 structure. UniProt F5HAW0 has no PDB cross-reference. Gurmu, Dahlroth, Haas, Nordlund & Erlandsen 2010 crystallized ORF60 after in situ chymotrypsin proteolysis; crystals diffracted to 2.0 Å, space group P21, two molecules in the asymmetric unit. DOI 10.1107/S1744309110016052. PMID 20516613. No released model was found. Crystallization is not a coordinate set and is not a residue cut.
 
-UniProt F5HAW0: Fe cation; active site 101; binding sites 64, 94, 97, 157, 191, 194; transmembrane helix 150–170. No paper read here supports a transmembrane assignment.
+Wang, Chen, Chen et al. 2010: ORF50 activates the ORF60 promoter through a 40-bp region; YY1 and Sp1/Sp3 binding may contribute to repression or activation. That paper measures transcription, not enzyme chemistry.
 
-Recommended overlay core if KSHV is priority: ORF60 3–279, the AlphaFold pLDDT ≥ 70 island on the KSHV model in this repo, labeled pLDDT island.
+UniProt F5HAW0 HAMAP: active site 101; Fe binding sites 64, 94, 97, 157, 191, 194; transmembrane helix 150–170. No paper read here supports a transmembrane assignment. Sequence at 101 is Y. C-terminus CVTDDL.
+
+No published ORF60 radical spectroscopy or point mutant was read. Do not copy Tomter et al. 2011 EBV Glu61 onto ORF60 as a KSHV measurement. MSA pairs KSHV Glu64 with EBV Glu61.
 
 ## Ligands
 
@@ -29,19 +31,17 @@ None.
 
 | id | KSHV | title | confidence |
 | --- | --- | --- | --- |
-| ntip | 1–2 | N-terminal tip | predicted |
-| body | 3–100 | Core before Tyr101 | predicted |
+| chain | 1–305 | ORF60 RNR small subunit | literature |
 | y101 | 101 | Tyr101, UniProt active site | uniprot |
-| mid | 102–279 | Core after Tyr101 | predicted |
-| ctail | 280–305 | C-terminal tail | predicted |
+| ctail | 299–305 | C-terminal tail | predicted |
 
-function: UniProt lists Tyr101 as the active site. Sequence at 101 is Y. Wang et al. 2010 measured ORF60 transcription, not enzyme chemistry. No KSHV radical spectroscopy paper was read.
+function: Wang et al. 2010 identify ORF60 as the KSHV RNR small subunit and map ORF50-responsive transcription. Gurmu et al. 2010 crystallized the protein and did not deposit coordinates. UniProt lists Tyr101 as the active site. No KSHV radical paper was read.
 
-homologNote: MSA pairs KSHV Tyr101 with EBV Tyr98 and HSV Tyr131. Filatov et al. 1992 C-terminal GAVVNDL result is HSV. ORF60 ends CVTDDL.
+homologNote: MSA pairs KSHV Tyr101 with EBV Tyr98 and HSV Tyr131. Filatov et al. 1992 C-terminal GAVVNDL result is HSV. Tomter et al. 2011 Glu61 result is EBV.
 
 ## Gaps
 
-- Gurmu 2010 crystals have no released RCSB model in this search.
+- Gurmu et al. 2010 crystals have no released RCSB model.
 - No ORF60 enzyme paper with residue mutants was read.
 - UniProt transmembrane 150–170 is unsupported by the papers read here.
 
@@ -49,6 +49,6 @@ homologNote: MSA pairs KSHV Tyr101 with EBV Tyr98 and HSV Tyr131. Filatov et al.
 
 - Filatov et al. 1992. DOI 10.1016/S0021-9258(19)49608-7. HSV comparator only.
 - Gatherer et al. 2021. DOI 10.1099/jgv.0.001673.
-- Gibson et al. 1984. DOI 10.1093/nar/12.12.5087.
-- Gurmu, Dahlroth, Haas, Nordlund & Erlandsen 2010. Acta Crystallogr Sect F 66:734–737. DOI 10.1107/S1744309110016052. Crystallization only.
-- Wang, Chen & Chen 2010. DOI 10.1016/j.virol.2009.11.031.
+- Gibson, Stockwell, Ginsburg & Barrell 1984. DOI 10.1093/nar/12.12.5087.
+- Gurmu, Dahlroth, Haas, Nordlund & Erlandsen 2010. Acta Crystallogr Sect F 66:734–737. DOI 10.1107/S1744309110016052. PMID 20516613.
+- Wang, Chen, Chen et al. 2010. Virology 397:311–321. DOI 10.1016/j.virol.2009.11.031. PMID 19969319.
