@@ -241,7 +241,7 @@
         "hsv": "UL11"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BBLF1",
@@ -341,11 +341,15 @@
         "hsv": "UL7"
       },
       "hasCore": true,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BBRF2",
-      "homologSource": "UniProt recommended name identity: cytoplasmic envelopment protein 1"
+      "homologSource": "UniProt recommended name identity: cytoplasmic envelopment protein 1",
+      "core": [
+        17,
+        278
+      ]
     },
     {
       "virus": "ebv",
@@ -699,7 +703,7 @@
         "hsv": "UL16"
       },
       "hasCore": true,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BGLF2",
@@ -979,7 +983,7 @@
         "ebv": "BKRF4"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BKRF4",
@@ -1094,7 +1098,7 @@
         "ebv": "BLRF2"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BLRF2",
@@ -1251,7 +1255,7 @@
         "hsv": "UL37"
       },
       "hasCore": true,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BOLF1",
@@ -1396,7 +1400,7 @@
         "ebv": "BRRF2"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BRRF2",
@@ -1440,7 +1444,7 @@
         "ebv": "BSRF1"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BSRF1",
@@ -2260,7 +2264,7 @@
         "hsv": "UL11"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BBLF1",
@@ -2327,7 +2331,7 @@
         "hsv": "UL14"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "UL14",
@@ -2373,7 +2377,7 @@
         "hsv": "UL16"
       },
       "hasCore": true,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BGLF2",
@@ -2507,7 +2511,7 @@
         "hsv": "UL21"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "UL21",
@@ -2897,7 +2901,7 @@
         "hsv": "UL37"
       },
       "hasCore": true,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BOLF1",
@@ -3115,7 +3119,7 @@
         "hsv": "UL46"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "UL46",
@@ -3136,7 +3140,7 @@
         "hsv": "UL47"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "UL47",
@@ -3157,7 +3161,7 @@
         "hsv": "UL48"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "UL48",
@@ -3178,7 +3182,7 @@
         "hsv": "UL49"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "UL49",
@@ -3268,7 +3272,7 @@
         "hsv": "UL51"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "UL51",
@@ -3356,7 +3360,7 @@
         "hsv": "UL55"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "UL55",
@@ -3423,7 +3427,7 @@
         "hsv": "UL7"
       },
       "hasCore": true,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BBRF2",
@@ -4079,7 +4083,10 @@
       },
       "hasCore": false,
       "annotation": "literature",
-      "ligands": ["bid", "puma"],
+      "ligands": [
+        "bid",
+        "puma"
+      ],
       "locked": false,
       "trioId": "ORF16",
       "homologSource": null
@@ -4477,7 +4484,7 @@
         "hsv": "UL16"
       },
       "hasCore": true,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BGLF2",
@@ -4588,7 +4595,7 @@
         "hsv": "UL11"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BBLF1",
@@ -4678,7 +4685,7 @@
         "hsv": "UL7"
       },
       "hasCore": true,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BBRF2",
@@ -4812,7 +4819,7 @@
         "kshv": "ORF48"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "ORF48",
@@ -4876,7 +4883,7 @@
         "kshv": "ORF52"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "ORF52",
@@ -4943,7 +4950,7 @@
         "kshv": "ORF55"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "ORF55",
@@ -5148,7 +5155,7 @@
         "hsv": "UL37"
       },
       "hasCore": true,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BOLF1",
