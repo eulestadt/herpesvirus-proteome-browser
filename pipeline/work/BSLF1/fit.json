@@ -10,7 +10,11 @@
     "kshv": {
       "n": 500,
       "rmsd": 2.01
+    },
+    "hsv": {
+      "n": 203,
+      "rmsd": 2.14
     }
   },
-  "note": "Homolog structure map: KSHV AlphaFold superimposed on EBV BSLF1 2\u2013835, the MSA map of HSV-1 UL52 15\u20131045 modeled in PDB 9NQP (Baranovskiy et al. 2025; C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). This is not an EBV crystal. The previous 125\u2013298 window was a pLDDT island inside the mapped N-terminal domain. Residues 1 and 836\u2013874 ride along outside the fit. HSV-1 UL52 has no strain-17 model in this overlay yet."
+  "note": "Homolog structure map: KSHV AlphaFold superimposed on EBV BSLF1 2\u2013835, the MSA map of HSV-1 UL52 15\u20131045 modeled in PDB 9NQP (Baranovskiy et al. 2025; C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). This is not an EBV crystal. The previous 125\u2013298 window was a pLDDT island inside the mapped N-terminal domain. Residues 1 and 836\u2013874 ride along outside the fit. HSV-1 UL52 strain-17 ColabFold model (P10236, mean pLDDT 76.06) was superimposed on the existing core 2\u2013835."
 }
