@@ -181,6 +181,18 @@ export const CITATIONS: Citation[] = [
     full: "Kiehl A, Dorsky DI. Bipartite DNA-binding region of the Epstein-Barr virus BMRF1 product essential for DNA polymerase accessory function. J Virol. 1995;69:1669–1677.",
     doi: "10.1128/jvi.69.3.1669-1677.1995",
   },
+  {
+    id: "hellert-2015",
+    patterns: ["Hellert et al. 2015", "Hellert 2015"],
+    full: "Hellert J. et al. The 3D structure of Kaposi sarcoma herpesvirus LANA C-terminal domain bound to DNA. Proc Natl Acad Sci U S A. 2015;112:6694–6699.",
+    doi: "10.1073/pnas.1421804112",
+  },
+  {
+    id: "domsic-2013",
+    patterns: ["Domsic et al. 2013", "Domsic 2013"],
+    full: "Domsic JF. et al. Molecular basis for oligomeric-DNA binding and episome maintenance by KSHV LANA. PLoS Pathog. 2013;9:e1003672.",
+    doi: "10.1371/journal.ppat.1003672",
+  },
 ];
 
 export function doiHref(doi: string): string {

@@ -5335,7 +5335,7 @@
         "kshv": "ORF73"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "ORF73",
