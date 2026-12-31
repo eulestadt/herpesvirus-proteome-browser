@@ -115,7 +115,7 @@ homologNote: MSA pairs EBV 114–133 with KSHV 119–137 and HSV 152–220, with
 
 ### dom2 (134–219) and bind2 (171–173)
 
-function: Tarbouriech et al. 2005: domain II is residues 117–219 and contributes motifs 1, 2, and 4. Arg171 and Ser172 take alternate conformations in the dUMP complex. UniProt P03195 lists substrate binding at 171–173 by HAMAP. No published EBV point mutant of 171–173 was read in this pass.
+function: Tarbouriech et al. 2005: domain II is residues 117–219 and contributes motifs 1, 2, and 4. Arg171 and Ser172 take alternate conformations in the dUMP complex. The paper does not name residue 173 or a 171–173 window. UniProt P03195 lists substrate binding at 171–173 by HAMAP. No published EBV point mutant of 171–173 was read in this pass.
 
 homologNote: MSA pairs EBV 134–219 with KSHV 138–226 and HSV 221–309. UniProt Q2HR78 HAMAP substrate window is 178–180; UniProt P10234 HAMAP substrate window is 260–262. Those are database features on the homologs, not EBV crystal contacts.
 
