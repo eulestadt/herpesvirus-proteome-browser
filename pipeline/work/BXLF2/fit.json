@@ -12,9 +12,9 @@
       "rmsd": 1.86
     },
     "hsv": {
-      "n": 0,
-      "rmsd": null
+      "n": 172,
+      "rmsd": 1.69
     }
   },
-  "note": "Homolog models superimposed on the Matsuura et al. 2010 3PHF modeled ectodomain, EBV BXLF2 20\u2013672 (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). Residues 1\u201319 and 673\u2013706 are outside that fit. The previous 51\u2013386 window was a pLDDT island. HSV-1 UL22 has no strain-17 model in this overlay yet. 3PHF has no deposited ligand."
+  "note": "Homolog models superimposed on the Matsuura et al. 2010 3PHF modeled ectodomain, EBV BXLF2 20\u2013672 (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). Residues 1\u201319 and 673\u2013706 are outside that fit. The previous 51\u2013386 window was a pLDDT island. HSV-1 UL22 strain-17 ColabFold model (P06477, mean pLDDT 77.18) was superimposed on the existing 3PHF ectodomain core 20\u2013672. 3PHF has no deposited ligand."
 }
