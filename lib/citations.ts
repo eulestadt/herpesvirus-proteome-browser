@@ -884,6 +884,12 @@ export const CITATIONS: Citation[] = [
     doi: "10.1016/j.jbc.2022.102012",
   },
   {
+    id: "briggs-2017",
+    patterns: ["Briggs et al. 2017", "Briggs 2017"],
+    full: "Briggs LC, Chan AWE, Davis CA, Whitelock N, Hotiana HA, Baratchian M, Bagnéris C, Selwood DL, Collins MK, Barrett TE. IKKγ-Mimetic Peptides Block the Resistance to Apoptosis Associated with Kaposi's Sarcoma-Associated Herpesvirus Infection. J Virol. 2017;91:e01170-17.",
+    doi: "10.1128/JVI.01170-17",
+  },
+  {
     id: "guasparri-2006",
     patterns: ["Guasparri et al. 2006", "Guasparri 2006"],
     full: "Guasparri I, Wu H, Cesarman E. The KSHV oncoprotein vFLIP contains a TRAF‐interacting motif and requires TRAF2 and TRAF3 for signalling. The EMBO Reports. 2006;7:114-119.",
