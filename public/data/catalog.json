@@ -733,7 +733,7 @@
         "hsv": "UL13"
       },
       "hasCore": true,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BGLF4",
