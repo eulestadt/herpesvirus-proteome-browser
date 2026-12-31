@@ -1866,7 +1866,9 @@
       },
       "hasCore": false,
       "annotation": "literature",
-      "ligands": [],
+      "ligands": [
+        "hladr1"
+      ],
       "locked": false,
       "trioId": "BZLF2",
       "homologSource": null
