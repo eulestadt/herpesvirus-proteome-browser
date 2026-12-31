@@ -24,7 +24,7 @@ The Next.js app lazy-loads pipeline artifacts. It does not rebuild them.
 
 BXLF1 is locked: overlay coordinates are copied from the TK browser, including `homolog_hsv.pdb`, `thymidine.pdb`, and `adp.pdb`. Catalog construction, MSA, Kabsch overlay, and PDB writes belong to the pipeline in `docs/COLAB_PIPELINE.md`. Locked BXLF1 remains KSHV 263 Cα / 0.93 Å and HSV 170 Cα / 1.44 Å, with ligands thymidine and ADP.
 
-`catalog.json` has 250 genes and 171 trios. Every trio JSON has non-empty segment function text. Trio annotation badges are `literature` or `uniprot`. The uniprot-badged trios are BCRF2, BWRF1_A0ACM8RH28, BWRF1_A0ACM8RH29, BWRF1_A0ACM8RH30, BWRF1_A0ACM8RH31, BWRF1_A0ACM8RH32, BWRF1_A0ACM8RH33, and LF1.
+`catalog.json` has 250 genes and 171 trios. Every trio JSON has non-empty segment function text. Trio annotation badges are `literature` or `uniprot`. The uniprot-badged trios are BWRF1_A0ACM8RH28, BWRF1_A0ACM8RH29, BWRF1_A0ACM8RH30, BWRF1_A0ACM8RH31, BWRF1_A0ACM8RH32, and BWRF1_A0ACM8RH33.
 
 HSV-1 strain-17 models are landed for 63 of 73 catalog HSV genes, including locked BXLF1 (UL23), US1, UL43, US6, UL38, UL10, US3, UL41, UL48, UL44, UL54, UL13, US8, UL25, UL32, UL12, UL26, UL6, UL47, UL17, UL46, UL15, UL8, UL28, UL22, UL9, UL5, UL27, and UL52. Unlocked trios still carry HSV sequence in the MSA when a homolog exists. These HSV genes still have an empty PDB path: RL2, RS1, UL2, UL19, UL29, UL30, UL36, UL37, UL39, and UL42. UL42 remains empty because the BMRF1 literature-core overlay failed. The proteome model set is not finished. EBNA1 and ORF73/LANA are not overlaid.
 

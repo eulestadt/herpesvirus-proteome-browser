@@ -414,7 +414,7 @@
         "ebv": "BCRF2"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BCRF2",
@@ -2087,7 +2087,7 @@
         "ebv": "LF1"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "LF1",
