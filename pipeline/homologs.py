@@ -81,6 +81,9 @@ LITERATURE_CORES: dict[str, list[int]] = {
     "BFLF1": [44, 525],
     # He et al. 2020 6LQN chain A deposited Cα envelope 17–277; gap 174–178 omitted from Kabsch. Residue 278 has no Cα.
     "BBRF2": [17, 277],
+    # BOLF1 MSA map of HSV-1 UL37N PDB 5VYL modeled Cα; homolog structure map, not an EBV crystal.
+    # Envelope 18–544; internal unmapped gaps omitted from Kabsch.
+    "BOLF1": [18, 544],
 }
 
 LOCKED = {"BXLF1"}

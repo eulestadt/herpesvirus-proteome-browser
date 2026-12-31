@@ -2,15 +2,15 @@
   "trioId": "BOLF1",
   "priority": "ebv",
   "core": [
-    836,
-    936
+    18,
+    544
   ],
-  "coreSource": "plddt_island",
+  "coreSource": "literature",
   "homologs": {
     "kshv": {
-      "n": 83,
-      "rmsd": 1.5
+      "n": 236,
+      "rmsd": 2.0
     }
   },
-  "note": "No published BOLF1 domain cut exists. Masud et al. 2019 knocked out BOLF1 without a truncation series. UniProt region 618\u20131239 is a HAMAP LTP-interaction annotation, not an EBV paper cut. Homolog models remain superimposed on the pipeline pLDDT island 836\u2013936 (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). HSV-1 UL37N 22\u2013575 is an HSV-1 crystal cut and was not transferred onto BOLF1. HSV-1 UL37 has no strain-17 model in this overlay yet."
+  "note": "Homolog structure map: KSHV ORF63 AlphaFold superimposed on the MSA map of HSV-1 UL37N modeled C\u03b1 from PDB 5VYL (502 C\u03b1; envelope 22\u2013575; modeled segments 22\u201338, 55\u2013312, 340\u2013439, 449\u2013575; gaps 39\u201354, 313\u2013339, 440\u2013448). Those HSV residues map to EBV BOLF1 envelope 18\u2013544 (418 pairs). The Kabsch set is that MSA map of 5VYL modeled C\u03b1, not an EBV crystal cut (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). Internal unmapped gaps inside 18\u2013544 were omitted from the Kabsch fit. Contiguous 18\u2013544 and HSV residue numbers 22\u2013575 were not used as the Kabsch set. This is not an EBV published domain cut. UL37 dI\u2013dIV bounds were not pasted onto BOLF1. No published BOLF1 domain cut exists. Masud et al. 2019 Virology knocked out BOLF1 without a truncation series. UniProt region 618\u20131239 is a HAMAP LTP-interaction annotation, not an EBV paper cut. The previous 836\u2013936 window was a pLDDT island. HSV-1 UL37 has no strain-17 model in this overlay yet."
 }
