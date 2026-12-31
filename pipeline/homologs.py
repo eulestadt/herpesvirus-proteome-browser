@@ -45,6 +45,8 @@ LITERATURE_CORES: dict[str, list[int]] = {
     "BBLF4": [13, 809],
     # BXLF2 3PHF modeled ectodomain (Matsuura et al. 2010).
     "BXLF2": [20, 672],
+    # BRLF1 Manet et al. 1991 dimerization window; no BRLF1 crystal exists.
+    "BRLF1": [1, 232],
 }
 
 LOCKED = {"BXLF1"}

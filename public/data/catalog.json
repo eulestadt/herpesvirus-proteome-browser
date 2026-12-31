@@ -1312,12 +1312,16 @@
         "ebv": "BRLF1",
         "kshv": "ORF50"
       },
-      "hasCore": false,
+      "hasCore": true,
       "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BRLF1",
-      "homologSource": "UniProt RTA; gammaherpesvirus-only"
+      "homologSource": "UniProt RTA; gammaherpesvirus-only",
+      "core": [
+        1,
+        232
+      ]
     },
     {
       "virus": "ebv",
@@ -4805,7 +4809,7 @@
         "ebv": "BRLF1",
         "kshv": "ORF50"
       },
-      "hasCore": false,
+      "hasCore": true,
       "annotation": "literature",
       "ligands": [],
       "locked": false,
@@ -6195,7 +6199,7 @@
         "kshv": "ORF50"
       },
       "locked": false,
-      "hasCore": false,
+      "hasCore": true,
       "group": "ie",
       "source": "UniProt RTA; gammaherpesvirus-only"
     },

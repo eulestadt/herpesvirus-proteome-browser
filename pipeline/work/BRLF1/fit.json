@@ -2,15 +2,15 @@
   "trioId": "BRLF1",
   "priority": "ebv",
   "core": [
-    162,
-    230
+    1,
+    232
   ],
-  "coreSource": "plddt_island",
+  "coreSource": "literature",
   "homologs": {
     "kshv": {
-      "n": 50,
-      "rmsd": 1.03
+      "n": 175,
+      "rmsd": 1.33
     }
   },
-  "note": "Homolog AlphaFold models superimposed on ebv BRLF1 core 162\u2013230 (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). Residues outside that window ride along in AlphaFold geometry."
+  "note": "Homolog AlphaFold models superimposed on the Manet et al. 1991 dimerization window, EBV BRLF1 1\u2013232 (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). Residues outside that window ride along in AlphaFold geometry. The previous 162\u2013230 window was a pLDDT island inside this published N-terminal region, not a paper boundary. No BRLF1 crystal exists. HSV-1 has no RTA homolog in the catalog."
 }
