@@ -10,7 +10,11 @@
     "kshv": {
       "n": 344,
       "rmsd": 1.35
+    },
+    "hsv": {
+      "n": 317,
+      "rmsd": 1.59
     }
   },
-  "note": "Homolog AlphaFold models superimposed on ebv BALF4 core 42\u2013679 (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). Residues outside that window ride along in AlphaFold geometry."
+  "note": "Homolog models superimposed on the Backovic et al. 2009 modeled ectodomain, EBV BALF4 42\u2013679 (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). Unresolved 391\u2013447 contribute only residues present in both models. HSV-1 UL27 strain-17 ColabFold model (P10211, mean pLDDT 66.94) was superimposed on the existing ectodomain core 42\u2013679."
 }
