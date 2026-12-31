@@ -151,6 +151,36 @@ export const CITATIONS: Citation[] = [
     full: "Mei Y, Messick TE, Dheekollu J, Kim HJ, Molugu S, Muñoz LJC, Moiskeenkova-Bell V, Murakami K, Lieberman PM. Cryo-EM structure and functional studies of EBNA1 binding to the family of repeats and dyad symmetry elements of Epstein-Barr virus oriP. J Virol. 2022;96.",
     doi: "10.1128/jvi.00949-22",
   },
+  {
+    id: "narita-2015",
+    patterns: ["Narita et al. 2015", "Narita 2015"],
+    full: "Narita Y. et al. A herpesvirus specific motif of Epstein-Barr virus DNA polymerase is required for the efficient lytic genome synthesis. Sci Rep. 2015;5:11767.",
+    doi: "10.1038/srep11767",
+  },
+  {
+    id: "rosemarie-2023",
+    patterns: ["Rosemarie, Kirschstein & Sugden 2023", "Rosemarie et al. 2023", "Rosemarie 2023"],
+    full: "Rosemarie Q, Kirschstein E, Sugden B. How Epstein-Barr virus induces the reorganization of cellular chromatin. mBio. 2023;14:e02686-22.",
+    doi: "10.1128/mbio.02686-22",
+  },
+  {
+    id: "tsurumi-1993-pol",
+    patterns: ["Tsurumi et al. 1993"],
+    full: "Tsurumi T. et al. Functional expression and characterization of the Epstein-Barr virus DNA polymerase catalytic subunit. J Virol. 1993;67:4651–4658.",
+    doi: "10.1128/jvi.67.8.4651-4658.1993",
+  },
+  {
+    id: "murayama-2009",
+    patterns: ["Murayama et al. 2009", "Murayama 2009"],
+    full: "Murayama K. et al. Crystal structure of Epstein-Barr virus DNA polymerase processivity factor BMRF1. J Biol Chem. 2009;284:35896–35905.",
+    doi: "10.1074/jbc.M109.051581",
+  },
+  {
+    id: "kiehl-1995",
+    patterns: ["Kiehl & Dorsky 1995", "Kiehl and Dorsky 1995", "Kiehl 1995"],
+    full: "Kiehl A, Dorsky DI. Bipartite DNA-binding region of the Epstein-Barr virus BMRF1 product essential for DNA polymerase accessory function. J Virol. 1995;69:1669–1677.",
+    doi: "10.1128/jvi.69.3.1669-1677.1995",
+  },
 ];
 
 export function doiHref(doi: string): string {

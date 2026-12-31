@@ -2,15 +2,15 @@
   "trioId": "BALF5",
   "priority": "ebv",
   "core": [
-    179,
-    417
+    88,
+    1013
   ],
-  "coreSource": "plddt_island",
+  "coreSource": "literature",
   "homologs": {
     "kshv": {
-      "n": 236,
-      "rmsd": 0.86
+      "n": 870,
+      "rmsd": 1.12
     }
   },
-  "note": "Homolog AlphaFold models superimposed on ebv BALF5 core 179\u2013417 (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). Residues outside that window ride along in AlphaFold geometry."
+  "note": "Homolog AlphaFold models superimposed on ebv BALF5 core 88\u20131013 (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). Residues outside that window ride along in AlphaFold geometry."
 }

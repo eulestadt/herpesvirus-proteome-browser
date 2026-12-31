@@ -157,11 +157,15 @@
         "hsv": "UL30"
       },
       "hasCore": true,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BALF5",
-      "homologSource": "UniProt recommended name identity: dna polymerase catalytic subunit"
+      "homologSource": "UniProt recommended name identity: dna polymerase catalytic subunit",
+      "core": [
+        88,
+        1013
+      ]
     },
     {
       "virus": "ebv",
@@ -1085,11 +1089,15 @@
         "hsv": "UL42"
       },
       "hasCore": true,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BMRF1",
-      "homologSource": "UniProt processivity factor; ViralZone replication fork"
+      "homologSource": "UniProt processivity factor; ViralZone replication fork",
+      "core": [
+        1,
+        299
+      ]
     },
     {
       "virus": "ebv",
