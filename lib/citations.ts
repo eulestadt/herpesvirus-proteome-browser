@@ -4760,6 +4760,84 @@ export const CITATIONS: Citation[] = [
     full: "Changotra H, Turk SM, Artigues A, Thakur N, Gore M, Muggeridge MI, Hutt-Fletcher LM. Epstein-Barr virus glycoprotein gM can interact with the cellular protein p32 and knockdown of p32 impairs virus. Virology. 2016;489:223–232.",
     doi: "10.1016/j.virol.2015.12.019",
   },
+  {
+    id: "lin-dai-ricciardi-1998",
+    patterns: ["Lin, Dai & Ricciardi 1998", "Lin, Dai and Ricciardi 1998", "Lin 1998"],
+    full: "Lin K, Dai CY, Ricciardi RP. Cloning and functional analysis of Kaposi’s sarcoma-associated herpesvirus DNA polymerase and its processivity factor. J Virol. 1998;72:6228–6232.",
+    doi: "10.1128/jvi.72.7.6228-6232.1998",
+  },
+  {
+    id: "chen-ciustea-ricciardi-2005",
+    patterns: ["Chen, Ciustea & Ricciardi 2005", "Chen, Ciustea and Ricciardi 2005"],
+    full: "Chen X, Ciustea M, Ricciardi RP. Processivity factor of KSHV contains a nuclear localization signal and binding domains for transporting viral DNA polymerase into the nucleus. Virology. 2005;340:183–191.",
+    doi: "10.1016/j.virol.2005.06.017",
+  },
+  {
+    id: "lee-2003-k1",
+    patterns: ["Lee et al. 2003", "Lee 2003"],
+    full: "Lee BS, Connole M, Tang Z, Harris NL, Jung JU. Structural analysis of the Kaposi’s sarcoma-associated herpesvirus K1 protein. J Virol. 2003;77:8072–8086.",
+    doi: "10.1128/jvi.77.14.8072-8086.2003",
+  },
+  {
+    id: "lee-2005-k1",
+    patterns: ["Lee et al. 2005", "Lee 2005"],
+    full: "Lee BS, Lee SH, Feng P, Chang H, Cho NH, Jung JU. Characterization of the Kaposi’s sarcoma-associated herpesvirus K1 signalosome. J Virol. 2005;79:12173–12184.",
+    doi: "10.1128/jvi.79.19.12173-12184.2005",
+  },
+  {
+    id: "lagunoff-2001",
+    patterns: ["Lagunoff et al. 2001", "Lagunoff 2001"],
+    full: "Lagunoff M, Lukac DM, Ganem D. Immunoreceptor tyrosine-based activation motif-dependent signaling by Kaposi’s sarcoma-associated herpesvirus K1 protein: effects on lytic viral replication. J Virol. 2001;75:5891–5898.",
+    doi: "10.1128/jvi.75.13.5891-5898.2001",
+  },
+  {
+    id: "kawaguchi-2003",
+    patterns: ["Kawaguchi et al. 2003", "Kawaguchi 2003"],
+    full: "Kawaguchi Y, Kato K, Tanaka M, Kanamori M, Nishiyama Y, Yamanashi Y. Conserved protein kinases encoded by herpesviruses and cellular protein kinase cdc2 target the same phosphorylation site in eukaryotic elongation factor 1δ. J Virol. 2003;77:2359–2368.",
+    doi: "10.1128/JVI.77.4.2359-2368.2003",
+  },
+  {
+    id: "tanaka-2005",
+    patterns: ["Tanaka et al. 2005", "Tanaka 2005"],
+    full: "Tanaka M, Nishiyama Y, Sata T, Kawaguchi Y. The role of protein kinase activity expressed by the UL13 gene of herpes simplex virus 1: the activity is not essential for optimal expression of UL41 and ICP0. Virology. 2005;341:301–312.",
+    doi: "10.1016/j.virol.2005.07.010",
+  },
+  {
+    id: "park-2000",
+    patterns: ["Park et al. 2000", "Park 2000"],
+    full: "Park J, Lee D, Seo T, Chung J, Choe J. Kaposi’s sarcoma-associated herpesvirus (human herpesvirus-8) open reading frame 36 protein is a serine protein kinase. J Gen Virol. 2000;81:1067–1071.",
+    doi: "10.1099/0022-1317-81-4-1067",
+  },
+  {
+    id: "liebowitz-kieff-1992",
+    patterns: ["Liebowitz & Kieff 1992", "Liebowitz and Kieff 1992", "Liebowitz 1992"],
+    full: "Liebowitz D, Kieff E. Phenotypes of Epstein-Barr virus LMP1 deletion mutants indicate transmembrane and amino-terminal cytoplasmic domains necessary for effects in B-lymphoma cells. J Virol. 1992;66:4612–4616.",
+    doi: "10.1128/jvi.66.7.4612-4616.1992",
+  },
+  {
+    id: "kaykas-sugden-2002",
+    patterns: ["Kaykas, Worringer & Sugden 2002", "Kaykas, Worringer and Sugden 2002", "Kaykas et al. 2002", "Kaykas 2002"],
+    full: "Kaykas A, Worringer K, Sugden B. LMP-1’s transmembrane domains encode multiple functions required for LMP-1’s efficient signaling. J Virol. 2002;76:11551–11560.",
+    doi: "10.1128/jvi.76.22.11551-11560.2002",
+  },
+  {
+    id: "zeng-1997",
+    patterns: ["Zeng et al. 1997", "Zeng 1997"],
+    full: "Zeng Y, Middeldorp J, Madjar JJ, Ooka T. A major DNA binding protein encoded by BALF2 open reading frame of Epstein-Barr virus (EBV) forms a complex with other EBV DNA-binding proteins: DNAase, EA-D, and DNA polymerase. Virology. 1997;239:285–295.",
+    doi: "10.1006/viro.1997.8891",
+  },
+  {
+    id: "daikoku-2005",
+    patterns: ["Daikoku et al. 2005", "Daikoku 2005"],
+    full: "Daikoku T, Kudoh A, Fujita M, Sugaya Y, Isomura H, Shirata N, Tsurumi T. Architecture of replication compartments formed during Epstein-Barr virus lytic replication. J Virol. 2005;79:3409–3418.",
+    doi: "10.1128/jvi.79.6.3409-3418.2005",
+  },
+  {
+    id: "digard-1995",
+    patterns: ["Digard et al. 1995", "Digard 1995"],
+    full: "Digard P, Williams KP, Hensley P, Coen DM, Partridge T, DeLucas LJ. Specific inhibition of herpes simplex virus DNA polymerase by helical peptides corresponding to the subunit interface. Proc Natl Acad Sci U S A. 1995;92:1456–1460.",
+    doi: "10.1073/pnas.92.5.1456",
+  },
 ];
 
 export function doiHref(doi: string): string {
