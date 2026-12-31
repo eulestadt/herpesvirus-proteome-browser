@@ -234,6 +234,16 @@ HSV-1 strain-17 ColabFold 1.6.3 rank-001 model P04288 was ingested onto BBRF3. T
 
 Mean pLDDT is the mean of Cα B-factors. Locked BXLF1 remains KSHV 263 / 0.93 and HSV 170 / 1.44.
 
+## HSV-1 ColabFold ingest — 2026-12-31 (US3)
+
+HSV-1 strain-17 ColabFold 1.6.3 rank-001 model P04413 was ingested as a single unfitted chain. The sequence matched the catalog strain-17 FASTA (481 aa, mean Cα pLDDT 73.04). Homolog edges were not changed. BXLF1 was not rebuilt. US3 literature, citations, segments, overlay note, and the literature annotation badge were kept. UL23 was not touched. UL10, UL38, BKRF3/BORF2 ligands, and the remaining HSV overlays already on main were kept.
+
+| Gene | UniProt | Trio | Mean pLDDT | Fit n / RMSD |
+| --- | --- | --- | ---: | --- |
+| US3 | P04413 | US3 | 73.04 | no homolog fit (HSV singleton) |
+
+Mean pLDDT is the mean of Cα B-factors. Locked BXLF1 remains KSHV 263 / 0.93 and HSV 170 / 1.44.
+
 ## Singleton crystal cores — 2026-12-31
 
 Unique chains stay unfitted. Overlay coordinates were not recomputed. Published crystal cuts replaced leftover pLDDT islands on three singletons. `hasCore` stays false. BXLF1, US1, and UL43 were not touched. EBNA1 was not overlaid on ORF73.
@@ -254,7 +264,7 @@ Verified from `public/data/catalog.json` and `public/data/trios/*.json` on this 
 - Trio annotation badges: 163 `literature`, 8 `uniprot`. Uniprot-badged trios: BCRF2, BWRF1_A0ACM8RH28, BWRF1_A0ACM8RH29, BWRF1_A0ACM8RH30, BWRF1_A0ACM8RH31, BWRF1_A0ACM8RH32, BWRF1_A0ACM8RH33, LF1.
 - Locked BXLF1: KSHV 263 / 0.93 and HSV 170 / 1.44. Ligands: thymidine and ADP. EBNA1 and ORF73/LANA are not overlaid.
 - Experimental ligands already on main: BALF2 zinc/ssDNA, BFLF1 zinc, BFLF2 zinc, BHRF1 Bak, BLLF3 dUMP, BVRF2 ISP, BXLF1 thymidine/ADP, K3 zinc, ORF16 Bid/Puma, ORF70 dUMP/raltitrexed, vIRF-1 DNA. This pass added BKRF3 Ugi/SAUGI plus labeled KSHV ORF46 DNA/SAUGI, and BORF2 APOBEC3Bctd.
-- HSV-1 strain-17 models landed: 40 of 73 catalog HSV genes. Still missing: 33. The proteome model set is not finished.
+- HSV-1 strain-17 models landed: 41 of 73 catalog HSV genes. Still missing: 32. The proteome model set is not finished.
 
 HSV protein `pdb` path is non-empty on these trios. Source is taken from the trio `sources` string when it names one.
 
@@ -294,6 +304,7 @@ HSV protein `pdb` path is non-empty on these trios. Source is taken from the tri
 | US11 | US11 | `/structures/US11/priority.pdb` | AlphaFold DB (EBI) |
 | US12 | US12 | `/structures/US12/priority.pdb` | AlphaFold DB (EBI) |
 | US2 | US2 | `/structures/US2/priority.pdb` | AlphaFold DB (EBI) |
+| US3 | US3 | `/structures/US3/priority.pdb` | ColabFold |
 | US4 | US4 | `/structures/US4/priority.pdb` | ColabFold |
 | US5 | US5 | `/structures/US5/priority.pdb` | existing strain-17 model kept |
 | US6 | US6 | `/structures/US6/priority.pdb` | ColabFold |
@@ -301,7 +312,7 @@ HSV protein `pdb` path is non-empty on these trios. Source is taken from the tri
 | US8.5 | US8.5 | `/structures/US8.5/priority.pdb` | AlphaFold DB (EBI) |
 | US9 | US9 | `/structures/US9/priority.pdb` | AlphaFold DB (EBI) |
 
-HSV genes whose trio HSV `pdb` path is still empty: RL2, RS1, UL2, UL5, UL6, UL8, UL9, UL12, UL13, UL15, UL17, UL19, UL22, UL25, UL26, UL27, UL28, UL29, UL30, UL32, UL36, UL37, UL39, UL41, UL42, UL44, UL46, UL47, UL48, UL52, UL54, US3, US8.
+HSV genes whose trio HSV `pdb` path is still empty: RL2, RS1, UL2, UL5, UL6, UL8, UL9, UL12, UL13, UL15, UL17, UL19, UL22, UL25, UL26, UL27, UL28, UL29, UL30, UL32, UL36, UL37, UL39, UL41, UL42, UL44, UL46, UL47, UL48, UL52, UL54, US8.
 
 ## Experimental ligand seating — 2026-12-31
 
@@ -320,5 +331,5 @@ These poses are experimental complexes, not docked poses. HSV-1 UL2, UL5, UL8, U
 ## Next
 
 1. Literature cores are already recorded in trio `fit.note` for several overlays, including polymerase BALF5, MCP BcLF1, and gB BALF4. Remaining overlay windows whose notes still say no published cut include BGLF4 (CHPK), BaRF1, BGLF2, BXRF1, BOLF1, and BGRF1.
-2. HSV-1 strain-17 models are still missing for the 33 genes listed above.
+2. HSV-1 strain-17 models are still missing for the 32 genes listed above.
 3. Function sentences are already present on all 171 trios. Further literature refinement is annotation work, not this pipeline.
