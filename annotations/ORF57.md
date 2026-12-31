@@ -55,9 +55,9 @@ Zinc in 5ZB1 and 5ZB3. No nucleotide or RNA ligand is modeled in those crystals.
 | --- | --- | --- | --- |
 | nterm | 1–32 | N-terminus before the caspase-7 site | literature |
 | casp | 33–34 | Caspase-7 cleavage site | literature |
-| nls1 | 101–107 | NLS motif 1 | uniprot |
-| nls2 | 121–130 | NLS motif 2 | uniprot |
-| nls3 | 143–152 | NLS motif 3 | uniprot |
+| nls1 | 101–107 | NLS motif 1 | literature |
+| nls2 | 121–130 | NLS motif 2 | literature |
+| nls3 | 143–152 | NLS motif 3 | literature |
 | nflex | 35–167 | N-terminal disordered half after cleavage | uniprot |
 | fold | 168–332 | Crystallized body before the zinc finger | literature |
 | w292 | 292 | Dimerization residue W292 (nested) | literature |
@@ -72,9 +72,9 @@ homologNote: No EBV BMLF1 caspase-7 cleavage paper was read here. HSV-1 ICP27 ca
 
 ### nls1 / nls2 / nls3
 
-function: UniProt motifs 101–107 RYGKKIK, 121–130 KRPRRRPRDR, and 143–152 RAAPKRATRR. These bounds are UniProt features. A primary ORF57 NLS mutagenesis paper was not re-opened in this pass, so confidence stays `uniprot`.
+function: Majerciak, Yamanegi, Nie & Zheng 2006 named three ORF57 NLSs: NLS1 101–107 RYGKKIK, NLS2 121–130 KRPRRRPRDR, and NLS3 143–152 RAAPKRATRR. Single or dual NLS point mutants stayed mostly nuclear; mutation of all three localized ORF57-GFP to the cytoplasm. Each NLS redirected cytoplasmic HPV6 E6 into the nucleus. Catalog Q2HR75 carries those three sequences. This is the JBC NLS paper, DOI 10.1074/jbc.M603095200, not the 2006 J Virol ORF56–ORF59 gene-structure paper.
 
-homologNote: EBV BMLF1 NLS motifs are BMLF1 127–130 and 143–145 (Hiriart 2003). HSV-1 ICP27 NLS is UL54 110–138. Those are homolog numbers.
+homologNote: EBV BMLF1 NLS motifs are BMLF1 127–130 and 143–145 (Hiriart et al. 2003). HSV-1 ICP27 strong NLS is UL54 110–137 (Mears, Lam & Rice 1995). Those are homolog numbers.
 
 ### fold 168–332 and w292
 
@@ -94,7 +94,7 @@ ORF57 / MTA is required for lytic KSHV gene expression. It binds ALYREF and TAP/
 
 ## Gaps
 
-- NLS bounds are UniProt; a primary NLS paper was not re-opened.
+- NLS bounds are the Majerciak, Yamanegi, Nie & Zheng 2006 cuts.
 - Zinc-contact residues are UniProt similarity plus crystal zinc, not a remapped contact table.
 - Pipeline overlay is EBV-priority BMLF1 207–463; HSV n=0.
 - Hunter 2013 is cited for K-bZIP cooperation; K-bZIP itself is annotated on K8.md, not collapsed into ORF57.
@@ -110,6 +110,7 @@ ORF57 / MTA is required for lytic KSHV gene expression. It binds ALYREF and TAP/
 - Ruiz, Hunter & Conrad 2019. KSHV ORF57 protein protects viral transcripts from specific nuclear RNA decay pathways. PLoS Pathog 15:e1007596. DOI 10.1371/journal.ppat.1007596
 - Sharma, Majerciak, Kruhlak & Zheng 2017. KSHV inhibits stress granule formation by viral ORF57 blocking PKR activation. PLoS Pathog 13:e1006677. DOI 10.1371/journal.ppat.1006677
 - Sharma et al. 2019. KSHV RNA-binding protein ORF57 inhibits P-body formation to promote viral multiplication by interaction with Ago2 and GW182. Nucleic Acids Res 47:9368–9385. DOI 10.1093/nar/gkz683
+- Majerciak, Yamanegi, Nie & Zheng 2006. Structural and functional analyses of Kaposi sarcoma-associated herpesvirus ORF57 nuclear localization signals in living cells. J Biol Chem 281:28365–28378. DOI 10.1074/jbc.M603095200. PMID 16829516.
 - Yuan et al. 2018. The crystal structure of KSHV ORF57 reveals dimeric active sites important for protein stability and function. PLoS Pathog 14:e1007232. DOI 10.1371/journal.ppat.1007232. PDB 5ZB1, 5ZB3.
 - Hiriart et al. 2003. DOI 10.1074/jbc.m208656200. EBV comparator only.
 - Tunnicliffe et al. 2015. DOI 10.1038/srep11234. HSV comparator only.

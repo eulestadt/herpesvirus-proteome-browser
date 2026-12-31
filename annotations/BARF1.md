@@ -56,7 +56,7 @@ Ranges are inclusive on P03228. Homolog windows: none.
 | --- | --- | --- | --- |
 | sig | 1–20 | Signal peptide | uniprot |
 | ig1 | 21–120 | Ig-like domain 1 | literature |
-| link | 121–123 | Linker between Ig-like domains | predicted |
+| link | 121–123 | Linker between Ig-like domains | literature |
 | ig2 | 124–220 | Ig-like domain 2 | literature |
 | cys | 146–201 | Disulfide 146–201 (nested in ig2) | uniprot |
 | ctail | 221 | C-terminal residue after Ig-like 2 | predicted |
@@ -75,9 +75,9 @@ homologNote: No homolog window. Human CSF1R Ig domains are host-receptor analogs
 
 ### link 121–123 — Linker between Ig-like domains
 
-function: UniProt places Ig-like 1 at 21–120 and Ig-like 2 at 124–220. Residues 121–123 sit between those annotated domains. No published point mutant of 121–123 was read here.
+function: UniProt places Ig-like 1 at 21–120 and Ig-like 2 at 124–220. Residues 121–123 sit between those annotated domains. Tarbouriech et al. 2006 PDB 2CH8 models the secreted hexamer. Gemmi 0.7.5 on the RCSB mmCIF: chain A author Cα 21–219, 188 residues, gap 162–172; residues 121–123 have Cα and match catalog P03228 VVK. Chains B–D also model 121–123. No published point mutant of 121–123 was read here. Confidence `literature` because those residues sit inside the measured crystal map.
 
-homologNote: No homolog window. Confidence `predicted`.
+homologNote: No homolog window.
 
 ### ig2 124–220 — Ig-like domain 2
 

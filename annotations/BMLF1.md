@@ -83,7 +83,7 @@ homologNote: HSV-1 ICP27 uses an RGG box and ALYREF, not this EBV NES B peptide.
 
 function: Hiriart et al. 2003: KR1 KRRR 126–130 and KR2 143–145 act independently; mutation of both almost completely abrogates nuclear translocation. Sequence on Q04360: KR1 is KRRR at 127–130; KR2 is KRR at 143–145. UniProt NLS features are 127–130 and 143–145.
 
-homologNote: HSV-1 ICP27 NLS is UL54 110–138 (UniProt). KSHV ORF57 NLS motifs are ORF57 101–107, 121–130, and 143–152 (UniProt). Those numbers are homolog numbering.
+homologNote: HSV-1 ICP27 strong NLS is UL54 110–137 (Mears, Lam & Rice 1995). KSHV ORF57 NLS motifs are ORF57 101–107, 121–130, and 143–152 (Majerciak, Yamanegi, Nie & Zheng 2006). Those numbers are homolog numbering.
 
 ### ref 213–236 — REF-interaction domain
 
