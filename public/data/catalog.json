@@ -1299,7 +1299,11 @@
       "ligands": [],
       "locked": false,
       "trioId": "BOLF1",
-      "homologSource": "UniProt recommended name identity: inner tegument protein"
+      "homologSource": "UniProt recommended name identity: inner tegument protein",
+      "core": [
+        18,
+        544
+      ]
     },
     {
       "virus": "ebv",

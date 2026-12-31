@@ -558,7 +558,7 @@ These poses are experimental complexes, not docked poses. Rejected complexes inc
 
 ## Next
 
-1. Literature cores are already recorded in trio `fit.note` for several overlays, including polymerase BALF5, MCP BcLF1, and gB BALF4. Remaining overlay windows whose notes still say no published cut include BGLF4 (CHPK), BaRF1, BGLF2, BXRF1, BOLF1, BGRF1, BALF3, and BBRF3.
+1. Literature cores are already recorded in trio `fit.note` for several overlays, including polymerase BALF5, MCP BcLF1, and gB BALF4. Remaining overlay windows whose notes still say no published cut include BGLF4 (CHPK), BaRF1, BGLF2, BXRF1, BGRF1, BALF3, and BBRF3.
 2. HSV-1 strain-17 models are still missing for the 13 genes listed above. UL42 remains on that empty-PDB list because the BMRF1 overlay failed.
 3. Function sentences are already present on all 171 trios. Further literature refinement is annotation work, not this pipeline.
 
@@ -627,3 +627,7 @@ The existing BBLF4 MSA plus iterative 3.5 Å Cα Kabsch on core 13–809 produce
 | UL5 | P10189 | BBLF4 | 77.47 | HSV 604 Cα / 1.42 Å (KSHV unchanged 705 / 1.15); homolog-map core 13–809 |
 
 Mean pLDDT is the mean of Cα B-factors. Locked BXLF1 remains KSHV 263 / 0.93 and HSV 170 / 1.44.
+
+## BOLF1 homolog-map core refit — 2026-12-31
+
+The BOLF1 overlay core was moved from the honest pLDDT island 836–936 to a labeled homolog structure map of HSV-1 UL37N PDB 5VYL. There is no EBV BOLF1 crystal. 5VYL chain A has 502 Cα, envelope 22–575, modeled segments 22–38, 55–312, 340–439, and 449–575, and unmodeled gaps 39–54, 313–339, and 440–448. Catalog P10221 matches every counted Cα (502/502). Those 502 HSV modeled residues were mapped through the existing BOLF1 MSA onto EBV numbering. HSV residue numbers were not copied onto BOLF1. The map produced 418 pairs, EBV envelope 18–544, identity 20.3%. HSV 22 maps to EBV 18; HSV 575 maps to EBV 544. The live island 836–936 does not overlap that mapped span. Copying HSV 22–575 onto BOLF1 as residues 22–575 would be a numbering error and was not done. Catalog, trio `fit.core`, and `pipeline/homologs.py` store the envelope `[18, 544]` because the schema is one contiguous pair; the fit note records that the Kabsch set is the MSA map of 5VYL modeled Cα, not an EBV crystal cut, and that internal unmapped gaps were omitted. Contiguous 18–544 was not used as the Kabsch set. UL37 dI–dIV bounds were not pasted onto BOLF1. The existing BOLF1 MSA plus iterative 3.5 Å Cα Kabsch on the mapped EBV residue set produced KSHV ORF63 236 Cα / 2.00 Å. The previous island fit was KSHV 83 / 1.50. HSV overlay n stays 0 because no strain-17 UL37 model is seated. Priority PDB was not rewritten. The KSHV overlay PDB was rewritten from the mapped-set fit. No HSV overlay PDB was written. Literature segments, function text, and the literature annotation badge were kept. `annotations/*.md` and `lib/citations.ts` were not edited. BaRF1, BALF5, BBLF4, and BBRF2 were not changed. BXLF1 was not rebuilt. Locked BXLF1 remains KSHV 263 / 0.93 and HSV 170 / 1.44. README remains 61 of 73; UL37 stays on the empty HSV path list.
