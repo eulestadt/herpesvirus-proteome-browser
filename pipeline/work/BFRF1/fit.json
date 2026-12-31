@@ -3,7 +3,7 @@
   "priority": "ebv",
   "core": [
     1,
-    195
+    194
   ],
   "coreSource": "literature",
   "homologs": {
@@ -16,5 +16,5 @@
       "rmsd": 1.4
     }
   },
-  "note": "Homolog models superimposed on the Thorsen et al. 2022 soluble NEC2 domain, EBV BFRF1 1\u2013195 (PDB 7T7I; C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). TM 316\u2013333 stays outside the fit. The previous 27\u2013101 window was a pLDDT island. HSV-1 UL34 strain-17 ColabFold model included."
+  "note": "Homolog models superimposed on the modeled NEC2 span on the complete Thorsen et al. 2022 7T7I chains, EBV BFRF1 1\u2013194 (194 C\u03b1 on chains A, C, E, and G; C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). Residue 195 is in the DBREF/construct and has no deposited C\u03b1. TM 316\u2013333 stays outside the fit. The previous 1\u2013195 core treated the DBREF/construct span as the modeled chain. Residues outside 1\u2013194 ride along in AlphaFold geometry. HSV-1 UL34 strain-17 ColabFold model included."
 }
