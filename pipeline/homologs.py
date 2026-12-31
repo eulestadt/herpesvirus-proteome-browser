@@ -77,8 +77,8 @@ LITERATURE_CORES: dict[str, list[int]] = {
     "BFRF1": [1, 195],
     # MSA map of HSV-1 UL54 241–512 / KSHV ORF57 crystal body.
     "BMLF1": [207, 478],
-    # Didychuk et al. 2021 6XFA cryo-EM chain.
-    "BFLF1": [42, 525],
+    # Didychuk et al. 2021 6XFA deposited Cα envelope 44–525; gaps 221–281 and 305–319 omitted from Kabsch.
+    "BFLF1": [44, 525],
 }
 
 LOCKED = {"BXLF1"}
