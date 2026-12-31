@@ -60,19 +60,19 @@ UniProt topology is the section scaffold. Homolog windows: none.
 | id | KSHV | title | confidence |
 | --- | --- | --- | --- |
 | nterm | 1–51 | Extracellular N-terminus | literature |
-| tm1 | 52–72 | TM1 | uniprot |
-| icl1 | 73–92 | Intracellular loop 1 | uniprot |
-| tm2 | 93–113 | TM2 | uniprot |
-| ecl1 | 114–121 | Extracellular loop 1 | uniprot |
-| tm3 | 122–142 | TM3 | uniprot |
+| tm1 | 52–72 | TM1 | literature |
+| icl1 | 73–92 | Intracellular loop 1 | literature |
+| tm2 | 93–113 | TM2 | literature |
+| ecl1 | 114–121 | Extracellular loop 1 | literature |
+| tm3 | 122–142 | TM3 | literature |
 | icl2 | 143–159 | Intracellular loop 2 | literature |
-| tm4 | 160–180 | TM4 | uniprot |
+| tm4 | 160–180 | TM4 | literature |
 | ecl2 | 181–217 | Extracellular loop 2 | literature |
-| tm5 | 218–238 | TM5 | uniprot |
+| tm5 | 218–238 | TM5 | literature |
 | icl3 | 239–251 | Intracellular loop 3 | literature |
-| tm6 | 252–272 | TM6 | uniprot |
-| ecl3 | 273–293 | Extracellular loop 3 | uniprot |
-| tm7 | 294–314 | TM7 | uniprot |
+| tm6 | 252–272 | TM6 | literature |
+| ecl3 | 273–293 | Extracellular loop 3 | literature |
+| tm7 | 294–314 | TM7 | literature |
 | ctail | 315–342 | Cytoplasmic C-terminus | uniprot |
 
 ### nterm 1–51 — Extracellular N-terminus
@@ -99,11 +99,19 @@ function: UniProt IC3 239–251. Park et al. 2025 ICL3 chimera result.
 
 homologNote: No homolog window.
 
-### Remaining TM and loop sections
+### TM and loop sections inside the Liu maps
 
-function: UniProt topology bounds. Park et al. 2025 discuss CWxP, DRY, and NPxxY microswitches of constitutive activity. Exact Q98146 residue numbers of those motifs were not re-extracted from the 2025 figures in this pass. Honest copy: holds the 7TM bundle.
+Windows tm1 52–72, icl1 73–92, tm2 93–113, ecl1 114–121, tm3 122–142, tm4 160–180, tm5 218–238, tm6 252–272, ecl3 273–293, and tm7 294–314 sit entirely inside the Liu et al. 2024 UniProt maps (8K4O 5–337; 8K4P 47–340). PDBe residue listing records every residue in those two maps. Same modeled-span rule as BORF2 mid1/mid2.
 
-homologNote: No homolog window. Confidence `uniprot` for the bounds.
+function: UniProt topology bounds. Liu et al. 2024 maps include every residue in the named window. Park et al. 2025 discuss CWxP, DRY, and NPxxY microswitches of constitutive activity. Exact Q98146 residue numbers of those motifs were not re-extracted from the 2025 figures in this pass.
+
+homologNote: No homolog window.
+
+### ctail 315–342 — Cytoplasmic C-terminus
+
+function: UniProt cytoplasmic 315–342. 8K4O ends at 337 and 8K4P ends at 340, so 341–342 sit outside both Liu maps. Confidence stays `uniprot`.
+
+homologNote: No homolog window.
 
 ## Whole-protein KSHV function
 
@@ -115,7 +123,7 @@ ORF74 is a constitutively active chemokine-binding GPCR that drives proliferatio
 - Pipeline core 46–241 is a pLDDT island.
 - 8W1A is marked Mutation(s): Yes.
 - Microswitch residue numbers were not remapped from Park 2025 in this pass.
-- Current trio JSON sections are UniProt TM seeds with empty function text.
+- C-tail 315–342 stays UniProt because 341–342 are outside the Liu maps.
 
 ## Citations
 

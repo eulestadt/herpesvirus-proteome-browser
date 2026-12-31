@@ -69,10 +69,10 @@ KSHV gL: 7B7N (EphA2 complex, Light et al. 2021) and 9Z3Q (Fab complex, Wan et a
 | signal | 1–22 | Signal peptide | uniprot |
 | nchain | 23–27 | Mature chain before the first disulfide | literature |
 | cys | 28–29 | Adjacent cysteines C28 and C29 | literature |
-| ss1 | 28–56 | Disulfide C28–C56 span | uniprot |
+| ss1 | 28–56 | Disulfide C28–C56 span | literature |
 | body | 30–78 | gH-binding body between disulfides | literature |
-| ss2 | 29–79 | Disulfide C29–C79 | uniprot |
-| chelix | 80–128 | C-terminal gH-interaction remainder | uniprot |
+| ss2 | 29–79 | Disulfide C29–C79 | literature |
+| chelix | 80–128 | C-terminal gH-interaction remainder | literature |
 | ctail | 129–137 | C-terminal tail after the UniProt gH window | predicted |
 
 ### signal 1–22 — Signal peptide
@@ -95,7 +95,7 @@ homologNote: MSA pairs EBV C28/C29 with KSHV C26/C27. HSV partners in this MSA c
 
 ### ss1 28–56 — Disulfide C28–C56 span
 
-function: UniProt disulfide 28–56. Nested with the cysteine section.
+function: UniProt disulfide 28–56. Nested with the cysteine section. Matsuura et al. 2010: 3PHF models every residue in 28–56 and observes the C28–C56 disulfide.
 
 homologNote: MSA pairs EBV C56 with KSHV C54 and HSV L133. Cysteine is not conserved at the HSV partner.
 
@@ -107,13 +107,13 @@ homologNote: MSA pairs EBV 29–79 with KSHV 27–74 and HSV 112–149.
 
 ### ss2 29–79 — Disulfide C29–C79
 
-function: UniProt disulfide 29–79. Sequence C79 is conserved in the KSHV MSA partner C74 and the HSV partner C149.
+function: UniProt disulfide 29–79. Sequence C79 is conserved in the KSHV MSA partner C74 and the HSV partner C149. Matsuura et al. 2010: 3PHF models every residue in 29–79 and observes the C29–C79 disulfide.
 
 homologNote: MSA pairs EBV C79 with KSHV C74 and HSV C149. UniProt P10185 disulfide 149–160. That HSV disulfide is HSV numbering.
 
 ### chelix 80–128 — C-terminal gH-interaction remainder
 
-function: UniProt gH interaction continues through 128. 3PHF modeled Cα ends at 131. Matsuura et al. 2010 is the EBV gH/gL crystal.
+function: UniProt gH interaction continues through 128. 3PHF modeled Cα ends at 131. Matsuura et al. 2010: 3PHF models every residue in 80–128. That paper is the EBV gH/gL crystal.
 
 homologNote: MSA pairs EBV 80–128 with KSHV 75–140 and HSV 150–205.
 
@@ -134,7 +134,8 @@ EBV gL (gp25) chaperones gH to the cell surface and forms the gH/gL complex requ
 - 6C5V gL is Q1HVF6, not P03212.
 - MSA cysteine pairing to HSV is poor; UniProt disulfide lists are the safer homolog comparison.
 - No EBV gL point-mutant paper was read in this pass.
-- Current trio JSON is UniProt-seeded. This file does not rewrite `public/data/trios/BKRF2.json`.
+- C-tail 129–137 stays predicted. 5T1D maps gL 24–135; this note does not upgrade that cut.
+- ORF47.md still names Light et al. 2021 / 7B7N and Wan et al. 2026 / 9Z3Q without a modeled UniProt start–end. No KSHV priority table was added.
 
 ## Citations
 
