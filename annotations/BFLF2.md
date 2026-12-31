@@ -26,7 +26,7 @@ Catalog homologs: KSHV ORF69 and HSV-1 UL31.
 
 MAFFT: BFLF2 vs ORF69 41.5% id / 58.5% sim, n=284; BFLF2 vs UL31 21.5% id / 37.6% sim, n=274.
 
-Current trio JSON `BFLF2.json`: `fit.core` `[154, 277]`, KSHV n=113 RMSD 0.72 Å, HSV n=0. That window sits inside the CCCH / globular body and is a pipeline core. This pass does not rewrite that JSON.
+Current trio JSON `BFLF2.json`: `fit.core` `[77, 318]`, KSHV n=206 RMSD 1.04 Å, HSV n=165 RMSD 1.38 Å. That window is the 7T7I chain D modeled span. This pass does not rewrite that JSON.
 
 ## Published domain / core cut
 
@@ -34,7 +34,7 @@ Current trio JSON `BFLF2.json`: `fit.core` `[154, 277]`, KSHV n=113 RMSD 0.72 Å
 - Thorsen et al. 2022: EBV NEC crystal, PDB 7T7I, 3.97 Å; BFLF2 chains B/D/F/H/J = 66–318; zinc present. RCSB maps to P0CK47. Budding mutants include BFLF2 262 and 267. DOI 10.1371/journal.ppat.1010623
 - Salsman et al. 2008: BFLF2 is SUMOylated and can reduce PML body counts in transfected cells. DOI 10.1371/journal.ppat.1000100
 
-**Recommended overlay core:** BFLF2 **66–318**, the 7T7I chain. N-terminal 1–65 is missing from that crystal.
+Live overlay core is BFLF2 **77–318**, the 7T7I chain D modeled span. Residues 66–76 are in the DBREF/construct and have no deposited Cα. N-terminal 1–65 is missing from that crystal.
 
 ## Ligands
 
@@ -55,8 +55,8 @@ BFLF2 partners BFRF1 for nuclear egress (Gonnella 2005; Farina 2005). The EBV NE
 
 ## Gaps
 
-- HSV overlay n=0.
-- Pipeline core 154–277 is narrower than the crystal chain.
+- HSV overlay n = 165, RMSD 1.38 Å.
+- Pipeline core 77–318 is the 7T7I chain D modeled span.
 
 ## Citations
 

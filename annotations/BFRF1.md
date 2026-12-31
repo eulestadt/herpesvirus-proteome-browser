@@ -26,7 +26,7 @@ Catalog homologs: KSHV ORF67 and HSV-1 UL34.
 
 MAFFT: BFRF1 vs ORF67 40.7% id / 59.7% sim, n=263; BFRF1 vs UL34 25.8% id / 42.5% sim, n=233.
 
-Current trio JSON `BFRF1.json`: `fit.core` `[27, 101]`, KSHV n=73 RMSD 0.91 Å, HSV n=0. That window is a pLDDT island, not the crystal chain break. This pass does not rewrite that JSON.
+Current trio JSON `BFRF1.json`: `fit.core` `[1, 194]`, KSHV n=157 RMSD 1.21 Å, HSV n=76 RMSD 1.40 Å. That window is the modeled NEC2 span on the complete 7T7I chains. The previous 27–101 window was a pLDDT island. This pass does not rewrite that JSON.
 
 ## Published domain / core cut
 
@@ -35,7 +35,7 @@ Current trio JSON `BFRF1.json`: `fit.core` `[27, 101]`, KSHV n=73 RMSD 0.91 Å, 
 - Thorsen et al. 2022: PDB 7T7I; BFRF1 chains A/C/E/G/I = 1–195. RCSB maps to P03185. DOI 10.1371/journal.ppat.1010623
 - Wang et al. 2020: BFRF1 suppresses IFN-beta by inhibiting IRF3 activation. DOI 10.3389/fimmu.2020.513383
 
-**Recommended overlay core:** BFRF1 **1–195**, the 7T7I soluble domain. TM 316–333 should stay outside a globular fit. Do not use pLDDT island 27–101 as a literature core.
+Live overlay core is BFRF1 **1–194**, the modeled NEC2 span. Residue 195 has no deposited Cα. TM 316–333 stays outside the fit.
 
 ## Ligands
 
@@ -55,7 +55,7 @@ TM bounds are HAMAP. Confidence `uniprot`.
 
 ## Gaps
 
-- Pipeline core 27–101 is a pLDDT island. HSV overlay n=0.
+- Pipeline core 1–194 is the modeled NEC2 span. HSV overlay n = 76, RMSD 1.40 Å.
 - TM bounds are database features.
 
 ## Citations

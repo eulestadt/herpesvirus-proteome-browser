@@ -26,7 +26,7 @@ Catalog homologs: KSHV ORF32 and HSV-1 UL17.
 
 MAFFT: BGLF1 vs ORF32 28.6% id / 40.3% sim, n=434; BGLF1 vs UL17 26.7% id / 43.0% sim, n=472.
 
-Current trio JSON `BGLF1.json`: `fit` is null. This pass does not rewrite that JSON.
+Current trio JSON `BGLF1.json`: `fit.core` is `[1, 504]`, KSHV n=196 RMSD 2.17 Å, HSV n=68 RMSD 1.16 Å. This pass does not rewrite that JSON.
 
 ## Published domain / core cut
 
@@ -39,7 +39,7 @@ Johannsen et al. 2004 detected BGLF1 in purified EBV particles. DOI 10.1073/pnas
 
 No dedicated EBV BGLF1 mutagenesis paper was read here. Dedicated CVSC biochemistry is richer for HSV-1 UL17.
 
-**Recommended overlay core:** full-length BGLF1 1–507 from the capsid maps. A later rebuild needs a homolog fit; current JSON has none.
+Live overlay core is BGLF1 envelope 1–504 from PDB 7BQX chain C. Unmodeled gaps are omitted from the Kabsch fit.
 
 ## Ligands
 
@@ -59,7 +59,7 @@ BGLF1 is the EBV CVC1 / UL17 homolog, present at capsid vertices in the 2020 cry
 ## Gaps
 
 - Thin EBV-specific functional literature beyond capsid structures and virion proteomics.
-- No current overlay fit.
+- Live overlay core envelope 1–504. HSV overlay n = 68, RMSD 1.16 Å.
 - HSV-1 UL17 domain language (front barrel, extended helix 241–266) is HSV numbering and is not copied onto BGLF1.
 
 ## Citations

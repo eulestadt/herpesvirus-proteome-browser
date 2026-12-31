@@ -26,7 +26,7 @@ Catalog homologs: KSHV ORF68 and HSV-1 UL32.
 
 MAFFT: BFLF1 vs ORF68 38.8% id / 55.7% sim, n=461; BFLF1 vs UL32 25.7% id / 41.0% sim, n=498.
 
-Current trio JSON `BFLF1.json`: `fit.core` `[44, 211]`, KSHV n=162 RMSD 0.98 Å, HSV n=0. That window is a pLDDT island, not a published EBV cut. This pass does not rewrite that JSON.
+Current trio JSON `BFLF1.json`: `fit.core` `[44, 525]`, KSHV n=388 RMSD 1.10 Å, HSV n=289 RMSD 1.69 Å. That window is the 6XFA modeled envelope. The previous 44–211 window was a pLDDT island. This pass does not rewrite that JSON.
 
 ## Published domain / core cut
 
@@ -34,7 +34,7 @@ Didychuk et al. 2021: cryo-EM of EBV BFLF1, PDB 6XFA, 3.60 Å, chains A–J = 42
 
 Pavlova et al. 2013: an EBV mutant produces immunogenic defective particles devoid of viral DNA; BFLF1 is among the packaging-related genes discussed. DOI 10.1128/jvi.02533-12. This pass read the abstract-level claim and did not remap a BFLF1 residue series from that paper.
 
-**Recommended overlay core:** BFLF1 **42–525**, the cryo-EM chain. Do not use pLDDT island 44–211 as a literature core.
+Live overlay core is BFLF1 envelope **44–525**, the 6XFA modeled Cα set. Residues 1–43 have no deposited Cα.
 
 ## Ligands
 
@@ -62,7 +62,7 @@ homologNote: KSHV ORF68 is a DNA-binding pentamer required for genome cleavage (
 
 - Thin EBV-specific functional literature.
 - Zinc-finger bounds are database features.
-- Pipeline core 44–211 is a pLDDT island. HSV overlay n=0.
+- Pipeline core envelope 44–525 is the 6XFA modeled set. HSV overlay n = 289, RMSD 1.69 Å.
 
 ## Citations
 
