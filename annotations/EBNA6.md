@@ -1,0 +1,87 @@
+# EBV EBNA6 — nuclear antigen 3C
+
+Literature pass for the herpesvirus proteome browser. EBV papers only. Catalog gene EBNA6 is EBNA-3C. It is distinct from EBNA3 (EBNA-3A) and EBNA4 (EBNA-3B).
+
+## Identity
+
+| Field | Value |
+| --- | --- |
+| Virus | EBV, strain B95-8 |
+| Catalog id | EBNA6 |
+| Common name | EBNA-3C / EBNA3C |
+| UniProt | P03204, 992 aa, reviewed |
+| Sequence source | UniProt P03204 |
+
+UniProt FUNCTION: essential for B-cell activation and immortalization; represses TP1 and Cp through RBPJ; targets chromatin through RBPJ and IRF4; modulates cyclin A, MYC, RB, and p21. Repeats: 12 × PPAAG at 551–610; 3 × 13-aa repeats at 741–779.
+
+## Homolog call
+
+**none.** Catalog lists only `ebv: EBNA6`.
+
+## Published domain / core cut
+
+No full-length EBNA6 crystal. PDBs 1CG9, 2BSR, 3DX6, 3DX7, 3DX8, and 3DXA are HLA / TCR complexes with short EBNA6 peptides (UniProt: 98–106, 258–266, 281–290). Antigen-presentation structures only.
+
+Published EBV cuts on P03204:
+
+- Petti et al. 1988: EBNA3C expressed in latently infected growth-transformed lymphocytes. DOI 10.1128/jvi.62.4.1330-1338.1988
+- Robertson et al. 1996: EBNA3C aa 1–183 sufficient for RBPJ interaction. DOI 10.1128/jvi.70.5.3068-3074.1996
+- Sequence on P03204: 209–212 is TFGC; 227–229 is WTP.
+- Touitou et al. 2001: CtBP interaction. DOI 10.1128/jvi.75.16.7749-7755.2001
+- Banerjee et al. 2014: PIM1 interaction; UniProt region 130–159. DOI 10.1371/journal.ppat.1004304
+- Tomkinson et al. 1993: EBNA-3C essential for transformation. DOI 10.1128/jvi.67.4.2014-2025.1993
+
+**Recommended overlay core:** none. Current trio JSON `fit.core` is `[234, 312]`, a pLDDT island. Not a published domain cut. This pass does not rewrite that JSON.
+
+## Ligands
+
+HLA peptide complexes only.
+
+## Sections (EBV EBNA6 numbering)
+
+| id | EBV | title | confidence |
+| --- | --- | --- | --- |
+| rbpj | 1–183 | RBPJ-interaction window | literature |
+| pim | 130–159 | PIM1 interaction window | literature |
+| tfgc | 209–212 | TFGC RBPJ motif | literature |
+| w227 | 227 | W227 RBPJ-associated residue | literature |
+| rep1 | 551–610 | PPAAG tandem repeats | uniprot |
+| rep2 | 741–779 | 13-aa tandem repeats | uniprot |
+| ctail | 780–992 | C-terminal body after the repeats | predicted |
+
+### rbpj 1–183 and tfgc 209–212
+
+function: Robertson et al. 1996: EBNA3C 1–183 sufficient for RBPJ binding. Sequence 209–212 is TFGC, the EBNA3C equivalent of the EBNA3A TLGC motif. Calderwood-lab work cited in later papers identifies W227 as a second RBPJ-associated residue; this pass records W227 from sequence and from that literature trail, and did not re-open the Calderwood primary paper.
+
+homologNote: EBNA3A and EBNA3B have their own RBPJ windows. Do not copy 1–183 onto those proteins.
+
+### pim 130–159 — PIM1 interaction window
+
+function: Banerjee et al. 2014: EBNA3C augments Pim-1 phosphorylation and degradation of p21. UniProt region 130–159 interaction with host PIM1.
+
+homologNote: No catalog homolog.
+
+### Whole-protein EBV function
+
+EBNA-3C is required for LCL outgrowth (Tomkinson 1993). It binds RBPJ (Robertson 1996), CtBP (Touitou 2001), MYC (Bajaj et al. 2008), and p73 (Sahu et al. 2014); promotes Rb degradation (Knight et al. 2005); attenuates H2AX (Jha et al. 2014); and binds CtBP-family metabolism sensor CtBP1 in a later study (Ohashi et al. 2021).
+
+## Gaps
+
+- No full-length structure.
+- W227 claim is recorded with incomplete primary-paper remapping in this pass.
+- Pipeline pLDDT island 234–312 is not a literature core.
+- Distinct from EBNA3 and EBNA4.
+
+## Citations
+
+- Bajaj et al. 2008. J Virol 82:4082–4090. DOI 10.1128/jvi.02500-07
+- Banerjee et al. 2014. PLoS Pathog 10:e1004304. DOI 10.1371/journal.ppat.1004304
+- Jha et al. 2014. J Virol 88:3776–3788. DOI 10.1128/jvi.03568-13
+- Knight et al. 2005. Proc Natl Acad Sci USA 102:18562–18566. DOI 10.1073/pnas.0503886102
+- Ohashi et al. 2021. PLoS Pathog 17:e1009419. DOI 10.1371/journal.ppat.1009419
+- Petti, Sample & Kieff 1988. J Virol 62:1330–1338. DOI 10.1128/jvi.62.4.1330-1338.1988
+- Robertson, Lin & Kieff 1996. J Virol 70:3068–3074. DOI 10.1128/jvi.70.5.3068-3074.1996
+- Sahu et al. 2014. Virology 448:333–343. DOI 10.1016/j.virol.2013.10.023
+- Tomkinson, Robertson & Kieff 1993. J Virol 67:2014–2025. DOI 10.1128/jvi.67.4.2014-2025.1993
+- Touitou et al. 2001. J Virol 75:7749–7755. DOI 10.1128/jvi.75.16.7749-7755.2001
+- Wang et al. 2016. J Virol 90:2906–2919. DOI 10.1128/jvi.02737-15
