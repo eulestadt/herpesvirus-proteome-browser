@@ -61,6 +61,7 @@ No experimental structure. RCSB UniProt search for P03181 returned no entry. Nue
 | --- | --- | --- | --- |
 | nterm | 1–148 | N-terminus before the tandem repeats | uniprot |
 | repeats | 149–648 | Four 125-aa tandem repeats | uniprot |
+| pep163 | 163–177 | BHLF1 peptide 163–177 used as immunogen | literature |
 | ctail | 649–660 | C-terminus after the repeats | uniprot |
 
 ### nterm 1–148 — N-terminus before the tandem repeats
@@ -71,7 +72,13 @@ homologNote: No catalog homolog. KSHV K5 is an analog RNA note from Rennekamp 20
 
 ### repeats 149–648 — Four 125-aa tandem repeats
 
-function: UniProt annotates four tandem repeats of 125 aa. Nuebling 1989 expressed two NotI repeat units. No paper read here assigns a separate function to an individual repeat on P03181 numbering.
+function: UniProt annotates four tandem repeats of 125 aa. Nuebling 1989 expressed two NotI repeat units. Nested pep163 records the Lieberman et al. 1989 immunogen. No paper read here assigns a separate function to an individual repeat on P03181 numbering.
+
+### pep163 163–177 — BHLF1 peptide used as immunogen
+
+function: Lieberman et al. 1989 synthesized a peptide corresponding to amino acids 163–177 from the first repeat unit of the BHLF1 product and raised a monospecific antiserum. The antiserum detected a nuclear protein that colocalized with nucleoli. Catalog P03181 163–177 is SGAQRGHPPPGAGQR.
+
+homologNote: No homolog window.
 
 homologNote: No homolog window.
 

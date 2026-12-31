@@ -64,9 +64,9 @@ No EBV paper domain table. Sections use UniProt HAMAP / disorder features and ar
 | id | EBV | title | confidence |
 | --- | --- | --- | --- |
 | nterm | 1–172 | N-terminal before HAMAP zinc finger | predicted |
-| zf | 173–201 | C3H1 zinc finger | uniprot |
+| zf | 173–201 | Zinc-finger motif C173/C176/C199/H201 | literature |
 | mid | 202–618 | Mid-chain | predicted |
-| bind | 619–626 | HAMAP binding site | uniprot |
+| bind | 619–626 | ATP-motif window YNKTWGRS, G624 | literature |
 | cterm | 627–685 | C-terminus | predicted |
 
 ### nterm 1–172 — N-terminal before HAMAP zinc finger
@@ -77,7 +77,7 @@ homologNote: Yang et al. 2020 HSV-1 UL28 spool is residues 1–119. That is an H
 
 ### zf 173–201 — C3H1 zinc finger
 
-function: UniProt zinc finger 173–201, HAMAP. No EBV zinc-finger mutant was read. Yang et al. 2020 HSV-1 intermolecular Zn finger uses UL28 C121 and H124 with UL33 C101 and H103. Those numbers are HSV-1.
+function: Chiu et al. 2014 named the BALF3 zinc-finger motif C173-X2-C176-X22-C199-H201 and replaced C173, C176, C199, and H201 with alanine. The quadruple mutant His-BALF3 had significantly less endonuclease activity than wild type. Catalog P25939 residues 173, 176, 199, and 201 are C, C, C, and H. Yang et al. 2020 HSV-1 intermolecular Zn finger uses UL28 C121 and H124 with UL33 C101 and H103. Those numbers are HSV-1.
 
 homologNote: MSA pairs EBV 173–201 with KSHV 182–210 and HSV 197–225. UniProt Q2HRD2 zinc finger is 182–210; P10212 zinc finger is 197–225. Both are HAMAP.
 
@@ -89,7 +89,7 @@ homologNote: Yang et al. 2020 UL28 residues 433–477 disordered in the HSV-1 te
 
 ### bind 619–626 — HAMAP binding site
 
-function: UniProt binding site 619–626, HAMAP. No EBV paper named these residues.
+function: Chiu et al. 2014 named BALF3 residues 619–626 as YNKTWGRS and substituted G624 with alanine. The G624A His-BALF3 mutant had significantly less endonuclease activity than wild type in the presence of ATP. Catalog P25939 619–626 is YNKTWGRS.
 
 homologNote: MSA pairs EBV 619–626 with KSHV 621–628 and HSV 696–704. UniProt Q2HRD2 binding site 621–628; P10212 binding site 696–703.
 
@@ -106,7 +106,8 @@ Chiu et al. 2014: BALF3 has endonuclease activity on an EBV terminal-repeat subs
 ## Gaps
 
 - No EBV BALF3 domain paper or PDB.
-- Zinc finger and binding site are HAMAP.
+- Zinc-finger and G624 cuts are Chiu et al. 2014 mutagenesis results, not a crystal domain table.
+- The putative leucine zipper 599–620 was named by sequence comparison and was not mutated in that paper.
 - Pipeline core 543–636 is a pLDDT island.
 - HSV-1 terminase structures 6M5R–6M5V are UL28 / P10212, not BALF3.
 - No ligand.

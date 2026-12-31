@@ -8,6 +8,30 @@ export type Citation = {
 
 export const CITATIONS: Citation[] = [
   {
+    id: "munoz-fontela-2003",
+    patterns: ["Muñoz-Fontela et al. 2003", "Munoz-Fontela et al. 2003", "Muñoz-Fontela 2003", "Munoz-Fontela 2003"],
+    full: "Muñoz-Fontela C, Rodríguez E, Nombela C, Arroyo J, Rivas C. Characterization of the bipartite nuclear localization signal of protein LANA2 from Kaposi's sarcoma-associated herpesvirus. Biochem J. 2003;374:545–550.",
+    doi: "10.1042/bj20021890",
+  },
+  {
+    id: "foster-cuevas-2004",
+    patterns: ["Foster-Cuevas et al. 2004", "Foster-Cuevas 2004"],
+    full: "Foster-Cuevas M, Wright GJ, Puklavec MJ, Brown MH, Barclay AN. Human herpesvirus 8 K14 protein mimics CD200 in down-regulating macrophage activation through CD200 receptor. J Virol. 2004;78:7667–7676.",
+    doi: "10.1128/JVI.78.14.7667-7676.2004",
+  },
+  {
+    id: "basu-1997-gi",
+    patterns: ["Basu et al. 1997", "Basu 1997"],
+    full: "Basu S, Dubin G, Nagashunmugam T, Basu M, Goldstein LT, Wang L, Weeks B, Friedman HM. Mapping regions of herpes simplex virus type 1 glycoprotein I required for formation of the viral Fc receptor for monomeric IgG. J Immunol. 1997;158:209–215.",
+    doi: "10.4049/jimmunol.158.1.209",
+  },
+  {
+    id: "joo-2007",
+    patterns: ["Joo et al. 2007", "Joo 2007"],
+    full: "Joo CH, Shin YC, Gack M, Wu L, Levy D, Jung JU. Inhibition of interferon regulatory factor 7 (IRF7)-mediated interferon signal transduction by the Kaposi's sarcoma-associated herpesvirus viral IRF homolog vIRF3. J Virol. 2007;81:8282–8292.",
+    doi: "10.1128/jvi.00235-07",
+  },
+  {
     id: "wu-hsu-chen-2005",
     patterns: ["Wu, Hsu & Chen 2005", "Wu, Hsu and Chen 2005", "Wu 2005"],
     full: "Wu CC, Hsu TY, Chen JY. Characterization of three essential residues in the conserved ATP-binding region of Epstein-Barr virus thymidine kinase. Biochemistry. 2005;44:4785–4793.",

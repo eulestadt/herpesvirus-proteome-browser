@@ -78,6 +78,7 @@ None. No experimental gM structure and no seated glycan.
 | ecto4 | 289–299 | Predicted fourth virion-surface loop | uniprot |
 | tm8 | 300–320 | Predicted TM8 | uniprot |
 | ctail | 321–405 | Predicted cytoplasmic tail | uniprot |
+| tail327 | 327–405 | Predicted cytoplasmic tail cloned as residues 327–405 | literature |
 | ab346 | 346–364 | Anti-gM peptide window | literature |
 | disorder | 346–405 | Disordered C-terminus | uniprot |
 
@@ -95,7 +96,13 @@ homologNote: No KSHV or HSV-1 peptide of this sequence was used in the papers re
 
 ### ctail 321–405
 
-function: Lake & Hutt-Fletcher 2000 proposed that the predicted 78-aa charged, proline-rich tail interacts with tegument. UniProt records the same hypothesis. No published EBV tail-deletion virus was found. MobiDB-lite disordered 346–405.
+function: UniProt places the predicted cytoplasmic tail at 321–405. Lake & Hutt-Fletcher 2000 proposed that the predicted 78-aa charged, proline-rich tail interacts with tegument. Changotra et al. 2016 cloned residues 327–405, not 321–405. Nested tail327 records that construct. MobiDB-lite disordered 346–405.
+
+### tail327 327–405
+
+function: Changotra et al. 2016 cloned the predicted gM cytoplasmic tail, residues 327–405, as GST and MBP fusions, and deleted those 79 residues in gMΔ79. The tail was not required for gN–gM complex formation. The GST-tail fusion pulled down cellular p32 from Akata lysates. Catalog P03215 ends at 405.
+
+homologNote: HSV-1 UL10 C-terminal trafficking motifs are HSV-1 results and are not pasted onto this EBV tail construct.
 
 homologNote: HSV-1 Striebinger et al. 2015 found the UL10 C-terminal trafficking motifs 423–473 dispensable for TGN targeting and viral growth. DOI 10.1099/jgv.0.000262. PMID 26265177. That is an HSV-1 result.
 
