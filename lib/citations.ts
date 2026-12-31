@@ -2753,9 +2753,7 @@ export const CITATIONS: Citation[] = [
   {
     id: "konishi-2018",
     patterns: ["Konishi et al. 2018", "Konishi 2018"],
-    full: "Konishi N, Narita Y, Hijioka F, Masud HMAA, Sato Y, Kimura H, and Murata T. BGLF2 Increases Infectivity of Epstein-Barr Virus by Activating AP-1 upon
-            <i>De Novo</i>
-            Infection. mSphere. 2018;3:e00138-18.",
+    full: "Konishi N, Narita Y, Hijioka F, Masud HMAA, Sato Y, Kimura H, and Murata T. BGLF2 Increases Infectivity of Epstein-Barr Virus by Activating AP-1 upon De Novo Infection. mSphere. 2018;3:e00138-18.",
     doi: "10.1128/mSphere.00138-18",
   },
   {
@@ -3049,9 +3047,7 @@ export const CITATIONS: Citation[] = [
   {
     id: "shu-2013",
     patterns: ["Shu et al. 2013", "Shu 2013"],
-    full: "Shu M, Taddeo B, Zhang W, and Roizman B. Selective degradation of mRNAs by the HSV host shutoff RNase is regulated by the U
-                    <sub>L</sub>
-                    47 tegument protein. Proceedings of the National Academy of Sciences. 2013;110.",
+    full: "Shu M, Taddeo B, Zhang W, and Roizman B. Selective degradation of mRNAs by the HSV host shutoff RNase is regulated by the UL47 tegument protein. Proceedings of the National Academy of Sciences. 2013;110.",
     doi: "10.1073/pnas.1305475110",
   },
   {
@@ -3117,11 +3113,7 @@ export const CITATIONS: Citation[] = [
   {
     id: "mbong-2012",
     patterns: ["Mbong et al. 2012", "Mbong 2012"],
-    full: "Mbong EF, Woodley L, Dunkerley E, Schrimpf JE, Morrison LA, and Duffy C. Deletion of the Herpes Simplex Virus 1 U
-            <sub>L</sub>
-            49 Gene Results in mRNA and Protein Translation Defects That Are Complemented by Secondary Mutations in U
-            <sub>L</sub>
-            41. Journal of Virology. 2012;86:12351-12361.",
+    full: "Mbong EF, Woodley L, Dunkerley E, Schrimpf JE, Morrison LA, and Duffy C. Deletion of the Herpes Simplex Virus 1 UL49 Gene Results in mRNA and Protein Translation Defects That Are Complemented by Secondary Mutations in UL41. Journal of Virology. 2012;86:12351-12361.",
     doi: "10.1128/JVI.01975-12",
   },
   {
