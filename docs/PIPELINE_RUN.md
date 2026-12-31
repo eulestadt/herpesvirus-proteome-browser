@@ -263,8 +263,8 @@ Verified from `public/data/catalog.json` and `public/data/trios/*.json` on this 
 - Catalog: 250 genes, 171 trios. Every trio has non-empty segment function text.
 - Trio annotation badges: 163 `literature`, 8 `uniprot`. Uniprot-badged trios: BCRF2, BWRF1_A0ACM8RH28, BWRF1_A0ACM8RH29, BWRF1_A0ACM8RH30, BWRF1_A0ACM8RH31, BWRF1_A0ACM8RH32, BWRF1_A0ACM8RH33, LF1.
 - Locked BXLF1: KSHV 263 / 0.93 and HSV 170 / 1.44. Ligands: thymidine and ADP. EBNA1 and ORF73/LANA are not overlaid.
-- Experimental ligands already on main: BALF2 zinc/ssDNA, BFLF1 zinc, BFLF2 zinc, BHRF1 Bak, BLLF3 dUMP, BVRF2 ISP, BXLF1 thymidine/ADP, K3 zinc, ORF16 Bid/Puma, ORF70 dUMP/raltitrexed, vIRF-1 DNA. This pass added BKRF3 Ugi/SAUGI plus labeled KSHV ORF46 DNA/SAUGI, and BORF2 APOBEC3Bctd.
-- HSV-1 strain-17 models landed: 41 of 73 catalog HSV genes. Still missing: 32. The proteome model set is not finished.
+- Experimental ligands already on main: BALF2 zinc/ssDNA, BFLF1 zinc, BFLF2 zinc, BHRF1 Bak, BLLF3 dUMP, BVRF2 ISP, BXLF1 thymidine/ADP, K3 zinc, ORF16 Bid/Puma, ORF70 dUMP/raltitrexed, vIRF-1 DNA, BKRF3 Ugi/SAUGI plus labeled KSHV ORF46 DNA/SAUGI, and BORF2 APOBEC3Bctd. This pass added BHRF1 Bid/Puma, BLLF3 imino-dUTP, EBNA1 DNA, BZLF1 DNA, ORF73 LBS1 DNA, BARF1 CSF-1, BBRF2 BSRF1, ORF74 CXCL1, BLLF1 CR2, and labeled KSHV ORF57 zinc on the BMLF1 overlay.
+- HSV-1 strain-17 models landed: 41 of 73 catalog HSV genes. Still missing: 32. The proteome model set is not finished. US3 remains an unfitted unique chain. BMRF1 HSV UL42 overlay ingest is left to a separate worker; this pass did not write `homolog_hsv.pdb` or change BMRF1 HSV fit numbers.
 
 HSV protein `pdb` path is non-empty on these trios. Source is taken from the trio `sources` string when it names one.
 
@@ -328,8 +328,28 @@ Crystal and cryo-EM ligands were seated only from verified complexes of the cata
 
 These poses are experimental complexes, not docked poses. HSV-1 UL2, UL5, UL8, UL30, and UL42 crystal ligands were not seated: those HSV chains are still missing from the overlays. BGLF4 / ORF36 / UL13 still have no experimental complex, so no nucleotide toggle was added.
 
+## Overlay cores and remaining ligands — 2026-12-31
+
+Remaining overlay windows whose `fit.note` still keeps a pLDDT island were rechecked against papers and RCSB. No published EBV domain or construct cut was found for BALF3, BBRF3, BGLF2, BGLF4, BGRF1, BOLF1, BXRF1, or BaRF1, so those islands were left unchanged. HSV homolog crystal cuts were not copied onto those EBV chains. Unique proteins stayed single-chain. BMRF1 remains the Murayama 2009 crystal core 1–299; PDB 2Z0L is apo, and chloride was not seated. BMRF1 HSV overlay coordinates and HSV fit numbers were not changed.
+
+| Trio | Ligand | PDB | Transform |
+| --- | --- | --- | --- |
+| BHRF1 | Bid BH3 | 7P33 chain G | EBV crystal Cα onto priority chain; n=150, RMSD 0.83 Å |
+| BHRF1 | Puma BH3 | 7P9W chain B | EBV crystal Cα onto priority chain; n=152, RMSD 0.79 Å |
+| BLLF3 | imino-dUTP + Mg | 2BT1 | EBV crystal Cα onto priority chain; n=243, RMSD 0.80 Å |
+| EBNA1 | DNA | 1B3T chains C/D | EBV crystal Cα onto priority chain; n=118, RMSD 1.02 Å |
+| BZLF1 | DNA | 2C9N chains A/B | EBV crystal Cα onto priority chain; n=54, RMSD 1.69 Å |
+| ORF73 | LBS1 DNA | 4UZB chains C/D | mutant LANA DBD; numbering −33 versus Q9QR71; n=126, RMSD 0.70 Å |
+| BARF1 | CSF-1 | 3UEZ chains E–H | EBV crystal Cα onto priority chain; n=172, RMSD 1.15 Å |
+| BBRF2 | BSRF1 | 6LQO chain H | EBV crystal Cα onto priority chain; n=254, RMSD 0.85 Å |
+| ORF74 | CXCL1 | 8K4O chain F | KSHV crystal Cα onto priority chain; n=243, RMSD 1.93 Å |
+| BLLF1 | CR2 | 8SM0 chain C | EBV crystal Cα onto priority chain; n=138, RMSD 2.11 Å |
+| BMLF1 | ORF57 zinc | 5ZB1 | labeled KSHV homolog; Cα onto overlay KSHV chain; n=233, RMSD 0.40 Å |
+
+These poses are experimental complexes, not docked poses. Rejected complexes include AG876 BORF2 10VX/10KX, BCRF1 1Y6M because the AlphaFold chain did not superpose on the crystal, BKRF4 7VCL because only eight BKRF4 residues are modeled, vCCL2 4RWS because crystal W28 is C, BILF1 7JHJ because the map is P0DXP0 rather than catalog P0DXO9, antibody and glycan poses, and HSV ligands whose HSV chains are still missing. Locked BXLF1 coordinates and ligands were not changed. EBNA1 was not overlaid on ORF73.
+
 ## Next
 
-1. Literature cores are already recorded in trio `fit.note` for several overlays, including polymerase BALF5, MCP BcLF1, and gB BALF4. Remaining overlay windows whose notes still say no published cut include BGLF4 (CHPK), BaRF1, BGLF2, BXRF1, BOLF1, and BGRF1.
-2. HSV-1 strain-17 models are still missing for the 32 genes listed above.
+1. Literature cores are already recorded in trio `fit.note` for several overlays, including polymerase BALF5, MCP BcLF1, and gB BALF4. Remaining overlay windows whose notes still say no published cut include BGLF4 (CHPK), BaRF1, BGLF2, BXRF1, BOLF1, BGRF1, BALF3, and BBRF3.
+2. HSV-1 strain-17 models are still missing for the 32 genes listed above. UL42 ingest onto BMRF1 is a separate worker.
 3. Function sentences are already present on all 171 trios. Further literature refinement is annotation work, not this pipeline.

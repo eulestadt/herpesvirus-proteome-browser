@@ -219,7 +219,9 @@
       },
       "hasCore": false,
       "annotation": "literature",
-      "ligands": [],
+      "ligands": [
+        "csf1"
+      ],
       "locked": false,
       "trioId": "BARF1",
       "homologSource": null
@@ -342,7 +344,9 @@
       },
       "hasCore": true,
       "annotation": "literature",
-      "ligands": [],
+      "ligands": [
+        "bsrf1"
+      ],
       "locked": false,
       "trioId": "BBRF2",
       "homologSource": "UniProt recommended name identity: cytoplasmic envelopment protein 1",
@@ -886,7 +890,9 @@
       "hasCore": false,
       "annotation": "literature",
       "ligands": [
-        "bak"
+        "bak",
+        "bid",
+        "puma"
       ],
       "locked": false,
       "trioId": "BHRF1",
@@ -1030,7 +1036,9 @@
       },
       "hasCore": false,
       "annotation": "literature",
-      "ligands": [],
+      "ligands": [
+        "cr2"
+      ],
       "locked": false,
       "trioId": "BLLF1",
       "homologSource": null
@@ -1075,7 +1083,8 @@
       "hasCore": true,
       "annotation": "literature",
       "ligands": [
-        "dump"
+        "dump",
+        "iminodutp"
       ],
       "locked": false,
       "trioId": "BLLF3",
@@ -1147,7 +1156,9 @@
       },
       "hasCore": true,
       "annotation": "literature",
-      "ligands": [],
+      "ligands": [
+        "orf57_zn"
+      ],
       "locked": false,
       "trioId": "BMLF1",
       "homologSource": "UniProt ICP27 homolog / MTA",
@@ -1828,7 +1839,9 @@
       },
       "hasCore": false,
       "annotation": "literature",
-      "ligands": [],
+      "ligands": [
+        "dna"
+      ],
       "locked": false,
       "trioId": "BZLF1",
       "homologSource": null
@@ -1962,7 +1975,9 @@
       },
       "hasCore": false,
       "annotation": "literature",
-      "ligands": [],
+      "ligands": [
+        "dna"
+      ],
       "locked": false,
       "trioId": "EBNA1",
       "homologSource": null
@@ -5464,7 +5479,9 @@
       },
       "hasCore": false,
       "annotation": "literature",
-      "ligands": [],
+      "ligands": [
+        "dna"
+      ],
       "locked": false,
       "trioId": "ORF73",
       "homologSource": null
@@ -5485,7 +5502,9 @@
       },
       "hasCore": false,
       "annotation": "literature",
-      "ligands": [],
+      "ligands": [
+        "cxcl1"
+      ],
       "locked": false,
       "trioId": "ORF74",
       "homologSource": null
