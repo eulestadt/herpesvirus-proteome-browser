@@ -65,8 +65,8 @@ LITERATURE_CORES: dict[str, list[int]] = {
     "BVRF2": [1, 235],
     # BBRF1 stem + clip + β-hairpin (Li et al. 2020).
     "BBRF1": [253, 515],
-    # Liu et al. 2020 / Li et al. 2020 full-length capsid chain.
-    "BGLF1": [1, 507],
+    # Li et al. 2020 7BQX chain C deposited Cα envelope 1–504; gaps omitted from Kabsch.
+    "BGLF1": [1, 504],
     # Li et al. 2020 CATC upper-copy modeled N-terminal fragment; 7BQX chain G Cα 10–93.
     "BVRF1": [10, 93],
     # Thorsen et al. 2022 7T7I crystal chain.
