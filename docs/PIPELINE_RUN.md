@@ -233,6 +233,7 @@ Verified from `public/data/catalog.json` and `public/data/trios/*.json` on this 
 - Catalog: 250 genes, 171 trios. Every trio has non-empty segment function text.
 - Trio annotation badges: 163 `literature`, 8 `uniprot`. Uniprot-badged trios: BCRF2, BWRF1_A0ACM8RH28, BWRF1_A0ACM8RH29, BWRF1_A0ACM8RH30, BWRF1_A0ACM8RH31, BWRF1_A0ACM8RH32, BWRF1_A0ACM8RH33, LF1.
 - Locked BXLF1: KSHV 263 / 0.93 and HSV 170 / 1.44. Ligands: thymidine and ADP. EBNA1 and ORF73/LANA are not overlaid.
+- Experimental ligands already on main: BALF2 zinc/ssDNA, BFLF1 zinc, BFLF2 zinc, BHRF1 Bak, BLLF3 dUMP, BVRF2 ISP, BXLF1 thymidine/ADP, K3 zinc, ORF16 Bid/Puma, ORF70 dUMP/raltitrexed, vIRF-1 DNA. This pass added BKRF3 Ugi/SAUGI plus labeled KSHV ORF46 DNA/SAUGI, and BORF2 APOBEC3Bctd.
 - HSV-1 strain-17 models landed: 38 of 73 catalog HSV genes. Still missing: 35. The proteome model set is not finished.
 
 HSV protein `pdb` path is non-empty on these trios. Source is taken from the trio `sources` string when it names one.
@@ -279,6 +280,20 @@ HSV protein `pdb` path is non-empty on these trios. Source is taken from the tri
 | US9 | US9 | `/structures/US9/priority.pdb` | AlphaFold DB (EBI) |
 
 HSV genes whose trio HSV `pdb` path is still empty: RL2, RS1, UL2, UL5, UL6, UL8, UL9, UL10, UL12, UL13, UL15, UL17, UL19, UL22, UL25, UL26, UL27, UL28, UL29, UL30, UL32, UL36, UL37, UL38, UL39, UL41, UL42, UL44, UL46, UL47, UL48, UL52, UL54, US3, US8.
+
+## Experimental ligand seating — 2026-12-31
+
+Crystal and cryo-EM ligands were seated only from verified complexes of the catalog accession, or from an explicitly labeled homolog complex whose coordinates could be transformed with the existing overlay chain. Overlay protein coordinates were not recomputed. Annotations were not rewritten. Locked BXLF1 thymidine (1KIM) and ADP (1VTK) were left unchanged. US1, UL43, and the BZLF1 / BZLF2 / ORF71 crystal cores were left unchanged.
+
+| Trio | Ligand | PDB | Transform |
+| --- | --- | --- | --- |
+| BKRF3 | Ugi | 2J8X chain B | EBV crystal Cα onto priority chain; n=226, RMSD 0.82 Å; core 25–255 |
+| BKRF3 | SAUGI | 6LYJ chain C | EBV crystal Cα onto priority chain; n=225, RMSD 0.73 Å; core 25–255 |
+| BKRF3 | ORF46 DNA | 5NNU chains S/T | KSHV homolog complex; crystal numbering −3 versus F5HFA1; Cα onto overlay KSHV chain; n=224, RMSD 0.72 Å |
+| BKRF3 | ORF46 SAUGI | 6LYV chain B | KSHV homolog complex; crystal numbering +17 versus F5HFA1; Cα onto overlay KSHV chain; n=225, RMSD 0.78 Å |
+| BORF2 | APOBEC3Bctd | 7RW6 chain B | EBV cryo-EM Cα 6–730 onto priority chain; n=620, RMSD 0.89 Å |
+
+These poses are experimental complexes, not docked poses. HSV-1 UL2, UL5, UL8, UL30, and UL42 crystal ligands were not seated: those HSV chains are still missing from the overlays. BGLF4 / ORF36 / UL13 still have no experimental complex, so no nucleotide toggle was added.
 
 ## Next
 
