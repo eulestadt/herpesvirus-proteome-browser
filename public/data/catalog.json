@@ -252,8 +252,8 @@
         "kshv": "ORF40",
         "hsv": "UL8"
       },
-      "hasCore": true,
-      "annotation": "uniprot",
+      "hasCore": false,
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BBLF2",
@@ -1689,11 +1689,15 @@
         "hsv": "UL22"
       },
       "hasCore": true,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BXLF2",
-      "homologSource": "UniProt recommended name identity: envelope glycoprotein h"
+      "homologSource": "UniProt recommended name identity: envelope glycoprotein h",
+      "core": [
+        20,
+        672
+      ]
     },
     {
       "virus": "ebv",
@@ -2479,7 +2483,7 @@
         "hsv": "UL22"
       },
       "hasCore": true,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BXLF2",
@@ -3394,8 +3398,8 @@
         "kshv": "ORF40",
         "hsv": "UL8"
       },
-      "hasCore": true,
-      "annotation": "uniprot",
+      "hasCore": false,
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BBLF2",
@@ -4183,7 +4187,7 @@
         "hsv": "UL22"
       },
       "hasCore": true,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BXLF2",
@@ -4601,8 +4605,8 @@
         "kshv": "ORF40",
         "hsv": "UL8"
       },
-      "hasCore": true,
-      "annotation": "uniprot",
+      "hasCore": false,
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BBLF2",
@@ -5670,7 +5674,7 @@
         "hsv": "UL8"
       },
       "locked": false,
-      "hasCore": true,
+      "hasCore": false,
       "group": "replication",
       "source": "UniProt recommended name identity: dna helicase/primase complex-associated protein"
     },

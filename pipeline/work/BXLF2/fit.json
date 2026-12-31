@@ -2,15 +2,19 @@
   "trioId": "BXLF2",
   "priority": "ebv",
   "core": [
-    51,
-    386
+    20,
+    672
   ],
-  "coreSource": "plddt_island",
+  "coreSource": "literature",
   "homologs": {
     "kshv": {
-      "n": 250,
-      "rmsd": 1.69
+      "n": 447,
+      "rmsd": 1.86
+    },
+    "hsv": {
+      "n": 0,
+      "rmsd": null
     }
   },
-  "note": "Homolog AlphaFold models superimposed on ebv BXLF2 core 51\u2013386 (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). Residues outside that window ride along in AlphaFold geometry."
+  "note": "Homolog models superimposed on the Matsuura et al. 2010 3PHF modeled ectodomain, EBV BXLF2 20\u2013672 (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). Residues 1\u201319 and 673\u2013706 are outside that fit. The previous 51\u2013386 window was a pLDDT island. HSV-1 UL22 has no strain-17 model in this overlay yet. 3PHF has no deposited ligand."
 }
