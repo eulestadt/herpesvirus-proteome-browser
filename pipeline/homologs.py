@@ -73,8 +73,8 @@ LITERATURE_CORES: dict[str, list[int]] = {
     "BVRF1": [10, 93],
     # Thorsen et al. 2022 7T7I chain D deposited Cα span 77–318; 66–76 have no Cα.
     "BFLF2": [77, 318],
-    # Thorsen et al. 2022 7T7I soluble NEC2 domain.
-    "BFRF1": [1, 195],
+    # Thorsen et al. 2022 7T7I modeled NEC2 span on the complete chains; residue 195 has no deposited Cα.
+    "BFRF1": [1, 194],
     # MSA map of HSV-1 UL54 241–512 / KSHV ORF57 crystal body.
     "BMLF1": [207, 478],
     # Didychuk et al. 2021 6XFA deposited Cα envelope 44–525; gaps 221–281 and 305–319 omitted from Kabsch.
