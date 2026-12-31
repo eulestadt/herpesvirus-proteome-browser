@@ -2484,7 +2484,7 @@
         "hsv": "UL20"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "UL20",
@@ -2711,7 +2711,7 @@
         "hsv": "UL3"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "UL3",
@@ -2962,7 +2962,7 @@
         "hsv": "UL4"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "UL4",
@@ -3050,7 +3050,7 @@
         "hsv": "UL43"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "UL43",
@@ -3092,7 +3092,7 @@
         "hsv": "UL45"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "UL45",
@@ -3375,7 +3375,7 @@
         "hsv": "UL56"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "UL56",
@@ -3717,7 +3717,7 @@
         "hsv": "US8.5"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "US8.5",
@@ -3738,7 +3738,7 @@
         "hsv": "US9"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "US9",
