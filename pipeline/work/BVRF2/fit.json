@@ -12,9 +12,9 @@
       "rmsd": 1.2
     },
     "hsv": {
-      "n": 0,
-      "rmsd": null
+      "n": 181,
+      "rmsd": 1.47
     }
   },
-  "note": "Homolog models superimposed on the Buisson et al. 2002 protease crystal span, EBV BVRF2 1\u2013235 (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). Scaffold 236\u2013605 is outside that fit. HSV-1 UL26 has no strain-17 model in this overlay yet."
+  "note": "Homolog models superimposed on the Buisson et al. 2002 protease crystal span, EBV BVRF2 1\u2013235 (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). Scaffold 236\u2013605 is outside that fit. HSV-1 UL26 strain-17 ColabFold 1.6.3 model P10210 is superimposed on that core."
 }
