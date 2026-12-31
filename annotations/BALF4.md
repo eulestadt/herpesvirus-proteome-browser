@@ -98,12 +98,17 @@ Backovic 2009 domains are discontinuous. Section ranges below are contiguous sli
 | oligo | 561–620 | Oligomerization window | literature |
 | d3_end | 617–624 | Domain III C-terminal piece | literature |
 | dv | 625–679 | Domain V | literature |
-| stem | 680–732 | Stem / unresolved ectodomain C-terminus | uniprot |
-| mpr | 678–730 | Membrane-proximal region | uniprot |
-| tm | 733–753 | Transmembrane helix | uniprot |
-| ctail | 754–857 | Cytoplasmic tail | uniprot |
+| ins675 | 675–676 | MPR-boundary insertion gB675 (nested) | literature |
+| mpr | 680–732 | Membrane-proximal region | literature |
+| tm | 733–753 | Transmembrane helix | literature |
+| ctail | 754–857 | Cytoplasmic tail | literature |
+| ypgi | 768–771 | YPGI endocytosis motif (nested) | literature |
 | fusion_pos | 802–816 | Tail segment required for fusion | literature |
 | fusion_neg | 817–841 | Tail segment that negatively regulates fusion | literature |
+| rrrr | 836–839 | Arginine retention motif RRRR (nested) | literature |
+| yhdp | 840–843 | YHDP motif (nested) | literature |
+| ll | 849–850 | LL motif (nested) | literature |
+| cterm | 844–857 | Distal tail after gB843 | literature |
 
 ### signal 1–21 and ntip 22–41
 
@@ -135,9 +140,9 @@ function: Reimer et al. 2009: insertions around 597, 602, and 620 blocked comple
 
 homologNote: No KSHV or HSV-1 linker scan of the MSA-paired window was read here.
 
-### mpr, tm, stem, ctail, fusion_pos, fusion_neg
+### mpr, tm, ctail and nested tail motifs
 
-function: UniProt MPR 678–730 / 709–729; TM 733–753; cytoplasmic 754–857; disordered 832–857. 3FVC construct ended at 685, before the MPR. Haan et al. 2001: 802–816 required for fusion; 817–841 negative regulator. Reimer et al. 2009: gB832 retained fusion and complemented gB-null virus.
+function: Reimer et al. 2009: insertions gB675, gB703, and gB717 abolished fusion; gB734 in the transmembrane domain reached the surface but did not form higher-order oligomers. Garcia et al. 2013: CTD truncations map YPGI 768–771, RRRR 836–839, YHDP 840–843, and LL 849–850; short truncations are fusion-null on B cells. Haan et al. 2001: 802–816 required for fusion; 817–841 negative regulator. Chen et al. 2014: gB843 is hyperfusogenic. Signal 1–21 stays UniProt.
 
 homologNote: Cooper et al. 2018 solved HSV-1 full-length gB MPR/TMD/CTD (PDB 5V2S). That pedestal is HSV-1 biology. UniProt F5HB81 TM is 733–753, same numbers as EBV by coincidence of length, not a transferred EBV result.
 
@@ -164,6 +169,8 @@ UniProt P03188 FUNCTION: envelope spike; attachment to heparan sulfate; fusion w
 - Cooper, Georgieva, Borbat, Freed & Heldwein 2018. Nat Struct Mol Biol 25:416–424. DOI 10.1038/s41594-018-0060-6. PMID 29728654.
 - Fang et al. 2025. Adv Sci 12:e2502231. DOI 10.1002/advs.202502231. PMID 40285648.
 - Gong, Ooka, Matsuo & Kieff 1987. J Virol 61:499–508. DOI 10.1128/jvi.61.2.499-508.1987. PMID 3027378.
+- Garcia, Chen & Longnecker 2013. mBio 4:e00571-12. DOI 10.1128/mBio.00571-12. PMID 23341550.
+- Chen, Zhang, Jardetzky & Longnecker 2014. J Virol 88:11686–11695. DOI 10.1128/jvi.01349-14. PMID 25100836.
 - Haan, Lee & Longnecker 2001. Virology 290:106–114. DOI 10.1006/viro.2001.1141. PMID 11882994.
 - Hannah, Heldwein, Bender, Cohen & Eisenberg 2007. J Virol 81:4858–4865. DOI 10.1128/jvi.02755-06. PMID 17314168.
 - Heldwein et al. 2006. Science 313:217–220. DOI 10.1126/science.1126548. PMID 16840698.

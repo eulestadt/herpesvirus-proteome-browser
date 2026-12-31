@@ -81,12 +81,16 @@ Ranges are inclusive on Q9QR71. Homolog windows: none.
 | nls | 24–30 | NLS RKRNRSP | literature |
 | nunique | 31–40 | Between NLS I and NLS II | predicted |
 | nls2 | 41–47 | Bipartite NLS region II | literature |
-| proline | 48–323 | Proline-rich / unique N-terminal region | literature |
-| adr | 262–320 | Acidic-domain reader window (nested) | literature |
-| acidic | 324–430 | Acidic DE-rich stretch | uniprot |
-| qrep | 431–596 | Glutamine-rich repeats | uniprot |
-| eqe | 597–888 | DE / EQE repeats, including putative leucine zipper | uniprot |
-| cadj | 889–962 | Unique sequence after the repeats, before the DBD arm | literature |
+| segreg | 48–193 | Segregation window | literature |
+| persist | 194–273 | Persistence window | literature |
+| adr | 262–320 | RFC / acidic-reader deletion window (nested) | literature |
+| uniq | 274–331 | Unique stretch after the persistence window | literature |
+| adr2 | 332–455 | Acidic-domain reader persistence window | literature |
+| reader | 330–410 | SET-homologous acidic reader (nested) | literature |
+| qstart | 456–486 | Repeat start cut by Δ465–497 | literature |
+| repeats | 487–896 | Internal repeats required for genome persistence | literature |
+| adrc | 822–873 | C-terminal acidic-reader homology window (nested) | literature |
+| cadj | 897–962 | Unique sequence after the repeats, before the DBD arm | literature |
 | narm | 963–1007 | Approach and N-terminal arm of the DBD | literature |
 | dbd | 1008–1109 | C-terminal DNA-binding domain body | literature |
 | y1033 | 1033 | Specificity tyrosine Y1033 (nested in dbd) | literature |
@@ -136,39 +140,63 @@ function: No published point mutant in 31–40 was read here. Holds NLS 24–30 
 
 homologNote: No homolog window. Confidence `predicted`.
 
-### proline 48–323 — Proline-rich / unique N-terminal region
+### segreg 48–193 — Segregation window
 
-function: De León Vázquez et al. 2013: LANA contains a proline-rich region; deletion 33–273 (1162-aa numbering, identical on Q9QR71 through 273) impaired GFP retention from replication-deficient TR plasmids, consistent with a segregation contribution; the unique internal sequence did not independently associate with mitotic chromosomes. UniProt Pro-rich compositional bias 85–104 and 161–185. No published point mutant of a named residue in this long window was read here beyond the deletion series.
+function: Juillard et al. 2019: LANA residues 33–194 are critical for GFP retention from replication-deficient TR episomes and are dispensable for episome persistence. Numbering is 1:1 on Q9QR71. Residues 33–47 are already cut as the uncut 31–40 gap and NLS II, so this section starts at 48.
 
 homologNote: No homolog window.
 
-### adr 262–320 — Acidic-domain reader window (nested)
+### persist 194–273 — Persistence window
 
-function: Juillard et al. 2020: LANA contains SET-homologous acidic domain reader sequences; deletions Δ262–320 and Δ288–320 (1162-aa numbering; 1:1 on Q9QR71) impair latency establishment and persistence; LANA 275–435 binds unacetylated p53 preferentially. Nested inside the proline / unique N-terminal region and the start of the acidic stretch.
+function: Juillard et al. 2019: residues 194–273 are critical for episome persistence. Deletions that included this stretch retained replication and segregation. Numbering is 1:1 on Q9QR71.
 
-homologNote: No homolog window. EBNA1–p53 biology via USP7 is EBNA1 literature, not this LANA acidic-reader result.
+homologNote: No homolog window.
 
-### acidic 324–430 — Acidic DE-rich stretch
+### adr 262–320 — RFC / acidic-reader deletion window (nested)
 
-function: UniProt Q9QR71 compositional bias 324–419 acidic. Sequence starts DDEEEQETDEE. De León Vázquez et al. 2013 place the aspartate/glutamate-rich region in the central repeats of the 1162-aa protein. Exact DE start/end on GK18 was not re-cut by a residue-level deletion in the papers read here. Honest copy: holds the unique N-terminus relative to the glutamine repeats.
+function: Juillard et al. 2020: Δ262–320 and Δ288–320 impair latency establishment. LANAΔ262–320 lacks RFC interaction; LANAΔ288–320 retains RFC interaction. Numbering is 1:1 on Q9QR71.
 
-homologNote: No homolog window. Confidence `uniprot` for the bounds.
+homologNote: No homolog window. EBNA1–p53 biology via USP7 is EBNA1 literature, not this LANA result.
 
-### qrep 431–596 — Glutamine-rich repeats
+### uniq 274–331 — Unique stretch after the persistence window
 
-function: UniProt compositional bias 431–471 low complexity, 472–528 basic and acidic, 529–596 low complexity. Sequence is dominated by QQQEP and QQREP repeats. De León Vázquez et al. 2013 mark a glutamine-rich region in the 1162-aa protein; those repeat coordinates do not transfer unchanged onto GK18. No published point mutant in 431–596 was read here.
+function: De León Vázquez et al. 2013: unique internal sequence 33–331 contributes to segregation. Juillard et al. 2019 close the persistence cut at 273. Residues 274–331 are the remainder of that unique internal sequence. Numbering is 1:1 through 331.
 
-homologNote: No homolog window. Confidence `uniprot`.
+homologNote: No homolog window.
 
-### eqe 597–888 — DE / EQE repeats, including putative leucine zipper
+### adr2 332–455 — Acidic-domain reader persistence window
 
-function: UniProt compositional bias 597–888 acidic. Sequence includes DEQQQ and later LEEQEQELE repeats. De León Vázquez et al. 2013 mark EQE and a putative leucine zipper in the 1162-aa protein. Pipeline `fit.core` 619–881 sits inside this repeat tract because AlphaFold pLDDT is high on the repetitive helix; that is not a published domain boundary. No published point mutant in 597–888 was read here.
+function: Juillard et al. 2020: residues 332–465 mediate latent KSHV infection; BAC LANAΔ331–495 was highly deficient for outgrowth. Alignment of the 1162-aa reference to Q9QR71 is 1:1 through 369; 1162-aa 465 maps to Q9QR71 455.
 
-homologNote: No homolog window. Confidence `uniprot` for the bounds; the pLDDT island is `predicted`.
+homologNote: No homolog window.
 
-### cadj 889–962 — Unique sequence after the repeats, before the DBD arm
+### reader 330–410 — SET-homologous acidic reader (nested)
 
-function: Q9QR71 879–1129 matches the 1162-aa C-terminus with offset −33. De León Vázquez et al. 2013 C-terminal functional region starts at 996 on the 1162-aa protein, which is Q9QR71 963. Residues 889–962 are therefore the unique stretch immediately before that published C-terminal cut. UniProt basic compositional bias 962–979 overlaps the end of this window. No published point mutant of 889–962 was read here.
+function: Juillard et al. 2020: amino acids 330–421 match the SET acidic-domain reader and bind unacetylated p53. 1162-aa 421 maps to Q9QR71 410.
+
+homologNote: No homolog window.
+
+### qstart 456–486 — Repeat start cut by Δ465–497
+
+function: De León Vázquez et al. 2013: LANAΔ465–497 retained episomes in 22/23 clones. Mapped bounds on Q9QR71 are 455–486.
+
+homologNote: No homolog window.
+
+### repeats 487–896 — Internal repeats required for genome persistence
+
+function: Alkharsah & Schulz 2012: LANAΔ329–931 did not support stable KSHV cell lines; 1162-aa 931 maps to Q9QR71 898. De León Vázquez et al. 2013: Δ332–929 and Δ465–929 had modest plasmid-maintenance effects; 1162-aa 929 maps to Q9QR71 896. The pLDDT island 619–881 is not a published domain boundary.
+
+homologNote: No homolog window.
+
+### adrc 822–873 — C-terminal acidic-reader homology window (nested)
+
+function: Juillard et al. 2020: lower-homology acidic-reader match at 1162-aa 845–895, mapped to Q9QR71 822–873.
+
+homologNote: No homolog window.
+
+### cadj 897–962 — Unique sequence after the repeats, before the DBD arm
+
+function: Repeat deletions end at mapped residues 896–898. De León Vázquez et al. 2013 C-terminal functional region starts at Q9QR71 963. Residues 897–962 sit between those cuts.
 
 homologNote: No homolog window.
 
@@ -219,8 +247,8 @@ LANA / ORF73 is the KSHV latency protein required for TR-dependent episome persi
 - 4K2J maps to UniProt Q9DUN0 (976 aa), not Q9QR71. 1ZLA LANA peptide maps to Q9DUM3. 2YPY maps to Q76SB0. GK18 numbering is used for sections.
 - 4UZB is a nine-point surface mutant. DNA contacts reported by Hellert 2015 are from that mutant structure.
 - Pipeline `fit.core` 619–881 is a pLDDT island in the EQE repeats, not a literature core. `hasCore` should remain false.
-- Current trio JSON sections are UniProt seeds (disordered 1–988, gap 989–1007, DBD 1008–1129, disordered 1110–1129) with empty function text. This file does not rewrite `public/data/trios/ORF73.json`.
-- Exact GK18 bounds of the DE, Q, EQE, and leucine-zipper tracts were not remeasured from a residue-level deletion paper on the 1129-aa sequence.
+- Trio JSON `ORF73.json` now carries these literature sections. Residue 23, the 31–40 gap, and disordered tail 1110–1129 stay predicted or UniProt.
+- 1162-aa repeat numbers after residue 369 are not 1:1 on Q9QR71. Juillard et al. 2020 windows 332–465 and 330–421 map to Q9QR71 332–455 and 330–410.
 - C-terminal NLS is mentioned as unmapped by De León Vázquez et al. 2013.
 - Shinohara 2002 H1 rescue versus Barbera 2006 H2A–H2B docking remains an assay debate.
 - UniProt interaction papers (TRIM28, RELA, STAT6, BUB1, NAP1L1, MLL1) were not given residue sections.
@@ -243,6 +271,8 @@ Every Author-year token above resolves here. DOIs were checked against Crossref 
 - Hellert et al. 2015. The 3D structure of Kaposi sarcoma herpesvirus LANA C-terminal domain bound to DNA. Proc Natl Acad Sci USA 112:6694–6699. DOI 10.1073/pnas.1421804112. PMID 25947153. PDB 4UZB, 4UZC.
 - Hung, Kang & Kieff 2001. Maintenance of Epstein-Barr virus oriP-based episomes requires EBNA1 chromosome-binding domains. Proc Natl Acad Sci USA 98:1865–1870. DOI 10.1073/pnas.98.4.1865. Analog comparison only.
 - Juillard et al. 2019. Kaposi's sarcoma-associated herpesvirus LANA-adjacent regions with distinct functions in episome segregation or maintenance. J Virol 93:e02158-18. DOI 10.1128/jvi.02158-18.
+- De León Vázquez & Kaye 2011. The internal Kaposi's sarcoma-associated herpesvirus LANA regions exert a critical role on episome persistence. J Virol 85:7622–7633. DOI 10.1128/jvi.00304-11.
+- Alkharsah & Schulz 2012. A role for the internal repeat of the Kaposi's sarcoma-associated herpesvirus latent nuclear antigen in the persistence of an episomal viral genome. J Virol 86:1883–1887. DOI 10.1128/jvi.06029-11.
 - Juillard et al. 2020. KSHV LANA acetylation-selective acidic domain reader sequence mediates virus persistence. Proc Natl Acad Sci USA. DOI 10.1073/pnas.2004809117.
 - Lim, Choi & Choe 2004. Mitotic chromosome-binding activity of latency-associated nuclear antigen 1 is required for DNA replication from terminal repeat sequence of Kaposi's sarcoma-associated herpesvirus. J Virol 78:7248–7256. DOI 10.1128/jvi.78.13.7248-7256.2004.
 - Piolot, Tramier, Coppey, Nicolas & Marechal 2001. Close but distinct regions of human herpesvirus 8 latency-associated nuclear antigen 1 are responsible for nuclear targeting and binding to human mitotic chromosomes. J Virol 75:3948–3959. DOI 10.1128/jvi.75.8.3948-3959.2001. PMID 11264383.

@@ -4838,6 +4838,66 @@ export const CITATIONS: Citation[] = [
     full: "Digard P, Williams KP, Hensley P, Coen DM, Partridge T, DeLucas LJ. Specific inhibition of herpes simplex virus DNA polymerase by helical peptides corresponding to the subunit interface. Proc Natl Acad Sci U S A. 1995;92:1456–1460.",
     doi: "10.1073/pnas.92.5.1456",
   },
+  {
+    id: "juillard-2019",
+    patterns: ["Juillard et al. 2019", "Juillard 2019"],
+    full: "Juillard F, De León Vázquez E, Tan M, Li S, Kaye KM. Kaposi's sarcoma-associated herpesvirus LANA-adjacent regions with distinct functions in episome segregation or maintenance. J Virol. 2019;93:e02158-18.",
+    doi: "10.1128/jvi.02158-18",
+  },
+  {
+    id: "de-leon-vazquez-2011",
+    patterns: ["De León Vázquez & Kaye 2011", "De León Vázquez and Kaye 2011", "De Leon Vazquez & Kaye 2011", "Vázquez & Kaye 2011"],
+    full: "De León Vázquez E, Kaye KM. The internal Kaposi's sarcoma-associated herpesvirus LANA regions exert a critical role on episome persistence. J Virol. 2011;85:7622–7633.",
+    doi: "10.1128/jvi.00304-11",
+  },
+  {
+    id: "alkharsah-2012",
+    patterns: ["Alkharsah & Schulz 2012", "Alkharsah and Schulz 2012", "Alkharsah 2012"],
+    full: "Alkharsah KR, Schulz TF. A role for the internal repeat of the Kaposi's sarcoma-associated herpesvirus latent nuclear antigen in the persistence of an episomal viral genome. J Virol. 2012;86:1883–1887.",
+    doi: "10.1128/jvi.06029-11",
+  },
+  {
+    id: "garcia-2013",
+    patterns: ["Garcia et al. 2013", "Garcia 2013"],
+    full: "Garcia NJ, Chen J, Longnecker R. Modulation of Epstein-Barr virus glycoprotein B (gB) fusion activity by the gB cytoplasmic tail domain. mBio. 2013;4:e00571-12.",
+    doi: "10.1128/mBio.00571-12",
+  },
+  {
+    id: "chen-2014-gb",
+    patterns: ["Chen et al. 2014"],
+    full: "Chen J, Zhang X, Jardetzky TS, Longnecker R. The Epstein-Barr virus (EBV) glycoprotein B cytoplasmic C-terminal tail domain regulates the energy requirement for EBV-induced membrane fusion. J Virol. 2014;88:11686–11695.",
+    doi: "10.1128/jvi.01349-14",
+  },
+  {
+    id: "lin-spear-2007",
+    patterns: ["Lin & Spear 2007", "Lin and Spear 2007"],
+    full: "Lin E, Spear PG. Random linker-insertion mutagenesis to identify functional domains of herpes simplex virus type 1 glycoprotein B. Proc Natl Acad Sci U S A. 2007;104:13140–13145.",
+    doi: "10.1073/pnas.0705926104",
+  },
+  {
+    id: "glenn-1999",
+    patterns: ["Glenn et al. 1999", "Glenn 1999"],
+    full: "Glenn M, Rainbow L, Auradé F, Davison A, Schulz TF. Identification of a spliced gene from Kaposi's sarcoma-associated herpesvirus encoding a protein with similarities to latent membrane proteins 1 and 2A of Epstein-Barr virus. J Virol. 1999;73:6953–6963.",
+    doi: "10.1128/jvi.73.8.6953-6963.1999",
+  },
+  {
+    id: "abere-2017",
+    patterns: ["Abere et al. 2017", "Abere 2017"],
+    full: "Abere B, Mamo TM, Hartmann S, Samarina N, Hage E, Rückert J, Hotop SK, Büsche G, Schulz TF. The Kaposi's sarcoma-associated herpesvirus (KSHV) non-structural membrane protein K15 is required for viral lytic replication and may represent a therapeutic target. PLoS Pathog. 2017;13:e1006639.",
+    doi: "10.1371/journal.ppat.1006639",
+  },
+  {
+    id: "wang-2003-gb",
+    patterns: ["Wang et al. 2003"],
+    full: "Wang FZ, Akula SM, Sharma-Walia N, Zeng L, Chandran B. Human herpesvirus 8 envelope glycoprotein B mediates cell adhesion via its RGD sequence. J Virol. 2003;77:3131–3147.",
+    doi: "10.1128/jvi.77.5.3131-3147.2003",
+  },
+  {
+    id: "garrigues-2008",
+    patterns: ["Garrigues et al. 2008", "Garrigues 2008"],
+    full: "Garrigues HJ, Rubinchikova YE, DiPersio CM, Rose TM. Integrin alphaVbeta3 binds to the RGD motif of glycoprotein B of Kaposi's sarcoma-associated herpesvirus and functions as an RGD-dependent entry receptor. J Virol. 2008;82:1570–1580.",
+    doi: "10.1128/jvi.01673-07",
+  },
 ];
 
 export function doiHref(doi: string): string {
