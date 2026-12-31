@@ -55,12 +55,14 @@ Ranges are inclusive on F5HEZ4. Homolog windows: none.
 | id | KSHV | title | confidence |
 | --- | --- | --- | --- |
 | ncap | 1 | N-terminal methionine before DED1 | predicted |
-| ded1 | 2–74 | Death effector domain 1 | uniprot |
+| ded1 | 2–74 | Death effector domain 1 | literature |
 | r12 | 12 | R12 (nested in ded1) | literature |
-| link | 75–92 | Linker between DED1 and DED2 | uniprot |
-| ded2 | 93–169 | Death effector domain 2 | uniprot |
+| a57 | 57 | Ala57 IKKγ cleft mutant (nested in ded1) | literature |
+| link | 75–92 | Linker between DED1 and DED2 | literature |
+| ded2 | 93–169 | Death effector domain 2 | literature |
 | pyqlt | 93–97 | TRAF motif PYQLT (nested in ded2) | literature |
-| ctail | 170–188 | C-terminal tail after DED2 | uniprot |
+| e104 | 104–108 | E104–R108 vFLIP–vFLIP patch (nested in ded2) | literature |
+| ctail | 170–188 | C-terminal tail after DED2 | literature |
 
 ### ncap 1 — N-terminal methionine before DED1
 
@@ -70,7 +72,7 @@ homologNote: No homolog window.
 
 ### ded1 2–74 — Death effector domain 1
 
-function: UniProt DED1 2–74. Bagneris et al. 2008: tandem DED fold. Chaudhary et al. 1999: vFLIPs interact with TRAFs, RIP, NIK, and IKKs and modulate NF-κB. DOI 10.1038/sj.onc.1202976. PMID 10523854. Pipeline core 3–122 spans DED1 and the linker and is not a paper cut.
+function: Bagneris et al. 2008 / PDB 3CL3: tandem DED fold; the IKKγ interface covers the front face of DED1. P54G reduced IKKγ pulldown; A57L was the most impaired cleft1 mutant; Y90F retained almost wild-type binding. Chaudhary et al. 1999: vFLIPs interact with TRAFs, RIP, NIK, and IKKs and modulate NF-κB. UniProt DED1 2–74. 3CL3 vFLIP sequence matches F5HEZ4 through residue 178. Pipeline core 3–122 is a pLDDT island, not this cut.
 
 homologNote: No homolog window. Do not overlay cellular cFLIP.
 

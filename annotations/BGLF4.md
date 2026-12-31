@@ -87,9 +87,9 @@ Ranges are inclusive on BGLF4. Homolog windows are MSA-paired spans from `pipeli
 | simc | 344–350 | SIM-C (nested in nes) | literature |
 | cbody | 360–377 | C-terminal body after the NES | predicted |
 | basic | 378–393 | Helix and RSLKKRFK | literature |
-| cmid | 394–409 | Between RSLKKRFK and the last helix | predicted |
+| cmid | 394–409 | C-terminal requirement 394–409 | literature |
 | helix419 | 410–419 | C-terminal helix 410–419 | literature |
-| ctail | 420–429 | Closing tail | uniprot |
+| ctail | 420–429 | Closing tail inside the 375–429 requirement | literature |
 
 ### nterm 1–26 — Disordered N-terminus
 
@@ -219,7 +219,7 @@ homologNote: MSA pairs EBV 378–393 with KSHV 387–402 and HSV 469–484. The 
 
 ### cmid 394–409 — Between RSLKKRFK and the last helix
 
-function: UniProt PROSITE kinase domain ends at 409. No published point mutant in 394–409. Gershburg et al. 2004 already showed that losing 375–429 kills nuclear localization and kinase readouts, so this slice is inside that C-terminal requirement without its own mutant.
+function: Gershburg et al. 2004: truncation leaving aa 1–374, which removes 375–429, relocates BGLF4 to the cytoplasm and abolishes EA-D hyperphosphorylation and GCV activity. Residues 394–409 sit inside that published C-terminal requirement. UniProt PROSITE kinase domain ends at 409. No published point mutant names a residue in 394–409 alone.
 
 homologNote: MSA pairs EBV 394–409 with KSHV 403–418 and HSV 485–496.
 
@@ -231,7 +231,7 @@ homologNote: MSA pairs EBV 410–419 with KSHV 419–428 and HSV 497–506. HSV 
 
 ### ctail 420–429 — Closing tail
 
-function: UniProt chain ends at 429. AlphaFold pLDDT < 50 at 429. Wang et al. 2005 epitope II includes 327–429. No published point mutant of 420–429 alone.
+function: Gershburg et al. 2004: loss of aa 375–429 relocates BGLF4 to the cytoplasm. Wang et al. 2005 epitope II includes 327–429. Chang et al. 2012: GFP-B(369–429) is excluded from the nucleus. UniProt chain ends at 429. No published point mutant of 420–429 alone.
 
 homologNote: MSA pairs EBV 420–429 with KSHV 429–441 and HSV 507–516. KSHV 442–444 and HSV 517–518 have no EBV pair.
 
