@@ -28,7 +28,7 @@ MSA on `pipeline/work/BBRF2/msa.afa`:
 | BBRF2 vs UL7 | 22.8% | 41.8% | 232 |
 | ORF42 vs UL7 | 23.0% | 37.4% | 235 |
 
-Catalog `hasCore` is true. Current pipeline core is EBV BBRF2 **23–232**, `coreSource: plddt_island`. HSV fit n = 0. This pass does not rewrite that fit or any PDB.
+Catalog `hasCore` is true. Current pipeline core is EBV BBRF2 envelope **17–277** from PDB 6LQN chain A, with gap 174–178 omitted. HSV fit n = 114, RMSD 1.78 Å. This pass does not rewrite that fit or any PDB.
 
 ## Published domain / core cut
 
@@ -38,7 +38,7 @@ He et al. 2020 (PDB 6LQO, 3.09 Å): BBRF2Δ with BSRF1Δ 34–159. BBRF2 residue
 
 Masud et al. 2019: BBRF2 knockout leaves DNA synthesis and DNase-resistant particle release largely intact and lowers infectivity. BSRF1 coexpression relocates BBRF2 toward the cytoplasm and stabilizes BSRF1.
 
-**Recommended overlay core:** EBV BBRF2 **17–278** (He 2020 crystallized construct). Leave out the N-terminal 1–16 that were deleted for crystallization. The current pLDDT island 23–232 is not this published cut.
+Live overlay core is EBV BBRF2 envelope **17–277** (He 2020 PDB 6LQN chain A modeled Cα; residue 278 has no deposited Cα; gap 174–178 omitted). Leave out the N-terminal 1–16 that were deleted for crystallization. The previous 23–232 window was a pLDDT island.
 
 ## Sections (EBV BBRF2 numbering)
 
@@ -83,7 +83,7 @@ No small-molecule ligand. 6LQO contains BSRF1, a protein partner, not a ligand t
 
 ## Honest gaps
 
-- Current pipeline core 23–232 and HSV fit n = 0 are pipeline gaps, not literature cuts.
+- Live pipeline core is 6LQN envelope 17–277. HSV fit n = 114, RMSD 1.78 Å.
 - No published BBRF2 alanine scan of Arg100, Met205, or Phe209 was found.
 - BSRF1 is a catalog-unique gene. The BBRF2–BSRF1 complex is an EBV interaction, not a catalog overlay edge.
 

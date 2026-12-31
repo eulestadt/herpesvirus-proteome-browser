@@ -49,7 +49,7 @@ Published experimental cuts:
 
 No published EBV BBRF3 point mutant of Cys44, of an individual transmembrane helix, or of the cytoplasmic tail was found.
 
-Pipeline `fit.json` core 114–294 is a pLDDT island. That window covers predicted TM3 through TM7 and is not a paper domain cut. Current trio JSON overlays KSHV (n=181, RMSD 0.57 Å) and leaves HSV-1 n=0.
+Pipeline `fit.json` core 114–294 is a pLDDT island. That window covers predicted TM3 through TM7 and is not a paper domain cut. Current trio JSON overlays KSHV (n=181, RMSD 0.57 Å) and HSV-1 (n=125, RMSD 1.49 Å).
 
 Recommended overlay core for a later rebuild: none from a crystal. If the pipeline keeps 114–294, the fit note must say pLDDT island.
 
@@ -122,7 +122,7 @@ UniProt P03215 FUNCTION: assembly and egress; incorporation of gH–gL; directs 
 - Topology is HAMAP prediction.
 - No published EBV point mutant in this pass.
 - Pipeline core 114–294 is a pLDDT island.
-- HSV-1 chain is missing from the current overlay.
+- HSV overlay n = 125, RMSD 1.49 Å.
 - Lake 2000 virus is not genetically gM-null.
 
 ## Citations

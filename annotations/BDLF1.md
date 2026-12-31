@@ -62,9 +62,9 @@ Published experimental cuts other than the structure papers:
 
 Computational / pipeline cut:
 
-- Pipeline `fit.json` uses core 2–230 from a pLDDT island. That window covers clamp, most of the trunk N-segment, and part of the embracing arm. It is not a Liu 2020 or Li 2020 domain bound.
+- Pipeline `fit.json` stores envelope `[1, 191]`. The Kabsch set is Liu et al. 2020 clamp plus trunk 1–191 and 282–299. The previous 2–230 window was a pLDDT island.
 
-Recommended overlay core for a later rebuild: EBV 1–89 plus 90–191, the Liu 2020 clamp and first trunk segment, or the full chain if the embracing-arm conformers must stay visible. If the pipeline keeps 2–230, the fit note must say pLDDT island.
+Live overlay Kabsch set is EBV 1–191 and 282–299, the Liu 2020 clamp plus trunk. Embracing arm 192–281 stays outside the fit.
 
 ## Ligands
 
@@ -97,7 +97,7 @@ homologNote: MSA pairs EBV 1–89 with KSHV 1–91 and HSV 1–92. Dai & Zhou 20
 
 ### trunkn 90–191 — Trunk, N-terminal segment
 
-function: Liu et al. 2020 trunk N-segment is 90–191. Li et al. 2020 use 90–192. Pipeline pLDDT core 2–230 overlaps this window. No EBV trunk point mutant was read.
+function: Liu et al. 2020 trunk N-segment is 90–191. Li et al. 2020 use 90–192. Live overlay Kabsch set 1–191 and 282–299 includes this window. No EBV trunk point mutant was read.
 
 homologNote: MSA pairs EBV 90–191 with KSHV 92–193 and HSV 93–198.
 
@@ -122,7 +122,7 @@ Liu et al. 2020 and Li et al. 2020: two BDLF1 conformers plus one BORF1 form eac
 - Liu 2020 trunk C-segment ends at 299; Li 2020 ends at 301. Section table covers 282–301 and names both.
 - UniProt P25214 has no domain or mutagenesis features.
 - No published EBV BDLF1 point-mutant paper was read.
-- Pipeline core 2–230 is a pLDDT island.
+- Pipeline core envelope 1–191; Kabsch set 1–191 and 282–299. HSV overlay n = 141, RMSD 1.68 Å.
 - HSV-1 6CGR maps Tri2 to UniProt G8H8D9, not catalog P10202. RCSB search for P10202 returned no entries.
 - KSHV 6B43 maps Tri2 to C7E5A9. Catalog F5HGN8 is on 6PPB; 6PPD and 6PPH map Tri2 to C7E5A9.
 - No small-molecule ligand.

@@ -22,7 +22,7 @@ Why the call is none:
 - Moore et al. 1990: BCRF1 is homologous to cytokine synthesis inhibitory factor / IL-10. That is host-cytokine homology. DOI 10.1126/science.2161559
 - KSHV K2 encodes vIL-6, a different cytokine fold and a different receptor pair. K2 is not overlaid here.
 
-Current trio JSON `BCRF1.json`: `fit.core` is `[27, 169]` with note “No shared globular core — models are not overlaid.” That window is a pLDDT island, not a crystal cut. This pass does not rewrite that JSON or any PDB.
+Current trio JSON `BCRF1.json`: `fit` is null. Models are not overlaid. This pass does not rewrite that JSON or any PDB.
 
 ## Published domain / core cut
 
@@ -110,7 +110,7 @@ BCRF1 is secreted vIL-10. It binds IL-10R1 with lower affinity than cellular IL-
 ## Gaps
 
 - Homolog call is none. K2 is a different protein.
-- Pipeline core 27–169 is a pLDDT island.
+- Trio JSON `fit` is null. Models are not overlaid.
 - 1Y6N is an A87I mutant.
 - Current trio JSON sections are UniProt seeds with empty function text. This file does not rewrite `public/data/trios/BCRF1.json`.
 
