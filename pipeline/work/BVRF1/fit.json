@@ -2,19 +2,19 @@
   "trioId": "BVRF1",
   "priority": "ebv",
   "core": [
-    1,
-    570
+    10,
+    93
   ],
   "coreSource": "literature",
   "homologs": {
     "kshv": {
-      "n": 386,
-      "rmsd": 1.21
+      "n": 64,
+      "rmsd": 1.05
     },
     "hsv": {
-      "n": 260,
-      "rmsd": 1.66
+      "n": 37,
+      "rmsd": 1.51
     }
   },
-  "note": "Homolog models superimposed on full-length EBV BVRF1 1\u2013570, the chain modeled in the Liu et al. 2020 and Li et al. 2020 capsid maps (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). The previous 489\u2013566 window was a C-terminal pLDDT island. HSV-1 UL25 2F5U maps to catalog P10209, but 6CGR UL25 is G8HBD8 and was not seated. HSV-1 UL25 strain-17 ColabFold 1.6.3 model P10209 is superimposed on that core."
+  "note": "Homolog models superimposed on EBV BVRF1 10\u201393, the N-terminal CATC fragment modeled as the upper copy in Li et al. 2020 (PDB 7BQX chain G C\u03b1 10\u201393; chain K C\u03b1 20\u201387). Liu et al. 2020 PDB 6W2D chains w/x model C\u03b1 35\u2013102. DBREF on those entries lists 1\u2013570, but deposited C\u03b1 is partial, so the previous 1\u2013570 core treated the DBREF chain as modeled (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). Residues outside 10\u201393 ride along in AlphaFold geometry. HSV-1 UL25 2F5U maps to catalog P10209 134\u2013580; modeled C\u03b1 is 134\u2013577 with gaps. 2F5U was not seated. 6CGR UL25 is G8HBD8 and was not seated. HSV-1 UL25 strain-17 ColabFold 1.6.3 model P10209 is superimposed on the 10\u201393 core."
 }
