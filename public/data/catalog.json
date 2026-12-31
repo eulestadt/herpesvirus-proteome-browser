@@ -1833,7 +1833,7 @@
         "ebv": "EBNA1"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "EBNA1",

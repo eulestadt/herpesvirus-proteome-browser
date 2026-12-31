@@ -121,6 +121,36 @@ export const CITATIONS: Citation[] = [
     full: "Funk C, Raschbichler V, Lieber D, Wetschky J, Arnold EK, Leimser J, Biggel M, Friedel CC, Ruzsics Z, Bailer SM. Comprehensive analysis of nuclear export of herpes simplex virus type 1 tegument proteins and their Epstein-Barr virus orthologs. Traffic. 2019;20:152–167.",
     doi: "10.1111/tra.12627",
   },
+  {
+    id: "bochkarev-1995",
+    patterns: ["Bochkarev et al. 1995", "Bochkarev 1995"],
+    full: "Bochkarev A, Barwell JA, Pfuetzner RA, Furey W Jr, Edwards AM, Frappier L. Crystal structure of the DNA-binding domain of the Epstein-Barr virus origin-binding protein EBNA1. Cell. 1995;83:39–46.",
+    doi: "10.1016/0092-8674(95)90232-5",
+  },
+  {
+    id: "bochkarev-1996",
+    patterns: ["Bochkarev et al. 1996", "Bochkarev 1996", "Bochkarev et al. 1995/1996"],
+    full: "Bochkarev A, Barwell JA, Pfuetzner RA, Bochkareva E, Frappier L, Edwards AM. Crystal structure of the DNA-binding domain of the Epstein-Barr virus origin-binding protein, EBNA1, bound to DNA. Cell. 1996;84:791–800.",
+    doi: "10.1016/S0092-8674(00)81056-9",
+  },
+  {
+    id: "ceccarelli-2000",
+    patterns: ["Ceccarelli & Frappier 2000", "Ceccarelli and Frappier 2000", "Ceccarelli 2000"],
+    full: "Ceccarelli DF, Frappier L. Functional analyses of the EBNA1 origin DNA binding protein of Epstein-Barr virus. J Virol. 2000;74:4939–4948.",
+    doi: "10.1128/jvi.74.11.4939-4948.2000",
+  },
+  {
+    id: "sears-2004",
+    patterns: ["Sears et al. 2004", "Sears 2004"],
+    full: "Sears J, Ujihara M, Wong S, Ott C, Middeldorp J, Aiyar A. The amino terminus of Epstein-Barr Virus (EBV) nuclear antigen 1 contains AT hooks that facilitate the replication and partitioning of latent EBV genomes by tethering them to cellular chromosomes. J Virol. 2004;78:11487–11505.",
+    doi: "10.1128/jvi.78.21.11487-11505.2004",
+  },
+  {
+    id: "mei-2022",
+    patterns: ["Mei et al. 2022", "Mei 2022"],
+    full: "Mei Y, Messick TE, Dheekollu J, Kim HJ, Molugu S, Muñoz LJC, Moiskeenkova-Bell V, Murakami K, Lieberman PM. Cryo-EM structure and functional studies of EBNA1 binding to the family of repeats and dyad symmetry elements of Epstein-Barr virus oriP. J Virol. 2022;96.",
+    doi: "10.1128/jvi.00949-22",
+  },
 ];
 
 export function doiHref(doi: string): string {
