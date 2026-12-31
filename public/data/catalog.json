@@ -3530,9 +3530,7 @@
       },
       "hasCore": false,
       "annotation": "literature",
-      "ligands": [
-        "dna"
-      ],
+      "ligands": [],
       "locked": false,
       "trioId": "UL9",
       "homologSource": null
