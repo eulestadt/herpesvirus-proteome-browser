@@ -4898,6 +4898,30 @@ export const CITATIONS: Citation[] = [
     full: "Garrigues HJ, Rubinchikova YE, DiPersio CM, Rose TM. Integrin alphaVbeta3 binds to the RGD motif of glycoprotein B of Kaposi's sarcoma-associated herpesvirus and functions as an RGD-dependent entry receptor. J Virol. 2008;82:1570–1580.",
     doi: "10.1128/jvi.01673-07",
   },
+  {
+    id: "vollmer-2025",
+    patterns: ["Vollmer et al. 2025", "Vollmer 2025"],
+    full: "Vollmer B, Ebel H, Rees R, Nentwig J, Mulvaney T, Schünemann J, Krull J, Topf M, Görlich D, Grünewald K. A nanobody specific to prefusion glycoprotein B neutralizes HSV-1 and HSV-2. Nature. 2025;646:433–441.",
+    doi: "10.1038/s41586-025-09438-5",
+  },
+  {
+    id: "vollmer-2020",
+    patterns: ["Vollmer et al. 2020", "Vollmer 2020"],
+    full: "Vollmer B, Pražák V, Vasishtan D, Jefferys EE, Hernandez-Duran A, Vallbracht M, Klupp BG, Mettenleiter TC, Backovic M, Rey FA, Topf M, Grünewald K. The prefusion structure of herpes simplex virus glycoprotein B. Sci Adv. 2020;6:eabc1726.",
+    doi: "10.1126/sciadv.abc1726",
+  },
+  {
+    id: "roark-2025",
+    patterns: ["Roark et al. 2025", "Roark 2025"],
+    full: "Roark RS, Schaub AJ, Shi W, Wang M, Bahna FA, Becker JE, Biju A, Chong S, Du H, Guo Y, Hong H, Katsamba PS, Mannepalli SM, Olia AS, Ou L, Rubin SK, Sabo Y, Suleiman M, Wells ML, Zhang B, Cheng C, Glasgow A, Ho DD, Huang Y, Pierson TC, Rawi R, Zhou T, Shapiro L, Kwong PD. Prefusion structure, evasion and neutralization of HSV-1 glycoprotein B. Nat Microbiol. 2025.",
+    doi: "10.1038/s41564-025-02153-x",
+  },
+  {
+    id: "izumiya-2013",
+    patterns: ["Izumiya et al. 2013", "Izumiya 2013"],
+    full: "Izumiya Y, Kobayashi K, Kim KY, Pochampalli M, Izumiya C, Shevchenko B, Wang DH, Huerta SB, Martinez A, Campbell M, Kung HJ. Kaposi's Sarcoma-Associated Herpesvirus K-Rta Exhibits SUMO-Targeting Ubiquitin Ligase (STUbL) Like Activity and Is Essential for Viral Reactivation. PLoS Pathog. 2013;9:e1003506.",
+    doi: "10.1371/journal.ppat.1003506",
+  },
 ];
 
 export function doiHref(doi: string): string {

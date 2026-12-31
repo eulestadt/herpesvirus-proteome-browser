@@ -74,11 +74,11 @@ Ranges are inclusive on BORF2. Homolog windows are MSA-paired spans from `pipeli
 | mid2 | 254–273 | Modeled span after gap2 | literature |
 | gap3 | 274–283 | Unmodeled loop | literature |
 | cat | 284–403 | Catalytic cysteine block | literature |
-| body | 404–480 | Core between catalytic cysteines and Y481 | predicted |
+| body | 404–480 | Core between catalytic cysteines and Y481 | literature |
 | a3b | 481–484 | A3B-contact residues Y481 and R484 | literature |
-| mid3 | 485–613 | Modeled core after R484 | predicted |
+| mid3 | 485–613 | Modeled core after R484 | literature |
 | gap4 | 614–648 | Unmodeled loop | literature |
-| mid4 | 649–687 | Modeled span before the C-terminal A3B window | predicted |
+| mid4 | 649–687 | Modeled span before the C-terminal A3B window | literature |
 | a3bc | 688–730 | C-terminal A3B-required window, modeled part | literature |
 | ctail | 731–826 | Unmodeled C-terminus | literature |
 
@@ -112,11 +112,29 @@ function: UniProt active sites C387, C389, C391. Shaban et al. 2022 name C389, C
 
 homologNote: MSA pairs EBV C389 with KSHV C417 and HSV C793; EBV C403 with KSHV C431 and HSV C808. UniProt lists the same cysteine-radical and proton-acceptor pattern on Q2HR67 and P08543. Those are database features plus the EBV structure paper, not KSHV or HSV-1 crystals.
 
+### body 404–480 — Core between catalytic cysteines and Y481
+
+function: 7RW6 models every residue in 404–480. Shaban et al. 2022 name Q476 in the Y134 interaction network and P479 as the proline that kinks the loop containing Y481. No published EBV point mutant of 404–480 was read. Residue 483 is Ser on B95-8; the paper’s “C483” phrase is recorded on the catalytic section.
+
+homologNote: MSA pairs EBV 404–480 with KSHV 432–487 and HSV 809–851. Those windows are alignment, not ORF61 or UL39 paper cuts.
+
 ### a3b 481–484 — A3B-contact residues Y481 and R484
 
 function: Shaban et al. 2022: Y481 inserts into a hydrophobic pocket formed by A3B loop 1 and α6; R484 contacts A3B L7 D314. R484A, R484D, and R484E abrogate co-IP.
 
 homologNote: MSA pairs EBV Y481 with KSHV E491 and HSV T855; EBV R484 with KSHV Q494 and HSV N858. The EBV aromatic/basic pair is not conserved. Do not transfer the Y481/R484 phenotype onto ORF61 or UL39.
+
+### mid3 485–613 — Modeled core after R484
+
+function: 7RW6 models every residue in 485–613. No published EBV point mutant of this window was read. The span is literature because the 7RW6 model names the cut, matching mid1 and mid2.
+
+homologNote: MSA pairs EBV 485–613 with KSHV 495–625 and HSV 859–987. Those windows are alignment, not ORF61 or UL39 paper cuts.
+
+### mid4 649–687 — Modeled span before the C-terminal A3B window
+
+function: 7RW6 models every residue in 649–687, immediately before the C-terminal A3B-required window. No published EBV point mutant of 649–687 was read. The span is literature because the 7RW6 model names the cut, matching mid1 and mid2.
+
+homologNote: MSA pairs EBV 649–687 with KSHV 661–699 and HSV 1031–1071. Those windows are alignment, not ORF61 or UL39 paper cuts.
 
 ### a3bc 688–730 — C-terminal A3B-required window, modeled part
 

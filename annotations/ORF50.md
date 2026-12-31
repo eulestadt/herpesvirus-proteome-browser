@@ -20,7 +20,7 @@ Sources for the pairing: same papers as the BRLF1 page. Sun et al. 1998 DOI 10.1
 
 Pairwise identity / similarity on `pipeline/work/BRLF1/msa.afa`: EBV–KSHV 23.6% id / 42.5% sim, n=560.
 
-There is no `public/data/trios/ORF50.json`. The overlay lives under trio id BRLF1. Current fit core is EBV 162–230, KSHV n=50, RMSD 1.03 Å. That window is a pLDDT island, not a published ORF50 cut. This pass does not rewrite JSON or PDBs.
+There is no `public/data/trios/ORF50.json`. The overlay lives under trio id BRLF1. Current fit core is EBV 1–232, the Manet et al. 1991 dimerization window, not a published ORF50 cut. This pass writes `segmentsByPriority.kshv` on `BRLF1.json` and does not rewrite overlay PDBs.
 
 ## Published domain / core cut
 
@@ -57,6 +57,7 @@ Ranges are inclusive on F5HCV3. Homolog windows: none at residue level.
 | stub | 141–152 | STUbL / DNA-binding mutagenesis cluster | literature |
 | lr | 244–275 | Proline-rich leucine heptapeptide repeat | literature |
 | tet | 244–414 | Tetramerization domain | literature |
+| mid | 415–485 | Region after tetramerization, before Gal4-C50 | predicted |
 | nls2 | 516–530 | Functional NLS2 | literature |
 | tad | 531–691 | C-terminal activation domain | literature |
 | c50 | 486–691 | Gal4-C50 activation fragment | literature |
@@ -81,7 +82,7 @@ homologNote: Homolog note only. The window is KSHV numbering.
 
 ### stub 141–152 — STUbL / DNA-binding mutagenesis cluster
 
-function: UniProt mutagenesis: C141 and H145 reduce SUMO / MyD88 depletion; K152 greatly reduces DNA binding. Izumiya et al. 2013: K-Rta has STUbL-like activity; C141 and H145 are required. DOI 10.1371/journal.ppat.1003506. Zhao et al. 2015: same residues in MyD88 degradation. DOI 10.1128/jvi.02591-14. Spires et al. 2023: K152 and RNF20/40. DOI 10.1128/jvi.01389-23
+function: Izumiya et al. 2013: K-Rta has STUbL-like activity; mutation of C141 or H145 diminishes SUMO depletion, and C155 lies outside the Ring-like domain. DOI 10.1371/journal.ppat.1003506. The 141–152 span is the annotation cluster around C141 and H145 plus UniProt mutagenesis K152. Izumiya et al. 2013 do not publish 141–152 as a deletion window.
 
 homologNote: No homolog window.
 
@@ -96,6 +97,12 @@ homologNote: EBV Rta dimerization is the N-terminal 232 aa (Manet 1991), a diffe
 function: Bu et al. 2007: LR functions with the central portion 245–414. Wild-type and mutant ORF50 form tetramers and higher-order multimers, not monomers, in solution.
 
 homologNote: No residue-level EBV map.
+
+### mid 415–485 — Region after tetramerization, before Gal4-C50
+
+function: No published ORF50 deletion or point mutant names a residue in 415–485 in the papers used here. Bu et al. 2007 stop the tetramerization cut at 414. Lukac, Kirshner & Ganem 1999 start Gal4-C50 at 486. Confidence is predicted.
+
+homologNote: MSA pairs KSHV 415–485 with EBV 371–439. That is an alignment window, not an EBV paper cut.
 
 ### nls2 516–530 — Functional NLS2
 
@@ -124,9 +131,11 @@ ORF50 / Rta is necessary and sufficient for KSHV reactivation from latency (Luka
 - No ORF50 experimental structure.
 - DNA-binding cuts differ: 1–272 (Lukac 2001) versus 1–530 (ΔSTAD citations).
 - NLS1 function differs between Chen 2000 and Bu 2008.
-- Pipeline fit is stored on the BRLF1 trio and uses EBV core 162–230.
+- Pipeline fit is stored on the BRLF1 trio and uses EBV core 1–232.
 - UniProt F5HCV3 lists no PDB cross-reference.
-- This file does not rewrite trio JSON or PDBs.
+- Residues 415–485 have no published ORF50 cut in the papers used here and stay predicted on the KSHV table.
+- Izumiya et al. 2013 name C141 and H145; they do not publish 141–152 as a deletion window. UniProt lists K152. The 141–152 cluster is the annotation span around those named residues.
+- This file does not rewrite overlay PDBs.
 
 ## Citations
 
