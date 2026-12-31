@@ -2,15 +2,19 @@
   "trioId": "BFLF1",
   "priority": "ebv",
   "core": [
-    44,
-    211
+    42,
+    525
   ],
-  "coreSource": "plddt_island",
+  "coreSource": "literature",
   "homologs": {
     "kshv": {
-      "n": 162,
-      "rmsd": 0.98
+      "n": 393,
+      "rmsd": 1.11
+    },
+    "hsv": {
+      "n": 291,
+      "rmsd": 1.69
     }
   },
-  "note": "Homolog AlphaFold models superimposed on ebv BFLF1 core 44\u2013211 (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). Residues outside that window ride along in AlphaFold geometry."
+  "note": "Homolog models superimposed on the Didychuk et al. 2021 cryo-EM chain, EBV BFLF1 42\u2013525 (PDB 6XFA; C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). Residues 1\u201341 are missing from that chain and ride outside the fit. The previous 44\u2013211 window was a pLDDT island. HSV-1 UL32 strain-17 ColabFold 1.6.3 model P10216 is superimposed on that core."
 }
