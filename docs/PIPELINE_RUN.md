@@ -398,6 +398,18 @@ HSV-1 strain-17 ColabFold 1.6.3 rank-001 model P10230 was ingested as a single u
 
 Mean pLDDT is the mean of Cα B-factors. Locked BXLF1 remains KSHV 263 / 0.93 and HSV 170 / 1.44.
 
+## HSV-1 ColabFold ingest — 2026-12-31 (UL15)
+
+HSV-1 strain-17 ColabFold model P04295 was ingested onto BGRF1. The sequence matched the catalog strain-17 FASTA (735 aa, mean Cα pLDDT 69.09). Homolog edges were not changed. BXLF1 was not rebuilt. BGRF1 literature, citations, segments, function text, pLDDT-island core 524–628, KSHV overlay 105 / 0.40, and the literature annotation badge were kept. HSV-1 Yang et al. 2020 UL15 domains were not copied onto BGRF1. UL23 was not touched. UL46, UL17, UL6, UL26, UL12, UL32, UL25, US8, UL13, UL54, UL44, UL48, UL47, UL41, US3, ligand PDBs, and the UL42 overlay-failure note were kept. BMRF1 HSV pdb path stays empty.
+
+The existing BGRF1 MSA plus iterative 3.5 Å Cα Kabsch on pLDDT island 524–628 produced a usable UL15 overlay: 91 Cα / 1.04 Å, with 91 pairs under 3.5 Å. The island was not replaced. `public/structures/BGRF1/homolog_hsv.pdb` was written.
+
+| Gene | UniProt | Trio | Mean pLDDT | Fit n / RMSD |
+| --- | --- | --- | ---: | --- |
+| UL15 | P04295 | BGRF1 | 69.09 | HSV 91 Cα / 1.04 Å (KSHV unchanged 105 / 0.40); pLDDT island 524–628 |
+
+Mean pLDDT is the mean of Cα B-factors. Locked BXLF1 remains KSHV 263 / 0.93 and HSV 170 / 1.44.
+
 ## Singleton crystal cores — 2026-12-31
 
 Unique chains stay unfitted. Overlay coordinates were not recomputed. Published crystal cuts replaced leftover pLDDT islands on three singletons. `hasCore` stays false. BXLF1, US1, and UL43 were not touched. EBNA1 was not overlaid on ORF73.
@@ -408,7 +420,7 @@ Unique chains stay unfitted. Overlay coordinates were not recomputed. Published 
 | BZLF2 | 88–222 pLDDT island | 86–221 | Mullen et al. 2002 / PDB 1KG0 Cα 86–221 | none |
 | ORF71 | 3–122 pLDDT island | 1–188 | Briggs et al. 2017 / PDB 5LDE construct 1–188 | none |
 
-Remaining overlay pLDDT islands with no EBV experimental cut were left unchanged: BALF3 543–636 (KSHV 90 / 0.52), BBRF3 114–294 (KSHV 181 / 0.57), BGRF1 524–628 (KSHV 105 / 0.40), BGLF2 7–186 (KSHV 140 / 1.20, HSV 66 / 1.59), BOLF1 836–936 (KSHV 83 / 1.50), BXRF1 104–196 (KSHV 86 / 1.05, HSV 62 / 1.22), BGLF4 37–425 (KSHV 330 / 1.16), BaRF1 4–275 (KSHV 272 / 0.69, HSV 263 / 0.99). HSV homolog crystal cuts were not copied onto those EBV chains.
+Remaining overlay pLDDT islands with no EBV experimental cut were left unchanged: BALF3 543–636 (KSHV 90 / 0.52), BBRF3 114–294 (KSHV 181 / 0.57), BGRF1 524–628 (KSHV 105 / 0.40, HSV 91 / 1.04), BGLF2 7–186 (KSHV 140 / 1.20, HSV 66 / 1.59), BOLF1 836–936 (KSHV 83 / 1.50), BXRF1 104–196 (KSHV 86 / 1.05, HSV 62 / 1.22), BGLF4 37–425 (KSHV 330 / 1.16), BaRF1 4–275 (KSHV 272 / 0.69, HSV 263 / 0.99). HSV homolog crystal cuts were not copied onto those EBV chains.
 
 ## Current status — 2026-12-31
 
@@ -418,7 +430,7 @@ Verified from `public/data/catalog.json` and `public/data/trios/*.json` on this 
 - Trio annotation badges: 163 `literature`, 8 `uniprot`. Uniprot-badged trios: BCRF2, BWRF1_A0ACM8RH28, BWRF1_A0ACM8RH29, BWRF1_A0ACM8RH30, BWRF1_A0ACM8RH31, BWRF1_A0ACM8RH32, BWRF1_A0ACM8RH33, LF1.
 - Locked BXLF1: KSHV 263 / 0.93 and HSV 170 / 1.44. Ligands: thymidine and ADP. EBNA1 and ORF73/LANA are not overlaid.
 - Experimental ligands already on main: BALF2 zinc/ssDNA, BFLF1 zinc, BFLF2 zinc, BHRF1 Bak, BLLF3 dUMP, BVRF2 ISP, BXLF1 thymidine/ADP, K3 zinc, ORF16 Bid/Puma, ORF70 dUMP/raltitrexed, vIRF-1 DNA, BKRF3 Ugi/SAUGI plus labeled KSHV ORF46 DNA/SAUGI, and BORF2 APOBEC3Bctd. This pass added BHRF1 Bid/Puma, BLLF3 imino-dUTP, EBNA1 DNA, BZLF1 DNA, ORF73 LBS1 DNA, BARF1 CSF-1, BBRF2 BSRF1, ORF74 CXCL1, BLLF1 CR2, and labeled KSHV ORF57 zinc on the BMLF1 overlay.
-- HSV-1 strain-17 models landed: 55 of 73 catalog HSV genes. Still missing: 18. The proteome model set is not finished. US3, UL41, UL48, UL44, US8, UL47, and UL46 remain unfitted unique chains. UL42 strain-17 model P10226 is cached, but the BMRF1 literature-core overlay failed and `homolog_hsv.pdb` was not written.
+- HSV-1 strain-17 models landed: 56 of 73 catalog HSV genes. Still missing: 17. The proteome model set is not finished. US3, UL41, UL48, UL44, US8, UL47, and UL46 remain unfitted unique chains. UL42 strain-17 model P10226 is cached, but the BMRF1 literature-core overlay failed and `homolog_hsv.pdb` was not written.
 
 HSV protein `pdb` path is non-empty on these trios. Source is taken from the trio `sources` string when it names one.
 
@@ -435,6 +447,7 @@ HSV protein `pdb` path is non-empty on these trios. Source is taken from the tri
 | BFRF1A | UL33 | `/structures/BFRF1A/homolog_hsv.pdb` | not named in trio sources |
 | BFRF3 | UL35 | `/structures/BFRF3/homolog_hsv.pdb` | not named in trio sources |
 | BGLF1 | UL17 | `/structures/BGLF1/homolog_hsv.pdb` | ColabFold |
+| BGRF1 | UL15 | `/structures/BGRF1/homolog_hsv.pdb` | ColabFold |
 | BGLF2 | UL16 | `/structures/BGLF2/homolog_hsv.pdb` | not named in trio sources |
 | BGLF4 | UL13 | `/structures/BGLF4/homolog_hsv.pdb` | ColabFold |
 | BGLF5 | UL12 | `/structures/BGLF5/homolog_hsv.pdb` | ColabFold |
@@ -480,7 +493,7 @@ HSV protein `pdb` path is non-empty on these trios. Source is taken from the tri
 | US8.5 | US8.5 | `/structures/US8.5/priority.pdb` | AlphaFold DB (EBI) |
 | US9 | US9 | `/structures/US9/priority.pdb` | AlphaFold DB (EBI) |
 
-HSV genes whose trio HSV `pdb` path is still empty: RL2, RS1, UL2, UL5, UL8, UL9, UL15, UL19, UL22, UL27, UL28, UL29, UL30, UL36, UL37, UL39, UL42, UL52.
+HSV genes whose trio HSV `pdb` path is still empty: RL2, RS1, UL2, UL5, UL8, UL9, UL19, UL22, UL27, UL28, UL29, UL30, UL36, UL37, UL39, UL42, UL52.
 
 ## Experimental ligand seating — 2026-12-31
 
@@ -519,7 +532,7 @@ These poses are experimental complexes, not docked poses. Rejected complexes inc
 ## Next
 
 1. Literature cores are already recorded in trio `fit.note` for several overlays, including polymerase BALF5, MCP BcLF1, and gB BALF4. Remaining overlay windows whose notes still say no published cut include BGLF4 (CHPK), BaRF1, BGLF2, BXRF1, BOLF1, BGRF1, BALF3, and BBRF3.
-2. HSV-1 strain-17 models are still missing for the 18 genes listed above. UL42 remains on that empty-PDB list because the BMRF1 overlay failed.
+2. HSV-1 strain-17 models are still missing for the 17 genes listed above. UL42 remains on that empty-PDB list because the BMRF1 overlay failed.
 3. Function sentences are already present on all 171 trios. Further literature refinement is annotation work, not this pipeline.
 
 ## BVRF1 CATC core refit — 2026-12-31
