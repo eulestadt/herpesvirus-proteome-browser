@@ -1,8 +1,17 @@
 {
   "trioId": "BPLF1",
   "priority": "ebv",
-  "core": null,
-  "coreSource": null,
-  "homologs": {},
-  "note": "No shared globular core \u2014 models are not overlaid."
+  "core": [
+    41,
+    258
+  ],
+  "coreSource": "literature",
+  "homologs": {
+    "kshv": {
+      "n": 0,
+      "rmsd": null,
+      "error": "0 paired C\u03b1 within 3.5 \u00c5; failed transform discarded"
+    }
+  },
+  "note": "Literature core is the UniProt peptidase C76 domain, EBV BPLF1 41\u2013258, with Whitehurst et al. 2009 N-terminal DUB activity; this is not a crystal cut. The existing pipeline fit on that window left 0 MSA-paired C\u03b1 within the 3.5 \u00c5 cutoff (KSHV n=150, RMSD 35.46 \u00c5 before the failed transform was discarded). Median pLDDT on BPLF1 41\u2013258 is 56.9. Models are shown without a successful core overlay. HSV-1 UL36 has no strain-17 model in this overlay yet."
 }

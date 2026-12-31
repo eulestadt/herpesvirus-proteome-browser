@@ -2,15 +2,15 @@
   "trioId": "BGLF5",
   "priority": "ebv",
   "core": [
-    184,
-    372
+    7,
+    466
   ],
-  "coreSource": "plddt_island",
+  "coreSource": "literature",
   "homologs": {
     "kshv": {
-      "n": 180,
-      "rmsd": 0.76
+      "n": 409,
+      "rmsd": 1.23
     }
   },
-  "note": "Homolog AlphaFold models superimposed on ebv BGLF5 core 184\u2013372 (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). Residues outside that window ride along in AlphaFold geometry."
+  "note": "Homolog models superimposed on the Buisson et al. 2009 modeled crystal body, EBV BGLF5 7\u2013466 (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). Residues 1\u20136 and 467\u2013470 are outside that fit. The previous 184\u2013372 window was a pLDDT island. HSV-1 UL12 has no strain-17 model in this overlay yet."
 }

@@ -1,8 +1,20 @@
 {
   "trioId": "BKRF2",
   "priority": "ebv",
-  "core": null,
-  "coreSource": null,
-  "homologs": {},
-  "note": "No shared globular core \u2014 models are not overlaid."
+  "core": [
+    24,
+    131
+  ],
+  "coreSource": "literature",
+  "homologs": {
+    "kshv": {
+      "n": 85,
+      "rmsd": 1.13
+    },
+    "hsv": {
+      "n": 6,
+      "rmsd": 1.32
+    }
+  },
+  "note": "Homolog models superimposed on the Matsuura et al. 2010 3PHF modeled gL body, EBV BKRF2 24\u2013131 (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). HSV-1 UL1 pairing is sparse: only 6 C\u03b1 survived the 3.5 \u00c5 cutoff. The cached strain-17 UL1 ColabFold model is included."
 }
