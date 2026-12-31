@@ -23,7 +23,7 @@ Why the call is none:
 - Catalog `homologs` for BILF1 lists only `ebv: BILF1`. `homologSource` is null.
 - Paulsen et al. 2005 and Beisser et al. 2005 identify BILF1 as a constitutively active GPCR. ORF74 is a separate KSHV GPCR with chemokine binding; BILF1 ligands remain unknown in Tsutsumi et al. 2021.
 
-Current trio JSON `BILF1.json`: `fit.core` is `[30, 92]` with note “No shared globular core — models are not overlaid.” That window is a pLDDT island, not a published TM cut. This pass does not rewrite that JSON or any PDB.
+Current trio JSON `BILF1.json`: `fit` is null. Overlay PDBs were not rewritten.
 
 ## Published domain / core cut
 
@@ -39,6 +39,7 @@ Published experimental cuts on P0DXO9:
 - Griffin et al. 2013: BILF1 downregulates a wide range of HLA class I molecules; cytoplasmic C-terminus required. DOI 10.4049/jimmunol.1102462
 - Fares et al. 2019: extracellular N-terminus and third extracellular loop contribute to MHC-I downregulation. DOI 10.1128/mbio.01707-18
 - Tsutsumi et al. 2021: cryo-EM of BILF1–Gi (PDB 7JHJ, 3.20 Å); ECL2 lids the chemokine vestibule; TM microswitches support ligand-independent Gi coupling. DOI 10.1016/j.immuni.2021.06.001. RCSB maps BILF1 to UniProt P0DXP0. P0DXP0 and P0DXO9 sequences are identical; 7JHJ chain E is 321 aa because of a C-terminal cleavage tag (AAALEVLFQ).
+- gemmi measurement of deposited 7JHJ mmCIF: BILF1 is author chain R (label asym E). Entity sequence is catalog P0DXO9 1–312 plus tag AAALEVLFQ. Author numbering matches catalog UniProt. Deposited Cα cover every residue **28–304**. Residues 1–27 and 305–312 have no Cα. Tag 313–321 is unmodeled. Cholesterol hemisuccinate Y01 is a ligand, not a BILF1 residue.
 
 Recommended overlay core for a later rebuild: none. The 7TM bundle has no catalog homolog to fit.
 
@@ -57,17 +58,17 @@ Ranges are inclusive on P0DXO9. Homolog windows: none.
 | id | EBV | title | confidence |
 | --- | --- | --- | --- |
 | nterm | 1–40 | Extracellular N-terminus | literature |
-| tm1 | 41–61 | TM1 | uniprot |
-| icl1 | 62–67 | Intracellular loop 1 | uniprot |
+| tm1 | 41–61 | TM1 | literature |
+| icl1 | 62–67 | Intracellular loop 1 | literature |
 | tm2 | 68–88 | TM2, including E75 | literature |
-| ecl1 | 89–95 | Extracellular loop 1 | uniprot |
+| ecl1 | 89–95 | Extracellular loop 1 | literature |
 | tm3 | 96–116 | TM3, including C97 and F115 | literature |
 | icl2 | 117–138 | Intracellular loop 2, including R121/R122/K125 | literature |
-| tm4 | 139–159 | TM4 | uniprot |
+| tm4 | 139–159 | TM4 | literature |
 | ecl2 | 160–192 | Extracellular loop 2 lid | literature |
-| tm5 | 193–213 | TM5 | uniprot |
-| icl3 | 214–228 | Intracellular loop 3 | uniprot |
-| tm6 | 229–249 | TM6 | uniprot |
+| tm5 | 193–213 | TM5 | literature |
+| icl3 | 214–228 | Intracellular loop 3 | literature |
+| tm6 | 229–249 | TM6 | literature |
 | ecl3 | 250–269 | Extracellular loop 3, including C258 | literature |
 | tm7 | 270–290 | TM7, including K282 | literature |
 | ctail | 291–312 | Cytoplasmic C-terminus | literature |
@@ -122,9 +123,15 @@ homologNote: No homolog window. KSHV K3/K5 ubiquitinate MHC-I cytoplasmic tails 
 
 ### tm1, icl1, ecl1, tm4, tm5, icl3, tm6
 
-function: UniProt topology bounds. No additional published point mutant in these exact windows was read here beyond the residues named above. Honest copy: holds neighboring named helices and loops.
+Windows tm1 41–61, icl1 62–67, ecl1 89–95, tm4 139–159, tm5 193–213, icl3 214–228, and tm6 229–249 sit entirely inside the measured 7JHJ Cα span 28–304. Same modeled-span rule as BORF2.
 
-homologNote: No homolog window. Confidence `uniprot` for the bounds.
+function: UniProt topology bounds. Tsutsumi et al. 2021: PDB 7JHJ models every residue in the named window. Author numbering on chain R matches catalog UniProt P0DXO9. UniProt P0DXO9 mutagenesis also records M240 and L241 inside TM6.
+
+homologNote: No homolog window.
+
+### Partial 7JHJ coverage on already literature windows
+
+nterm 1–40 is only partly modeled: Cα start at 28, so 1–27 are absent. ctail 291–312 is only partly modeled: Cα end at 304, so 305–312 are absent. Those two windows stay literature on the cuts already named above.
 
 ## Whole-protein EBV function
 
@@ -134,8 +141,8 @@ BILF1 is a constitutively active Gi-coupled GPCR (Paulsen et al. 2005; Tsutsumi 
 
 - Homolog call is none. ORF74 is an analog only.
 - 7JHJ maps to P0DXP0; sequence is identical to P0DXO9; the deposited chain includes a C-terminal tag.
-- Pipeline core 30–92 is a pLDDT island.
-- Current trio JSON sections are UniProt TM seeds with empty function text. This file does not rewrite `public/data/trios/BILF1.json`.
+- Measured 7JHJ Cα span is 28–304. nterm 1–27 and ctail 305–312 are unmodeled.
+- Current trio JSON `fit` is null.
 - BILF1 ligand remains unknown in Tsutsumi et al. 2021.
 
 ## Citations
