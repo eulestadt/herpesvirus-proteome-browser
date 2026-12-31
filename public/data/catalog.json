@@ -979,7 +979,12 @@
       },
       "hasCore": true,
       "annotation": "literature",
-      "ligands": [],
+      "ligands": [
+        "ugi",
+        "saugi",
+        "orf46_dna",
+        "orf46_saugi"
+      ],
       "locked": false,
       "trioId": "BKRF3",
       "homologSource": "UniProt recommended name identity: uracil-dna glycosylase",
@@ -1330,7 +1335,9 @@
       },
       "hasCore": true,
       "annotation": "literature",
-      "ligands": [],
+      "ligands": [
+        "a3b"
+      ],
       "locked": false,
       "trioId": "BORF2",
       "homologSource": "UniProt recommended name identity: ribonucleoside-diphosphate reductase large subunit",

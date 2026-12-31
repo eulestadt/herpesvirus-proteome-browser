@@ -236,6 +236,12 @@ export const CITATIONS: Citation[] = [
     doi: "10.1093/nar/gky217",
   },
   {
+    id: "liao-2020",
+    patterns: ["Liao et al. 2020", "Liao 2020"],
+    full: "Liao YT, Lin SJ, Ko TP, Liu CY, Hsu KC, Wang HC. Structural insight into the differential interactions between the DNA mimic protein SAUGI and two gamma herpesvirus uracil-DNA glycosylases. Int J Biol Macromol. 2020;160:903–914.",
+    doi: "10.1016/j.ijbiomac.2020.05.267",
+  },
+  {
     id: "liu-2020",
     patterns: ["Liu et al. 2020", "Liu 2020"],
     full: "Liu YT, Cui Z, Wang Z, Li X, Gong D, Dai X, Bi G, Sun R, Zhou ZH. Structures of capsid and capsid-associated tegument complex inside the Epstein-Barr virus. Nat Microbiol. 2020;5:1285–1298.",
