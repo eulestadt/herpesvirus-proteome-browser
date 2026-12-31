@@ -32,7 +32,7 @@ Catalog `homologs` lists only `ebv: BDLF2`. `homologSource` is null.
 
 Analog note, not a homolog edge: Gill et al. 2008 treat MHV-68 gp48 / ORF27 and ORF58 as the positional counterparts of EBV BDLF2 / BMRF2. Walston et al. 2023 state that BDLF2 is a positional homologue of MHV-68 gp48 and that sequence homology is limited. Catalog does not list those MHV-68 genes, and this browser does not overlay them.
 
-Current trio JSON `BDLF2.json`: `fit` is null; one EBV chain. This pass does not rewrite that JSON or any PDB.
+Current trio JSON `BDLF2.json`: `fit` is null; one EBV chain. Nested literature windows `abn` 1–169 and `abc` 213–420 record the Gore & Hutt-Fletcher 2009 antibody cuts. UniProt topology sections stay UniProt. Overlay PDBs were not rewritten.
 
 ## Published domain / core cut
 
@@ -62,14 +62,22 @@ No experimental structure. RCSB UniProt search for P03225 returned no entry.
 | id | EBV | title | confidence |
 | --- | --- | --- | --- |
 | cyto | 1–184 | N-terminal cytoplasmic / intravirion domain | uniprot |
+| abn | 1–169 | N-terminal antibody window | literature |
 | tm | 185–205 | Type II signal-anchor | uniprot |
 | lumen | 206–420 | Virion-surface ectodomain | uniprot |
+| abc | 213–420 | C-terminal antibody window | literature |
 | gly1 | 258–264 | N-linked sites 258 and 264 | uniprot |
 | gly2 | 300–304 | N-linked sites 300 and 304 | uniprot |
 
 ### cyto 1–184 — N-terminal cytoplasmic / intravirion domain
 
 function: UniProt places the intravirion topological domain at 1–184 and states that plasma-membrane remodeling is mediated by the cytoplasmic tail, citing Gill 2008. Gore et al. 2009 raised an N-terminal antibody to residues 1–169 and describe the cytoplasmic domain as long and proline-rich. UniProt marks disordered stretches 1–21 and 64–129.
+
+homologNote: No catalog homolog. MHV-68 gp48 is an analog note only.
+
+### abn 1–169 — N-terminal antibody window
+
+function: Gore & Hutt-Fletcher 2009 raised αBDLF2-N to GST fused to residues 1–169, flanking the predicted transmembrane domain. No point mutant of 1–169 was recorded.
 
 homologNote: No catalog homolog. MHV-68 gp48 is an analog note only.
 
@@ -82,6 +90,12 @@ homologNote: No homolog window.
 ### lumen 206–420 — Virion-surface ectodomain
 
 function: UniProt virion-surface domain 206–420. Gore et al. 2009: the C-terminal half carries N-linked sugars; authentic processing and surface transport require BMRF2. Walston et al. 2023: loss of BDLF2 restricts spread in stratified epithelium.
+
+homologNote: No homolog window.
+
+### abc 213–420 — C-terminal antibody window
+
+function: Gore & Hutt-Fletcher 2009 raised αBDLF2-C to GST fused to residues 213–420, flanking the predicted transmembrane domain. The carboxyterminal antibody also reacted with a cellular protein. No point mutant of 213–420 was recorded.
 
 homologNote: No homolog window.
 
