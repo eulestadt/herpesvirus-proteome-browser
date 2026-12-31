@@ -673,3 +673,9 @@ The existing BSLF1 MSA plus iterative 3.5 Å Cα Kabsch on core 2–835 produced
 | UL52 | P10236 | BSLF1 | 76.06 | HSV 203 Cα / 2.14 Å (KSHV unchanged 500 / 2.01); homolog-map core 2–835 |
 
 Mean pLDDT is the mean of Cα B-factors. Locked BXLF1 remains KSHV 263 / 0.93 and HSV 170 / 1.44. Landed count is 63 of 73. UL52 left the empty-PDB list.
+
+## BBLF4 9VLQ ADP and Mg rejection — 2026-12-31
+
+PDB 9VLQ was remeasured from the RCSB mmCIF with gemmi 0.7.5. The entry is the Wu et al. 2025 HSV-1 helicase–primase cryo-EM complex with ssDNA, ADP, and Mg, DOI 10.1038/s41421-025-00855-4, PMID 41372195. mmCIF resolution is 3.40 Å; the paper reports 3.47 Å. Organism is Human alphaherpesvirus 1 strain 17. UL5 is chain A, UniProt P10189. Catalog P10189 matches modeled Cα 759/759. Modeled Cα envelope is 31–882, with unmodeled gaps 296–312, 538–540, and 586–658. ADP and Mg sit on chain A. The DNA entity is a 44-mer with only 5 nt modeled. 9VLQ is a verified experimental complex of catalog strain-17 UL5, but it is not an EBV or KSHV crystal.
+
+The seated BBLF4 HSV overlay is the strain-17 UL5 ColabFold model. Kabsch of the 759 experimental UL5 Cα onto that overlay gave n=759, Cα RMSD 8.87 Å. Other seated ligand transforms on main are 0.40–2.99 Å. The 5 Å cutoff is exceeded, so ADP and Mg were not written. After that transform, ADP clashes with the overlay ribbon (minimum atom distance 0.61 Å to Asn342 ND2; 10 atom pairs under 1.5 Å) and Leu37 Cα is 15.04 Å from ADP. Overlay coordinates were not rewritten. DNA, pritelivir, and amenamevir were not seated. BBLF4 core remains `[13, 809]`, KSHV 705 / 1.15, HSV 604 / 1.42. `ligands` remains empty. Literature segments, function text, and the literature annotation badge were kept. UL9 files were not rewritten. BALF4, BSLF1, and locked BXLF1 were not changed. README remains 63 of 73.
