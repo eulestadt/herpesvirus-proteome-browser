@@ -12,9 +12,9 @@
       "rmsd": 0.89
     },
     "hsv": {
-      "n": 0,
-      "rmsd": null
+      "n": 134,
+      "rmsd": 1.61
     }
   },
-  "note": "Homolog models superimposed on the Liu et al. 2020 clamp plus trunk N-segment, EBV BDLF1 1\u2013191 (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). The previous 2\u2013230 window was a pLDDT island. Embracing-arm conformers ride along outside the fit. HSV-1 UL18 has no strain-17 model in this overlay yet."
+  "note": "Homolog models superimposed on the Liu et al. 2020 clamp plus trunk N-segment, EBV BDLF1 1\u2013191 (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). The previous 2\u2013230 window was a pLDDT island. Embracing-arm conformers ride along outside the fit. HSV-1 UL18 strain-17 ColabFold 1.6.3 model P10202 is superimposed on that core."
 }
