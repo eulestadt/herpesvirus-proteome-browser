@@ -96,7 +96,8 @@ Do not seat integrin, heparan sulfate, or an EBV NAG on ORF8.
 | dv | 677–732 | Domain V through ectodomain end | literature |
 | mpr | 678–730 | Membrane-proximal region | uniprot |
 | tm | 733–753 | Transmembrane helix | uniprot |
-| ctail | 754–845 | Cytoplasmic tail | uniprot |
+| ctail | 754–845 | Cytoplasmic tail | literature |
+| dtail | 788–845 | Distal 58 residues deleted by Pertel (nested) | literature |
 
 ### sp 1–53 and rgd 27–29
 
@@ -118,7 +119,7 @@ homologNote: EBV furin motif is RRRRR 428–432. HSV-1 gB is generally uncleaved
 
 ### dii, diii, div, dv, mpr, tm, ctail
 
-function: Ito et al. 2025 domain bounds. Fang et al. 2025 2C4 binds DIV; contacts named include S563, S564, L566, T568. Pertel 2002 cytoplasmic-tail truncation increased surface display. UniProt TM 733–753 and internalization motif 830–833.
+function: Ito et al. 2025 domain bounds. Fang et al. 2025 2C4 binds DIV; contacts named include S563, S564, L566, T568. Pertel 2002 deleted the distal 58 aa of the cytoplasmic tail, which on F5HB81 is 788–845, and increased surface display. UniProt MPR 678–730 and TM 733–753 stay UniProt because no KSHV MPR or TM insertion scan was read.
 
 homologNote: EBV Haan 2001 tail windows 802–816 and 817–841 are EBV results. MSA pairs KSHV 754–845 with EBV 754–857.
 
