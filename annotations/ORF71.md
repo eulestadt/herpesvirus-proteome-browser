@@ -30,9 +30,9 @@ Published experimental cuts on F5HEZ4:
 
 - UniProt DED1 2–74 and DED2 93–169, PROSITE-ProRule. These are database domain bounds.
 - Guasparri, Wu & Cesarman 2006: TRAF-interacting motif PYQLT in DED2; P93 and Q95 required for TRAF2 binding and NF-κB; T97 dispensable. DOI 10.1038/sj.embor.7400580. PMID 16311516. Sequence PYQLT starts at residue 93 on F5HEZ4.
-- Bagneris et al. 2008: crystal of vFLIP bound to IKKγ / NEMO (PDB 3CL3). DOI 10.1016/j.molcel.2008.04.029. PMID 18538660. RCSB maps vFLIP to UniProt Q76RF1; Q76RF1 sequence is identical to F5HEZ4. Modeled residues 1–178 of that 183-residue construct.
+- Bagneris et al. 2008: crystal of vFLIP bound to IKKγ / NEMO (PDB 3CL3). DOI 10.1016/j.molcel.2008.04.029. PMID 18538660. RCSB maps vFLIP to UniProt Q76RF1; Q76RF1 sequence is identical to F5HEZ4. Construct 1–178. Gemmi on 3CL3 chain A: Cα 2–173, catalog match, residue 1 not modeled.
 - Briggs et al. 2017: vFLIP–IKKγ stapled-peptide crystal (PDB 5LDE). UniProt maps F5HEZ4 1–188. DOI 10.1128/JVI.01170-17
-- Bagneris et al. 2022: R12E vFLIP crystal (PDB 7PDJ). UniProt F5HEZ4 1–188. Mutation(s): Yes. DOI 10.1016/j.jbc.2022.102012
+- Bagneris et al. 2022: R12E vFLIP crystal (PDB 7PDJ). UniProt F5HEZ4 1–188. Mutation(s): Yes. DOI 10.1016/j.jbc.2022.102012. Gemmi: chains A, C, D, and F model catalog Met1; the only catalog mismatch is R12E. Chains C, D, and F also model author 0, a cloning serine that is not catalog residue 1.
 
 Recommended overlay core for a later rebuild: none. The ordered island is the tandem DED fold. That island has no herpesvirus homolog to fit.
 
@@ -54,7 +54,7 @@ Ranges are inclusive on F5HEZ4. Homolog windows: none.
 
 | id | KSHV | title | confidence |
 | --- | --- | --- | --- |
-| ncap | 1 | N-terminal methionine before DED1 | predicted |
+| ncap | 1 | N-terminal methionine before DED1 | literature |
 | ded1 | 2–74 | Death effector domain 1 | literature |
 | r12 | 12 | R12 (nested in ded1) | literature |
 | a57 | 57 | Ala57 IKKγ cleft mutant (nested in ded1) | literature |
@@ -66,7 +66,7 @@ Ranges are inclusive on F5HEZ4. Homolog windows: none.
 
 ### ncap 1 — N-terminal methionine before DED1
 
-function: UniProt chain starts at 1; DED1 starts at 2. No published point mutant of residue 1 was read here. Confidence `predicted` for the one-residue cut.
+function: UniProt chain starts at 1; DED1 starts at 2. Bagneris et al. 2008 construct is 1–178, but 3CL3 chain A Cα start at residue 2. Bagneris et al. 2022 PDB 7PDJ models catalog Met1 on chains A, C, D, and F. The deposit is the R12E mutant; residue 1 itself matches F5HEZ4. No published point mutant of residue 1 was read here.
 
 homologNote: No homolog window.
 

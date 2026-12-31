@@ -87,7 +87,7 @@ Confidence: `literature` when a paper or structure names the cut or the residues
 | linker | 114–133 | Interdomain linker and motif 1 | literature |
 | d131 | 131 | Linker aspartate Asp131 | literature |
 | dom2 | 134–219 | Domain II body | literature |
-| bind2 | 171–173 | UniProt substrate-binding window | uniprot |
+| bind2 | 171–172 | Arg171 and Ser172, dUMP alternate conformations | literature |
 | dom3 | 220–245 | Ordered domain III before Cys246 | literature |
 | cys246 | 246 | Cys246, disulfide partner of Cys4 | literature |
 | dom3b | 247–256 | Last ordered residues of domain III | literature |
@@ -113,11 +113,11 @@ function: Tarbouriech et al. 2005: residues 117–120 are the domain linker and 
 
 homologNote: MSA pairs EBV 114–133 with KSHV 119–137 and HSV 152–220, with a large HSV insertion. No KSHV or HSV-1 paper read here mutated the paired aspartate.
 
-### dom2 (134–219) and bind2 (171–173)
+### dom2 (134–219) and bind2 (171–172)
 
-function: Tarbouriech et al. 2005: domain II is residues 117–219 and contributes motifs 1, 2, and 4. Arg171 and Ser172 take alternate conformations in the dUMP complex. The paper does not name residue 173 or a 171–173 window. UniProt P03195 lists substrate binding at 171–173 by HAMAP. No published EBV point mutant of 171–173 was read in this pass.
+function: Tarbouriech et al. 2005: domain II is residues 117–219 and contributes motifs 1, 2, and 4. Arg171 and Ser172 take alternate conformations in the dUMP complex. Arg171 coordinates catalytic water W23. 2BSY chain A models Cα for catalog Arg171 and Ser172, and the deposit SITE records list those two residues. The paper does not name residue 173 or a 171–173 window. Residue 173 stays in domain II. UniProt P03195 lists substrate binding at 171–173 by HAMAP. No published EBV point mutant of Arg171 or Ser172 was read in this pass.
 
-homologNote: MSA pairs EBV 134–219 with KSHV 138–226 and HSV 221–309. UniProt Q2HR78 HAMAP substrate window is 178–180; UniProt P10234 HAMAP substrate window is 260–262. Those are database features on the homologs, not EBV crystal contacts.
+homologNote: MSA pairs EBV 134–219 with KSHV 138–226 and HSV 221–309. Nested bind2 pairs EBV 171–172 with KSHV 178–179 and HSV 260–261. UniProt Q2HR78 HAMAP substrate window is 178–180; UniProt P10234 HAMAP substrate window is 260–262. Those are database features on the homologs, not EBV crystal contacts.
 
 ### dom3 (220–256), cys246 (246), and dom3b (247–256)
 
