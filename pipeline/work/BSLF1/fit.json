@@ -12,5 +12,5 @@
       "rmsd": 0.96
     }
   },
-  "note": "Homolog AlphaFold models superimposed on ebv BSLF1 core 125\u2013298 (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). Residues outside that window ride along in AlphaFold geometry."
+  "note": "Homolog AlphaFold models superimposed on ebv BSLF1 core 125\u2013298 (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). Residues outside that window ride along in AlphaFold geometry. Current core 125\u2013298 is a pLDDT island, not a published primase domain."
 }
