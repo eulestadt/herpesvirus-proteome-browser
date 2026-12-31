@@ -544,11 +544,17 @@
         "hsv": "UL32"
       },
       "hasCore": true,
-      "annotation": "uniprot",
-      "ligands": [],
+      "annotation": "literature",
+      "ligands": [
+        "zinc"
+      ],
       "locked": false,
       "trioId": "BFLF1",
-      "homologSource": "UniProt packaging protein UL32 homolog"
+      "homologSource": "UniProt packaging protein UL32 homolog",
+      "core": [
+        42,
+        525
+      ]
     },
     {
       "virus": "ebv",
@@ -566,12 +572,18 @@
         "kshv": "ORF69",
         "hsv": "UL31"
       },
-      "hasCore": false,
-      "annotation": "uniprot",
-      "ligands": [],
+      "hasCore": true,
+      "annotation": "literature",
+      "ligands": [
+        "zinc"
+      ],
       "locked": false,
       "trioId": "BFLF2",
-      "homologSource": "UniProt recommended name identity: nuclear egress protein 1"
+      "homologSource": "UniProt recommended name identity: nuclear egress protein 1",
+      "core": [
+        66,
+        318
+      ]
     },
     {
       "virus": "ebv",
@@ -589,12 +601,16 @@
         "kshv": "ORF67",
         "hsv": "UL34"
       },
-      "hasCore": false,
-      "annotation": "uniprot",
+      "hasCore": true,
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BFRF1",
-      "homologSource": "UniProt recommended name identity: nuclear egress protein 2"
+      "homologSource": "UniProt recommended name identity: nuclear egress protein 2",
+      "core": [
+        1,
+        195
+      ]
     },
     {
       "virus": "ebv",
@@ -680,11 +696,15 @@
         "hsv": "UL17"
       },
       "hasCore": true,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BGLF1",
-      "homologSource": "UniProt recommended name identity: capsid vertex component 1"
+      "homologSource": "UniProt recommended name identity: capsid vertex component 1",
+      "core": [
+        1,
+        507
+      ]
     },
     {
       "virus": "ebv",
@@ -1120,12 +1140,16 @@
         "kshv": "ORF57",
         "hsv": "UL54"
       },
-      "hasCore": false,
-      "annotation": "uniprot",
+      "hasCore": true,
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BMLF1",
-      "homologSource": "UniProt ICP27 homolog / MTA"
+      "homologSource": "UniProt ICP27 homolog / MTA",
+      "core": [
+        207,
+        478
+      ]
     },
     {
       "virus": "ebv",
@@ -1509,11 +1533,15 @@
         "hsv": "UL25"
       },
       "hasCore": true,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BVRF1",
-      "homologSource": "UniProt recommended name identity: capsid vertex component 2"
+      "homologSource": "UniProt recommended name identity: capsid vertex component 2",
+      "core": [
+        1,
+        570
+      ]
     },
     {
       "virus": "ebv",
@@ -1766,8 +1794,8 @@
         "kshv": "ORF20",
         "hsv": "UL24"
       },
-      "hasCore": false,
-      "annotation": "uniprot",
+      "hasCore": true,
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BXRF1",
@@ -1901,7 +1929,7 @@
         "ebv": "EBNA-LP"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "EBNA-LP",
@@ -1964,7 +1992,7 @@
         "ebv": "EBNA3"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "EBNA3",
@@ -1985,7 +2013,7 @@
         "ebv": "EBNA4"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "EBNA4",
@@ -2006,7 +2034,7 @@
         "ebv": "EBNA6"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "EBNA6",
@@ -2174,7 +2202,7 @@
         "hsv": "RL2"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "RL2",
@@ -2195,7 +2223,7 @@
         "hsv": "RS1"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "RS1",
@@ -2400,7 +2428,7 @@
         "hsv": "UL17"
       },
       "hasCore": true,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BGLF1",
@@ -2580,8 +2608,8 @@
         "kshv": "ORF20",
         "hsv": "UL24"
       },
-      "hasCore": false,
-      "annotation": "uniprot",
+      "hasCore": true,
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BXRF1",
@@ -2604,7 +2632,7 @@
         "hsv": "UL25"
       },
       "hasCore": true,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BVRF1",
@@ -2762,8 +2790,8 @@
         "kshv": "ORF69",
         "hsv": "UL31"
       },
-      "hasCore": false,
-      "annotation": "uniprot",
+      "hasCore": true,
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BFLF2",
@@ -2786,7 +2814,7 @@
         "hsv": "UL32"
       },
       "hasCore": true,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BFLF1",
@@ -2831,8 +2859,8 @@
         "kshv": "ORF67",
         "hsv": "UL34"
       },
-      "hasCore": false,
-      "annotation": "uniprot",
+      "hasCore": true,
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BFRF1",
@@ -3338,8 +3366,8 @@
         "kshv": "ORF57",
         "hsv": "UL54"
       },
-      "hasCore": false,
-      "annotation": "uniprot",
+      "hasCore": true,
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BMLF1",
@@ -3471,7 +3499,7 @@
         "hsv": "UL9"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "UL9",
@@ -3492,7 +3520,7 @@
         "hsv": "US1"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "US1",
@@ -3998,7 +4026,7 @@
         "kshv": "K8"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "K8",
@@ -4019,7 +4047,7 @@
         "kshv": "K8_F5HB98"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "K8_F5HB98",
@@ -4152,7 +4180,7 @@
         "hsv": "UL25"
       },
       "hasCore": true,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BVRF1",
@@ -4195,8 +4223,8 @@
         "kshv": "ORF20",
         "hsv": "UL24"
       },
-      "hasCore": false,
-      "annotation": "uniprot",
+      "hasCore": true,
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BXRF1",
@@ -4461,7 +4489,7 @@
         "hsv": "UL17"
       },
       "hasCore": true,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BGLF1",
@@ -4995,8 +5023,8 @@
         "kshv": "ORF57",
         "hsv": "UL54"
       },
-      "hasCore": false,
-      "annotation": "uniprot",
+      "hasCore": true,
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BMLF1",
@@ -5244,8 +5272,8 @@
         "kshv": "ORF67",
         "hsv": "UL34"
       },
-      "hasCore": false,
-      "annotation": "uniprot",
+      "hasCore": true,
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BFRF1",
@@ -5291,7 +5319,7 @@
         "hsv": "UL32"
       },
       "hasCore": true,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BFLF1",
@@ -5313,8 +5341,8 @@
         "kshv": "ORF69",
         "hsv": "UL31"
       },
-      "hasCore": false,
-      "annotation": "uniprot",
+      "hasCore": true,
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BFLF2",
@@ -5358,8 +5386,11 @@
         "kshv": "ORF70"
       },
       "hasCore": false,
-      "annotation": "uniprot",
-      "ligands": [],
+      "annotation": "literature",
+      "ligands": [
+        "dump",
+        "raltitrexed"
+      ],
       "locked": false,
       "trioId": "ORF70",
       "homologSource": null
@@ -5876,7 +5907,7 @@
         "hsv": "UL31"
       },
       "locked": false,
-      "hasCore": false,
+      "hasCore": true,
       "group": "other",
       "source": "UniProt recommended name identity: nuclear egress protein 1"
     },
@@ -5888,7 +5919,7 @@
         "hsv": "UL34"
       },
       "locked": false,
-      "hasCore": false,
+      "hasCore": true,
       "group": "other",
       "source": "UniProt recommended name identity: nuclear egress protein 2"
     },
@@ -6142,7 +6173,7 @@
         "hsv": "UL54"
       },
       "locked": false,
-      "hasCore": false,
+      "hasCore": true,
       "group": "ie",
       "source": "UniProt ICP27 homolog / MTA"
     },
@@ -6445,7 +6476,7 @@
         "hsv": "UL24"
       },
       "locked": false,
-      "hasCore": false,
+      "hasCore": true,
       "group": "other",
       "source": "UniProt protein UL24 homolog"
     },

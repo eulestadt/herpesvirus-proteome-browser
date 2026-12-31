@@ -2,19 +2,19 @@
   "trioId": "BFRF1",
   "priority": "ebv",
   "core": [
-    27,
-    101
+    1,
+    195
   ],
-  "coreSource": "plddt_island",
+  "coreSource": "literature",
   "homologs": {
     "kshv": {
-      "n": 73,
-      "rmsd": 0.91
+      "n": 157,
+      "rmsd": 1.21
     },
     "hsv": {
-      "n": 42,
-      "rmsd": 1.34
+      "n": 76,
+      "rmsd": 1.4
     }
   },
-  "note": "Homolog AlphaFold models superimposed on ebv BFRF1 core 27\u2013101 (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). Residues outside that window ride along in AlphaFold geometry."
+  "note": "Homolog models superimposed on the Thorsen et al. 2022 soluble NEC2 domain, EBV BFRF1 1\u2013195 (PDB 7T7I; C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). TM 316\u2013333 stays outside the fit. The previous 27\u2013101 window was a pLDDT island. HSV-1 UL34 strain-17 ColabFold model included."
 }

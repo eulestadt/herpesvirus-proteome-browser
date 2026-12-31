@@ -63,6 +63,18 @@ LITERATURE_CORES: dict[str, list[int]] = {
     "BVRF2": [1, 235],
     # BBRF1 stem + clip + β-hairpin (Li et al. 2020).
     "BBRF1": [253, 515],
+    # Liu et al. 2020 / Li et al. 2020 full-length capsid chain.
+    "BGLF1": [1, 507],
+    # Liu et al. 2020 / Li et al. 2020 full-length capsid chain.
+    "BVRF1": [1, 570],
+    # Thorsen et al. 2022 7T7I crystal chain.
+    "BFLF2": [66, 318],
+    # Thorsen et al. 2022 7T7I soluble NEC2 domain.
+    "BFRF1": [1, 195],
+    # MSA map of HSV-1 UL54 241–512 / KSHV ORF57 crystal body.
+    "BMLF1": [207, 478],
+    # Didychuk et al. 2021 6XFA cryo-EM chain.
+    "BFLF1": [42, 525],
 }
 
 LOCKED = {"BXLF1"}
@@ -72,6 +84,9 @@ LIGANDS: dict[str, list[str]] = {
     "BLLF3": ["dump"],
     "BALF2": ["zinc", "ssdna"],
     "BVRF2": ["isp"],
+    "ORF70": ["dump", "raltitrexed"],
+    "BFLF1": ["zinc"],
+    "BFLF2": ["zinc"],
 }
 
 GROUP_KEYWORDS: list[tuple[str, tuple[str, ...]]] = [
