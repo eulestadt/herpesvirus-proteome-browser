@@ -2,15 +2,19 @@
   "trioId": "BFLF2",
   "priority": "ebv",
   "core": [
-    154,
-    277
+    66,
+    318
   ],
-  "coreSource": "plddt_island",
+  "coreSource": "literature",
   "homologs": {
     "kshv": {
-      "n": 113,
-      "rmsd": 0.72
+      "n": 206,
+      "rmsd": 1.04
+    },
+    "hsv": {
+      "n": 165,
+      "rmsd": 1.38
     }
   },
-  "note": "Homolog AlphaFold models superimposed on ebv BFLF2 core 154\u2013277 (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). Residues outside that window ride along in AlphaFold geometry."
+  "note": "Homolog models superimposed on the Thorsen et al. 2022 crystal chain, EBV BFLF2 66\u2013318 (PDB 7T7I; C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). N-terminal 1\u201365 is missing from that crystal. The previous 154\u2013277 window sat inside this crystal body. HSV-1 UL31 strain-17 ColabFold 1.6.3 model P10215 is superimposed on that core."
 }

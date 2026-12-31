@@ -12,9 +12,9 @@
       "rmsd": 0.97
     },
     "hsv": {
-      "n": 0,
-      "rmsd": null
+      "n": 114,
+      "rmsd": 1.78
     }
   },
-  "note": "Homolog models superimposed on the He et al. 2020 crystallized construct, EBV BBRF2 17\u2013278 (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). Residues 1\u201316 were deleted for crystallization and sit outside that fit. The previous 23\u2013232 window was a pLDDT island, not a paper boundary. HSV-1 UL7 has no strain-17 model in this overlay yet. 6LQN/6LQO are P29882; BSRF1 is a protein partner and was not seated as a ligand."
+  "note": "Homolog models superimposed on the He et al. 2020 crystallized construct, EBV BBRF2 17\u2013278 (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). Residues 1\u201316 were deleted for crystallization and sit outside that fit. The previous 23\u2013232 window was a pLDDT island, not a paper boundary. HSV-1 UL7 strain-17 ColabFold 1.6.3 model P10191 is superimposed on that core. 6LQN/6LQO are P29882; BSRF1 is a protein partner and was not seated as a ligand."
 }

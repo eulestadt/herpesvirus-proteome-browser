@@ -115,6 +115,18 @@ This pass cached completed HSV-1 strain-17 rank-001 models that were not already
 
 Mean pLDDT is the mean of Cα B-factors. Sequence lengths matched the catalog UniProt FASTA. The batch is not finished.
 
+## HSV-1 ColabFold ingest — 2026-12-31 (UL7, UL49, UL31)
+
+Three finished HSV-1 strain-17 ColabFold 1.6.3 rank-001 models were ingested with `pipeline.build_trio`. Sequences matched the catalog strain-17 FASTA. Homolog edges were not changed. BXLF1 was not rebuilt. Literature annotations were left in place. BFLF2 literature core 66–318, function text, zinc ligand, and KSHV overlay were kept; UL31 was refit onto that literature core. UL49 stayed unfitted.
+
+| Gene | UniProt | Trio | Mean pLDDT | Fit n / RMSD |
+| --- | --- | --- | ---: | --- |
+| UL7 | P10191 | BBRF2 | 86.02 | HSV 114 Cα / 1.78 Å (KSHV unchanged 203 / 0.97); literature core 17–278 |
+| UL31 | P10215 | BFLF2 | 78.19 | HSV 165 Cα / 1.38 Å (KSHV unchanged 206 / 1.04); literature core 66–318 |
+| UL49 | P10233 | UL49 | 54.80 | no homolog fit (HSV singleton) |
+
+Mean pLDDT is the mean of Cα B-factors. Locked BXLF1 remains KSHV 263 / 0.93 and HSV 170 / 1.44.
+
 ## Next
 
 1. Literature cores for polymerase, MCP, gB, CHPK, and other enzymes.
