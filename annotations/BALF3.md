@@ -5,7 +5,7 @@ Homologs: KSHV GK18 ORF7, UniProt Q2HRD2, 695 aa; HSV-1 strain 17 UL28, UniProt 
 Annotation confidence for this pass: `literature` where a paper names the cut; otherwise labeled.
 
 This file is EBV-priority. KSHV and HSV-1 biology is cited only as homolog notes and is labeled as such.
-Overlay PDBs were not edited.
+The overlay core is the labeled 6M5R homolog map described below.
 
 ## Homolog call
 
@@ -49,9 +49,9 @@ Chiu et al. 2014 experimental results:
 
 UniProt P25939: chain 1–685; zinc finger 173–201 C3H1-type (HAMAP); binding site 619–626 (HAMAP); disordered 231–254 and 394–423 (MobiDB-lite). FUNCTION cites Chiu 2014 plus HAMAP, including an endonuclease claim.
 
-Pipeline `fit.json` core 543–636 is a pLDDT island, not a paper cut.
+Pipeline overlay core is EBV BALF3 **2–679**, the MSA map of HSV-1 UL28 modeled Cα from PDB 6M5R chain B. That is a labeled homolog structure map, not an EBV crystal cut. The Kabsch set is the mapped residue set; contiguous 2–679 was not used as the Kabsch set. HSV-1 residue numbers and Yang et al. 2020 UL28 domain bounds were not copied onto BALF3. The previous 543–636 window was a pLDDT island.
 
-Recommended overlay core for a later rebuild: none from an EBV paper. If the pipeline keeps 543–636, the fit note must say pLDDT island. HSV-1 Yang et al. 2020 UL28 domains must not be copied onto BALF3 as EBV paper cuts.
+Recommended overlay core: keep the labeled 6M5R homolog map. Do not treat 2–679 as an EBV paper cut.
 
 ## Ligands
 
@@ -83,7 +83,7 @@ homologNote: MSA pairs EBV 173–201 with KSHV 182–210 and HSV 197–225. UniP
 
 ### mid 202–618 — Mid-chain
 
-function: UniProt disordered 231–254 and 394–423. No EBV mutant was read. Pipeline core 543–636 overlaps the end of this window.
+function: UniProt disordered 231–254 and 394–423. No EBV mutant was read. The homolog-map envelope 2–679 covers most of this window.
 
 homologNote: Yang et al. 2020 UL28 residues 433–477 disordered in the HSV-1 terminase structure.
 
@@ -108,7 +108,7 @@ Chiu et al. 2014: BALF3 has endonuclease activity on an EBV terminal-repeat subs
 - No EBV BALF3 domain paper or PDB.
 - Zinc-finger and G624 cuts are Chiu et al. 2014 mutagenesis results, not a crystal domain table.
 - The putative leucine zipper 599–620 was named by sequence comparison and was not mutated in that paper.
-- Pipeline core 543–636 is a pLDDT island.
+- Overlay core 2–679 is the MSA map of HSV-1 UL28 6M5R modeled Cα, not an EBV crystal.
 - HSV-1 terminase structures 6M5R–6M5V are UL28 / P10212, not BALF3.
 - No ligand.
 

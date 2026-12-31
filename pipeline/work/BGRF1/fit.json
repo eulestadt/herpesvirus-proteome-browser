@@ -2,19 +2,19 @@
   "trioId": "BGRF1",
   "priority": "ebv",
   "core": [
-    524,
-    628
+    24,
+    685
   ],
-  "coreSource": "plddt_island",
+  "coreSource": "literature",
   "homologs": {
     "kshv": {
-      "n": 105,
-      "rmsd": 0.4
+      "n": 338,
+      "rmsd": 1.81
     },
     "hsv": {
-      "n": 91,
-      "rmsd": 1.04
+      "n": 262,
+      "rmsd": 1.25
     }
   },
-  "note": "Homolog models superimposed on EBV BGRF1 524\u2013628, a pLDDT island (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). Pavlova et al. 2013 deleted BGRF1/BDRF1 as a gene; no published EBV BGRF1 domain cut or experimental structure exists, so the island is kept. HSV-1 UL15 strain-17 ColabFold model was superimposed on the existing island. HSV-1 Yang et al. 2020 UL15 domains were still not copied onto BGRF1."
+  "note": "Homolog structure map: KSHV ORF29 AlphaFold and HSV-1 UL15 ColabFold superimposed on the MSA map of HSV-1 UL15 modeled C\u03b1 from PDB 6M5R chain A (646 C\u03b1; envelope 35\u2013727; modeled segments 35\u2013177, 195\u2013602, 614\u2013685, 705\u2013727; gaps 178\u2013194, 603\u2013613, 686\u2013704). Those HSV residues map to EBV BGRF1 envelope 24\u2013685 (627 pairs). The Kabsch set is that MSA map of 6M5R modeled C\u03b1, not an EBV crystal cut (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). Internal unmapped gaps inside 24\u2013685 were omitted from the Kabsch fit. Contiguous 24\u2013685 and HSV residue numbers 35\u2013727 were not used as the Kabsch set. This is not an EBV published domain cut. Yang et al. 2020 UL15 domain bounds and the 4IOX nuclease cut 471\u2013735 were not pasted onto BGRF1. No published BGRF1 domain cut exists. Pavlova et al. 2013 deleted BGRF1/BDRF1 as a gene. The previous 524\u2013628 window was a pLDDT island. HSV-1 UL15 strain-17 ColabFold model (P04295, mean pLDDT 69.09) was superimposed on the mapped 6M5R Kabsch set. Residues 1\u201323 and 686\u2013690 ride along outside the fit. PDB 6M5R, 4IOX, and 5HUW ligands were not seated."
 }

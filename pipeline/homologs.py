@@ -84,6 +84,12 @@ LITERATURE_CORES: dict[str, list[int]] = {
     # BOLF1 MSA map of HSV-1 UL37N PDB 5VYL modeled Cα; homolog structure map, not an EBV crystal.
     # Envelope 18–544; internal unmapped gaps omitted from Kabsch.
     "BOLF1": [18, 544],
+    # BALF3 MSA map of HSV-1 UL28 modeled Cα from PDB 6M5R chain B; homolog structure map, not an EBV crystal.
+    # Envelope 2–679; internal unmapped gaps omitted from Kabsch.
+    "BALF3": [2, 679],
+    # BGRF1 MSA map of HSV-1 UL15 modeled Cα from PDB 6M5R chain A; homolog structure map, not an EBV crystal.
+    # Envelope 24–685; internal unmapped gaps omitted from Kabsch.
+    "BGRF1": [24, 685],
 }
 
 LOCKED = {"BXLF1"}

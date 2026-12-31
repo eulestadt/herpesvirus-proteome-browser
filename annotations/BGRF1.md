@@ -5,7 +5,7 @@ Homologs: KSHV GK18 ORF29, UniProt F5HGB6, 687 aa; HSV-1 strain 17 UL15, UniProt
 Annotation confidence for this pass: `literature` where a paper names the cut; otherwise labeled.
 
 This file is EBV-priority. KSHV and HSV-1 biology is cited only as homolog notes and is labeled as such.
-Overlay PDBs were not edited.
+The overlay core is the labeled 6M5R homolog map described below.
 
 UniProt CAUTION: possible confusion between BDRF1 and BdRF1. BdRF1 is the nested scaffold of BVRF2. BDRF1 is the second exon of this terminase.
 
@@ -50,9 +50,9 @@ UniProt P03219 HAMAP features, not EBV mutagenesis:
 
 FUNCTION cites Pavlova 2013 as Probable plus HAMAP, including RNase H-like nuclease text.
 
-Pipeline `fit.json` core 524–628 is a pLDDT island, not a paper cut.
+Pipeline overlay core is EBV BGRF1 **24–685**, the MSA map of HSV-1 UL15 modeled Cα from PDB 6M5R chain A. That is a labeled homolog structure map, not an EBV crystal cut. The Kabsch set is the mapped residue set; contiguous 24–685 was not used as the Kabsch set. HSV-1 residue numbers, Yang et al. 2020 UL15 domain bounds, and the 4IOX nuclease cut 471–735 were not copied onto BGRF1. The previous 524–628 window was a pLDDT island.
 
-Recommended overlay core for a later rebuild: none from an EBV paper. If the pipeline keeps 524–628, the fit note must say pLDDT island. HSV-1 Yang 2020 UL15 domains must not be copied onto BGRF1 as EBV paper cuts.
+Recommended overlay core: keep the labeled 6M5R homolog map. Do not treat 24–685 as an EBV paper cut.
 
 ## Ligands
 
@@ -96,7 +96,7 @@ homologNote: MSA pairs EBV 321–326 with KSHV 316–321 and HSV 352–357.
 
 ### nuclease 327–690 — C-terminal including HAMAP nuclease sites
 
-function: UniProt nuclease sites 481, 555, 667, HAMAP. Pipeline core 524–628 sits in this window. Chain ends at 690.
+function: UniProt nuclease sites 481, 555, 667, HAMAP. The homolog-map envelope 24–685 includes this window. Chain ends at 690.
 
 homologNote: Yang et al. 2020 HSV-1 nuclease domain is 479–735; catalytic residues named D509, E581, D706, D707. Selvarajan Sigamani et al. 2013 crystallized UL15 nuclease 471–735, PDB 4IOX. Those are HSV-1 results.
 
@@ -109,7 +109,7 @@ Pavlova et al. 2013: BGRF1/BDRF1 required for particle production, packaging, an
 - Zmasek 2019 Table 2 EBV terminase cell reads LMP2.
 - No EBV BGRF1 domain paper or PDB.
 - Walker and nuclease sites are HAMAP.
-- Pipeline core 524–628 is a pLDDT island.
+- Overlay core 24–685 is the MSA map of HSV-1 UL15 6M5R modeled Cα, not an EBV crystal.
 - No ligand.
 
 ## Citations
