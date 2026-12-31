@@ -96,6 +96,25 @@ Colab session `hsv-fold` is still folding `/content/fold_hsv_batch.py`. This pas
 
 Each rebuilt trio now has `public/structures/{gene}/priority.pdb`. Mean pLDDT is the mean of Cα B-factors. The batch is not finished.
 
+## HSV-1 ColabFold ingest — 2026-12-31 (partial, second pass)
+
+This pass cached completed HSV-1 strain-17 rank-001 models that were not already in `pipeline/cache/af/AF-{uniprot}.pdb`, then rebuilt the catalog trio for each gene whose overlay was not already on main. Homolog edges were not changed. BXLF1 was not rebuilt. Literature annotations were left in place. BKRF2 already carried the strain-17 UL1 model and literature core on main, so that trio was not rewritten. RL1, US2, and US4 already carried literature trios and strain-17 priority PDBs on main; those literature sections were kept. UL3, UL20, and UL56 already carried literature sections with empty PDB paths; the strain-17 models and residue pLDDT were added without replacing that literature. Envelope and immune literature, citations, catalog flags, and ligands on main were left unchanged. The last live Colab check showed `/content/fold_hsv_batch.py` still on UL7; a later lookup found no active `hsv-fold` session. The batch is not finished.
+
+| Gene | UniProt | Trio | Mean pLDDT | Fit n / RMSD |
+| --- | --- | --- | ---: | --- |
+| UL20 | P10204 | UL20 | 73.13 | no homolog fit (HSV singleton); pLDDT island 128–207 |
+| UL1 | P10185 | BKRF2 | 59.56 | literature core; HSV 6 Cα / 1.32 Å (already on main; left unchanged) |
+| UL56 | P10240 | UL56 | 54.47 | no homolog fit (HSV singleton) |
+| UL3 | P10187 | UL3 | 60.94 | no homolog fit (HSV singleton) |
+| US4 | P06484 | US4 | 52.28 | no homolog fit (HSV singleton); literature trio and PDB already on main |
+| UL51 | P10235 | UL51 | 53.86 | no homolog fit (HSV singleton) |
+| RL1 | P36313 | RL1 | 60.23 | no homolog fit (HSV singleton); literature trio and PDB already on main |
+| UL24 | P10208 | BXRF1 | 78.28 | HSV 62 Cα / 1.22 Å (KSHV unchanged 86 / 1.05) |
+| UL34 | P10218 | BFRF1 | 68.43 | HSV 42 Cα / 1.34 Å (KSHV unchanged 73 / 0.91) |
+| US2 | P06485 | US2 | 69.15 | no homolog fit (HSV singleton); pLDDT island 121–180; literature trio and PDB already on main |
+
+Mean pLDDT is the mean of Cα B-factors. Sequence lengths matched the catalog UniProt FASTA. The batch is not finished.
+
 ## Next
 
 1. Literature cores for polymerase, MCP, gB, CHPK, and other enzymes.

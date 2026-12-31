@@ -10,6 +10,10 @@
     "kshv": {
       "n": 73,
       "rmsd": 0.91
+    },
+    "hsv": {
+      "n": 42,
+      "rmsd": 1.34
     }
   },
   "note": "Homolog AlphaFold models superimposed on ebv BFRF1 core 27\u2013101 (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). Residues outside that window ride along in AlphaFold geometry."

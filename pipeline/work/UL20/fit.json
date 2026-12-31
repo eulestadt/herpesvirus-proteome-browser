@@ -1,8 +1,11 @@
 {
   "trioId": "UL20",
   "priority": "hsv",
-  "core": null,
-  "coreSource": null,
+  "core": [
+    128,
+    207
+  ],
+  "coreSource": "plddt_island",
   "homologs": {},
   "note": "No shared globular core \u2014 models are not overlaid."
 }
