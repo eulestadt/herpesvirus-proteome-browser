@@ -28,7 +28,7 @@ MSA: EBV–KSHV 23.5% id / 41.3% sim, n=600; EBV–HSV 21.6% id / 33.7% sim, n=5
 
 ## Domain / core cut
 
-No published residue-level domain cut of BBLF2/3. UniProt P30118 has no PDB cross-reference. Pipeline fit is null. Models are not overlaid. HSV-1 UL8 is absent from the overlay.
+No published residue-level domain cut of BBLF2/3. UniProt P30118 has no PDB cross-reference. Pipeline fit is null. Models are not overlaid. The strain-17 UL8 model is shown as an unfitted homolog ribbon.
 
 Published EBV observations that are not residue cuts:
 

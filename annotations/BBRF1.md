@@ -32,7 +32,7 @@ Pairwise identity / similarity on `pipeline/work/BBRF1/msa.afa`:
 - EBV–HSV-1: 26.0% id / 46.1% sim, n=584
 - KSHV–HSV-1: 24.4% id / 43.5% sim, n=581
 
-Catalog homolog edge: “UniProt recommended name identity: portal protein.” Catalog `hasCore` is false. Pipeline `fit.json` uses core 477–574, a pLDDT island, and overlays the KSHV model.
+Catalog homolog edge: “UniProt recommended name identity: portal protein.” Catalog `hasCore` is true. Pipeline `fit.json` uses core envelope 18–571 from PDB 7BQT chain A, with gaps 93–95 and 288–433 omitted.
 
 ## Domain / core cut
 
@@ -72,9 +72,9 @@ Visalli et al. 2019: BBRF1-HA cytoplasmic when expressed alone; cotransfection w
 
 Pavlova et al. 2013: ΔBBRF1 capsids were A- or B-type, devoid of DNA cores.
 
-Pipeline core 477–574 overlaps Li 2020 stem, clip, and β-hairpin. It is not a paper domain bound.
+Live pipeline core envelope 18–571 is the 7BQT chain A modeled set. The previous 477–574 window was a pLDDT island.
 
-Recommended overlay core for a later rebuild: EBV 253–515, Li et al. 2020 stem plus clip plus β-hairpin, omitting unmodeled clip 285–432 from the Kabsch fit if those residues are missing. If the pipeline keeps 477–574, the fit note must say pLDDT island.
+Live overlay core is EBV envelope 18–571, the 7BQT chain A modeled set. Unmodeled gaps 93–95 and 288–433 are omitted from the Kabsch fit.
 
 ## Ligands
 
@@ -157,7 +157,7 @@ homologNote: Gong et al. 2019 KSHV clip 273–453, unmodeled 281–412.
 
 ### stem2 474–497 — Stem, second segment
 
-function: Li et al. 2020 stem 474–497. Pipeline core 477–574 starts here.
+function: Li et al. 2020 stem 474–497. Live overlay core envelope 18–571 includes this stem.
 
 homologNote: Liu et al. 2020 stem second segment is also 474–497.
 
@@ -188,7 +188,7 @@ Visalli et al. 2019: BBRF1 is the EBV portal. Machón et al. 2019 and Li et al. 
 - Zmasek 2019 Table 2 EBV portal cell reads LMP2.
 - Liu 2020 and Li 2020 domain bounds differ.
 - 6RVR/6RVS are GD1 Q3KSR9, not B95-8 P03213.
-- Pipeline core 477–574 is a pLDDT island; catalog hasCore is false.
+- Pipeline core envelope 18–571 is the 7BQT modeled set. HSV overlay n = 304, RMSD 1.56 Å.
 - HSV-1 UL6 PDBs 9OP4–9OPV are strain 17 P10190; older HSV-1 portal maps were not used as BBRF1 ligands.
 - No small-molecule ligand.
 

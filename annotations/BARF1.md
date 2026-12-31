@@ -21,7 +21,7 @@ Why the call is none:
 - Catalog `homologs` for BARF1 lists only `ebv: BARF1`. `homologSource` is null.
 - Strockbine et al. 1998: BARF1 is a soluble CSF-1 receptor homolog. That is host-receptor homology, not a KSHV or HSV-1 ortholog call. DOI 10.1128/jvi.72.5.4015-4021.1998
 
-Current trio JSON `BARF1.json`: `fit.core` is `[43, 132]` with note “No shared globular core — models are not overlaid.” That window is a pLDDT island inside Ig-like domain 1, not the published hexamer cut. This pass does not rewrite that JSON or any PDB.
+Current trio JSON `BARF1.json`: `fit` is null. Models are not overlaid. This pass does not rewrite that JSON or any PDB.
 
 ## Published domain / core cut
 
@@ -35,7 +35,7 @@ Published experimental cuts on P03228:
 - Strockbine et al. 1998: secreted BARF1 binds human CSF-1. DOI 10.1128/jvi.72.5.4015-4021.1998
 - Wei & Ooka 1989: BARF1 transforming activity in rodent fibroblasts. DOI 10.1002/j.1460-2075.1989.tb08438.x
 
-Recommended overlay core for a later rebuild: none. The ordered island is the secreted Ig-like ectodomain 21–221. That island has no KSHV or HSV-1 homolog to fit. Pipeline core 43–132 must not be labeled a paper cut.
+Recommended overlay core for a later rebuild: none. The ordered island is the secreted Ig-like ectodomain 21–221. That island has no KSHV or HSV-1 homolog to fit. Live trio JSON `fit` is null.
 
 ## Ligands
 
@@ -69,7 +69,7 @@ homologNote: No homolog window.
 
 ### ig1 21–120 — Ig-like domain 1
 
-function: UniProt Ig-like 1 21–120. Tarbouriech et al. 2006: N-terminal Ig-like domain of the hexamer. Asn95 is the UniProt N-glycan. Pipeline island 43–132 overlaps this domain and is not the published cut.
+function: UniProt Ig-like 1 21–120. Tarbouriech et al. 2006: N-terminal Ig-like domain of the hexamer. Asn95 is the UniProt N-glycan. Live trio JSON `fit` is null.
 
 homologNote: No homolog window. Human CSF1R Ig domains are host-receptor analogs, not an overlay.
 
@@ -104,7 +104,7 @@ BARF1 is a secreted hexameric decoy receptor for CSF-1 (Strockbine et al. 1998; 
 ## Gaps
 
 - Homolog call is none.
-- Pipeline core 43–132 is a pLDDT island.
+- Trio JSON `fit` is null. Models are not overlaid.
 - 3UEZ is marked Mutation(s): Yes on RCSB.
 - CSF-1 contact residues were not remapped from 3UEZ in this pass.
 - Current trio JSON sections are UniProt seeds with empty function text. This file does not rewrite `public/data/trios/BARF1.json`.

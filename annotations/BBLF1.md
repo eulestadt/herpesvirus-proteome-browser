@@ -30,7 +30,7 @@ MAFFT L-INS-i already on disk (`pipeline/work/BBLF1/msa.afa`), ungapped columns;
 
 Chiu et al. 2012 wrote that BBLF1 shares 13–15% amino-acid identity with HSV-1 UL11 and HCMV UL99. That paper identity is lower than this MSA identity; both numbers are recorded.
 
-Catalog `hasCore` is false. Current `pipeline/work/BBLF1/fit.json` has `core: null` and note “No shared globular core — models are not overlaid.” This pass does not rewrite that fit or any PDB.
+Catalog `hasCore` is false. Live trio JSON `fit` is null. The strain-17 UL11 model is shown as an unfitted homolog ribbon. This pass does not rewrite that fit or any PDB.
 
 ## Published domain / core cut
 
