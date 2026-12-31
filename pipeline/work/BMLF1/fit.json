@@ -3,14 +3,18 @@
   "priority": "ebv",
   "core": [
     207,
-    463
+    478
   ],
-  "coreSource": "plddt_island",
+  "coreSource": "literature",
   "homologs": {
     "kshv": {
-      "n": 208,
-      "rmsd": 1.46
+      "n": 218,
+      "rmsd": 1.45
+    },
+    "hsv": {
+      "n": 92,
+      "rmsd": 2.12
     }
   },
-  "note": "Homolog AlphaFold models superimposed on ebv BMLF1 core 207\u2013463 (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). Residues outside that window ride along in AlphaFold geometry."
+  "note": "Homolog models superimposed on the MSA map of the crystallized ICP27-family C-terminal body. HSV-1 UL54 241–512 (Tunnicliffe et al. 2015 / Patel et al. 2015) maps to EBV BMLF1 207–478. KSHV ORF57 168–455 (Yuan et al. 2018) maps to EBV 196–478. The fit uses EBV 207–478, the shared mapped window. The previous 207–463 window was a pLDDT island that stopped before the mapped C-terminus. No BMLF1 crystal exists. HSV-1 UL54 strain-17 ColabFold 1.6.3 model P10238 is superimposed on that core."
 }
