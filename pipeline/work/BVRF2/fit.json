@@ -1,8 +1,20 @@
 {
   "trioId": "BVRF2",
   "priority": "ebv",
-  "core": null,
-  "coreSource": null,
-  "homologs": {},
-  "note": "No shared globular core \u2014 models are not overlaid."
+  "core": [
+    1,
+    235
+  ],
+  "coreSource": "literature",
+  "homologs": {
+    "kshv": {
+      "n": 210,
+      "rmsd": 1.2
+    },
+    "hsv": {
+      "n": 0,
+      "rmsd": null
+    }
+  },
+  "note": "Homolog models superimposed on the Buisson et al. 2002 protease crystal span, EBV BVRF2 1\u2013235 (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). Scaffold 236\u2013605 is outside that fit. HSV-1 UL26 has no strain-17 model in this overlay yet."
 }
