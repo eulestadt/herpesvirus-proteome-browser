@@ -32,7 +32,7 @@ Catalog `hasCore` is true. Current pipeline core is EBV BBRF2 **23–232**, `cor
 
 ## Published domain / core cut
 
-He et al. 2020 (PDB 6LQN, 1.60 Å): BBRF2Δ, residues 17–278. Residues 172–178 missing from the apo model. Compact globular fold, 10 helices and 6 β-strands. Full-length BBRF2 did not crystallize.
+He et al. 2020 (PDB 6LQN, 1.60 Å): BBRF2Δ, residues 17–278. Residues 174–178 missing from the apo model. Compact globular fold, 10 helices and 6 β-strands. Full-length BBRF2 did not crystallize.
 
 He et al. 2020 (PDB 6LQO, 3.09 Å): BBRF2Δ with BSRF1Δ 34–159. BBRF2 residues 20–278 resolved, including 174–178. Interface: BBRF2 α6/α7 with BSRF1 helices; Met205 and Phe209 of BBRF2; salt bridge BBRF2 Arg100–BSRF1 Asp55; BSRF1 47-LPPGV-51 in a BBRF2 groove.
 
@@ -47,8 +47,8 @@ Masud et al. 2019: BBRF2 knockout leaves DNA synthesis and DNase-resistant parti
 | ntail | 1–16 | N-terminus deleted in the crystal construct | literature |
 | fold | 17–99 | Start of the crystallized globule | literature |
 | r100 | 100 | Arg100, BSRF1 salt bridge | literature |
-| mid | 101–171 | Body of the globule | literature |
-| gap | 172–178 | Loop missing from apo 6LQN | literature |
+| mid | 101–173 | Body of the globule | literature |
+| gap | 174–178 | Loop missing from apo 6LQN | literature |
 | helix67 | 179–220 | α6/α7 BSRF1 interface, Met205 and Phe209 | literature |
 | ctail | 221–278 | C-terminal end of the crystal construct | literature |
 

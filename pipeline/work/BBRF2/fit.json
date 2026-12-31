@@ -3,18 +3,18 @@
   "priority": "ebv",
   "core": [
     17,
-    278
+    277
   ],
   "coreSource": "literature",
   "homologs": {
     "kshv": {
-      "n": 203,
-      "rmsd": 0.97
+      "n": 204,
+      "rmsd": 1.0
     },
     "hsv": {
       "n": 114,
       "rmsd": 1.78
     }
   },
-  "note": "Homolog models superimposed on the He et al. 2020 crystallized construct, EBV BBRF2 17\u2013278 (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). Residues 1\u201316 were deleted for crystallization and sit outside that fit. The previous 23\u2013232 window was a pLDDT island, not a paper boundary. HSV-1 UL7 strain-17 ColabFold 1.6.3 model P10191 is superimposed on that core. 6LQN/6LQO are P29882; BSRF1 is a protein partner and was not seated as a ligand."
+  "note": "Homolog models superimposed on EBV BBRF2 residues with deposited C\u03b1 on He et al. 2020 PDB 6LQN chain A (256 C\u03b1; envelope 17\u2013277; C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). Unmodeled gap 174\u2013178 is omitted from the Kabsch fit. Residue 278 has no deposited C\u03b1. Residues 1\u201316 were deleted for crystallization and sit outside that fit. DBREF lists 17\u2013278, so the previous 17\u2013278 core treated the DBREF / construct chain as modeled. 17\u2013277 is the envelope, not a fully modeled chain. 6LQO is the BBRF2\u2013BSRF1 complex and starts at 20\u201323 depending on copy; residues 17\u201319 have no C\u03b1 on any 6LQO chain, so 6LQO was not used as the Kabsch set. The previous 23\u2013232 window was a pLDDT island, not a paper boundary. Residues outside the deposited modeled set ride along in AlphaFold geometry. HSV-1 UL7 strain-17 ColabFold 1.6.3 model P10191 is superimposed on the 6LQN chain A modeled set. 6LQN/6LQO map to K9US56, identical to catalog P29882; BSRF1 from 6LQO is seated as an experimental protein-partner ligand."
 }
