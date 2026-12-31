@@ -8,13 +8,13 @@
   "coreSource": "literature",
   "homologs": {
     "kshv": {
-      "n": 190,
-      "rmsd": 0.89
+      "n": 208,
+      "rmsd": 0.87
     },
     "hsv": {
-      "n": 134,
-      "rmsd": 1.61
+      "n": 141,
+      "rmsd": 1.68
     }
   },
-  "note": "Homolog models superimposed on the Liu et al. 2020 clamp plus trunk N-segment, EBV BDLF1 1\u2013191 (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). The previous 2\u2013230 window was a pLDDT island. Embracing-arm conformers ride along outside the fit. HSV-1 UL18 strain-17 ColabFold 1.6.3 model P10202 is superimposed on that core."
+  "note": "Homolog models superimposed on the Liu et al. 2020 clamp plus trunk, EBV BDLF1 1\u2013191 and 282\u2013299 (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). Catalog and trio fit.core store [1, 191] because the schema is one contiguous pair; the Kabsch set is 1\u2013191 and 282\u2013299, not 1\u2013299. Embracing arm 192\u2013281 is the conformer-variable domain and stays outside the fit. Residues 300\u2013301 are absent from the Liu 6W2D deposit and were not added to the core. The previous 1\u2013191 window omitted published trunk C-segment 282\u2013299. HSV-1 UL18 strain-17 ColabFold 1.6.3 model P10202 is superimposed on that clamp-plus-trunk set. HSV 6CGR Tri2 maps to G8H8D9, not catalog P10202, and was not copied."
 }
