@@ -4754,6 +4754,12 @@ export const CITATIONS: Citation[] = [
     full: "Salsman J, Zimmerman N, Chen T, Domagala M, Frappier L. Genome-wide screen of three herpesviruses for protein subcellular localization and alteration of PML nuclear bodies. PLoS Pathog. 2008;4:e1000100.",
     doi: "10.1371/journal.ppat.1000100",
   },
+  {
+    id: "changotra-2016",
+    patterns: ["Changotra et al. 2016", "Changotra 2016"],
+    full: "Changotra H, Turk SM, Artigues A, Thakur N, Gore M, Muggeridge MI, Hutt-Fletcher LM. Epstein-Barr virus glycoprotein gM can interact with the cellular protein p32 and knockdown of p32 impairs virus. Virology. 2016;489:223–232.",
+    doi: "10.1016/j.virol.2015.12.019",
+  },
 ];
 
 export function doiHref(doi: string): string {
