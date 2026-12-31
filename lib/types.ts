@@ -151,6 +151,8 @@ export type TrioFile = {
   sequences: Partial<Record<VirusId, string>>;
   msa: Partial<Record<VirusId, string>>;
   segments: Array<Record<string, unknown>>;
+  /** Optional per-priority section tables. Used when a homolog has its own published cuts. */
+  segmentsByPriority?: Partial<Record<VirusId, Array<Record<string, unknown>>>>;
   residues: Array<Record<string, unknown>>;
   residuePriority: VirusId;
   sources: string;

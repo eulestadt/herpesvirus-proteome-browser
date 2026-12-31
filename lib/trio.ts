@@ -117,7 +117,11 @@ export function materialize(trio: TrioFile, priority: VirusId): ViewerData {
     if (!msa[virus] && trio.sequences[virus]) msa[virus] = trio.sequences[virus];
   }
 
-  const segments: Segment[] = trio.segments.map((raw) => {
+  const rawSegments =
+    trio.segmentsByPriority?.[priority] && trio.segmentsByPriority[priority]!.length > 0
+      ? trio.segmentsByPriority[priority]!
+      : trio.segments;
+  const segments: Segment[] = rawSegments.map((raw) => {
     const ranges: Segment["ranges"] = {};
     const storedRanges = (raw.ranges as Segment["ranges"] | undefined) ?? {};
     for (const virus of VIRUSES) {
