@@ -2,10 +2,10 @@
   "trioId": "BZLF2",
   "priority": "ebv",
   "core": [
-    88,
-    222
+    86,
+    221
   ],
-  "coreSource": "plddt_island",
+  "coreSource": "literature",
   "homologs": {},
-  "note": "No shared globular core \u2014 models are not overlaid."
+  "note": "No shared globular core \u2014 models are not overlaid. gp42 stays a single EBV chain. The singleton core is the Mullen et al. 2002 HLA-bound crystal body, EBV gp42 86\u2013221 (PDB 1KG0; C\u03b1 86\u2013221, no gaps). Kirschner et al. 2009 PDB 3FD4 construct is 33\u2013223; modeled C\u03b1 are 83\u2013222 in chain A and 76\u2013222 in chain B. The previous 88\u2013222 window was a pLDDT island."
 }

@@ -214,6 +214,18 @@ HSV-1 strain-17 ColabFold 1.6.3 rank-001 model P04485 was ingested as a single u
 
 Mean pLDDT is the mean of Cα B-factors. Locked BXLF1 remains KSHV 263 / 0.93 and HSV 170 / 1.44.
 
+## Singleton crystal cores — 2026-12-31
+
+Unique chains stay unfitted. Overlay coordinates were not recomputed. Published crystal cuts replaced leftover pLDDT islands on three singletons. `hasCore` stays false. BXLF1, US1, and UL43 were not touched. EBNA1 was not overlaid on ORF73.
+
+| Trio | Previous core | New core | Source | Overlay |
+| --- | --- | --- | --- | --- |
+| BZLF1 | 163–233 pLDDT island | 175–236 | Petosa et al. 2006 / PDB 5SZX Cα 175–236 | none |
+| BZLF2 | 88–222 pLDDT island | 86–221 | Mullen et al. 2002 / PDB 1KG0 Cα 86–221 | none |
+| ORF71 | 3–122 pLDDT island | 1–188 | Briggs et al. 2017 / PDB 5LDE construct 1–188 | none |
+
+Remaining overlay pLDDT islands with no EBV experimental cut were left unchanged: BALF3 543–636 (KSHV 90 / 0.52), BBRF3 114–294 (KSHV 181 / 0.57), BGRF1 524–628 (KSHV 105 / 0.40), BGLF2 7–186 (KSHV 140 / 1.20, HSV 66 / 1.59), BOLF1 836–936 (KSHV 83 / 1.50), BXRF1 104–196 (KSHV 86 / 1.05, HSV 62 / 1.22), BGLF4 37–425 (KSHV 330 / 1.16), BaRF1 4–275 (KSHV 272 / 0.69, HSV 263 / 0.99). HSV homolog crystal cuts were not copied onto those EBV chains.
+
 ## Next
 
 1. Literature cores for polymerase, MCP, gB, CHPK, and other enzymes.

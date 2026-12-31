@@ -2,10 +2,10 @@
   "trioId": "ORF71",
   "priority": "kshv",
   "core": [
-    3,
-    122
+    1,
+    188
   ],
-  "coreSource": "plddt_island",
+  "coreSource": "literature",
   "homologs": {},
-  "note": "No shared globular core \u2014 models are not overlaid."
+  "note": "No shared globular core \u2014 models are not overlaid. ORF71 stays a single KSHV chain. The singleton core is full-length vFLIP 1\u2013188, the Briggs et al. 2017 PDB 5LDE construct on catalog F5HEZ4. 5LDE chain A models UniProt 32\u2013188. Bagneris et al. 2022 PDB 7PDJ also uses construct 1\u2013188. The previous 3\u2013122 window was a pLDDT island. Cellular FLIP is not superimposed."
 }

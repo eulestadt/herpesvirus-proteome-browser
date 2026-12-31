@@ -2,10 +2,10 @@
   "trioId": "BZLF1",
   "priority": "ebv",
   "core": [
-    163,
-    233
+    175,
+    236
   ],
-  "coreSource": "plddt_island",
+  "coreSource": "literature",
   "homologs": {},
-  "note": "No shared globular core \u2014 models are not overlaid."
+  "note": "No shared globular core \u2014 models are not overlaid. BZLF1 stays a single EBV chain. The singleton core is the Petosa et al. 2006 bZIP crystal body, EBV BZLF1 175\u2013236 (PDB 2C9L, 2C9N, 5SZX, 7NX5). PDB 5SZX models C\u03b1 175\u2013236 with no gaps. The previous 163\u2013233 window was a pLDDT island. KSHV K-bZIP / K8 is not superimposed."
 }
