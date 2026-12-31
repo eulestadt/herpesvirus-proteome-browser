@@ -55,6 +55,14 @@ LITERATURE_CORES: dict[str, list[int]] = {
     "BPLF1": [41, 258],
     # BKRF2 / gL modeled body in the 3PHF gH/gL crystal (Matsuura et al. 2010).
     "BKRF2": [24, 131],
+    # BORF1 trunk (Liu et al. 2020).
+    "BORF1": [89, 228],
+    # BDLF1 clamp plus trunk N-segment (Liu et al. 2020).
+    "BDLF1": [1, 191],
+    # BVRF2 assemblin crystal (Buisson et al. 2002 1O6E).
+    "BVRF2": [1, 235],
+    # BBRF1 stem + clip + β-hairpin (Li et al. 2020).
+    "BBRF1": [253, 515],
 }
 
 LOCKED = {"BXLF1"}
@@ -63,6 +71,7 @@ LIGANDS: dict[str, list[str]] = {
     "BXLF1": ["thymidine", "atp"],
     "BLLF3": ["dump"],
     "BALF2": ["zinc", "ssdna"],
+    "BVRF2": ["isp"],
 }
 
 GROUP_KEYWORDS: list[tuple[str, tuple[str, ...]]] = [

@@ -279,6 +279,26 @@ def main() -> None:
                 },
             )
 
+    # Keep literature-pass flags, cores, and ligands if catalog.json already exists.
+    previous = {}
+    if OUT.joinpath("catalog.json").exists():
+        try:
+            previous = {
+                g["id"]: g
+                for g in json.loads(OUT.joinpath("catalog.json").read_text()).get("genes")
+                or []
+            }
+        except Exception:
+            previous = {}
+    for row in genes:
+        old = previous.get(row["id"]) or {}
+        if old.get("annotation") == "literature":
+            row["annotation"] = "literature"
+            row["hasCore"] = old.get("hasCore", row["hasCore"])
+            row["ligands"] = old.get("ligands", row["ligands"])
+            if old.get("core"):
+                row["core"] = old["core"]
+
     genes.sort(key=lambda g: (g["virus"], g["gene"]))
     trios = sorted(trios_map.values(), key=lambda t: t["id"])
 

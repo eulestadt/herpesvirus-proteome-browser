@@ -1219,6 +1219,96 @@ export const CITATIONS: Citation[] = [
     full: "Mullen et al. 2002. Structure of the Epstein-Barr virus gp42 protein bound to the MHC class II receptor HLA-DR1. Mol Cell 9:375–385.",
     doi: "10.1016/s1097-2765(02)00465-3",
   },
+  {
+    id: "buisson-2002",
+    patterns: ["Buisson et al. 2002", "Buisson 2002"],
+    full: "Buisson M, Hernandez JF, Lascoux D, Schoehn G, Forest E, Arlaud G, Seigneurin JM, Ruigrok RW, Burmeister WP. The crystal structure of the Epstein-Barr virus protease shows rearrangement of the processed C terminus. J Mol Biol. 2002;324:89–103.",
+    doi: "10.1016/s0022-2836(02)01040-9",
+  },
+  {
+    id: "donaghy-jupp-1995",
+    patterns: ["Donaghy & Jupp 1995", "Donaghy and Jupp 1995", "Donaghy 1995"],
+    full: "Donaghy G, Jupp R. Characterization of the Epstein-Barr virus proteinase and comparison with the human cytomegalovirus proteinase. J Virol. 1995;69:1265–1270.",
+    doi: "10.1128/jvi.69.2.1265-1270.1995",
+  },
+  {
+    id: "liu-roizman-1992",
+    patterns: ["Liu & Roizman 1992", "Liu and Roizman 1992"],
+    full: "Liu F, Roizman B. Differentiation of multiple domains in the herpes simplex virus 1 protease encoded by the UL26 gene. Proc Natl Acad Sci U S A. 1992;89:2076–2080.",
+    doi: "10.1073/pnas.89.6.2076",
+  },
+  {
+    id: "van-grunsven-1993",
+    patterns: ["van Grunsven et al. 1993", "van Grunsven 1993"],
+    full: "van Grunsven WM, van Heerde EC, de Haard HJ, Spaan WJ, Middeldorp JM. Gene mapping and expression of two immunodominant Epstein-Barr virus capsid proteins. J Virol. 1993;67:3908–3916.",
+    doi: "10.1128/jvi.67.7.3908-3916.1993",
+  },
+  {
+    id: "al-kobaisi-1991",
+    patterns: ["Al-Kobaisi et al. 1991", "al-Kobaisi et al. 1991", "Al-Kobaisi 1991"],
+    full: "al-Kobaisi MF, Rixon FJ, McDougall I, Preston VG. The herpes simplex virus UL33 gene product is required for the assembly of full capsids. Virology. 1991;180:380–388.",
+    doi: "10.1016/0042-6822(91)90043-b",
+  },
+  {
+    id: "diianni-1993",
+    patterns: ["DiIanni et al. 1993", "DiIanni 1993"],
+    full: "DiIanni CL, Drier DA, Deckman IC, McCann PJ, Liu F, Roizman B, Colonno RJ, Cordingley MG. Identification of the herpes simplex virus-1 protease cleavage sites by direct sequence analysis of autoproteolytic cleavage products. J Biol Chem. 1993;268:2048–2051.",
+    doi: "10.1016/s0021-9258(18)53960-0",
+  },
+  {
+    id: "henson-2009",
+    patterns: ["Henson et al. 2009", "Henson 2009"],
+    full: "Henson BW, Perkins EM, Cothran JE, Desai P. Self-assembly of Epstein-Barr virus capsids. J Virol. 2009;83:3877–3890.",
+    doi: "10.1128/jvi.01733-08",
+  },
+  {
+    id: "pavlova-2013",
+    patterns: ["Pavlova et al. 2013", "Pavlova 2013"],
+    full: "Pavlova S, Feederle R, Gärtner K, Fuchs W, Granzow H, Delecluse HJ. An Epstein-Barr virus mutant produces immunogenic defective particles devoid of viral DNA. J Virol. 2013;87:2011–2022.",
+    doi: "10.1128/jvi.02533-12",
+  },
+  {
+    id: "selvarajan-sigamani-2013",
+    patterns: ["Selvarajan Sigamani et al. 2013", "Selvarajan Sigamani 2013"],
+    full: "Selvarajan Sigamani S, Zhao H, Kamau YN, Baines JD, Tang L. The structure of the herpes simplex virus DNA-packaging terminase pUL15 nuclease domain suggests an evolutionary lineage among eukaryotic and prokaryotic viruses. J Virol. 2013;87:7140–7148.",
+    doi: "10.1128/jvi.00311-13",
+  },
+  {
+    id: "unal-1997",
+    patterns: ["Unal et al. 1997", "Unal 1997"],
+    full: "Unal A, Pray TR, Lagunoff M, Pennington MW, Ganem D, Craik CS. The protease and the assembly protein of Kaposi's sarcoma-associated herpesvirus (human herpesvirus 8). J Virol. 1997;71:7030–7038.",
+    doi: "10.1128/jvi.71.9.7030-7038.1997",
+  },
+  {
+    id: "yang-2020",
+    patterns: ["Yang et al. 2020", "Yang 2020"],
+    full: "Yang Y, Yang P, Wang N, Chen Z, Su D, Zhou ZH, Rao Z, Wang X. Architecture of the herpesvirus genome-packaging complex and implications for DNA translocation. Protein Cell. 2020;11:339–351.",
+    doi: "10.1007/s13238-020-00710-0",
+  },
+  {
+    id: "wang-2015-capsid",
+    patterns: ["Wang et al. 2015", "Wang 2015"],
+    full: "Wang WH, Kuo CW, Chang LK, Hung CC, Chang TH, Liu ST. Assembly of Epstein-Barr Virus Capsid in Promyelocytic Leukemia Nuclear Bodies. J Virol. 2015;89:8922–8931.",
+    doi: "10.1128/jvi.01114-15",
+  },
+  {
+    id: "adamson-2006",
+    patterns: ["Adamson et al. 2006", "Adamson 2006"],
+    full: "Adamson WE, McNab D, Preston VG, Rixon FJ. Mutational analysis of the herpes simplex virus triplex protein VP19C. J Virol. 2006;80:1537–1548.",
+    doi: "10.1128/jvi.80.3.1537-1548.2006",
+  },
+  {
+    id: "albright-2011",
+    patterns: ["Albright et al. 2011", "Albright 2011"],
+    full: "Albright BS, Nellissery J, Szczepaniak R, Weller SK. Disulfide bond formation in the herpes simplex virus 1 UL6 protein is required for portal ring formation and genome encapsidation. J Virol. 2011;85:8616–8624.",
+    doi: "10.1128/jvi.00123-11",
+  },
+  {
+    id: "machon-2019",
+    patterns: ["Machón et al. 2019", "Machon et al. 2019", "Machón 2019", "Machon 2019"],
+    full: "Machón C, Fàbrega-Ferrer M, Zhou D, Cuervo A, Carrascosa JL, Stuart DI, Coll M. Atomic structure of the Epstein-Barr virus portal. Nat Commun. 2019;10:3891.",
+    doi: "10.1038/s41467-019-11706-8",
+  },
 ];
 
 export function doiHref(doi: string): string {
