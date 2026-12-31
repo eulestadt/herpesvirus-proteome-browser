@@ -88,11 +88,18 @@
         "hsv": "UL29"
       },
       "hasCore": true,
-      "annotation": "uniprot",
-      "ligands": [],
+      "annotation": "literature",
+      "ligands": [
+        "zinc",
+        "ssdna"
+      ],
       "locked": false,
       "trioId": "BALF2",
-      "homologSource": "UniProt recommended name identity: major dna-binding protein"
+      "homologSource": "UniProt recommended name identity: major dna-binding protein",
+      "core": [
+        9,
+        981
+      ]
     },
     {
       "virus": "ebv",
@@ -768,11 +775,15 @@
         "hsv": "UL12"
       },
       "hasCore": true,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BGLF5",
-      "homologSource": "Shutoff alkaline exonuclease / HSV UL12 alkaline nuclease"
+      "homologSource": "Shutoff alkaline exonuclease / HSV UL12 alkaline nuclease",
+      "core": [
+        7,
+        466
+      ]
     },
     {
       "virus": "ebv",
@@ -897,12 +908,16 @@
         "kshv": "ORF47",
         "hsv": "UL1"
       },
-      "hasCore": false,
-      "annotation": "uniprot",
+      "hasCore": true,
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BKRF2",
-      "homologSource": "UniProt recommended name identity: envelope glycoprotein l"
+      "homologSource": "UniProt recommended name identity: envelope glycoprotein l",
+      "core": [
+        24,
+        131
+      ]
     },
     {
       "virus": "ebv",
@@ -1195,7 +1210,7 @@
         "ebv": "BNRF1"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BNRF1",
@@ -1290,8 +1305,8 @@
         "kshv": "ORF64",
         "hsv": "UL36"
       },
-      "hasCore": true,
-      "annotation": "uniprot",
+      "hasCore": false,
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BPLF1",
@@ -1762,7 +1777,7 @@
         "ebv": "BZLF2"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BZLF2",
@@ -1896,7 +1911,7 @@
         "ebv": "EBNA2"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "EBNA2",
@@ -2064,7 +2079,7 @@
         "ebv": "LMP2"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "LMP2",
@@ -2171,7 +2186,7 @@
         "hsv": "UL1"
       },
       "hasCore": true,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BKRF2",
@@ -2240,7 +2255,7 @@
         "hsv": "UL12"
       },
       "hasCore": true,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BGLF5",
@@ -2649,7 +2664,7 @@
         "hsv": "UL29"
       },
       "hasCore": true,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BALF2",
@@ -2830,8 +2845,8 @@
         "kshv": "ORF64",
         "hsv": "UL36"
       },
-      "hasCore": true,
-      "annotation": "uniprot",
+      "hasCore": false,
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BPLF1",
@@ -4520,7 +4535,7 @@
         "hsv": "UL12"
       },
       "hasCore": true,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BGLF5",
@@ -4745,8 +4760,8 @@
         "kshv": "ORF47",
         "hsv": "UL1"
       },
-      "hasCore": false,
-      "annotation": "uniprot",
+      "hasCore": true,
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BKRF2",
@@ -5011,7 +5026,7 @@
         "hsv": "UL29"
       },
       "hasCore": true,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BALF2",
@@ -5125,8 +5140,8 @@
         "kshv": "ORF64",
         "hsv": "UL36"
       },
-      "hasCore": true,
-      "annotation": "uniprot",
+      "hasCore": false,
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BPLF1",
@@ -6000,7 +6015,7 @@
         "hsv": "UL1"
       },
       "locked": false,
-      "hasCore": false,
+      "hasCore": true,
       "group": "envelope",
       "source": "UniProt recommended name identity: envelope glycoprotein l"
     },
@@ -6188,7 +6203,7 @@
         "hsv": "UL36"
       },
       "locked": false,
-      "hasCore": true,
+      "hasCore": false,
       "group": "tegument",
       "source": "UniProt recommended name identity: large tegument protein deneddylase"
     },

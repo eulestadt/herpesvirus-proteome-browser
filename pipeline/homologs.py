@@ -47,6 +47,14 @@ LITERATURE_CORES: dict[str, list[int]] = {
     "BXLF2": [20, 672],
     # BRLF1 Manet et al. 1991 dimerization window; no BRLF1 crystal exists.
     "BRLF1": [1, 232],
+    # BALF2 NTD 9–981 from the Nicholls/Tolun/Brewster 9BYP annealing model; CTD omitted.
+    "BALF2": [9, 981],
+    # BGLF5 modeled crystal body in 2W45 (Buisson et al. 2009); residues 1–6 and 467–470 omitted.
+    "BGLF5": [7, 466],
+    # BPLF1 peptidase C76 41–258 (UniProt plus Whitehurst 2009 N-terminal DUB activity), not a crystal.
+    "BPLF1": [41, 258],
+    # BKRF2 / gL modeled body in the 3PHF gH/gL crystal (Matsuura et al. 2010).
+    "BKRF2": [24, 131],
 }
 
 LOCKED = {"BXLF1"}
@@ -54,6 +62,7 @@ LOCKED = {"BXLF1"}
 LIGANDS: dict[str, list[str]] = {
     "BXLF1": ["thymidine", "atp"],
     "BLLF3": ["dump"],
+    "BALF2": ["zinc", "ssdna"],
 }
 
 GROUP_KEYWORDS: list[tuple[str, tuple[str, ...]]] = [
