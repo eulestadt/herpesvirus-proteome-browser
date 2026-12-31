@@ -449,21 +449,22 @@ Remaining overlay pLDDT islands with no EBV experimental cut were left unchanged
 Verified from `public/data/catalog.json` and `public/data/trios/*.json` on this tree.
 
 - Catalog: 250 genes, 171 trios. Every trio has non-empty segment function text.
-- Trio annotation badges: 163 `literature`, 8 `uniprot`. Uniprot-badged trios: BCRF2, BWRF1_A0ACM8RH28, BWRF1_A0ACM8RH29, BWRF1_A0ACM8RH30, BWRF1_A0ACM8RH31, BWRF1_A0ACM8RH32, BWRF1_A0ACM8RH33, LF1.
-- Locked BXLF1: KSHV 263 / 0.93 and HSV 170 / 1.44. Ligands: thymidine and ADP. EBNA1 and ORF73/LANA are not overlaid.
-- Experimental ligands already on main: BALF2 zinc/ssDNA, BFLF1 zinc, BFLF2 zinc, BHRF1 Bak, BLLF3 dUMP, BVRF2 ISP, BXLF1 thymidine/ADP, K3 zinc, ORF16 Bid/Puma, ORF70 dUMP/raltitrexed, vIRF-1 DNA, BKRF3 Ugi/SAUGI plus labeled KSHV ORF46 DNA/SAUGI, and BORF2 APOBEC3Bctd. This pass added BHRF1 Bid/Puma, BLLF3 imino-dUTP, EBNA1 DNA, BZLF1 DNA, ORF73 LBS1 DNA, BARF1 CSF-1, BBRF2 BSRF1, ORF74 CXCL1, BLLF1 CR2, and labeled KSHV ORF57 zinc on the BMLF1 overlay.
+- Trio annotation badges: 165 `literature`, 6 `uniprot`. Uniprot-badged trios: BWRF1_A0ACM8RH28, BWRF1_A0ACM8RH29, BWRF1_A0ACM8RH30, BWRF1_A0ACM8RH31, BWRF1_A0ACM8RH32, BWRF1_A0ACM8RH33.
+- Locked BXLF1: KSHV 263 / 0.93 and HSV 170 / 1.44. Ligands: thymidine (1KIM) and ADP (1VTK). Trio JSON SHA256 `ceaa55e16c0eb8a372c642528494e14bac69655ac0b7139401ddff31ba7fd8ce`. EBNA1 and ORF73/LANA are not overlaid.
+- Overlay cores whose live `fit.note` still says the current window is a pLDDT island: BALF3 543–636 (KSHV 90 / 0.52, HSV 88 / 1.24), BBRF3 114–294 (KSHV 181 / 0.57, HSV 125 / 1.49), BGLF2 7–186 (KSHV 140 / 1.20, HSV 66 / 1.59), BGLF4 37–425 (KSHV 330 / 1.16, HSV 162 / 1.51), BGRF1 524–628 (KSHV 105 / 0.40, HSV 91 / 1.04), BXRF1 104–196 (KSHV 86 / 1.05, HSV 62 / 1.22), BaRF1 4–275 (KSHV 272 / 0.69, HSV 263 / 0.99). BOLF1 is no longer an island: live core is homolog-map envelope 18–544 (KSHV 236 / 2.00, HSV n=0). The previous BOLF1 836–936 window is recorded in the fit note as the earlier pLDDT island.
+- Ligands now on main, with PDB ids from the trio JSON: BALF2 zinc/ssDNA (9BYP), BARF1 CSF-1 (3UEZ), BBRF2 BSRF1 (6LQO), BFLF1 zinc (6XFA), BFLF2 zinc (7T7I), BHRF1 Bak (2XPX) / Bid (7P33) / Puma (7P9W), BKRF3 Ugi (2J8X) / SAUGI (6LYJ) plus labeled KSHV ORF46 DNA (5NNU) / SAUGI (6LYV), BLLF1 CR2 (8SM0), BLLF3 dUMP (2BSY) / imino-dUTP (2BT1), BMLF1 labeled KSHV ORF57 zinc (5ZB1), BORF2 APOBEC3Bctd (7RW6), BVRF2 ISP (1O6E), BXLF1 thymidine (1KIM) / ADP (1VTK), BZLF1 DNA (2C9N), BZLF2 HLA-DR1 (1KG0), EBNA1 DNA (1B3T), K3 zinc (1VYX), ORF16 Bid (7QTW) / Puma (7QTX), ORF70 dUMP (5H39) / raltitrexed (5H3A), ORF73 LBS1 DNA (4UZB), ORF74 CXCL1 (8K4O), vIRF-1 DNA (4HLY).
 - HSV-1 strain-17 models landed: 63 of 73 catalog HSV genes. Still missing: 10. The proteome model set is not finished. US3, UL41, UL48, UL44, US8, UL47, UL46, and UL9 remain unfitted unique chains. BBLF2 / ORF40 / UL8 remains unfitted: no shared published core was found, and the strain-17 UL8 model is shown as an unfitted homolog ribbon. UL42 strain-17 model P10226 is cached, but the BMRF1 literature-core overlay failed and `homolog_hsv.pdb` was not written.
 
 HSV protein `pdb` path is non-empty on these trios. Source is taken from the trio `sources` string when it names one.
 
 | Trio | HSV gene | PDB | Source if recorded |
 | --- | --- | --- | --- |
-| BALF3 | UL28 | `/structures/BALF3/homolog_hsv.pdb` | ColabFold |
-| BALF4 | UL27 | `/structures/BALF4/homolog_hsv.pdb` | ColabFold |
+| BALF3 | UL28 | `/structures/BALF3/homolog_hsv.pdb` | not named in trio sources |
+| BALF4 | UL27 | `/structures/BALF4/homolog_hsv.pdb` | not named in trio sources |
 | BBLF1 | UL11 | `/structures/BBLF1/homolog_hsv.pdb` | not named in trio sources |
 | BBLF2 | UL8 | `/structures/BBLF2/homolog_hsv.pdb` | ColabFold |
-| BBLF4 | UL5 | `/structures/BBLF4/homolog_hsv.pdb` | ColabFold |
-| BBRF1 | UL6 | `/structures/BBRF1/homolog_hsv.pdb` | ColabFold |
+| BBLF4 | UL5 | `/structures/BBLF4/homolog_hsv.pdb` | not named in trio sources |
+| BBRF1 | UL6 | `/structures/BBRF1/homolog_hsv.pdb` | not named in trio sources |
 | BBRF2 | UL7 | `/structures/BBRF2/homolog_hsv.pdb` | not named in trio sources |
 | BBRF3 | UL10 | `/structures/BBRF3/homolog_hsv.pdb` | ColabFold |
 | BDLF1 | UL18 | `/structures/BDLF1/homolog_hsv.pdb` | not named in trio sources |
@@ -473,20 +474,20 @@ HSV protein `pdb` path is non-empty on these trios. Source is taken from the tri
 | BFRF1A | UL33 | `/structures/BFRF1A/homolog_hsv.pdb` | not named in trio sources |
 | BFRF3 | UL35 | `/structures/BFRF3/homolog_hsv.pdb` | not named in trio sources |
 | BGLF1 | UL17 | `/structures/BGLF1/homolog_hsv.pdb` | ColabFold |
-| BGRF1 | UL15 | `/structures/BGRF1/homolog_hsv.pdb` | ColabFold |
+| BGRF1 | UL15 | `/structures/BGRF1/homolog_hsv.pdb` | not named in trio sources |
 | BGLF2 | UL16 | `/structures/BGLF2/homolog_hsv.pdb` | not named in trio sources |
-| BGLF4 | UL13 | `/structures/BGLF4/homolog_hsv.pdb` | ColabFold |
-| BGLF5 | UL12 | `/structures/BGLF5/homolog_hsv.pdb` | ColabFold |
+| BGLF4 | UL13 | `/structures/BGLF4/homolog_hsv.pdb` | not named in trio sources |
+| BGLF5 | UL12 | `/structures/BGLF5/homolog_hsv.pdb` | not named in trio sources |
 | BKRF2 | UL1 | `/structures/BKRF2/homolog_hsv.pdb` | not named in trio sources |
 | BLLF3 | UL50 | `/structures/BLLF3/homolog_hsv.pdb` | not named in trio sources |
 | BMLF1 | UL54 | `/structures/BMLF1/homolog_hsv.pdb` | ColabFold |
-| BSLF1 | UL52 | `/structures/BSLF1/homolog_hsv.pdb` | ColabFold |
+| BSLF1 | UL52 | `/structures/BSLF1/homolog_hsv.pdb` | not named in trio sources |
 | BVRF1 | UL25 | `/structures/BVRF1/homolog_hsv.pdb` | ColabFold |
-| BVRF2 | UL26 | `/structures/BVRF2/homolog_hsv.pdb` | ColabFold |
+| BVRF2 | UL26 | `/structures/BVRF2/homolog_hsv.pdb` | not named in trio sources |
 | BLRF1 | UL49.5 | `/structures/BLRF1/homolog_hsv.pdb` | ColabFold |
 | BORF1 | UL38 | `/structures/BORF1/homolog_hsv.pdb` | ColabFold |
 | BXLF1 | UL23 | `/structures/BXLF1/homolog_hsv.pdb` | locked TK overlay (AlphaFold / Viro3D) |
-| BXLF2 | UL22 | `/structures/BXLF2/homolog_hsv.pdb` | ColabFold |
+| BXLF2 | UL22 | `/structures/BXLF2/homolog_hsv.pdb` | not named in trio sources |
 | BXRF1 | UL24 | `/structures/BXRF1/homolog_hsv.pdb` | ColabFold |
 | BaRF1 | UL40 | `/structures/BaRF1/homolog_hsv.pdb` | not named in trio sources |
 | RL1 | RL1 | `/structures/RL1/priority.pdb` | AlphaFold DB (EBI) |
