@@ -50,7 +50,7 @@ Recommended overlay core for a later rebuild: BPLF1 41–258, the UniProt peptid
 
 None. Capsid cryo-EM entries 6W2D, 6W2E, 7BQX, 7BR7 contain no non-polymer ligand on the BPLF1 entity. Do not seat ubiquitin or NEDD8 from a homolog or host DUB crystal.
 
-HSV-1 UL36 fragment crystal 4TT0 / 4TT1 is residues ~1597–1725, not the catalytic domain. Iodide (4TT0) and phosphate (4TT1) are crystallization ions. 8X9Z / 8XA0 map UniProt P10220 onto VZV capsid models; those are VZV structures, not HSV-1 strain 17 UL36.
+HSV-1 UL36 fragment crystal 4TT0 / 4TT1 maps to catalog P10220 1625–1750 after author-to-UniProt offset +25. Author 1597–1725 on 4TT0 chain A are deposit numbers, not catalog P10220. That HSV crystal is not the catalytic domain and is not a BPLF1 residue map. Iodide (4TT0) and phosphate (4TT1) are crystallization ions. 8X9Z / 8XA0 map UniProt P10220 onto VZV capsid models; those are VZV structures, not HSV-1 strain 17 UL36.
 
 ## Sections (EBV BPLF1 numbering)
 
@@ -128,7 +128,7 @@ homologNote: MSA pairs EBV 554–584 with KSHV 387–409 and HSV 466–493. UniP
 
 function: No published EBV point mutant across most of 585–3112 was read here. UniProt marks several disordered islands inside this span (901–923, 1143–1166, 1412–1434, 1644–1677, 2583–2839, 2852–2981, 2995–3019). Those are MobiDB-style features, not paper cuts. The stretch stays quiet because it is unstudied at residue grain in the papers read here.
 
-homologNote: HSV UL36 crystal 4TT0 / 4TT1 covers UL36 ~1597–1725 (Scrima et al. 2015). That is HSV structure, not a BPLF1 map. Do not transfer UL36 central-fragment helices onto BPLF1 numbering.
+homologNote: HSV UL36 crystal 4TT0 / 4TT1 covers catalog P10220 1625–1750 (Scrima et al. 2015). Author 1597–1725 are deposit numbers, not catalog P10220. That is HSV structure, not a BPLF1 map. Do not transfer UL36 central-fragment helices onto BPLF1 numbering.
 
 ### catc 3113–3149 — Capsid-vertex C-terminal stub
 

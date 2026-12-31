@@ -42,7 +42,7 @@ Published experimental cuts on BGLF5:
 
 Modeled Cα in 2W45 chain A: 7–75, 80–147, 155–466. No ligand besides water.
 
-Pipeline `fit.json` core 184–372 is a pLDDT island, not a published domain cut. HSV overlay n = 0. This pass does not rewrite JSON or PDBs.
+Measured 2W45 chain A: 449 Cα, author 7–466, gaps 76–79 and 148–154. Catalog P03217 match, 0 mismatches. 2W4B chain A: 455 Cα, 7–466, gap 75–79 only. Overlay core stays 7–466. This pass upgrades literature windows inside 155–466 and does not rewrite PDBs.
 
 Recommended overlay core for a later rebuild: BGLF5 7–466, the modeled crystal body, labeled experimental. Do not treat 184–372 as a paper cut.
 
@@ -59,15 +59,16 @@ KSHV SOX DNA complex 3POV (Bagnéris et al. 2011) maps to UniProt P88925, HHV-8 
 | nbody | 1–153 | N-terminal body before the bridge | literature |
 | bridge | 154–180 | Active-site bridge | literature |
 | p158 | 158 | Bridge proline P158 (nested) | literature |
-| canyon | 181–194 | Approach to the catalytic aspartate | predicted |
+| canyon | 181–194 | Approach to the catalytic aspartate | literature |
 | d195 | 195 | D195 nuclease residue | literature |
 | cat | 196–227 | Catalytic canyon D203 / E225 / K227 | literature |
 | d203 | 203 | Catalytic aspartate D203 (nested) | literature |
 | exk | 225–227 | E225XK227 (nested) | literature |
+| gap1 | 228–230 | Unnamed stretch 228–230 | literature |
 | k231 | 231 | K231 | literature |
-| mid | 232–304 | Body between K231 and G305 | predicted |
+| mid | 232–304 | Body between K231 and G305 | literature |
 | g305 | 305 | G305 | literature |
-| cbody | 306–447 | C-terminal body | predicted |
+| cbody | 306–447 | C-terminal body | literature |
 | ctail | 448–470 | C-terminal tail, F452 and V458 | literature |
 
 ### nbody 1–153 — N-terminal body before the bridge
@@ -90,7 +91,7 @@ homologNote: MSA pairs EBV P158 with KSHV P176 and HSV A272. The proline is not 
 
 ### canyon 181–194 — Approach to the catalytic aspartate
 
-function: No published point mutant in 181–194 in the papers read here. Scaffold between the bridge and D195.
+function: Buisson et al. 2009 PDB 2W45 chain A models Cα 7–75, 80–147, and 155–466. Residues 181–194 sit inside 155–466 with deposited Cα. No published point mutant in 181–194 in the papers read here. Modeled crystal body. This upgrade does not add a catalytic claim.
 
 homologNote: MSA pairing of this short window was not tabulated separately.
 
@@ -118,6 +119,12 @@ function: Liu et al. 2003: E225 and K227 substitutions reduce nuclease activity;
 
 homologNote: MSA pairs EBV E225/K227 with KSHV E244/K246 and HSV E364/K366.
 
+### gap1 228–230 — Unnamed stretch 228–230
+
+function: Buisson et al. 2009 PDB 2W45 chain A models Cα through 155–466. Residues 228–230 sit inside that span with deposited Cα. No published point mutant in this window was recorded in the papers read here. Modeled crystal body.
+
+homologNote: MSA-paired homolog span only. Do not copy 2W45 onto ORF37 or UL12.
+
 ### k231 231 — K231
 
 function: Horst et al. 2012 included K231M among the mutants tested after the Buisson structure. Figure 2 of that paper marks K231.
@@ -126,7 +133,7 @@ homologNote: MSA pairs EBV K231 with KSHV K250 and HSV K370. The K231M phenotype
 
 ### mid 232–304 — Body between K231 and G305
 
-function: No published point mutant in 232–304 in the papers read here.
+function: Buisson et al. 2009 PDB 2W45 chain A models Cα through 155–466. Residues 232–304 sit inside that span with deposited Cα. No published point mutant in 232–304 in the papers read here. Modeled crystal body. Nested K231 and G305 stay literature.
 
 homologNote: Scaffold only.
 
@@ -138,13 +145,13 @@ homologNote: MSA pairs EBV G305 with KSHV L324 and HSV A447. Glycine is not cons
 
 ### cbody 306–447 — C-terminal body
 
-function: Buisson et al. 2009 model continues through this region. No published point mutant in 306–447 was read here.
+function: Buisson et al. 2009 PDB 2W45 chain A models Cα through 466. Residues 306–447 sit inside 155–466 with deposited Cα. No published point mutant in 306–447 was read here. Modeled crystal body. Nested G305 stays literature.
 
 homologNote: Scaffold only.
 
 ### ctail 448–470 — C-terminal tail, F452 and V458
 
-function: UniProt P03217 mutagenesis: residue 452, 98% loss of nuclease activity; residue 458, 80% loss. Sequence F452 and V458. Modeled Cα in 2W45 ends at 466.
+function: UniProt P03217 mutagenesis: residue 452, 98% loss of nuclease activity; residue 458, 80% loss. Sequence F452 and V458. Modeled Cα in 2W45 ends at 466, so 467–470 stay outside the map.
 
 homologNote: MSA pairs EBV 448–470 with KSHV 464–486 and HSV 604–626. UniProt Q2HR95 mutagenesis 443–444 affects AIM2 inflammasome inhibition without disrupting nuclease activity. That is a KSHV ORF37 result, not a BGLF5 result.
 
@@ -160,7 +167,7 @@ BGLF5 is the EBV alkaline exonuclease / DNase and the EBV host-shutoff factor. R
 - Pipeline core 184–372 is a pLDDT island.
 - UniProt FUNCTION on P03217 is family copy that also mentions shutoff; HSV UL12 UniProt function text does not assign gamma shutoff. Horst 2012 is the paper that restricts shutoff to gammaherpesvirus alkaline exonucleases.
 - K231M and G305C quantitative shutoff numbers were not re-extracted beyond Horst 2012 inclusion of those alleles.
-- Current trio JSON is a single predicted segment. This file does not rewrite `public/data/trios/BGLF5.json`.
+- canyon 181–194, gap1 228–230, mid 232–304, and cbody 306–447 are literature as modeled 2W45 crystal body. Nested literature sites stay literature. Residues 467–470 stay outside the 2W45 Cα map. Do not copy 2W45 onto KSHV ORF37 or HSV-1 UL12. Do not invent KSHV or HSV priority tables from EBV crystal numbers.
 
 ## Citations
 
