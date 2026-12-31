@@ -28,7 +28,7 @@ MSA on `pipeline/work/BGLF2/msa.afa`:
 | BGLF2 vs UL16 | 21.2% | 35.8% | 316 |
 | ORF33 vs UL16 | 21.2% | 34.1% | 311 |
 
-Catalog `hasCore` is true. Current pipeline core is EBV BGLF2 **7–186**, `coreSource: plddt_island`. HSV fit n = 0. This pass does not rewrite that fit.
+Catalog `hasCore` is true. Current pipeline core is EBV BGLF2 **7–186**, `coreSource: plddt_island`. HSV fit n = 66, RMSD 1.59 Å. This pass does not rewrite that fit.
 
 ## Published domain / core cut
 
@@ -75,7 +75,7 @@ None. No PDB.
 
 - No BGLF2 structure.
 - IFN and RISC papers were used at UniProt/abstract grain; residue maps were not extracted.
-- Pipeline core 7–186 and HSV fit n = 0 are pipeline gaps.
+- Pipeline core 7–186 remains a pLDDT island. HSV fit n = 66, RMSD 1.59 Å.
 
 ## Citations (DOI or PubMed verified)
 

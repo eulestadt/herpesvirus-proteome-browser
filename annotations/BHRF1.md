@@ -20,7 +20,7 @@ Why the call is none:
 - Huang et al. 2003: BHRF1 is a Bcl-2 homolog. That is host-family homology. DOI 10.1016/j.jmb.2003.08.007
 - Flanagan & Letai 2008 compare BH3 selectivity of BHRF1 and KSHV Bcl-2. Crossref issued year is 2007; the journal volume is 2008. That comparison is not a catalog overlay edge. DOI 10.1038/sj.cdd.4402292
 
-Current trio JSON `BHRF1.json`: `fit.core` is `[2, 91]` with note “No shared globular core — models are not overlaid.” That window is a pLDDT island, not the published Bcl-2 fold cut. This pass does not rewrite that JSON or any PDB.
+Current trio JSON `BHRF1.json`: `fit` is null. Models are not overlaid. This pass does not rewrite that JSON or any PDB.
 
 ## Published domain / core cut
 
@@ -126,7 +126,7 @@ BHRF1 is the EBV Bcl-2 homolog that sequesters BH3 ligands and blocks apoptosis 
 ## Gaps
 
 - Homolog call is none. KSHV Bcl-2 is an analog comparison only.
-- Pipeline core 2–91 is a pLDDT island.
+- Trio JSON `fit` is null. Models are not overlaid.
 - 2XPX BHRF1 chain carries an N-terminal His tag.
 - 7P33 / 7P9W: Suraweera, Hinds & Kvansakul 2022.
 - Current trio JSON sections are UniProt seeds with empty function text. This file does not rewrite `public/data/trios/BHRF1.json`.

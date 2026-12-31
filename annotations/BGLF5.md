@@ -164,7 +164,7 @@ BGLF5 is the EBV alkaline exonuclease / DNase and the EBV host-shutoff factor. R
 - No DNA or RNA ligand on 2W45 / 2W4B.
 - KSHV SOX crystals 3FHD / 3POV are HHV-8 type M (P88925), not GK18 Q2HR95. RCSB search for Q2HR95 returned no hit.
 - No HSV-1 UL12 crystal for P04294.
-- Pipeline core 184–372 is a pLDDT island.
+- Pipeline core 7–466 is the Buisson et al. 2009 modeled crystal body. HSV overlay n = 257, RMSD 1.38 Å.
 - UniProt FUNCTION on P03217 is family copy that also mentions shutoff; HSV UL12 UniProt function text does not assign gamma shutoff. Horst 2012 is the paper that restricts shutoff to gammaherpesvirus alkaline exonucleases.
 - K231M and G305C quantitative shutoff numbers were not re-extracted beyond Horst 2012 inclusion of those alleles.
 - canyon 181–194, gap1 228–230, mid 232–304, and cbody 306–447 are literature as modeled 2W45 crystal body. Nested literature sites stay literature. Residues 467–470 stay outside the 2W45 Cα map. Do not copy 2W45 onto KSHV ORF37 or HSV-1 UL12. Do not invent KSHV or HSV priority tables from EBV crystal numbers.
