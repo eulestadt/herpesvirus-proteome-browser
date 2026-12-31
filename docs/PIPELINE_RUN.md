@@ -83,6 +83,19 @@ Homolog pairs without a ≥60-residue pLDDT island were not overlaid (`fit: null
 | KSHV overlays (n Cα > 0) | 31 |
 | HSV overlays (n Cα > 0) | 1 (locked BXLF1 only) |
 
+## HSV-1 ColabFold ingest — 2026-12-31 (partial)
+
+Colab session `hsv-fold` is still folding `/content/fold_hsv_batch.py`. This pass cached completed HSV-1 strain-17 rank-001 models that were not already in `pipeline/cache/af/AF-{uniprot}.pdb`, then rebuilt the catalog trio for each. Homolog edges were not changed. BXLF1 was not rebuilt.
+
+| Gene | UniProt | Source | Mean pLDDT | Fit n / RMSD |
+| --- | --- | --- | ---: | --- |
+| UL4 | P10188 | ColabFold | 69.01 | no homolog fit (HSV singleton) |
+| UL14 | P04291 | ColabFold | 74.34 | no homolog fit (HSV singleton) |
+| UL45 | P10229 | ColabFold | 75.25 | no homolog fit (HSV singleton) |
+| UL55 | P10239 | ColabFold | 85.54 | no homolog fit (HSV singleton) |
+
+Each rebuilt trio now has `public/structures/{gene}/priority.pdb`. Mean pLDDT is the mean of Cα B-factors. The batch is not finished.
+
 ## Next
 
 1. Literature cores for polymerase, MCP, gB, CHPK, and other enzymes.
