@@ -28,7 +28,7 @@ MSA identity / similarity on `pipeline/work/BLRF1/msa.afa`:
 - EBV–HSV-1: 24.1% id / 34.9% sim, n=83
 - KSHV–HSV-1: 21.5% id / 34.2% sim, n=79
 
-Pipeline fit is null: no shared globular core; models are not overlaid.
+Pipeline fit is null: no shared globular core; models are not overlaid. The strain-17 UL49.5 model is shown as an unfitted homolog ribbon.
 
 ## Domain / core cut
 

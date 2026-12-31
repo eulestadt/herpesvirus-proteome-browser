@@ -70,7 +70,7 @@ Freeman et al. 2009 experimental cuts:
 
 UniProt P03195 BINDING features: substrate 76, 84, 171–173, and 273–274. The 171–173 and 273–274 calls are HAMAP, not a crystal contact list. RCSB maps all six EBV PDBs to P03195 residues 1–278, except 2WE3 which stops at 256.
 
-**Recommended overlay core for this trio:** EBV BLLF3 **4–256**, the ordered crystal span of Tarbouriech et al. 2005. Leave out disordered 257–278 from the Kabsch fit, and keep motif V as its own section because Freeman et al. 2009 showed that tail is required for catalysis. The current pipeline core on EBV BLLF3 **3–223** is a pLDDT island (`coreSource: plddt_island` in `pipeline/work/BLLF3/fit.json`), not this published cut. AlphaFold of P03195 has pLDDT < 50 at 259–278 and a longest pLDDT ≥ 70 island 3–223, which matches the pipeline window and stops before domain III and motif V. Current HSV fit has n = 0 and an empty HSV PDB path in `BLLF3.json`. UniProt P10234 has no AlphaFoldDB cross-reference.
+**Recommended overlay core for this trio:** EBV BLLF3 **4–256**, the ordered crystal span of Tarbouriech et al. 2005. Leave out disordered 257–278 from the Kabsch fit, and keep motif V as its own section because Freeman et al. 2009 showed that tail is required for catalysis. Live pipeline core is EBV BLLF3 **4–256**, the Tarbouriech ordered crystal span. HSV fit n = 119, RMSD 1.54 Å. UniProt P10234 has no AlphaFoldDB cross-reference.
 
 ## Sections (EBV numbering)
 
@@ -157,7 +157,7 @@ Sommer et al. 1996: recombinant BLLF3 converts dUTP to dUMP and does not use oth
 - Motif 1, 2, and 4 residue spans were highlighted in Tarbouriech Figure 1C; this pass did not extract those figure boxes, so only named residues and the 114–133 linker are used as cuts.
 - No paper read here maps a BLLF3 TLR2-binding peptide.
 - Sommer 1996 phosphorylation was not mapped to residues.
-- Pipeline core 3–223 and HSV fit n = 0 are annotation/pipeline gaps, not literature cuts.
+- Pipeline core 4–256 is the ordered crystal span. HSV fit n = 119, RMSD 1.54 Å.
 - Davison NCBI Bookshelf core-gene tables were not re-read; pairing uses ICTV Table 2, Zmasek 2019, ViralZone, and McGeoch 1990.
 - Glaser et al. 2005 Brain, Behavior, and Immunity full text was not retrieved; the 2006 Virology paper and the 2004 Journal of Medical Virology abstract were used.
 

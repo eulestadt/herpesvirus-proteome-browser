@@ -66,7 +66,7 @@ Lu et al. 2007: His-BKRF3 excises uracil from ssDNA more efficiently than from d
 
 UniProt P12888 has no disordered-region call. AlphaFold of P12888: pLDDT < 50 at 15–25; longest pLDDT ≥ 70 island 27–255.
 
-**Recommended overlay core for this trio:** EBV BKRF3 **25–255**, the Géoui crystal construct. The current pipeline core **27–255** is a pLDDT island (`coreSource: plddt_island` in `pipeline/work/BKRF3/fit.json`), two residues shorter than the crystal start. Current HSV fit has n = 0 and an empty HSV PDB path in `BKRF3.json`. UniProt P10186 has no AlphaFoldDB cross-reference.
+Live overlay core is EBV BKRF3 **26–255**, the Géoui et al. 2007 PDB 2J8X chain A modeled Cα set. Residue 25 has no deposited Cα. Current HSV fit has n = 0 and an empty HSV PDB path in `BKRF3.json`. UniProt P10186 has no AlphaFoldDB cross-reference.
 
 ## Sections (EBV numbering)
 
@@ -136,7 +136,7 @@ Lu et al. 2007: BKRF3 is an active UNG, prefers ssDNA, is Ugi-sensitive, and is 
 - Lu et al. 2007 catalytic-mutant residue numbers were not re-read from the full methods.
 - Earl et al. 2018 wrote the EBV catalytic mutant as Q91L/D91N; Su et al. 2014 used Q90L/D91N.
 - No EBV UNG–DNA crystal.
-- Pipeline core 27–255 and HSV fit n = 0 are annotation/pipeline gaps.
+- Pipeline core 26–255 is the 2J8X modeled Cα set. HSV fit n = 0.
 - 2J8X UniProt alignment on RCSB uses Q777D9 rather than P12888; the sequences are the same UniProt entry.
 
 ## Citations (DOI or PubMed verified)

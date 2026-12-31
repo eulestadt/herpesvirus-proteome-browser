@@ -29,7 +29,7 @@ Pairwise identity / similarity on `pipeline/work/BKRF2/msa.afa` (ungapped column
 - EBV–HSV-1: 30.5% id / 40.0% sim, n=105
 - KSHV–HSV-1: 20.9% id / 31.8% sim, n=129
 
-Catalog `hasCore` is false for the EBV BKRF2 record and true for the HSV UL1 record. Current `BKRF2` fit is null: “No shared globular core — models are not overlaid.” This pass does not rewrite that fit or any PDB.
+Catalog `hasCore` is true. Current `BKRF2` fit.core is `[24, 131]`, KSHV n=85 RMSD 1.13 Å, HSV n=6 RMSD 1.32 Å. This pass does not rewrite that fit or any PDB.
 
 ## Published domain / core cut
 
@@ -39,7 +39,7 @@ Catalog `hasCore` is false for the EBV BKRF2 record and true for the HSV UL1 rec
 - Su et al. 2020: EBV gH/gL binds EphA2 (PDB 7CZE). DOI 10.1038/s41467-020-19617-9
 - Sathiyamoorthy et al. 2016: gH/gL/gp42 tropism structures. DOI 10.1038/ncomms13557
 
-Recommended overlay core for a later rebuild: EBV gL 24–131, the 3PHF modeled body, labeled experimental. Current fit is null. Catalog `hasCore` disagreement between BKRF2 and UL1 should be resolved before overlay.
+Live overlay core is EBV gL 24–131, the 3PHF modeled body. HSV-1 UL1 pairing is sparse: only 6 Cα survived the 3.5 Å cutoff.
 
 ## Ligands
 
@@ -129,7 +129,7 @@ EBV gL (gp25) chaperones gH to the cell surface and forms the gH/gL complex requ
 
 ## Gaps
 
-- Current fit is null; catalog `hasCore` differs between BKRF2 (false) and UL1 (true).
+- Live fit.core is 24–131. HSV overlay n = 6, RMSD 1.32 Å.
 - No HSV-1 strain 17 gL structure. 3M1C is HSV-2.
 - 6C5V gL is Q1HVF6, not P03212.
 - MSA cysteine pairing to HSV is poor; UniProt disulfide lists are the safer homolog comparison.
