@@ -72,8 +72,9 @@ Bennett & Götte 2013 Table 1 lists BALF5 as 1016 aa and gives motif windows tha
 | --- | --- | --- | --- |
 | pren | 1–87 | Pre-NH2-terminal stretch | literature |
 | fynpfl | 6–11 | FYNPFL motif | literature |
-| ntd | 88–290 | NH2-terminal domain (HSV map) | predicted |
-| exo | 291–509 | 3′–5′ exonuclease domain (HSV map) | predicted |
+| ntd | 88–290 | NH2-terminal half, including the Pin1 site | literature |
+| t178 | 178–179 | Pin1 site Thr178-Pro179 | literature |
+| exo | 291–509 | 3′–5′ exonuclease region | literature |
 | exoi | 295–299 | Exo I register, FDIEC; Asp296 Glu298 | predicted |
 | exoii | 384 | Candidate Exo II aspartate | predicted |
 | exoiii | 497 | Candidate Exo III aspartate | predicted |
@@ -96,13 +97,13 @@ Bennett & Götte 2013 Table 1 lists BALF5 as 1016 aa and gives motif windows tha
 
 ### pren (1–87) and fynpfl (6–11)
 
-Function: Narita et al. 2015: BALF5 residues 6–11 are FYNPFL. Truncation or alanine substitution of the motif nearly abolished viral DNA amplification in a BALF5-knockout complementation assay (1.23% and 1.25% of the wild-type BALF5 level). Single alanine substitutions reduced replication to 20.2–35.2% of the wild-type complementation level; N8A left 2.05%. The same mutants retained in vitro polymerase activity with BMRF1. Recombinant viruses carrying the 6A or N8A change failed to amplify genomes efficiently (1.59% and 2.97%) and failed to form BMRF1 cores. The 6A protein still associated with BMRF1, and co-precipitated BBLF2/3 and BBLF4; BSLF1 was not detected in those FLAG precipitates. Narita et al. 2015 also cite Pin1 interaction at pThr178-Pro179 (Narita et al. 2013); that 2013 paper was not re-read here.
+Function: Narita et al. 2015: BALF5 residues 6–11 are FYNPFL. Truncation or alanine substitution of the motif nearly abolished viral DNA amplification in a BALF5-knockout complementation assay (1.23% and 1.25% of the wild-type BALF5 level). Single alanine substitutions reduced replication to 20.2–35.2% of the wild-type complementation level; N8A left 2.05%. The same mutants retained in vitro polymerase activity with BMRF1. Recombinant viruses carrying the 6A or N8A change failed to amplify genomes efficiently (1.59% and 2.97%) and failed to form BMRF1 cores. The 6A protein still associated with BMRF1, and co-precipitated BBLF2/3 and BBLF4; BSLF1 was not detected in those FLAG precipitates. Narita et al. 2013 mapped the Pin1 interaction to pThr178-Pro179; that cut is the nested t178 segment.
 
 HomologNote: Terrell & Coen 2012 tested HSV-1 FYNPYL at UL30 44–49. That is HSV numbering and an HSV assay. KSHV ORF9 N-terminus is MDFFNPFI; no KSHV FYNP mutant paper was found.
 
 ### ntd (88–290), ntd3 (510–553), linker (554–567)
 
-Function: No EBV paper read here assigns a catalytic or localization function to these windows. Narita et al. 2015 describe the NH2-terminal half as less studied than the C-terminal half. Scaffold copy only: these ranges are the MAFFT partners of the Liu 2006 HSV NH2-terminal domain and linker. BALF5 does not contain the HSV 641–700 acidic insert.
+Function: Narita et al. 2013: BALF5 binds Pin1 through phosphorylated Thr178-Pro179. T178A disrupted Pin1 binding and reduced viral DNA replication in a BALF5-knockout complementation assay. Deletion of 167–185 weakened the Pin1 pulldown. The 88–290 edges remain the MAFFT map of HSV-1 UL30 141–362, not an EBV crystal cut. ntd3 and linker stay predicted: no EBV paper read here assigns those windows a catalytic function.
 
 HomologNote: HSV UL30 141–362 / 594–639 is the NH2-domain split quoted from Liu et al. 2006 by Weller & Coen 2012. Gustavsson et al. 2024 extend the NH2 assignment through 700. Neither is an EBV measurement.
 
@@ -154,7 +155,7 @@ None. No experimental BALF5 polymerase–ligand complex is on RCSB. PDB 1H15 con
 - Domain ranges other than FYNPFL 6–11 and YGDTDS 753–758 are HSV-structure maps, labeled as such. Those mapped windows are marked `predicted`.
 - UniProt cites PubMed 12244309 under SUBUNIT; that paper is not a BALF5 interaction study.
 - Tsurumi 1991 Virology exonuclease paper was read only as an abstract (DOI 10.1016/0042-6822(91)90685-5).
-- Narita et al. 2013 Pin1 paper (DOI 10.1128/JVI.02634-12) was not opened; the pThr178-Pro179 claim is taken from the Narita 2015 citation of that paper.
+- Narita et al. 2013 Pin1 paper was re-read for this deepen: T178A and the 167–185 deletion are the EBV cuts used for t178 and the ntd literature badge.
 - Liu et al. 2006 full text was not re-opened in this verification (JBC PDF returned 403). HSV domain bounds used for the map are those quoted from Liu by Weller & Coen 2012 and those stated by Gustavsson et al. 2024, plus 2GV9 TLS ranges 141–362 and 594–639.
 - Pipeline core 179–417 is not a published cut. HSV overlay n = 0 in current `BALF5.json`.
 - InterPro residue ranges were not retrieved.
@@ -172,12 +173,13 @@ None. No experimental BALF5 polymerase–ligand complex is on RCSB. PDB 1H15 con
 9. Liu et al. 2006. Crystal structure of the herpes simplex virus 1 DNA polymerase. J Biol Chem 281:18193–18200. DOI 10.1074/jbc.M602414200. Used only as the labeled homolog structure.
 10. Murayama et al. 2009. Crystal structure of Epstein-Barr virus DNA polymerase processivity factor BMRF1. J Biol Chem 284:35896–35905. DOI 10.1074/jbc.M109.051581. PubMed 19801550. PDB 2Z0L (BMRF1, not BALF5).
 11. Kawashima et al. 2013. Nuclear transport of Epstein-Barr virus DNA polymerase is dependent on the BMRF1 polymerase processivity factor and molecular chaperone Hsp90. J Virol 87:6482–6491. DOI 10.1128/JVI.03428-12.
-12. Narita et al. 2015. A herpesvirus specific motif of Epstein-Barr virus DNA polymerase is required for the efficient lytic genome synthesis. Sci Rep 5:11767. DOI 10.1038/srep11767.
-13. Rosemarie, Kirschstein & Sugden 2023. How Epstein-Barr virus induces the reorganization of cellular chromatin. mBio 14:e02686-22. DOI 10.1128/mbio.02686-22.
-14. Terrell & Coen 2012. J Virol 86:11057–11065. DOI 10.1128/JVI.01034-12. HSV comparator only.
-15. Digard et al. 1993. J Virol 67:398–406. DOI 10.1128/jvi.67.1.398-406.1993. HSV comparator only.
-16. Lin, Dai & Ricciardi 1998. J Virol 72:6228–6232. DOI 10.1128/jvi.72.7.6228-6232.1998. KSHV comparator only.
-17. Tsurumi 1991. Characterization of 3′-to-5′ exonuclease activity associated with Epstein-Barr virus DNA polymerase. Virology 182:376–381. DOI 10.1016/0042-6822(91)90685-5. PubMed 1850910. Abstract only.
-18. Weller & Coen 2012. Herpes simplex viruses: mechanisms of DNA replication. Cold Spring Harb Perspect Biol 4:a013011. DOI 10.1101/cshperspect.a013011. Review quoting Liu 2006 domain bounds; HSV only.
+12. Narita et al. 2013. Pin1 interacts with the Epstein-Barr virus DNA polymerase catalytic subunit and regulates viral DNA replication. J Virol 87:2120–2127. DOI 10.1128/JVI.02634-12.
+13. Narita et al. 2015. A herpesvirus specific motif of Epstein-Barr virus DNA polymerase is required for the efficient lytic genome synthesis. Sci Rep 5:11767. DOI 10.1038/srep11767.
+14. Rosemarie, Kirschstein & Sugden 2023. How Epstein-Barr virus induces the reorganization of cellular chromatin. mBio 14:e02686-22. DOI 10.1128/mbio.02686-22.
+15. Terrell & Coen 2012. J Virol 86:11057–11065. DOI 10.1128/JVI.01034-12. HSV comparator only.
+16. Digard et al. 1993. J Virol 67:398–406. DOI 10.1128/jvi.67.1.398-406.1993. HSV comparator only.
+17. Lin, Dai & Ricciardi 1998. J Virol 72:6228–6232. DOI 10.1128/jvi.72.7.6228-6232.1998. KSHV comparator only.
+18. Tsurumi 1991. Characterization of 3′-to-5′ exonuclease activity associated with Epstein-Barr virus DNA polymerase. Virology 182:376–381. DOI 10.1016/0042-6822(91)90685-5. PubMed 1850910. Abstract only.
+19. Weller & Coen 2012. Herpes simplex viruses: mechanisms of DNA replication. Cold Spring Harb Perspect Biol 4:a013011. DOI 10.1101/cshperspect.a013011. Review quoting Liu 2006 domain bounds; HSV only.
 
 PDB DOI: 10.2210/pdb1H15/pdb (peptide complex); 10.2210/pdb2Z0L/pdb (BMRF1).

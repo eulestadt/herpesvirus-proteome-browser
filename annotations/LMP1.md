@@ -63,20 +63,20 @@ Ranges are inclusive on P03230. Homolog windows: none.
 
 | id | EBV | title | confidence |
 | --- | --- | --- | --- |
-| ncyto | 1–23 | Cytoplasmic N-terminus | uniprot |
-| tm1 | 24–44 | Transmembrane helix 1 | uniprot |
+| ncyto | 1–23 | Cytoplasmic N-terminus | literature |
+| tm1 | 24–44 | Transmembrane helix 1 | literature |
 | fwly | 38–41 | FWLY oligomerization motif (nested in tm1) | literature |
-| loop1 | 45–51 | First extracellular loop | uniprot |
-| tm2 | 52–72 | Transmembrane helix 2 | uniprot |
-| iloop1 | 73–75 | First cytoplasmic loop | uniprot |
-| tm3 | 76–96 | Transmembrane helix 3 | uniprot |
+| loop1 | 45–51 | First extracellular loop | literature |
+| tm2 | 52–72 | Transmembrane helix 2 | literature |
+| iloop1 | 73–75 | First cytoplasmic loop | literature |
+| tm3 | 76–96 | Transmembrane helix 3 | literature |
 | w98 | 98 | TM3 W98 (nested near tm3/loop2) | literature |
-| loop2 | 97–106 | Second extracellular loop | uniprot |
-| tm4 | 107–127 | Transmembrane helix 4 | uniprot |
-| iloop2 | 128–139 | Second cytoplasmic loop | uniprot |
-| tm5 | 140–160 | Transmembrane helix 5 | uniprot |
-| loop3 | 161–163 | Third extracellular loop | uniprot |
-| tm6 | 164–184 | Transmembrane helix 6 | uniprot |
+| loop2 | 97–106 | Second extracellular loop | literature |
+| tm4 | 107–127 | Transmembrane helix 4 | literature |
+| iloop2 | 128–139 | Second cytoplasmic loop | literature |
+| tm5 | 140–160 | Transmembrane helix 5 | literature |
+| loop3 | 161–163 | Third extracellular loop | literature |
+| tm6 | 164–184 | Transmembrane helix 6 | literature |
 | jxm | 185–193 | Juxtamembrane cytoplasmic start | uniprot |
 | ctar1 | 194–232 | CTAR1 / TES1 | literature |
 | pxqxt | 204–208 | TRAF-binding PQQAT (nested in ctar1) | literature |
@@ -252,6 +252,8 @@ Every Author-year token above resolves here. DOIs were checked against Crossref 
 - Soni et al. 2006. J Virol. DOI 10.1128/jvi.01214-06.
 - Wan et al. 2006. Mol Cell Biol 26:448–456. DOI 10.1128/mcb.26.2.448-456.2006. PMID 16382137.
 - Wu et al. 2005. J Biol Chem. DOI 10.1074/jbc.M502511200. PMID 16009714. PDB 1ZMS.
+- Kaykas, Worringer & Sugden 2002. J Virol 76:11551–11560. DOI 10.1128/jvi.76.22.11551-11560.2002.
+- Liebowitz & Kieff 1992. J Virol 66:4612–4616. DOI 10.1128/jvi.66.7.4612-4616.1992.
 - Yasui et al. 2004. Proc Natl Acad Sci USA. DOI 10.1073/pnas.2237224100.
 - Ye et al. 1999. Mol Cell. DOI 10.1016/S1097-2765(00)80334-2. PMID 10518213. PDB 1CZY.
 
