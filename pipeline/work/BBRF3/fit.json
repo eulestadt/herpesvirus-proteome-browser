@@ -12,5 +12,5 @@
       "rmsd": 0.57
     }
   },
-  "note": "Homolog models superimposed on EBV BBRF3 pLDDT island 114\u2013294. Not a paper domain cut. HSV-1 UL10 has no strain-17 model."
+  "note": "Homolog models superimposed on EBV BBRF3 pLDDT island 114\u2013294 (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). That window covers predicted TM3 through TM7. Lake et al. 1998 used peptide 346\u2013364; Lake and Hutt-Fletcher 2000 described a predicted 78-aa cytoplasmic tail. Neither paper published a transmembrane or domain cut, and no experimental BBRF3 structure exists, so the island is kept. HSV-1 UL10 has no strain-17 model in this overlay yet."
 }

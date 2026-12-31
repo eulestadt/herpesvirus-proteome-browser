@@ -52,7 +52,7 @@ Cores are pLDDT islands (median ≥ 70, length ≥ 60) except locked BXLF1 (lite
 | BFLF1 | 44–211 | pLDDT island | 162 | 0.98 | — | — |
 | BFLF2 | 154–277 | pLDDT island | 113 | 0.72 | — | — |
 | BFRF1 | 27–101 | pLDDT island | 73 | 0.91 | — | — |
-| BGLF2 | 7–186 | pLDDT island | 140 | 1.20 | — | — |
+| BGLF2 | 7–186 | pLDDT island | 140 | 1.20 | 66 | 1.59 |
 | BGLF4 | 37–425 | pLDDT island | 330 | 1.16 | — | — |
 | BGLF5 | 184–372 | pLDDT island | 180 | 0.76 | — | — |
 | BGRF1 | 524–628 | pLDDT island | 105 | 0.40 | — | — |
@@ -160,6 +160,17 @@ HSV-1 strain-17 ColabFold 1.6.3 rank-001 model P10224 was ingested with `pipelin
 | Gene | UniProt | Trio | Mean pLDDT | Fit n / RMSD |
 | --- | --- | --- | ---: | --- |
 | UL40 | P10224 | BaRF1 | 84.43 | HSV 263 Cα / 0.99 Å (KSHV unchanged 272 / 0.69); pLDDT island 4–275 |
+
+Mean pLDDT is the mean of Cα B-factors. Locked BXLF1 remains KSHV 263 / 0.93 and HSV 170 / 1.44.
+
+
+## HSV-1 ColabFold ingest — 2026-12-31 (UL16)
+
+HSV-1 strain-17 ColabFold model P10200 was ingested with `pipeline.build_trio` onto BGLF2. The sequence matched the catalog strain-17 FASTA (373 aa, mean Cα pLDDT 82.77). Homolog edges were not changed. BXLF1 was not rebuilt. BGLF2 literature, citations, and segments were kept. No published BGLF2 crystal or experimental domain cut exists; Hung et al. 2020 N-terminal 1–155 is an interaction window, not a structural overlay cut. The overlay core remains the pLDDT island 7–186. UL23 was not touched. BaRF1 UL40 and BLLF3 UL50 overlays were kept.
+
+| Gene | UniProt | Trio | Mean pLDDT | Fit n / RMSD |
+| --- | --- | --- | ---: | --- |
+| UL16 | P10200 | BGLF2 | 82.77 | HSV 66 Cα / 1.59 Å (KSHV unchanged 140 / 1.20); pLDDT island 7–186 |
 
 Mean pLDDT is the mean of Cα B-factors. Locked BXLF1 remains KSHV 263 / 0.93 and HSV 170 / 1.44.
 

@@ -10,7 +10,11 @@
     "kshv": {
       "n": 140,
       "rmsd": 1.2
+    },
+    "hsv": {
+      "n": 66,
+      "rmsd": 1.59
     }
   },
-  "note": "Homolog AlphaFold models superimposed on ebv BGLF2 core 7\u2013186 (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). Residues outside that window ride along in AlphaFold geometry."
+  "note": "No published BGLF2 crystal or experimental domain cut exists. Hung et al. 2020 mapped BBLF1 binding to N-terminal residues 1\u2013155; that is an interaction window, not a structural overlay cut. Homolog models remain superimposed on the pipeline pLDDT island 7\u2013186 (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). HSV-1 UL16 strain-17 ColabFold model P10200 is superimposed on that core."
 }

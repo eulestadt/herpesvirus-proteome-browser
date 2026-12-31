@@ -16,5 +16,5 @@
       "rmsd": null
     }
   },
-  "note": "Homolog models superimposed on EBV BALF3 543\u2013636, a pLDDT island (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). No published EBV BALF3 domain cut was read, so the island is kept. HSV-1 Yang et al. 2020 UL28 domains were not copied onto BALF3. HSV-1 UL28 has no strain-17 model in this overlay yet."
+  "note": "Homolog models superimposed on EBV BALF3 543\u2013636, a pLDDT island (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). Chiu et al. 2014 used full-length His-BALF3 and named zinc-finger residues C173/C176/C199/H201 and ATP-motif G624; those are motif calls, not a published domain cut. No experimental BALF3 structure exists, so the island is kept. HSV-1 Yang et al. 2020 UL28 domains were not copied onto BALF3. HSV-1 UL28 has no strain-17 model in this overlay yet."
 }
