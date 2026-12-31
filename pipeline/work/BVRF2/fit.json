@@ -2,19 +2,19 @@
   "trioId": "BVRF2",
   "priority": "ebv",
   "core": [
-    1,
+    4,
     235
   ],
   "coreSource": "literature",
   "homologs": {
     "kshv": {
-      "n": 210,
-      "rmsd": 1.2
+      "n": 208,
+      "rmsd": 1.19
     },
     "hsv": {
-      "n": 181,
+      "n": 180,
       "rmsd": 1.47
     }
   },
-  "note": "Homolog models superimposed on the Buisson et al. 2002 protease crystal span, EBV BVRF2 1\u2013235 (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). Scaffold 236\u2013605 is outside that fit. HSV-1 UL26 strain-17 ColabFold 1.6.3 model P10210 is superimposed on that core."
+  "note": "Homolog models superimposed on EBV BVRF2 residues with deposited C\u03b1 on Buisson et al. 2002 PDB 1O6E chain A (225 C\u03b1; envelope 4\u2013235; C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). Unmodeled gap 187\u2013193 is omitted from the Kabsch fit. Residues 1\u20133 have no deposited C\u03b1 on either 1O6E chain. DBREF lists 1\u2013235, so the previous 1\u2013235 core treated the DBREF construct span as the modeled set. The core is the 1O6E modeled C\u03b1 set, not the DBREF construct span. 4\u2013235 is the envelope, not a fully modeled chain. Chain B models 4\u2013235 continuously (232 C\u03b1); chain A is the Kabsch set because gap 187\u2013193 is unmodeled on that copy and ISP is seated from chain A. Engineered R64S is present on both chains. Scaffold 236\u2013605 is outside that fit. HSV-1 UL26 strain-17 ColabFold 1.6.3 model P10210 is superimposed on the 1O6E chain A modeled set."
 }
