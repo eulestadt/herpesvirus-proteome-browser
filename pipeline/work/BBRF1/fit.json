@@ -12,9 +12,9 @@
       "rmsd": 1.35
     },
     "hsv": {
-      "n": 0,
-      "rmsd": null
+      "n": 73,
+      "rmsd": 0.75
     }
   },
-  "note": "Homolog models superimposed on the Li et al. 2020 stem plus clip plus \u03b2-hairpin, EBV BBRF1 253\u2013515 (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). The previous 477\u2013574 window was a pLDDT island. Clip 285\u2013432 is unmodeled in 7BQT and is omitted from the Kabsch fit. 6RVR/6RVS map to GD1 Q3KSR9 and were not used as the B95-8 overlay. HSV-1 UL6 has no strain-17 model in this overlay yet."
+  "note": "Homolog models superimposed on the Li et al. 2020 stem plus clip plus \u03b2-hairpin, EBV BBRF1 253\u2013515 (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). The previous 477\u2013574 window was a pLDDT island. Clip 285\u2013432 is unmodeled in 7BQT and is omitted from the Kabsch fit. 6RVR/6RVS map to GD1 Q3KSR9 and were not used as the B95-8 overlay. HSV-1 UL6 strain-17 ColabFold 1.6.3 model P10190 is superimposed on that core."
 }
