@@ -63,8 +63,8 @@ LITERATURE_CORES: dict[str, list[int]] = {
     "BDLF1": [1, 191],
     # BVRF2 assemblin crystal (Buisson et al. 2002 1O6E).
     "BVRF2": [1, 235],
-    # BBRF1 stem + clip + β-hairpin (Li et al. 2020).
-    "BBRF1": [253, 515],
+    # Li et al. 2020 7BQT chain A deposited Cα envelope 18–571; gaps 93–95 and 288–433 omitted from Kabsch.
+    "BBRF1": [18, 571],
     # Li et al. 2020 7BQX chain C deposited Cα envelope 1–504; gaps omitted from Kabsch.
     "BGLF1": [1, 504],
     # Li et al. 2020 CATC upper-copy modeled N-terminal fragment; 7BQX chain G Cα 10–93.
