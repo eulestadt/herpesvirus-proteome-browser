@@ -1,8 +1,20 @@
 {
   "trioId": "BGLF1",
   "priority": "ebv",
-  "core": null,
-  "coreSource": null,
-  "homologs": {},
-  "note": "No shared globular core \u2014 models are not overlaid."
+  "core": [
+    1,
+    504
+  ],
+  "coreSource": "literature",
+  "homologs": {
+    "kshv": {
+      "n": 196,
+      "rmsd": 2.17
+    },
+    "hsv": {
+      "n": 68,
+      "rmsd": 1.16
+    }
+  },
+  "note": "Homolog models superimposed on EBV BGLF1 residues with deposited C\u03b1 on Li et al. 2020 PDB 7BQX chain C (346 C\u03b1; envelope 1\u2013504; C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). Unmodeled gaps 39\u201341, 106\u2013107, 128\u2013263, 318\u2013331, and 413\u2013415 are omitted from the Kabsch fit, the same way BBRF1 omits unmodeled clip 285\u2013432. Residues 505\u2013507 are absent from that chain. DBREF lists 1\u2013507, so the previous 1\u2013507 core treated the DBREF chain as modeled. 1\u2013504 is the envelope, not a fully modeled chain. Li et al. 2020 named domain pieces 1\u2013125, 275\u2013288, 289\u2013315, 333\u2013396, and 397\u2013504 were not used: the HSV-1 UL17 fit on that union was 237 C\u03b1 / 19.43 \u00c5. Residues outside the deposited modeled set ride along in AlphaFold geometry. HSV-1 UL17 6CGR/6ODM chains are not catalog P10201 and were not seated. HSV-1 UL17 strain-17 ColabFold 1.6.3 model P10201 is superimposed on the 7BQX chain C modeled set."
 }
