@@ -90,6 +90,16 @@ Bennett & Götte 2013 Table 1 lists BALF5 as 1016 aa and gives motif windows tha
 | thumb | 826–1013 | Thumb (HSV map) | predicted |
 | ctail | 1014–1015 | C-terminal Pro-Phe | predicted |
 | hla | 628–641 | HLA-presented peptide in PDB 1H15 | literature |
+| del34 | 34–93 | Pin1 deletion window 34–93 | literature |
+| t35 | 35–36 | Thr35-Pro, named Pin1 motif | literature |
+| s90 | 90–91 | Ser90-Pro, named Pin1 motif | literature |
+| pinwin | 167–185 | Pin1 deletion window 167–185 | literature |
+| s578 | 578–579 | Ser578-Pro, named Pin1 motif | literature |
+| t605 | 605–606 | Thr605-Pro, named Pin1 motif | literature |
+| del578 | 578–607 | Pin1 deletion window 578–607 | literature |
+| s726 | 726–727 | Ser726-Pro, named Pin1 motif | literature |
+| s736 | 736–737 | Ser736-Pro, named Pin1 motif | literature |
+| del704 | 704–748 | Pin1 deletion window 704–748 | literature |
 
 `exoii` and `exoiii` are predicted because Asp384 and Asp497 are the MAFFT partners of HSV Asp471 and Asp581, and the aspartates are present, but no EBV paper read here mutated them.
 
@@ -103,7 +113,7 @@ HomologNote: Terrell & Coen 2012 tested HSV-1 FYNPYL at UL30 44–49. That is HS
 
 ### ntd (88–290), ntd3 (510–553), linker (554–567)
 
-Function: Narita et al. 2013: BALF5 binds Pin1 through phosphorylated Thr178-Pro179. T178A disrupted Pin1 binding and reduced viral DNA replication in a BALF5-knockout complementation assay. Deletion of 167–185 weakened the Pin1 pulldown. The 88–290 edges remain the MAFFT map of HSV-1 UL30 141–362, not an EBV crystal cut. ntd3 and linker stay predicted: no EBV paper read here assigns those windows a catalytic function.
+Function: Narita et al. 2013: BALF5 binds Pin1 through phosphorylated Thr178-Pro179. T178A disrupted Pin1 binding and reduced viral DNA replication in a BALF5-knockout complementation assay (14.6-fold for wild-type BALF5 versus 4.54-fold for T178A). Deletion of 167–185 weakened the Pin1 pulldown. The 88–290 edges remain the MAFFT map of HSV-1 UL30 141–362, not an EBV crystal cut. ntd3 and linker stay predicted: no EBV paper read here assigns those windows a catalytic function.
 
 HomologNote: HSV UL30 141–362 / 594–639 is the NH2-domain split quoted from Liu et al. 2006 by Weller & Coen 2012. Gustavsson et al. 2024 extend the NH2 assignment through 700. Neither is an EBV measurement.
 
@@ -135,6 +145,12 @@ Function: Lang et al. 2002 / PDB 1H15: a BALF5 peptide presented by HLA-DRB5*010
 
 HomologNote: No KSHV or HSV polymerase HLA structure was used here.
 
+### Pin1 deletion windows and Ser/Thr-Pro motifs (Narita et al. 2013)
+
+Function: Narita et al. 2013 named seven BALF5 Ser/Thr-Pro motifs: Thr35-Pro, Ser90-Pro, Thr178-Pro, Ser578-Pro, Thr605-Pro, Ser726-Pro, and Ser736-Pro. BALF5Δ1 deleted 34–93, BALF5Δ2 deleted 167–185, BALF5Δ3 deleted 578–607, and BALF5Δ4 deleted 704–748. Only Δ2 attenuated GST-Pin1 association. Δ1, Δ3, and Δ4 retained pulldown comparable to wild type. The paper treated the strong Δ1 pulldown as an artifact of high input. No T35A, S90A, S578A, T605A, S726A, or S736A mutant was reported. These windows are EBV Pin1 cuts. Palm, fingers, and thumb edges elsewhere on this table remain HSV maps.
+
+HomologNote: No KSHV ORF9 or HSV-1 UL30 paper read here deleted the mapped homolog windows or mutated the mapped Ser/Thr-Pro residues. This MSA has no compact KSHV partner for BALF5 Ser90.
+
 ### Whole-protein EBV facts that are not a single section
 
 - Tsurumi et al. 1993: BMRF1 raises BALF5 processivity from about 50 nt to >7200 nt on primed M13 and stimulates salt-sensitive polymerase activity.
@@ -152,10 +168,10 @@ None. No experimental BALF5 polymerase–ligand complex is on RCSB. PDB 1H15 con
 - No BALF5 polymerase crystal or cryo-EM structure.
 - No published BALF5 residue map for BMRF1 binding.
 - Exo II / Exo III aspartates are alignment calls, not EBV mutants.
-- Domain ranges other than FYNPFL 6–11 and YGDTDS 753–758 are HSV-structure maps, labeled as such. Those mapped windows are marked `predicted`.
+- Domain ranges other than FYNPFL 6–11, YGDTDS 753–758, and the Narita et al. 2013 Pin1 windows are HSV-structure maps, labeled as such. Those mapped windows are marked `predicted`.
 - UniProt cites PubMed 12244309 under SUBUNIT; that paper is not a BALF5 interaction study.
 - Tsurumi 1991 Virology exonuclease paper was read only as an abstract (DOI 10.1016/0042-6822(91)90685-5).
-- Narita et al. 2013 Pin1 paper was re-read for this deepen: T178A and the 167–185 deletion are the EBV cuts used for t178 and the ntd literature badge.
+- Narita et al. 2013 Pin1 paper was re-read for this deepen: T178A, the four deletion windows, and the seven named Ser/Thr-Pro motifs are the EBV cuts used for the nested literature segments.
 - Liu et al. 2006 full text was not re-opened in this verification (JBC PDF returned 403). HSV domain bounds used for the map are those quoted from Liu by Weller & Coen 2012 and those stated by Gustavsson et al. 2024, plus 2GV9 TLS ranges 141–362 and 594–639.
 - Pipeline core 179–417 is not a published cut. HSV overlay n = 0 in current `BALF5.json`.
 - InterPro residue ranges were not retrieved.
