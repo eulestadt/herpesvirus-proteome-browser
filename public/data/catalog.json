@@ -967,7 +967,7 @@
         "ebv": "BLLF1"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BLLF1",
@@ -1313,7 +1313,7 @@
         "kshv": "ORF50"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BRLF1",
@@ -1737,7 +1737,7 @@
         "ebv": "BZLF1"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BZLF1",
@@ -2039,7 +2039,7 @@
         "ebv": "LMP1"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "LMP1",
@@ -3714,7 +3714,7 @@
         "kshv": "K1"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "K1",
@@ -3777,7 +3777,7 @@
         "kshv": "K15"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "K15",
@@ -3798,7 +3798,7 @@
         "kshv": "K2"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "K2",
@@ -4806,7 +4806,7 @@
         "kshv": "ORF50"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BRLF1",
@@ -5323,7 +5323,7 @@
         "kshv": "ORF71"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "ORF71",
@@ -5344,7 +5344,7 @@
         "kshv": "ORF72"
       },
       "hasCore": false,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "ORF72",
