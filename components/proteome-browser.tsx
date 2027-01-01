@@ -263,7 +263,7 @@ export function ProteomeBrowser() {
 
   if (catalogError || loadError) {
     return (
-      <div className="flex h-dvh items-center justify-center overflow-hidden p-6">
+      <div className="flex h-full items-center justify-center overflow-hidden p-6">
         <div className="max-w-md rounded-xl bg-destructive/10 p-6 text-sm text-destructive ring-1 ring-destructive/20">
           <p className="font-medium">The structure browser could not start.</p>
           <p className="mt-2">{catalogError ?? loadError}</p>
@@ -274,7 +274,7 @@ export function ProteomeBrowser() {
 
   if (!catalog || !gene) {
     return (
-      <div className="flex h-dvh items-center justify-center overflow-hidden text-sm text-muted-foreground">
+      <div className="flex h-full items-center justify-center overflow-hidden text-sm text-muted-foreground">
         Loading catalog…
       </div>
     );
@@ -309,7 +309,7 @@ export function ProteomeBrowser() {
   if (trioMissing) {
     return (
       <TooltipProvider>
-        <div className="flex h-dvh flex-col overflow-hidden bg-background">
+        <div className="flex h-full flex-col overflow-hidden bg-background">
           <header className="flex shrink-0 flex-wrap items-center gap-x-4 gap-y-1.5 border-b px-3 py-1.5">
             {picker}
           </header>
@@ -331,7 +331,7 @@ export function ProteomeBrowser() {
 
   if (!data) {
     return (
-      <div className="flex h-dvh items-center justify-center overflow-hidden text-sm text-muted-foreground">
+      <div className="flex h-full items-center justify-center overflow-hidden text-sm text-muted-foreground">
         Loading AlphaFold models…
       </div>
     );
@@ -356,7 +356,7 @@ export function ProteomeBrowser() {
 
   return (
     <TooltipProvider>
-      <div className="flex h-dvh flex-col overflow-hidden bg-background">
+      <div className="flex h-full flex-col overflow-hidden bg-background">
         <header className="flex shrink-0 flex-wrap items-center gap-x-4 gap-y-1.5 border-b px-3 py-1.5">
           {picker}
           <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
@@ -533,4 +533,3 @@ function LigandSwitch({
     </Tooltip>
   );
 }
-
