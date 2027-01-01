@@ -18,7 +18,7 @@ Numbering: Q2HR98 / GK18.
 
 Analog note, not a homolog edge: EBV BGLF3. Catalog does not list that edge.
 
-Current trio JSON `ORF34.json`: pipeline `fit.core` `[227, 327]` is a pLDDT island overlapping the C-terminus. This pass does not rewrite that JSON or any PDB.
+Current trio JSON `ORF34.json`: pipeline `fit.core` `[227, 327]` with note “No shared globular core — models are not overlaid.” That window overlaps the C-terminus. This pass does not rewrite that JSON or any PDB.
 
 ## Published domain / core cut
 
@@ -43,7 +43,7 @@ No experimental ORF34 complex was found.
 
 ### chain 1–327 — Full chain; central and C-terminal contacts named
 
-function: Nishimura et al. 2017 assign ORF18/ORF31/ORF23/ORF66 binding to the central region and ORF24 binding to the C-terminal region. Figure 6a numbers the deletion endpoints, but those numbers were not recovered from the article text read here, so the windows are not given fake bounds. Pipeline island 227–327 is a pLDDT prediction and must not be labeled the Nishimura C-terminal cut.
+function: Nishimura et al. 2017 assign ORF18/ORF31/ORF23/ORF66 binding to the central region and ORF24 binding to the C-terminal region. Figure 6a numbers the deletion endpoints, but those numbers were not recovered from the article text read here, so the windows are not given fake bounds. Live `fit.core` 227–327 must not be labeled the Nishimura C-terminal cut.
 
 homologNote: No homolog window.
 
@@ -55,7 +55,7 @@ ORF34 is required for KSHV late gene expression and virion production and acts a
 
 - Exact central and C-terminal residue bounds from Nishimura 2017 Figure 6a were not recovered.
 - No experimental structure.
-- Pipeline core 227–327 is a pLDDT island.
+- Pipeline `fit.core` is `[227, 327]`. Models are not overlaid.
 - This file does not rewrite `public/data/trios/ORF34.json`.
 
 ## Citations

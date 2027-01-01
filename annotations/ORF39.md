@@ -44,7 +44,7 @@ Published experimental observations:
 
 No published KSHV ORF39 point mutant or domain deletion was found.
 
-Pipeline core remains the EBV pLDDT island 114–294. That is not a KSHV cut.
+Pipeline core remains the EBV pLDDT island 114–294. That is not a KSHV cut. HSV overlay n = 125, RMSD 1.49 Å.
 
 ## Ligands
 

@@ -163,7 +163,7 @@ ORF36 / vPK is a nuclear serine kinase (Park et al. 2000). It activates JNK sign
 - VIa and DFG cuts on ORF36 are MSA/sequence, not KSHV mutagenesis.
 - Bhatt 2016 S6KB1 model is computational; loops omitted.
 - Avey 83–244 / 244–444 are pulldown constructs, not crystal domains.
-- Pipeline trio JSON currently has no HSV overlay PDB.
+- Pipeline trio JSON has HSV overlay n = 162, RMSD 1.51 Å, on BGLF4 pLDDT island 37–425.
 
 ## Citations
 

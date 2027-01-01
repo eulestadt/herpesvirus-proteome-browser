@@ -18,7 +18,7 @@ Numbering: F5HCD4 / GK18.
 
 Analog note, not a homolog edge: MHV-68 ORF35. Hikita, Yanagi & Ohno 2015 is an MHV-68 paper and is not used as KSHV residue biology.
 
-Current trio JSON `ORF35.json`: pipeline `fit.core` `[4, 81]` is a pLDDT island. This pass does not rewrite that JSON or any PDB.
+Current trio JSON `ORF35.json`: pipeline `fit.core` `[4, 81]` with note “No shared globular core — models are not overlaid.” This pass does not rewrite that JSON or any PDB.
 
 ## Published domain / core cut
 
@@ -40,7 +40,7 @@ No experimental ORF35 complex was found.
 
 ### chain 1–150 — Full chain; no published KSHV residue cut
 
-function: Bergson et al. 2016 show that loss of ORF35 impairs lytic reactivation. No domain or point mutant was reported in the text read here. Pipeline island 4–81 is a pLDDT prediction.
+function: Bergson et al. 2016 show that loss of ORF35 impairs lytic reactivation. No domain or point mutant was reported in the text read here. Live `fit.core` is 4–81. Models are not overlaid.
 
 homologNote: No homolog window. Confidence `predicted`.
 
@@ -52,7 +52,7 @@ ORF35 is required for efficient KSHV lytic reactivation (Bergson et al. 2016). M
 
 - Thin residue-level literature.
 - No experimental structure.
-- Pipeline core 4–81 is a pLDDT island.
+- Pipeline `fit.core` is `[4, 81]`. Models are not overlaid.
 - This file does not rewrite `public/data/trios/ORF35.json`.
 
 ## Citations
