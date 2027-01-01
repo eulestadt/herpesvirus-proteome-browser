@@ -8,6 +8,18 @@ export type Citation = {
 
 export const CITATIONS: Citation[] = [
     {
+    id: "luo-2026-bblf4",
+    patterns: ["Luo, Huang, Shi, Chen, Xiang, Ren, Xia & Tang 2026", "Luo, Huang, Shi, Chen, Xiang, Ren, Xia and Tang 2026", "Luo et al. 2026", "Luo 2026"],
+    full: "Luo S, Huang Z, Shi N, Chen F, Xiang W, Ren Y, Xia W, Tang A. Targeted Epstein-Barr virus capture sequencing identifies BBLF4-L322M as an independent prognostic variant in nasopharyngeal carcinoma. Microbiol Spectr. 2026;14:e02927-25.",
+    doi: "10.1128/spectrum.02927-25",
+  },
+    {
+    id: "gershburg-2015-ul13",
+    patterns: ["Gershburg, Geltz, Peterson, Halford & Gershburg 2015", "Gershburg, Geltz, Peterson, Halford and Gershburg 2015", "Gershburg et al. 2015", "Gershburg 2015"],
+    full: "Gershburg S, Geltz J, Peterson KE, Halford WP, Gershburg E. The UL13 and US3 protein kinases of herpes simplex virus 1 cooperate to promote the assembly and release of mature, infectious virions. PLoS One. 2015;10:e0131420.",
+    doi: "10.1371/journal.pone.0131420",
+  },
+    {
     id: "gong-1987",
     patterns: ["Gong, Ooka, Matsuo & Kieff 1987", "Gong et al. 1987", "Gong 1987"],
     full: "Gong M, Ooka T, Matsuo T, Kieff E. Epstein-Barr virus glycoprotein homologous to herpes simplex virus gB. J Virol. 1987;61:499–508.",

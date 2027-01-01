@@ -55,6 +55,7 @@ None on BBLF4. HSV-1 UL5 complexes contain pritelivir, amenamevir, ADP, Mg, and 
 | nterm | 1–12 | N-terminus before the UL5 33 map | predicted |
 | walker | 72–79 | Walker A GTAGAGKS | uniprot |
 | k78 | 78 | Walker lysine K78 | uniprot |
+| l322 | 322 | Leu322, named as BBLF4-L322M | literature |
 | motif2 | 202–203 | Asp202 Glu203, MSA pair of UL5 D249 E250 | predicted |
 
 ### chain 1–809
@@ -67,13 +68,19 @@ function: UniProt P03214 lists ATP binding site 72–79 by HAMAP. Sequence is GT
 
 homologNote: MSA pairs EBV K78 with KSHV K79 and HSV K103. Dong et al. 2021 mutated KSHV K79 in a ubiquitination assay, not an ATPase assay. Zhu & Weller 1992 mutated UL5 motif residues including the Walker lysine; that is HSV numbering.
 
+### l322 322
+
+function: Luo, Huang, Shi, Chen, Xiang, Ren, Xia & Tang 2026 named BBLF4-L322M, c.964C>A, and reported that this variant remained independently associated with poorer overall survival in Guangxi nasopharyngeal carcinoma after adjustment for age and stage. Sequence at 322 is L. The paper sequenced clinical genomes. It did not mutate L322 or measure helicase activity.
+
+homologNote: MSA pairs EBV L322 with KSHV M321 and HSV-1 M369. Luo et al. 2026 named the EBV residue only.
+
 ### motif2 202–203
 
 function: No EBV mutant. Asp202 and Glu203 are the MSA partners of HSV-1 UL5 D249 and E250 named by Baranovskiy et al. 2025. Predicted homology map. Yokoyama et al. 1999 named six SF1 motifs without residue numbers.
 
 ## Gaps
 
-- No BBLF4 structure, ligand, or published point mutant.
+- No BBLF4 structure or ligand. No published BBLF4 point-mutant assay was read. Luo et al. 2026 named L322 as a sequenced variant, not as a helicase mutant.
 - Walker A assignment is UniProt plus sequence, not an EBV crystal.
 - SF1 motif windows other than the sequence Walker A are HSV maps.
 - Overlay core 13–809 is a homolog structure map.
@@ -88,6 +95,7 @@ function: No EBV mutant. Asp202 and Glu203 are the MSA partners of HSV-1 UL5 D24
 - Gao et al. 1998. J Virol 72:8559–8567. DOI 10.1128/JVI.72.11.8559-8567.1998.
 - Gatherer et al. 2021. DOI 10.1099/jgv.0.001673.
 - Liao, Wu & Hayward 2001. J Virol 75:8792–8802. DOI 10.1128/JVI.75.18.8792-8802.2001. PMID 11507224.
+- Luo, Huang, Shi, Chen, Xiang, Ren, Xia & Tang 2026. Microbiol Spectr 14:e02927-25. DOI 10.1128/spectrum.02927-25. PMID 42059632.
 - Thierry et al. 2015. DOI 10.1007/s11262-015-1233-6.
 - Yokoyama et al. 1999. DOI 10.1099/0022-1317-80-11-2879.
 - Zhu & Weller 1992. DOI 10.1128/jvi.66.1.469-479.1992. HSV comparator only.
