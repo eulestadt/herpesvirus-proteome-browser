@@ -102,11 +102,11 @@ Colab session `hsv-fold` is still folding `/content/fold_hsv_batch.py`. This pas
 | UL45 | P10229 | ColabFold | 75.25 | no homolog fit (HSV singleton) |
 | UL55 | P10239 | ColabFold | 85.54 | no homolog fit (HSV singleton) |
 
-Each rebuilt trio now has `public/structures/{gene}/priority.pdb`. Mean pLDDT is the mean of Cα B-factors. The batch is not finished.
+Each rebuilt trio now has `public/structures/{gene}/priority.pdb`. Mean pLDDT is the mean of Cα B-factors. **Superseded.** The batch is not finished. Live HSV land is in **Current status**.
 
 ## HSV-1 ColabFold ingest — 2026-12-31 (partial, second pass)
 
-This pass cached completed HSV-1 strain-17 rank-001 models that were not already in `pipeline/cache/af/AF-{uniprot}.pdb`, then rebuilt the catalog trio for each gene whose overlay was not already on main. Homolog edges were not changed. BXLF1 was not rebuilt. Literature annotations were left in place. BKRF2 already carried the strain-17 UL1 model and literature core on main, so that trio was not rewritten. RL1, US2, and US4 already carried literature trios and strain-17 priority PDBs on main; those literature sections were kept. UL3, UL20, and UL56 already carried literature sections with empty PDB paths; the strain-17 models and residue pLDDT were added without replacing that literature. Envelope and immune literature, citations, catalog flags, and ligands on main were left unchanged. The last live Colab check showed `/content/fold_hsv_batch.py` still on UL7; a later lookup found no active `hsv-fold` session. The batch is not finished.
+This pass cached completed HSV-1 strain-17 rank-001 models that were not already in `pipeline/cache/af/AF-{uniprot}.pdb`, then rebuilt the catalog trio for each gene whose overlay was not already on main. Homolog edges were not changed. BXLF1 was not rebuilt. Literature annotations were left in place. BKRF2 already carried the strain-17 UL1 model and literature core on main, so that trio was not rewritten. RL1, US2, and US4 already carried literature trios and strain-17 priority PDBs on main; those literature sections were kept. UL3, UL20, and UL56 already carried literature sections with empty PDB paths; the strain-17 models and residue pLDDT were added without replacing that literature. Envelope and immune literature, citations, catalog flags, and ligands on main were left unchanged. The last live Colab check showed `/content/fold_hsv_batch.py` still on UL7; a later lookup found no active `hsv-fold` session. **Superseded.** The batch is not finished. Live HSV land is in **Current status**.
 
 | Gene | UniProt | Trio | Mean pLDDT | Fit n / RMSD |
 | --- | --- | --- | ---: | --- |
@@ -121,7 +121,7 @@ This pass cached completed HSV-1 strain-17 rank-001 models that were not already
 | UL34 | P10218 | BFRF1 | 68.43 | HSV 42 Cα / 1.34 Å (KSHV unchanged 73 / 0.91) |
 | US2 | P06485 | US2 | 69.15 | no homolog fit (HSV singleton); pLDDT island 121–180; literature trio and PDB already on main |
 
-Mean pLDDT is the mean of Cα B-factors. Sequence lengths matched the catalog UniProt FASTA. The batch is not finished.
+Mean pLDDT is the mean of Cα B-factors. Sequence lengths matched the catalog UniProt FASTA. **Superseded.** The batch is not finished. Live HSV land is in **Current status**.
 
 ## HSV-1 ColabFold ingest — 2026-12-31 (UL7, UL49, UL31)
 
@@ -460,62 +460,64 @@ Remaining overlay pLDDT islands with no EBV experimental cut were left unchanged
 
 Verified from `public/data/catalog.json` and `public/data/trios/*.json` on this tree.
 
-- Catalog: 250 genes, 171 trios. Every trio has non-empty segment function text.
+- Catalog: 250 genes (EBV 92, KSHV 85, HSV-1 73), 171 trios. Every trio has non-empty segment function text.
 - Trio annotation badges: 165 `literature`, 6 `uniprot`. Uniprot-badged trios: BWRF1_A0ACM8RH28, BWRF1_A0ACM8RH29, BWRF1_A0ACM8RH30, BWRF1_A0ACM8RH31, BWRF1_A0ACM8RH32, BWRF1_A0ACM8RH33.
+- Catalog gene annotation badges: 244 `literature`, 6 `uniprot` (the same six BWRF1 duplicate ids).
+- Primary segment confidence: 731 `literature`, 209 `predicted`, 285 `uniprot` (1225 segments). `segmentsByPriority` confidence: 211 `literature`, 43 `predicted`, 92 `uniprot` (346 segments on 23 trios). A literature trio badge does not mean every section is a literature cut.
 - Locked BXLF1: KSHV 263 / 0.93 and HSV 170 / 1.44. Ligands: thymidine (1KIM) and ADP (1VTK). Trio JSON SHA256 `ceaa55e16c0eb8a372c642528494e14bac69655ac0b7139401ddff31ba7fd8ce`. EBNA1 and ORF73/LANA are not overlaid.
 - Overlay cores whose live `fit.note` still says the current window is a pLDDT island: BALF3 543–636 (KSHV 90 / 0.52, HSV 88 / 1.24), BBRF3 114–294 (KSHV 181 / 0.57, HSV 125 / 1.49), BGLF2 7–186 (KSHV 140 / 1.20, HSV 66 / 1.59), BGLF4 37–425 (KSHV 330 / 1.16, HSV 162 / 1.51), BXRF1 104–196 (KSHV 86 / 1.05, HSV 62 / 1.22), BaRF1 4–275 (KSHV 272 / 0.69, HSV 263 / 0.99). BOLF1 is no longer an island: live core is homolog-map envelope 18–544 (KSHV 236 / 2.00, HSV 44 / 2.07). BGRF1 is no longer an island: live core is homolog-map envelope 24–685 (KSHV 338 / 1.81, HSV 262 / 1.25). The previous BOLF1 836–936 and BGRF1 524–628 windows are recorded in the fit notes as the earlier pLDDT islands.
 - Ligands now on main, with PDB ids from the trio JSON (40 seated toggles on 23 trios): BALF2 zinc/ssDNA (9BYP) plus labeled HSV UL29 zinc/ssDNA (28OV), BARF1 CSF-1 (3UEZ), BBLF4 labeled HSV UL5 DNA (9NQP), BBRF2 BSRF1 (6LQO), BFLF1 zinc (6XFA), BFLF2 zinc (7T7I), BHRF1 Bak (2XPX) / Bid (7P33) / Puma (7P9W), BKRF3 Ugi (2J8X) / SAUGI (6LYJ) plus labeled KSHV ORF46 DNA (5NNU) / SAUGI (6LYV) plus labeled HSV UL2 uracil (1UDH) / DNA trinucleotide (1LAU) / SAUGI (5AYS) / p56 (4L5N), BLLF1 CR2 (8SM0), BLLF3 dUMP (2BSY) / imino-dUTP (2BT1), BMLF1 labeled KSHV ORF57 zinc (5ZB1) plus labeled HSV UL54 zinc (4YXP), BORF2 APOBEC3Bctd (7RW6), BVRF2 ISP (1O6E), BXLF1 thymidine (1KIM) / ADP (1VTK), BZLF1 DNA (2C9N), BZLF2 HLA-DR1 (1KG0), EBNA1 DNA (1B3T), K3 zinc (1VYX), ORF16 Bid (7QTW) / Puma (7QTX), ORF70 dUMP (5H39) / raltitrexed (5H3A), ORF73 LBS1 DNA (4UZB), ORF74 CXCL1 (8K4O), vIRF-1 DNA (4HLY).
 - HSV-1 strain-17 models landed: 73 of 73 catalog HSV genes. The proteome model set has the strain-17 models that ColabFold produced. US3, UL41, UL48, UL44, US8, UL47, UL46, UL9, RS1, and RL2 remain unfitted unique chains. BBLF2 / ORF40 / UL8 remains unfitted: no shared published core was found, and the strain-17 UL8 model is shown as an unfitted homolog ribbon. UL42 strain-17 model P10226 is landed on BMRF1 as an unfitted homolog ribbon because the literature-core overlay failed. UL36 strain-17 model P10220 is landed on BPLF1 as an unfitted homolog ribbon because the literature-core overlay failed (138 Cα / 39.13 Å). RL2 mean Cα pLDDT 37.58 and UL36 mean Cα pLDDT 43.23 are recorded as measured; those low-confidence models were kept.
 
-HSV protein `pdb` path is non-empty on these trios. Source is taken from the trio `sources` string when it names one.
+HSV protein `pdb` path is non-empty on these trios. Source is taken from the trio `sources` string, `fit.note`, `overlayNote`, annotation markdown, or an existing ingest table in this file when that record names ColabFold, AlphaFold DB, or the locked TK overlay. If none of those name a source, the cell reads `source not recorded in trio JSON`.
 
 | Trio | HSV gene | PDB | Source if recorded |
 | --- | --- | --- | --- |
 | BALF2 | UL29 | `/structures/BALF2/homolog_hsv.pdb` | ColabFold |
-| BALF3 | UL28 | `/structures/BALF3/homolog_hsv.pdb` | not named in trio sources |
-| BALF4 | UL27 | `/structures/BALF4/homolog_hsv.pdb` | not named in trio sources |
-| BALF5 | UL30 | `/structures/BALF5/homolog_hsv.pdb` | not named in trio sources |
-| BBLF1 | UL11 | `/structures/BBLF1/homolog_hsv.pdb` | not named in trio sources |
+| BALF3 | UL28 | `/structures/BALF3/homolog_hsv.pdb` | ColabFold |
+| BALF4 | UL27 | `/structures/BALF4/homolog_hsv.pdb` | ColabFold |
+| BALF5 | UL30 | `/structures/BALF5/homolog_hsv.pdb` | ColabFold |
+| BBLF1 | UL11 | `/structures/BBLF1/homolog_hsv.pdb` | source not recorded in trio JSON |
 | BBLF2 | UL8 | `/structures/BBLF2/homolog_hsv.pdb` | ColabFold |
-| BBLF4 | UL5 | `/structures/BBLF4/homolog_hsv.pdb` | not named in trio sources |
-| BBRF1 | UL6 | `/structures/BBRF1/homolog_hsv.pdb` | not named in trio sources |
-| BBRF2 | UL7 | `/structures/BBRF2/homolog_hsv.pdb` | not named in trio sources |
+| BBLF4 | UL5 | `/structures/BBLF4/homolog_hsv.pdb` | ColabFold |
+| BBRF1 | UL6 | `/structures/BBRF1/homolog_hsv.pdb` | ColabFold |
+| BBRF2 | UL7 | `/structures/BBRF2/homolog_hsv.pdb` | ColabFold |
 | BBRF3 | UL10 | `/structures/BBRF3/homolog_hsv.pdb` | ColabFold |
-| BDLF1 | UL18 | `/structures/BDLF1/homolog_hsv.pdb` | not named in trio sources |
+| BDLF1 | UL18 | `/structures/BDLF1/homolog_hsv.pdb` | ColabFold |
 | BFLF1 | UL32 | `/structures/BFLF1/homolog_hsv.pdb` | ColabFold |
 | BFLF2 | UL31 | `/structures/BFLF2/homolog_hsv.pdb` | ColabFold |
 | BFRF1 | UL34 | `/structures/BFRF1/homolog_hsv.pdb` | ColabFold |
-| BFRF1A | UL33 | `/structures/BFRF1A/homolog_hsv.pdb` | not named in trio sources |
-| BFRF3 | UL35 | `/structures/BFRF3/homolog_hsv.pdb` | not named in trio sources |
+| BFRF1A | UL33 | `/structures/BFRF1A/homolog_hsv.pdb` | source not recorded in trio JSON |
+| BFRF3 | UL35 | `/structures/BFRF3/homolog_hsv.pdb` | source not recorded in trio JSON |
 | BGLF1 | UL17 | `/structures/BGLF1/homolog_hsv.pdb` | ColabFold |
-| BGRF1 | UL15 | `/structures/BGRF1/homolog_hsv.pdb` | not named in trio sources |
-| BGLF2 | UL16 | `/structures/BGLF2/homolog_hsv.pdb` | not named in trio sources |
-| BGLF4 | UL13 | `/structures/BGLF4/homolog_hsv.pdb` | not named in trio sources |
-| BGLF5 | UL12 | `/structures/BGLF5/homolog_hsv.pdb` | not named in trio sources |
-| BKRF2 | UL1 | `/structures/BKRF2/homolog_hsv.pdb` | not named in trio sources |
+| BGRF1 | UL15 | `/structures/BGRF1/homolog_hsv.pdb` | ColabFold |
+| BGLF2 | UL16 | `/structures/BGLF2/homolog_hsv.pdb` | ColabFold |
+| BGLF4 | UL13 | `/structures/BGLF4/homolog_hsv.pdb` | ColabFold |
+| BGLF5 | UL12 | `/structures/BGLF5/homolog_hsv.pdb` | ColabFold |
+| BKRF2 | UL1 | `/structures/BKRF2/homolog_hsv.pdb` | ColabFold |
 | BKRF3 | UL2 | `/structures/BKRF3/homolog_hsv.pdb` | ColabFold |
-| BLLF3 | UL50 | `/structures/BLLF3/homolog_hsv.pdb` | not named in trio sources |
+| BLLF3 | UL50 | `/structures/BLLF3/homolog_hsv.pdb` | ColabFold |
 | BMLF1 | UL54 | `/structures/BMLF1/homolog_hsv.pdb` | ColabFold |
-| BOLF1 | UL37 | `/structures/BOLF1/homolog_hsv.pdb` | not named in trio sources |
+| BOLF1 | UL37 | `/structures/BOLF1/homolog_hsv.pdb` | ColabFold |
 | BPLF1 | UL36 | `/structures/BPLF1/homolog_hsv.pdb` | ColabFold, unfitted ribbon |
-| BSLF1 | UL52 | `/structures/BSLF1/homolog_hsv.pdb` | not named in trio sources |
+| BSLF1 | UL52 | `/structures/BSLF1/homolog_hsv.pdb` | ColabFold |
 | BVRF1 | UL25 | `/structures/BVRF1/homolog_hsv.pdb` | ColabFold |
-| BVRF2 | UL26 | `/structures/BVRF2/homolog_hsv.pdb` | not named in trio sources |
+| BVRF2 | UL26 | `/structures/BVRF2/homolog_hsv.pdb` | ColabFold |
 | BLRF1 | UL49.5 | `/structures/BLRF1/homolog_hsv.pdb` | ColabFold |
 | BORF1 | UL38 | `/structures/BORF1/homolog_hsv.pdb` | ColabFold |
 | BORF2 | UL39 | `/structures/BORF2/homolog_hsv.pdb` | ColabFold |
 | BXLF1 | UL23 | `/structures/BXLF1/homolog_hsv.pdb` | locked TK overlay (AlphaFold / Viro3D) |
-| BXLF2 | UL22 | `/structures/BXLF2/homolog_hsv.pdb` | not named in trio sources |
+| BXLF2 | UL22 | `/structures/BXLF2/homolog_hsv.pdb` | ColabFold |
 | BXRF1 | UL24 | `/structures/BXRF1/homolog_hsv.pdb` | ColabFold |
-| BaRF1 | UL40 | `/structures/BaRF1/homolog_hsv.pdb` | not named in trio sources |
+| BaRF1 | UL40 | `/structures/BaRF1/homolog_hsv.pdb` | ColabFold |
 | BcLF1 | UL19 | `/structures/BcLF1/homolog_hsv.pdb` | ColabFold |
 | BMRF1 | UL42 | `/structures/BMRF1/homolog_hsv.pdb` | ColabFold, unfitted ribbon |
-| RL1 | RL1 | `/structures/RL1/priority.pdb` | not named in trio sources |
+| RL1 | RL1 | `/structures/RL1/priority.pdb` | source not recorded in trio JSON |
 | RL2 | RL2 | `/structures/RL2/priority.pdb` | ColabFold |
 | RS1 | RS1 | `/structures/RS1/priority.pdb` | ColabFold |
-| UL14 | UL14 | `/structures/UL14/priority.pdb` | not named in trio sources |
+| UL14 | UL14 | `/structures/UL14/priority.pdb` | ColabFold |
 | UL20 | UL20 | `/structures/UL20/priority.pdb` | ColabFold |
-| UL21 | UL21 | `/structures/UL21/priority.pdb` | not named in trio sources |
+| UL21 | UL21 | `/structures/UL21/priority.pdb` | source not recorded in trio JSON |
 | UL41 | UL41 | `/structures/UL41/priority.pdb` | ColabFold |
 | UL3 | UL3 | `/structures/UL3/priority.pdb` | ColabFold |
 | UL4 | UL4 | `/structures/UL4/priority.pdb` | ColabFold |
@@ -529,16 +531,16 @@ HSV protein `pdb` path is non-empty on these trios. Source is taken from the tri
 | UL9 | UL9 | `/structures/UL9/priority.pdb` | ColabFold |
 | UL51 | UL51 | `/structures/UL51/priority.pdb` | ColabFold |
 | UL53 | UL53 | `/structures/UL53/priority.pdb` | ColabFold |
-| UL55 | UL55 | `/structures/UL55/priority.pdb` | not named in trio sources |
+| UL55 | UL55 | `/structures/UL55/priority.pdb` | ColabFold |
 | UL56 | UL56 | `/structures/UL56/priority.pdb` | ColabFold |
 | US1 | US1 | `/structures/US1/priority.pdb` | ColabFold |
-| US10 | US10 | `/structures/US10/priority.pdb` | not named in trio sources |
-| US11 | US11 | `/structures/US11/priority.pdb` | not named in trio sources |
-| US12 | US12 | `/structures/US12/priority.pdb` | not named in trio sources |
-| US2 | US2 | `/structures/US2/priority.pdb` | not named in trio sources |
+| US10 | US10 | `/structures/US10/priority.pdb` | source not recorded in trio JSON |
+| US11 | US11 | `/structures/US11/priority.pdb` | source not recorded in trio JSON |
+| US12 | US12 | `/structures/US12/priority.pdb` | source not recorded in trio JSON |
+| US2 | US2 | `/structures/US2/priority.pdb` | source not recorded in trio JSON |
 | US3 | US3 | `/structures/US3/priority.pdb` | ColabFold |
 | US4 | US4 | `/structures/US4/priority.pdb` | ColabFold |
-| US5 | US5 | `/structures/US5/priority.pdb` | existing strain-17 model kept |
+| US5 | US5 | `/structures/US5/priority.pdb` | source not recorded in trio JSON |
 | US6 | US6 | `/structures/US6/priority.pdb` | ColabFold |
 | US7 | US7 | `/structures/US7/priority.pdb` | ColabFold |
 | US8 | US8 | `/structures/US8/priority.pdb` | ColabFold |
@@ -785,7 +787,7 @@ The existing BMRF1 MSA plus iterative 3.5 Å Cα Kabsch on literature core 1–2
 | --- | --- | --- | ---: | --- |
 | UL42 | P10226 | BMRF1 | 62.58 | overlay failed; literature core 1–299 measured 140 Cα / 25.17 Å with 1 pair under 3.5 Å; unfitted ribbon landed (KSHV unchanged 230 / 1.30) |
 
-Mean pLDDT is the mean of Cα B-factors. Locked BXLF1 remains KSHV 263 / 0.93 and HSV 170 / 1.44. Landed count is 67 of 73. UL42 left the empty-PDB list. The literature-core overlay failed.
+Mean pLDDT is the mean of Cα B-factors. Locked BXLF1 remains KSHV 263 / 0.93 and HSV 170 / 1.44. **Superseded.** Landed count is 67 of 73. UL42 left the empty-PDB list. The literature-core overlay failed. Live HSV land is in **Current status**.
 
 ## HSV-1 ColabFold ingest — 2026-12-31 (RS1)
 
