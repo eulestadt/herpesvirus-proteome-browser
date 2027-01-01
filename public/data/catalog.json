@@ -2617,7 +2617,7 @@
         "hsv": "UL23"
       },
       "hasCore": true,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BXLF1",
@@ -4279,7 +4279,7 @@
         "hsv": "UL23"
       },
       "hasCore": true,
-      "annotation": "uniprot",
+      "annotation": "literature",
       "ligands": [],
       "locked": false,
       "trioId": "BXLF1",
