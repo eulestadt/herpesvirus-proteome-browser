@@ -48,7 +48,7 @@ None on a P06487 structure. Fc is a ligand of the gE–gI complex; 2GJ7 ATOM rec
 
 ### all sections
 
-function: UniProt topology. Whole-protein papers establish gI as the gE partner for Fc binding and cell-junction sorting. Nested stalk221 records the Sprague et al. 2004 deletion of residues 221–227. Basu et al. 1997 named gI windows 43–192 and 128–145 in the abstract; the full text and strain numbering were not confirmed on catalog P06487, so those windows were not landed.
+function: UniProt topology. Whole-protein papers establish gI as the gE partner for Fc binding and cell-junction sorting. Nested stalk221 records the Sprague et al. 2004 deletion of residues 221–227. Basu et al. 1997 named gI windows 43–192 and 128–145 in the abstract. The publisher full text was not retrieved. UniProt P06487 does not cite Basu et al. 1997. Catalog P06487 43–50 is PDGVVEED and 128–145 is QQPLLRVQRATRDYAGVY, but those strings do not confirm the Basu construct strain. The windows were not landed.
 
 ### stalk221 221–227 — Stalk repeat deleted in the soluble gI construct
 
@@ -62,7 +62,7 @@ gI heterodimerizes with gE. The complex is an IgG Fc receptor and a cell-junctio
 
 ## Gaps
 
-- Basu et al. 1997 Fc-mapping windows were not landed because the full text and strain numbering were not confirmed on P06487.
+- Basu et al. 1997 Fc-mapping windows 43–192 and 128–145 were not landed. The abstract names those windows. The full text and strain numbering were not confirmed on P06487.
 - 2GJ7 paper describes gE–gI/Fc, but deposited coordinates omit gI.
 - No P06487 structure.
 
@@ -72,5 +72,6 @@ gI heterodimerizes with gE. The complex is an IgG Fc receptor and a cell-junctio
 - Johnson et al. 1988. DOI 10.1128/jvi.62.4.1347-1354.1988. PMID 2831396.
 - Johnson et al. 2001. DOI 10.1128/jvi.75.2.821-833.2001. PMID 11134295.
 - Rizvi & Raghavan 2001. DOI 10.1128/jvi.75.23.11897-11901.2001. PMID 11689673.
+- Basu et al. 1997. DOI 10.4049/jimmunol.158.1.209. PMID 8977192.
 - Sprague, Martin & Bjorkman 2004. DOI 10.1074/jbc.m313281200. PMID 14734541.
 - Sprague et al. 2006. DOI 10.1371/journal.pbio.0040148. PMID 16646632. PDB 2GJ7.
