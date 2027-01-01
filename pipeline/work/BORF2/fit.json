@@ -10,7 +10,11 @@
     "kshv": {
       "n": 648,
       "rmsd": 0.87
+    },
+    "hsv": {
+      "n": 576,
+      "rmsd": 1.24
     }
   },
-  "note": "Homolog models superimposed on the Shaban et al. 2022 / 7RW6 modeled span, EBV BORF2 6\u2013730 (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). Residues 1\u20135 and 731\u2013826 are outside that fit. HSV-1 UL39 has no strain-17 model in this overlay yet."
+  "note": "Homolog models superimposed on the Shaban et al. 2022 / 7RW6 modeled span, EBV BORF2 6\u2013730 (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). Residues 1\u20135 and 731\u2013826 are outside that fit. HSV-1 UL39 strain-17 ColabFold model (P08543, mean pLDDT 71.44) was superimposed on that literature core: 576 C\u03b1 / 1.24 \u00c5. HSV-1 UL39 residue numbers were not copied onto EBV BORF2. APOBEC3Bctd from 7RW6 remains seated on the EBV priority chain. No verified strain-17 UL39 experimental complex was found, so no HSV ligand was seated."
 }
