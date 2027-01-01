@@ -5415,6 +5415,18 @@ export const CITATIONS: Citation[] = [
     doi: "10.1016/s1046-5928(03)00017-2",
   },
   {
+    id: "zhu-burnette-sei-2005",
+    patterns: ["Zhu, Burnette, Dorjsuren, Roberts, Huleihel, Shoemaker, Marquez, Agbaria & Sei 2005", "Zhu, Burnette, Dorjsuren, Roberts, Huleihel, Shoemaker, Marquez, Agbaria and Sei 2005"],
+    full: "Zhu W, Burnette A, Dorjsuren D, Roberts PE, Huleihel M, Shoemaker RH, Marquez VE, Agbaria R, Sei S. Potent antiviral activity of north-methanocarbathymidine against Kaposi's sarcoma-associated herpesvirus. Antimicrob Agents Chemother. 2005;49:4965–4973.",
+    doi: "10.1128/AAC.49.12.4965-4973.2005",
+  },
+  {
+    id: "coen-duraffour-andrei-2014",
+    patterns: ["Coen, Duraffour, Topalis, Snoeck & Andrei 2014", "Coen, Duraffour, Topalis, Snoeck and Andrei 2014"],
+    full: "Coen N, Duraffour S, Topalis D, Snoeck R, Andrei G. Spectrum of activity and mechanisms of resistance of various nucleoside derivatives against gammaherpesviruses. Antimicrob Agents Chemother. 2014;58:7312–7323.",
+    doi: "10.1128/AAC.03957-14",
+  },
+  {
     id: "douglas-2004",
     patterns: ["Douglas et al. 2004", "Douglas 2004"],
     full: "Douglas, Diefenbach, Homa, Miranda-Saksena, Rixon, Vittone, Byth, Cunningham. Herpes Simplex Virus Type 1 Capsid Protein VP26 Interacts with Dynein Light Chains RP3 and Tctex1 and Plays a Role in Retrograde Cellular Transport Journal of Biological Chemistry 2004;279:28522-28530.",

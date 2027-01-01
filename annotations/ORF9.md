@@ -15,7 +15,7 @@ Literature pass for the herpesvirus proteome browser. Evidence is limited to pap
 
 UniProt FUNCTION is marked “By similarity”: replication of viral genomic DNA; six-protein replication complex; intrinsic RNase H activity. No KSHV paper read in this pass measured ORF9 RNase H. Do not treat that UniProt sentence as a KSHV experiment.
 
-UniProt features: chain 1–1012; disordered 1–31 (MobiDB-lite); low-complexity 21–31. No PDB cross-reference on Q2HRD0. RCSB group page for Q2HRD0 returned 404.
+UniProt features on reviewed Q2HRD0: chain 1–1012; disordered 1–31 (MobiDB-lite); low-complexity 21–31. No PDB cross-reference. RCSB UniProt search for Q2HRD0 returned no entry. Unreviewed TrEMBL O40915 lists automatic Pfam domains 226–460 and 524–987; those bounds are not on Q2HRD0 and were not used as KSHV cuts. InterPro residue lookup for Q2HRD0 returned an empty object.
 
 ## Homolog call
 
@@ -97,19 +97,19 @@ YGDTDS, KKRY, motif A, and the Exo I DIE triplet are present on the UniProt sequ
 
 ### Whole protein
 
-Function: Lin, Dai & Ricciardi 1998: Pol-8 bound PF-8 in vitro, including after ethidium bromide wash. Pol-8 alone incorporated only a few nucleotides on primed M13; with PF-8 it synthesized full-length 7249-nt products. HSV-1 UL30 and HHV-6 polymerase / processivity factor did not replace the KSHV pair. Chan & Chandran 2000: PF-8 co-immunoprecipitated Pol-8; PF-8 stimulated Pol-8 processivity on poly(dA)-oligo(dT).
+Function: Lin, Dai & Ricciardi 1998: Pol-8 bound PF-8 in vitro, including after ethidium bromide wash. Pol-8 alone incorporated only a few nucleotides on primed M13; with PF-8 it synthesized full-length 7249-nt products. HSV-1 UL30 and HHV-6 polymerase / processivity factor did not replace the KSHV pair. Chan & Chandran 2000: PF-8 co-immunoprecipitated Pol-8; PF-8 stimulated Pol-8 processivity on poly(dA)-oligo(dT). AuCoin et al. 2004: ORF9 is one of the six core proteins required for KSHV oriLyt replication. Dorjsuren et al. 2003 abstract: purified His6-tagged POL synthesized DNA in vitro, and foscarnet and cidofovir diphosphate blocked that synthesis. Chen et al. 2023: F-ORF9 is cytoplasmic alone; GFP-ORF59 conveys F-ORF9 to the nucleus. None of these papers named an ORF9 residue.
 
 HomologNote: Tsurumi et al. 1993 measured the same class of processivity jump for EBV BALF5 plus BMRF1. That is EBV biochemistry. HSV UL42–UL30 is a third pair (Digard et al. 1993). Lin 1998 showed the three pairs are not interchangeable.
 
 ### ndis (1–31), nmot (3–8), pren (1–94)
 
-Function: UniProt marks 1–31 disordered. Sequence 3–8 is FFNPFI. No KSHV paper read here mutated this stretch. Do not import Narita 2015 Asn8 or Terrell 2012 FYNPYL results as KSHV data.
+Function: UniProt Q2HRD0 marks 1–31 disordered and 21–31 low-complexity. Sequence 3–8 is FFNPFI. Narita et al. 2015 printed the KSHV N-terminus as MDFFNPFI in an alignment and mutated EBV BALF5, not ORF9. No KSHV paper mutated this stretch. Do not import Narita et al. 2015 Asn8 or Terrell & Coen 2012 FYNPYL results as KSHV data.
 
 HomologNote: EBV FYNPFL 6–11 and HSV FYNPYL 44–49 are published motifs in those viruses. ORF9 does not contain FYNPYL or FYNPFL.
 
 ### ntd through thumb (mapped windows)
 
-Function: No KSHV paper read here assigns palm, fingers, thumb, or exonuclease residues of ORF9. Scaffold copy: these windows are MAFFT partners of the Liu 2006 HSV domains. Motifs YGDTDS (750–755), KKRY (804–807), DFASLYPS (585–592), and FDIEC (295–299) are present on Q2HRD0.
+Function: No KSHV paper read here assigns palm, fingers, thumb, or exonuclease residues of ORF9. Scaffold copy: these windows are MAFFT partners of the Liu 2006 HSV domains. Motifs YGDTDS (750–755), KKRY (804–807), DFASLYPS (585–592), and FDIEC (295–299) are present on Q2HRD0. Zhu, Burnette, Dorjsuren, Roberts, Huleihel, Shoemaker, Marquez, Agbaria & Sei 2005 wrote that KSHV Pol exonuclease activity is highly plausible and did not measure it. Coen, Duraffour, Topalis, Snoeck & Andrei 2014 selected HVS polymerase S529Y and L631I and stated that those positions are conserved in KSHV; they did not print KSHV residue numbers or reintroduce the changes into KSHV. Baltz et al. 2009 named Pol-8 822–823, V864, Y865, V996, A997, Y1000, and 1005–1012 only in a homology model built on HSV-1 UL30 2GV9.
 
 HomologNote: Rosemarie, Kirschstein & Sugden 2023 mutated EBV BALF5 YGDTDS. Hayes et al. 2021 and Gustavsson et al. 2024 assigned HSV catalytic and exonuclease residues. Neither result is a KSHV mutant or a KSHV structure.
 
@@ -121,7 +121,7 @@ HomologNote: HSV UL42 binds a C-terminal UL30 peptide (Digard et al. 1993; Zucco
 
 ### Nuclear import (whole protein, not a residue cut)
 
-Function: Wu et al. 2001: Flag-ORF9 is cytoplasmic when expressed alone and nuclear when cotransfected with ORF59/PF-8. Chen, Ciustea & Ricciardi 2005: PF-8 carries an NLS and binding regions that transport Pol-8 into the nucleus; a PF-8 fragment with the N-terminal 21 residues fused to 366–396 supported Pol-8 nuclear translocation.
+Function: Wu et al. 2001: Flag-ORF9 is cytoplasmic when expressed alone and nuclear when cotransfected with ORF59/PF-8. Chen, Ciustea & Ricciardi 2005: PF-8 carries an NLS and binding regions that transport Pol-8 into the nucleus; a PF-8 fragment with the N-terminal 21 residues fused to 366–396 supported Pol-8 nuclear translocation. Chen et al. 2023: F-ORF9 is cytoplasmic alone; GFP-ORF59 conveys F-ORF9 to the nucleus. The ORF59 NLS mutant in that paper is ORF59 numbering.
 
 HomologNote: Kawashima et al. 2013 showed the same cytoplasmic-alone / nuclear-with-processivity-factor pattern for EBV BALF5 and BMRF1. That is EBV. Do not paste BMRF1 NLS residues onto PF-8 or ORF9.
 
@@ -139,9 +139,13 @@ None. No experimental ORF9 structure and no ORF9–ligand complex on RCSB. PDB 3
 - Baltz et al. 2009 printed Met at the position that is Ile998 on UniProt Q2HRD0. The peptide experiment used the paper sequence; catalog numbering uses GK18.
 - Liu et al. 2006 full text was not re-opened in this verification (JBC PDF returned 403). HSV domain bounds used for the map are those quoted from Liu by Weller & Coen 2012 and those stated by Gustavsson et al. 2024.
 - Bennett & Götte 2013 KSHV coordinates disagree with UniProt Q2HRD0 and were not used.
-- Dorjsuren et al. 2003 (baculovirus expression of KSHV polymerase) was seen only as a Bennett 2013 reference and was not opened.
+- Dorjsuren et al. 2003 full text remains closed. The abstract reports His6-tagged POL purification and dose-dependent inhibition of in vitro DNA synthesis by foscarnet and cidofovir diphosphate. No residue map is in the abstract.
+- Zhu, Burnette, Dorjsuren, Roberts, Huleihel, Shoemaker, Marquez, Agbaria & Sei 2005 measured N-MCT-TP inhibition of KSHV rPol/rPPF synthesis and only hypothesized exonuclease activity.
+- Coen, Duraffour, Topalis, Snoeck & Andrei 2014 reported no KSHV polymerase resistance mutant.
+- Chen et al. 2023 mapped ORF9–ORF59 colocalization and Hsp90 dependence of the replisome; no ORF9 residue cut.
+- RCSB entries returned for KSHV plus “DNA polymerase” were PF-8 (3HSL, 3I2M), LANA, vIRF-1, ORF45, and vFLIP structures, not ORF9.
 - Pipeline overlay currently uses EBV numbering; KSHV priority ranges above are ORF9 numbering.
-- InterPro residue ranges were not retrieved.
+- InterPro residue lookup for Q2HRD0 returned an empty object.
 
 ## Citations (DOI or PubMed verified)
 
@@ -161,5 +165,10 @@ None. No experimental ORF9 structure and no ORF9–ligand complex on RCSB. PDB 3
 14. Russo et al. 1996. Nucleotide sequence of the Kaposi sarcoma-associated herpesvirus (HHV8). Proc Natl Acad Sci USA 93:14862–14867. DOI 10.1073/pnas.93.25.14862. Cited by Lin 1998; full text not re-read.
 15. ICTV Orthoherpesviridae chapter, Table 2: UL30 / UL54 / ORF9.
 16. Weller & Coen 2012. Cold Spring Harb Perspect Biol 4:a013011. DOI 10.1101/cshperspect.a013011. Review quoting Liu 2006 domain bounds; HSV only.
+17. AuCoin et al. 2004. Virology 318:542–555. DOI 10.1016/j.virol.2003.10.016. PubMed 14972523. ORF9 required for oriLyt replication; no residue map.
+18. Dorjsuren et al. 2003. Protein Expr Purif 29:42–50. DOI 10.1016/s1046-5928(03)00017-2. PubMed 12729724. Abstract only.
+19. Chen et al. 2023. Microbiol Spectr 11:e02254-23. DOI 10.1128/spectrum.02254-23. PubMed 37874136.
+20. Zhu, Burnette, Dorjsuren, Roberts, Huleihel, Shoemaker, Marquez, Agbaria & Sei 2005. Antimicrob Agents Chemother 49:4965–4973. DOI 10.1128/AAC.49.12.4965-4973.2005. PubMed 16304159.
+21. Coen, Duraffour, Topalis, Snoeck & Andrei 2014. Antimicrob Agents Chemother 58:7312–7323. DOI 10.1128/AAC.03957-14. PubMed 25267682. HVS mutants; KSHV conservation stated without KSHV residue numbers.
 
 PDB DOI: 10.2210/pdb3HSL/pdb (PF-8, not ORF9).
