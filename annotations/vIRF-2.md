@@ -16,7 +16,7 @@ Annotation confidence for this pass: `literature` where a paper or structure nam
 
 Catalog `homologs` for vIRF-2 lists only `kshv: vIRF-2`. `homologSource` is null.
 
-Current trio JSON `vIRF-2.json`: `fit.core` is `[7, 111]` with note “No shared globular core — models are not overlaid.” That window overlaps the published DBD and is still a pLDDT island, not a three-virus core. This pass does not rewrite that JSON or any PDB.
+Current trio JSON `vIRF-2.json`: `fit` is null. Models are not overlaid. This pass does not rewrite that JSON or any PDB.
 
 ## Published domain / core cut
 
@@ -55,7 +55,7 @@ homologNote: No homolog window. Confidence `predicted`.
 
 ### dbd 7–114 — DNA-binding domain
 
-function: Hu et al. 2016 crystal 4P55. UniProt pentad 7–103. Pipeline island 7–111 overlaps this published cut.
+function: Hu et al. 2016 crystal 4P55. UniProt pentad 7–103. Live trio JSON `fit` is null.
 
 homologNote: No homolog window. vIRF-1 DBD is vIRF-1 numbering and is not superimposed.
 

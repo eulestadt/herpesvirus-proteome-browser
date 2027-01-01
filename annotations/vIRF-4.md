@@ -16,7 +16,7 @@ Annotation confidence for this pass: `literature` where a paper or structure nam
 
 Catalog `homologs` for vIRF-4 lists only `kshv: vIRF-4`. `homologSource` is null.
 
-Current trio JSON `vIRF-4.json`: `fit.core` is `[779, 869]` with note “No shared globular core — models are not overlaid.” That window is a pLDDT island, not a published domain cut. This pass does not rewrite that JSON or any PDB.
+Current trio JSON `vIRF-4.json`: `fit` is null. Models are not overlaid. This pass does not rewrite that JSON or any PDB.
 
 ## Published domain / core cut
 
@@ -30,7 +30,7 @@ Published experimental cuts on Q2HR73:
 - Lee et al. 2014: vIRF-4 modulates cellular gene expression and accelerates lytic gene induction. DOI 10.1128/jvi.02106-13
 - Hwang et al. 2017: vIRF-4 binds IRF7 and inhibits IFN-α production. DOI 10.1016/j.bbrc.2017.03.101
 
-Recommended overlay core for a later rebuild: none. Pipeline island 779–869 is pLDDT, not a paper cut.
+Recommended overlay core for a later rebuild: none. Live trio JSON `fit` is null.
 
 ## Ligands
 
@@ -75,7 +75,7 @@ homologNote: No homolog window. Confidence `uniprot` for the disordered bounds.
 
 ### island 779–869 — C-terminal pLDDT island
 
-function: Pipeline `fit.core` 779–869. No published domain cut names this window.
+function: Live trio JSON `fit` is null. No published domain cut names this window.
 
 homologNote: No homolog window. Confidence `predicted`.
 
@@ -93,7 +93,7 @@ vIRF-4 binds USP7, MDM2, and IRF7 and modulates p53 and interferon responses (Le
 
 - Homolog call is none.
 - No full-chain experimental structure.
-- Pipeline core 779–869 is a pLDDT island.
+- Trio JSON `fit` is null. Models are not overlaid.
 - Current trio JSON sections are UniProt seeds with empty function text.
 
 ## Citations

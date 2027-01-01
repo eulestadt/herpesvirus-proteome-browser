@@ -19,7 +19,7 @@ Why the call is none:
 - Catalog `homologs` for vIRF-1 lists only `kshv: vIRF-1`. `homologSource` is null.
 - Gao et al. 1997: K9 / vIRF is an IRF homolog. Host-family homology. DOI 10.1038/sj.onc.1201571
 
-Current trio JSON `vIRF-1.json`: `fit.core` is `[252, 388]` with note “No shared globular core — models are not overlaid.” That window is a pLDDT island C-terminal to the DBD, not the crystal DBD cut. This pass does not rewrite that JSON or any PDB.
+Current trio JSON `vIRF-1.json`: `fit` is null. Models are not overlaid. This pass does not rewrite that JSON or any PDB.
 
 ## Published domain / core cut
 
@@ -33,7 +33,7 @@ Published experimental cuts on F5HF68:
 - Lin et al. 2001: vIRF-1 blocks IRF-3 recruitment of CBP/p300. DOI 10.1038/sj.onc.1204163
 - Zimring et al. 1998: vIRF represses IRF-1-mediated transcription. DOI 10.1128/jvi.72.1.701-707.1998
 
-Recommended overlay core for a later rebuild: none. The ordered island is the DBD, approximately 89–195. Pipeline core 252–388 must not be labeled a paper cut.
+Recommended overlay core for a later rebuild: none. The ordered island is the DBD, approximately 89–195. Live trio JSON `fit` is null.
 
 ## Ligands
 
@@ -91,7 +91,7 @@ homologNote: No homolog window.
 
 ### mid 196–405 — Mid-chain after DBD, including pipeline island
 
-function: Pipeline `fit.core` 252–388 sits here because of pLDDT, not a published domain. Lin et al. 2001 IRF-3/CBP block is a whole-protein result. No published point mutant of a named residue in 196–405 was read here.
+function: Live trio JSON `fit` is null. This window is not a published domain. Lin et al. 2001 IRF-3/CBP block is a whole-protein result. No published point mutant of a named residue in 196–405 was read here.
 
 homologNote: No homolog window. Confidence `predicted`.
 
@@ -126,7 +126,7 @@ vIRF-1 represses interferon responses by blocking IRF-1 and IRF-3 transcription 
 ## Gaps
 
 - Homolog call is none.
-- Pipeline core 252–388 is a pLDDT island.
+- Trio JSON `fit` is null. Models are not overlaid.
 - Hew 2013 Arg164/Arg171 do not match F5HF68.
 - Current trio JSON sections are UniProt seeds with empty function text.
 

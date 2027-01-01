@@ -19,7 +19,7 @@ Why the call is none:
 - Catalog `homologs` for vCCL2 lists only `kshv: vCCL2`. `homologSource` is null.
 - Kledal et al. 1997: vMIP-II is a broad-spectrum chemokine antagonist. Host-receptor pharmacology. DOI 10.1126/science.277.5332.1656
 
-Current trio JSON `vCCL2.json`: `fit.core` is `[32, 93]` with note “No shared globular core — models are not overlaid.” That window is a pLDDT island. This pass does not rewrite that JSON or any PDB.
+Current trio JSON `vCCL2.json`: `fit` is null. Models are not overlaid. This pass does not rewrite that JSON or any PDB.
 
 ## Published domain / core cut
 
@@ -89,7 +89,7 @@ vCCL2 / vMIP-II is a secreted chemokine that antagonizes several inflammatory re
 
 - Homolog call is none.
 - 2FHT / 2FJ2: Li, Liu & Cao 2007, Proteins 67:243–246. DOI 10.1002/prot.21172.
-- Pipeline core 32–93 is a pLDDT island.
+- Trio JSON `fit` is null. Models are not overlaid.
 - Current trio JSON sections are UniProt seeds with empty function text.
 
 ## Citations
