@@ -33,7 +33,7 @@ Pairwise identity / similarity on `pipeline/work/BVRF2/msa.afa`:
 - EBV–HSV-1: 27.4% id / 42.1% sim, n=544
 - KSHV–HSV-1: 25.9% id / 41.1% sim, n=487
 
-Catalog homolog edge: “UniProt recommended name identity: capsid scaffolding protein.” Catalog `hasCore` is true. Pipeline `fit.json` reports no shared globular core and does not overlay models.
+Catalog homolog edge: “UniProt recommended name identity: capsid scaffolding protein.” Catalog `hasCore` is true. Pipeline `fit.core` is envelope `[4, 235]` from PDB 1O6E chain A, with gap 187–193 omitted. KSHV n = 208, RMSD 1.19 Å; HSV n = 180, RMSD 1.47 Å.
 
 ## Domain / core cut
 
@@ -59,9 +59,9 @@ Henson et al. 2009: BdRF1 is the internal scaffold; omitting BdRF1 left open she
 
 Wang et al. 2015: scaffold proteins BVRF2 and BdRF1 did not carry VCA into the nucleus in those cotransfections. DOI 10.1128/jvi.01114-15.
 
-Pipeline: no core. Catalog hasCore true is not supported by `fit.json`.
+Live pipeline `fit.core` is envelope `[4, 235]` from PDB 1O6E chain A, with gap 187–193 omitted.
 
-Recommended overlay core for a later rebuild: EBV 1–235, the Buisson 2002 protease crystal. Scaffold 236–605 is the assembly-protein portion and is largely disordered on UniProt MobiDB-lite windows 235–274, 403–432, and 489–588.
+Live overlay core is EBV envelope 4–235, the 1O6E chain A modeled Cα set. Residues 1–3 have no deposited Cα. Scaffold 236–605 is the assembly-protein portion and is largely disordered on UniProt MobiDB-lite windows 235–274, 403–432, and 489–588.
 
 ## Ligands
 
@@ -113,7 +113,7 @@ Henson et al. 2009: BVRF2 protease and BdRF1 scaffold are two of six proteins re
 ## Gaps
 
 - UniProt active sites, NLS, and MCP-interaction window are HAMAP or by-similarity, not EBV mutagenesis papers read here.
-- Pipeline has no core; catalog hasCore is true.
+- Live pipeline core envelope 4–235. HSV overlay n = 180, RMSD 1.47 Å.
 - BdRF1 is not a separate catalog gene.
 - M-site 568–569 does not MSA-pair to KSHV or HSV-1.
 - No small-molecule ligand except 1O6E ISP.

@@ -32,11 +32,11 @@ The MSA identity is consistent with Sun 1998 and Zhu 1999.
 
 Do not overlay HSV-1 proteins on this pair. Do not overlay BZLF1 or K-bZIP on Rta.
 
-Current trio JSON `BRLF1.json`: `fit.core` is `[162, 230]` with KSHV n=50, RMSD 1.03 Å. That window is a pLDDT island inside the published N-terminal DNA-binding / dimerization region, not a crystal chain break. This pass does not rewrite that JSON or any PDB.
+Current trio JSON `BRLF1.json`: `fit.core` is `[1, 232]` with KSHV n=175, RMSD 1.33 Å. That window is the Manet et al. 1991 dimerization cut. The previous 162–230 window was a pLDDT island. This pass does not rewrite that JSON or any PDB.
 
 ## Published domain / core cut
 
-No experimental crystal or cryo-EM chain of BRLF1 exists (see Ligands). Overlay core used by the current pipeline is a pLDDT island.
+No experimental crystal or cryo-EM chain of BRLF1 exists (see Ligands). Overlay core used by the current pipeline is Manet et al. 1991 dimerization 1–232.
 
 Published experimental cuts on B95-8 BRLF1 (P03209 numbering):
 
@@ -47,7 +47,7 @@ Published experimental cuts on B95-8 BRLF1 (P03209 numbering):
 - Chen et al. 2009: DBIS 555–605; F600 and F605 required for that inhibitory function. DOI 10.1016/j.virol.2009.01.022. PMID 19232420
 - UniProt P03209: disordered 307–380 and 447–499. No UniProt DNA-binding domain feature.
 
-Recommended overlay core for a later rebuild: a published N-terminal cut, not the pLDDT island 162–230. Manet 1991 dimerization 1–232 and DNA binding 1–280 are the experimental windows. They are long and include predicted disorder; a later rebuild should justify any shorter fit against those papers.
+Live overlay core is Manet 1991 dimerization 1–232. DNA binding 1–280 remains the longer experimental window. The previous 162–230 window was a pLDDT island.
 
 ## Ligands
 
@@ -85,7 +85,7 @@ homologNote: KSHV ORF50 oligomerization is a tetramer cut, not this EBV dimer cu
 
 ### dbd 1–280 — DNA-binding region
 
-function: Manet et al. 1991: DNA binding within the 280 N-terminal amino acids; no match to a known DNA-binding motif. Chen et al. 2009 cite the same 1–280 / 1–232 cuts. Pipeline core 162–230 sits inside this window and is not a paper boundary.
+function: Manet et al. 1991: DNA binding within the 280 N-terminal amino acids; no match to a known DNA-binding motif. Chen et al. 2009 cite the same 1–280 / 1–232 cuts. Live overlay core 1–232 sits inside this window.
 
 homologNote: Lukac et al. 2001: KSHV DNA binding maps to ORF50 aa 1–272. That is a KSHV measurement, not an EBV residue map.
 
@@ -150,7 +150,7 @@ BRLF1 / Rta is an EBV immediate-early transcription factor that binds RRE DNA as
 ## Gaps
 
 - No BRLF1 DNA co-crystal. 6NCA is an HLA peptide complex on a non-B95-8 accession.
-- Pipeline core 162–230 is a pLDDT island. Manet cuts are 1–232 and 1–280.
+- Pipeline core 1–232 is the Manet 1991 dimerization window. Manet DNA-binding cut is 1–280.
 - Manet 1993 has PMID 8389627 and no DOI on the PubMed record.
 - DNA-binding domain citations sometimes say 1–320 or 1–350 (Chen 2009 minimal construct). Manet 1991 remains the primary cut used here.
 - Current trio JSON sections are UniProt disorder seeds with empty function text. This file does not rewrite `public/data/trios/BRLF1.json`.

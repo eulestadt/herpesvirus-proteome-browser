@@ -22,7 +22,7 @@ UniProt FUNCTION: inhibits dsDNA-triggered antiviral genes by interacting with c
 
 KSHV ORF48 contains a DUF832 / Herpesvirus-FRRF2-like domain in Veronese et al. 2024. That is a domain-name comparison, not a catalog homolog edge. ORF48 is catalog-unique. This pass does not overlay ORF48 on BRRF2.
 
-Current trio JSON: one EBV chain; pipeline pLDDT island 186–266; no shared globular core overlay. This pass does not rewrite JSON or PDBs.
+Current trio JSON: one EBV chain; `fit` is null; no shared globular core overlay. This pass does not rewrite JSON or PDBs.
 
 ## Published domain / core cut
 
@@ -36,7 +36,7 @@ Hu et al. 2025: extracellular-vesicle BRRF2 suppresses cGAS phase separation. Re
 
 UniProt disordered 321–366, 378–398, 414–466, 486–537.
 
-**Recommended overlay core:** none. Pipeline island 186–266 sits inside a central stretch that Watanabe 2017 found dispensable for titer complementation.
+**Recommended overlay core:** none. Live trio JSON `fit` is null. Watanabe 2017 found a central stretch dispensable for titer complementation.
 
 ## Sections (EBV BRRF2 numbering)
 
@@ -62,7 +62,7 @@ None. No PDB.
 
 - No BRRF2 crystal.
 - Hu et al. 2025 cGAS contact residues were not extracted.
-- Pipeline island 186–266 is not a published functional core.
+- Trio JSON `fit` is null.
 
 ## Citations (DOI or PubMed verified)
 

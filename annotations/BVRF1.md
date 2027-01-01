@@ -26,7 +26,7 @@ Catalog homologs: KSHV ORF19 and HSV-1 UL25.
 
 MAFFT: BVRF1 vs ORF19 42.8% id / 58.7% sim, n=537; BVRF1 vs UL25 24.2% id / 39.3% sim, n=524.
 
-Current trio JSON `BVRF1.json`: `fit.core` `[489, 566]`, KSHV n=78 RMSD 0.69 Å, HSV n=0. That window is a pLDDT island at the C-terminus, not a published EBV domain cut. This pass does not rewrite that JSON.
+Current trio JSON `BVRF1.json`: `fit.core` `[10, 93]`, KSHV n=64 RMSD 1.05 Å, HSV n=37 RMSD 1.51 Å. That window is the N-terminal CATC fragment. The previous 489–566 window was a pLDDT island. This pass does not rewrite that JSON.
 
 ## Published domain / core cut
 
@@ -58,7 +58,7 @@ homologNote: HSV-1 UL25 N-terminal 1–47 contacts UL17 and the capsid in Dai & 
 ## Gaps
 
 - Thin EBV-specific mutagenesis literature.
-- Pipeline core 489–566 is a pLDDT island. HSV overlay n=0.
+- Pipeline core 10–93 is the N-terminal CATC fragment. HSV overlay n = 37, RMSD 1.51 Å.
 
 ## Citations
 
