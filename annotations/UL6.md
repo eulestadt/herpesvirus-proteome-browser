@@ -25,7 +25,7 @@ UniProt P10190 features:
 - Mutagenesis 166 and 254: complete loss of portal ring formation
 
 Albright et al. 2011: disulfide bond formation required for portal function. DOI 10.1128/jvi.00123-11. PMID 21593161.
-2009 leucine zipper paper on UniProt: DOI 10.1128/jvi.00026-09. PMID 19224991. Author list not re-read.
+Yang, Wills & Baines 2009 leucine zipper paper: DOI 10.1128/jvi.00026-09. PMID 19224991. The recombinant deletion of codons 422 to 443 was made on HSV-1(F). Catalog P10190 and strain F UL6 are both 676 aa and share 422–443 LEGYINNLFGTIERLRETNAGL.
 2003 UL6–UL28 interaction: DOI 10.1128/jvi.77.11.6351-6358.2003. PMID 12743292. Author list not re-read.
 
 Recommended overlay core if HSV-1 is priority: no numbered HSV-1 domain table was extracted here. Do not copy EBV Li 2020 bounds onto UL6.
@@ -43,6 +43,7 @@ No small-molecule ligand. 9OP4–9OPV nonpolymer counts are 0.
 | mid | 167–253 | Mid-chain | uniprot |
 | cys254 | 254–254 | Cys254 | literature |
 | zipper | 255–443 | Including putative leucine zipper 422–443 | uniprot |
+| zip422 | 422–443 | Yang 2009 UL6 deletion 422–443 | literature |
 | ctail | 444–676 | C-terminal including disordered 627–676 | uniprot |
 
 ### nls 1–145 — N-terminal including nuclear-localization mutant
@@ -71,7 +72,13 @@ homologNote: EBV BBRF1 does not carry a UniProt Cys254 feature.
 
 ### zipper 255–443 — Including putative leucine zipper 422–443
 
-function: UniProt putative leucine zipper 422–443; disordered 383–404. 2009: aa 422–443 critical for coimmunoprecipitation with pUL15 and necessary for interaction with pUL28; dispensable for portal incorporation into capsids; necessary for DNA cleavage and packaging.
+function: UniProt putative leucine zipper 422–443; disordered 383–404. Yang, Wills & Baines 2009 deletion 422–443 is nested as literature zip422. This 255–443 window stays uniprot.
+
+### zip422 422–443 — Yang 2009 UL6 deletion 422–443
+
+function: Yang, Wills & Baines 2009 deleted UL6 codons 422 to 443. Amino acids 422 to 443 were critical for coimmunoprecipitation with pUL15 and necessary for interaction with pUL28; dispensable for portal incorporation into capsids; necessary for DNA cleavage and packaging. Catalog P10190 422–443 is LEGYINNLFGTIERLRETNAGL. Strain F UL6 shares that 422–443 string. EBV Li et al. 2020 bounds were not copied onto UL6.
+
+homologNote: MSA maps of UL6 422–443 onto EBV or KSHV are alignment output, not EBV or KSHV paper cuts.
 
 homologNote: EBV clip is Li et al. 2020 281–473.
 
@@ -88,14 +95,14 @@ Newcomb et al. 2001: UL6 is the portal. UniProt FUNCTION is family portal text. 
 ## Gaps
 
 - No numbered HSV-1 UL6 domain table was extracted from the 2025 paper.
-- Several UniProt papers lack re-read author lists.
+- Yang, Wills & Baines 2009 author list was re-read. The 2003 UL6–UL28 paper still lacks a re-read author list.
 - No small-molecule ligand.
 
 ## Citations
 
 - 2001. The UL6 gene product forms the portal for entry of DNA into the herpes simplex virus capsid. J Virol 75:10923–10932. DOI 10.1128/jvi.75.22.10923-10932.2001. PMID 11602732.
 - 2003. Herpes simplex virus type 1 portal protein UL6 interacts with the putative terminase subunits UL15 and UL28. J Virol 77:6351–6358. DOI 10.1128/jvi.77.11.6351-6358.2003. PMID 12743292.
-- 2009. The putative leucine zipper of the UL6-encoded portal protein of herpes simplex virus 1 is necessary for interaction with pUL15 and pUL28 and their association with capsids. J Virol. DOI 10.1128/jvi.00026-09. PMID 19224991.
+- Yang, Wills & Baines 2009. The putative leucine zipper of the UL6-encoded portal protein of herpes simplex virus 1 is necessary for interaction with pUL15 and pUL28 and their association with capsids. J Virol 83:4557–4564. DOI 10.1128/jvi.00026-09. PMID 19224991.
 - 2011. Disulfide bond formation in the herpes simplex virus 1 UL6 protein is required for portal ring formation and genome encapsidation. J Virol. DOI 10.1128/jvi.00123-11. PMID 21593161.
 - 2025. Structure of a new capsid form and comparison with A-, B-, and C-capsids. J Virol. DOI 10.1128/jvi.00504-25. PMID 40607812.
 - Machón et al. 2019. Nat Commun. DOI 10.1038/s41467-019-11706-8. PMID 31467275.

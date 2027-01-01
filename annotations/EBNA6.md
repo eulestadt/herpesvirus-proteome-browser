@@ -45,6 +45,7 @@ HLA peptide complexes only.
 | rbpj | 1–183 | RBPJ-interaction window | literature |
 | pim | 130–159 | PIM1 interaction window | literature |
 | tfgc | 209–212 | TFGC RBPJ motif | literature |
+| rbp211 | 211–233 | RBP/CSL-interacting window 211–233 | literature |
 | w227 | 227 | W227 RBPJ-associated residue | literature |
 | rep1 | 551–610 | PPAAG tandem repeats | uniprot |
 | rep2 | 741–779 | 13-aa tandem repeats | uniprot |
@@ -52,9 +53,15 @@ HLA peptide complexes only.
 
 ### rbpj 1–183 and tfgc 209–212
 
-function: Robertson et al. 1996: EBNA3C 1–183 sufficient for RBPJ binding. Sequence 209–212 is TFGC, the EBNA3C equivalent of the EBNA3A TLGC motif. Calderwood et al. 2011 mapped RBP/CSL-interacting residues to EBNA3C aa 211–233, including 227-WTP-229. W227S impaired binding to the RBP/CSL beta-trefoil domain. Catalog P03204 residue 227 is W.
+function: Robertson et al. 1996: EBNA3C 1–183 sufficient for RBPJ binding. Sequence 209–212 is TFGC, the EBNA3C equivalent of the EBNA3A TLGC motif. Calderwood et al. 2011 mapped RBP/CSL-interacting residues to EBNA3C aa 211–233, including 227-WTP-229. W227S impaired binding to the RBP/CSL beta-trefoil domain. Catalog P03204 residue 227 is W. Nested literature window rbp211 records 211–233. Catalog P03204 211–233 is GCQNAARTLNTFSATVWTPPHAG.
 
 homologNote: EBNA3A and EBNA3B have their own RBPJ windows. Do not copy 1–183 onto those proteins.
+
+### rbp211 211–233 — RBP/CSL-interacting window
+
+function: Calderwood et al. 2011 mapped RBP/CSL-interacting residues to EBNA3C aa 211–233, including 227-WTP-229. Catalog P03204 211–233 is GCQNAARTLNTFSATVWTPPHAG. Flag-tagged EBNA3C aa 11–992 matches catalog length 992. Nested TFGC 209–212 and W227 stay on those finer cuts.
+
+homologNote: Do not copy EBNA3A aa 128–204 onto EBNA6.
 
 ### pim 130–159 — PIM1 interaction window
 
@@ -69,7 +76,7 @@ EBNA-3C is required for LCL outgrowth (Tomkinson 1993). It binds RBPJ (Robertson
 ## Gaps
 
 - No full-length structure.
-- Calderwood et al. 2011 also names window 211–233. That window was not added as a new section in this pass; W227 was confirmed on P03204.
+- Calderwood et al. 2011 names window 211–233. That window is now literature segment rbp211. W227 remains confirmed on P03204.
 - Trio JSON `fit` is null.
 - Distinct from EBNA3 and EBNA4.
 
