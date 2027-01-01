@@ -19,7 +19,7 @@ Why the call is none:
 - Catalog `homologs` for ORF4 lists only `kshv: ORF4`. `homologSource` is null.
 - Spiller et al. 2003: ORF4 is a complement regulator with CCP / sushi modules. Host-family homology. DOI 10.1128/jvi.77.1.592-599.2003
 
-Current trio JSON `ORF4.json`: `fit.core` is `[42, 269]` with note “No shared globular core — models are not overlaid.” That window is a pLDDT island covering sushi modules, not a crystal cut. This pass does not rewrite that JSON or any PDB.
+Current trio JSON `ORF4.json`: `fit` is null. Models are not overlaid. This pass does not rewrite that JSON or any PDB.
 
 ## Published domain / core cut
 
@@ -107,7 +107,7 @@ ORF4 / KCP inhibits complement by decay acceleration and factor I cofactor activ
 
 - Homolog call is none.
 - No experimental structure.
-- Pipeline core 42–269 is a pLDDT island.
+- Trio JSON `fit` is null. Models are not overlaid.
 - Exact Spiller 2006 deletion bounds were not remapped residue-by-residue in this pass.
 - Current trio JSON sections are UniProt seeds with empty function text.
 

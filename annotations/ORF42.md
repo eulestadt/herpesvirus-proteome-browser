@@ -27,7 +27,7 @@ MSA on `pipeline/work/BBRF2/msa.afa`:
 | ORF42 vs BBRF2 | 36.7% | 55.2% | 259 |
 | ORF42 vs UL7 | 23.0% | 37.4% | 235 |
 
-Catalog `hasCore` is true on the BBRF2 trio. Current EBV-priority fit superimposes KSHV with n = 172, RMSD 0.94 Å on EBV core 23–232. HSV fit n = 0. This pass does not rewrite that fit.
+Catalog `hasCore` is true on the BBRF2 trio. Current EBV-priority fit superimposes KSHV with n = 204, RMSD 1.00 Å on EBV envelope 17–277. HSV fit n = 114, RMSD 1.78 Å. This pass does not rewrite that fit.
 
 ## Published domain / core cut
 
@@ -59,7 +59,7 @@ None. No PDB.
 
 - Thin residue-level literature. No ORF42 crystal, no published ORF42 domain deletion series.
 - UniProt FUNCTION is family-level.
-- Pipeline HSV fit n = 0 is a pipeline gap.
+- Pipeline HSV fit n = 114, RMSD 1.78 Å.
 
 ## Citations (DOI or PubMed verified)
 

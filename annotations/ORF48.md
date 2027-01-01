@@ -22,7 +22,7 @@ UniProt Q2HR85 has a subcellular-location comment (virion tegument) and no FUNCT
 
 Literature comparison, not a catalog edge: Veronese et al. 2024 name an N-terminal DUF832 / Herpesvirus-FRRF2-like domain, residues 1–228. EBV BRRF2 is the FRRF2-named protein. Catalog does not pair ORF48 with BRRF2. This pass does not overlay BRRF2.
 
-Current trio JSON: one KSHV chain; pipeline pLDDT island 150–256; no shared globular core. This pass does not rewrite JSON or PDBs.
+Current trio JSON: one KSHV chain; `fit` is null; no shared globular core. This pass does not rewrite JSON or PDBs.
 
 ## Published domain / core cut
 
@@ -32,7 +32,7 @@ Veronese et al. 2024: ORF48 deletion or knockdown impairs lytic gene transcripti
 
 Sathish et al. 2020 virion proteome detected ORF48 inside virions.
 
-**Recommended overlay core:** none. Pipeline island 150–256 is not a published ORF48 domain. The published split is 1–228 versus the C-terminal remainder.
+**Recommended overlay core:** none. Live trio JSON `fit` is null. The published split is 1–228 versus the C-terminal remainder.
 
 ## Sections (KSHV ORF48 numbering)
 
@@ -55,7 +55,7 @@ None. No PDB.
 
 - No ORF48 crystal or point-mutant map.
 - UniProt has no FUNCTION text.
-- Pipeline island 150–256 is not a literature cut.
+- Trio JSON `fit` is null.
 - Thin literature beyond the 2024 paper and virion-proteome detection.
 
 ## Citations (DOI or PubMed verified)

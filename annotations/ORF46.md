@@ -53,7 +53,7 @@ Morgens et al. 2022 BAC16 mutants: catalytic Q87L/D88N still replicated viral DN
 
 UniProt F5HFA1 has no disordered-region call. AlphaFold of F5HFA1: pLDDT < 50 at 3–17; longest pLDDT ≥ 70 island 19–215. That island stops before the C-terminal end of the Earl alignment window 28–251.
 
-Recommended overlay core if KSHV is priority: ORF46 **19–255**, the Earl crystal construct start through the GK18 C-terminus. Label 19 as the 5NNH / 5NNU construct start. Current pipeline core is EBV 27–255.
+Recommended overlay core if KSHV is priority: ORF46 **19–255**, the Earl crystal construct start through the GK18 C-terminus. Label 19 as the 5NNH / 5NNU construct start. Current pipeline core is EBV 26–255.
 
 Numbering note: Earl et al. 2018 call the conserved leucine-loop stretch H213–L217, the doorstop L217, the orphan-flip leucine L220, and the extension G222–R229. GK18 F5HFA1 has HPSPL at 210–214, and GK18 residue 220 is Arg, so Earl L220 is not GK18 residue 220. Morgens et al. 2022 mutated H210L. This file keeps Earl’s published numbers in the Earl sentences and uses GK18 numbers for the catalog sequence. The offset is recorded and is not resolved here.
 
