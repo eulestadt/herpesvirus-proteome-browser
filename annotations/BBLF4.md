@@ -38,7 +38,7 @@ Published EBV facts, not a domain crystal:
 - Yokoyama et al. 1999: BBLF4, BSLF1, and BBLF2/3 co-precipitate from induced B95-8 cells and from insect cells; each pair interacts. The paper states that BBLF4 possesses the six conserved SF1 helicase motifs and cites unpublished alignment, without residue numbers.
 - Fujii et al. 2000: BALF5, not BMRF1, contacts the BBLF4–BSLF1–BBLF2/3 complex; each of the three subunits contacts BALF5. DOI 10.1128/JVI.74.6.2550-2557.2000.
 - Liao, Wu & Hayward 2001: GFP-BBLF4 is cytoplasmic alone; Zta moves it into the nucleus. The BBLF4 contact maps to Zta residues 22–86. DOI 10.1128/JVI.75.18.8792-8802.2001.
-- Thierry et al. 2015: recombinant 1:1:1 complex has ATPase activity strongly stimulated by ssDNA. No BBLF4 residue map. DOI 10.1007/s11262-015-1233-6.
+- Thierry et al. 2015: recombinant 1:1:1 complex has ATPase activity strongly stimulated by ssDNA. Free BBLF4 showed no significant ATPase activity. No BBLF4 residue map. DOI 10.1007/s11262-015-1233-6.
 - UniProt P03214 binding site 72–79, HAMAP ATP site. B95-8 sequence 72–79 is GTAGAGKS. No EBV paper read here mutated K78.
 
 Pipeline core 13–809 is the MSA map of HSV-1 UL5 33–882, labeled homolog structure map, not an EBV crystal.

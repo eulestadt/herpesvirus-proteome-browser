@@ -28,7 +28,9 @@ MSA: EBV–KSHV 23.5% id / 41.3% sim, n=600; EBV–HSV 21.6% id / 33.7% sim, n=5
 
 ## Domain / core cut
 
-No published residue-level domain cut of BBLF2/3. UniProt P30118 has no PDB cross-reference. Pipeline fit is null. Models are not overlaid. The strain-17 UL8 model is shown as an unfitted homolog ribbon.
+No published mutational domain cut of BBLF2/3. UniProt P30118 has no PDB cross-reference. Pipeline fit is null. Models are not overlaid. The strain-17 UL8 model is shown as an unfitted homolog ribbon.
+
+Thierry et al. 2015 Fig. 5 marked four conserved alignment motifs on BBLF2/3: motif 1 residues 240–250, motif 2 residues 270–310, motif 3 residues 350–360, and motif 4 residues 620–640. Catalog sequence at those windows is KILEPAGGFES, IYASCYANHRG inside 270–310, LGLDARSGQRR, and RFWALPRAWLQRLRR. The paper did not mutate those windows. Motif 4 was predicted to be rather disordered. DOI 10.1007/s11262-015-1233-6.
 
 Published EBV observations that are not residue cuts:
 
@@ -54,12 +56,20 @@ None. Do not seat HSV-1 helicase-primase inhibitors or Zn on BBLF2.
 | --- | --- | --- | --- |
 | chain | 1–709 | Full BBLF2/3 chain | literature |
 | disordered | 141–176 | Disordered region | uniprot |
+| motif1 | 240–250 | Thierry et al. 2015 motif 1 | literature |
+| motif2 | 270–310 | Thierry et al. 2015 motif 2 | literature |
+| motif3 | 350–360 | Thierry et al. 2015 motif 3 | literature |
+| motif4 | 620–640 | Thierry et al. 2015 motif 4 | literature |
 
 ### chain 1–709
 
 function: Fixman, Hayward & Hayward 1992 and 1995: spliced BBLF2/3 is required for oriLyt replication and is not a UL9-like origin-binding protein. Yokoyama et al. 1999: co-assembly with BBLF4 and BSLF1. Gao et al. 1998: Zta relocalizes the BSLF1–BBLF2/3 subcomplex. Fujii et al. 2000: contact with BALF5. Liao, Huang, Fixman & Hayward 2005: origin tethering through ZBRK1 and KAP-1. Thierry et al. 2015: monomeric SAXS envelope compatible with a B-family polymerase shape. No published EBV residue domain cut.
 
 homologNote: HSV-1 UL8 cryo-EM shows a polymerase-like fold (Yao et al. 2025; Baranovskiy et al. 2025). That fold is HSV-1 evidence. Thierry et al. 2015 SAXS is the EBV low-resolution envelope. Wu et al. 2001: KSHV ORF40/41 shares over 20% identity with BBLF2/3.
+
+### motif1–motif4
+
+function: Thierry et al. 2015 Fig. 5 named these BBLF2/3 windows from a herpesvirus alignment and did not mutate them. HSV UL8 mutants A23 and A49 were noted by that paper as mapping into motif 1 and motif 4; those mutant numbers are HSV.
 
 ### disordered 141–176
 

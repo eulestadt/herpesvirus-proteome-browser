@@ -30,7 +30,7 @@ Published EBV facts:
 - Fujii et al. 2000: BSLF1 contacts BALF5.
 - Thierry et al. 2015: BSLF1 is the primase subunit of the 1:1:1 complex. Individual BSLF1 was insoluble in that expression system.
 - Sompallae et al. 2008: GST-BSLF1 cleaved Ub-GFP and Ub-AMC. C819A reduced Ub-AMC hydrolysis; C824A alone did not; the C819A/C824A double mutant decreased further. C462A had no effect. The paper writes DxD motif aa 481–498 and zinc finger aa 782–829. B95-8 sequence 481–498 is EQLFVSRHEYFNPRLPVC and does not contain DLD. Residues 503–505 are DLD. The paper did not assay primase activity of the cysteine mutants. DOI 10.1128/JVI.01113-08. PMID 18715931.
-- UniProt P03193 HAMAP: sites 503 and 505 essential for primase activity; zinc finger 786–824 CHC2-type. MobiDB disordered 848–874. Sequence at 503 and 505 is D and D. No EBV paper read here mutated D503 or D505.
+- UniProt P03193 HAMAP: sites 503 and 505 essential for primase activity; zinc finger 786–824 CHC2-type. MobiDB disordered 848–874. Sequence at 503 and 505 is D and D. No EBV paper read here mutated D503 or D505. Thierry et al. 2015 measured the complex and did not mutate BSLF1 D503 or D505. The C-terminal disordered window 848–874 has no published EBV point mutant.
 
 HSV-1 UL52 domain cuts from Baranovskiy et al. 2025 are HSV biology. MSA maps are alignment output, not EBV paper cuts.
 

@@ -8,6 +8,60 @@ export type Citation = {
 
 export const CITATIONS: Citation[] = [
   {
+    id: "gong-1987",
+    patterns: ["Gong et al. 1987", "Gong 1987"],
+    full: "Gong M, Ooka T, Matsuo T, Kieff E. Epstein-Barr virus glycoprotein homologous to herpes simplex virus gB. J Virol. 1987;61:499–508.",
+    doi: "10.1128/jvi.61.2.499-508.1987",
+  },
+  {
+    id: "mou-2026",
+    patterns: ["Mou et al. 2026", "Mou 2026"],
+    full: "Mou Z, Wang S, Swanback L, Pan Y, Tsai T, Ji P, Su J, Sahoo B, Dai X. The native conformational landscape and priming mechanism of herpes simplex virus glycoprotein B. Sci Adv. 2026;12:eaed8023.",
+    doi: "10.1126/sciadv.aed8023",
+  },
+  {
+    id: "stampfer-2010",
+    patterns: ["Stampfer, Lou, Cohen, Eisenberg & Heldwein 2010", "Stampfer, Lou, Cohen, Eisenberg and Heldwein 2010", "Stampfer et al. 2010", "Stampfer 2010"],
+    full: "Stampfer SD, Lou H, Cohen GH, Eisenberg RJ, Heldwein EE. Structural basis of local, pH-dependent conformational changes in glycoprotein B from herpes simplex virus type 1. J Virol. 2010;84:12924–12933.",
+    doi: "10.1128/JVI.01750-10",
+  },
+  {
+    id: "vitu-2013",
+    patterns: ["Vitu, Sharma, Stampfer & Heldwein 2013", "Vitu, Sharma, Stampfer and Heldwein 2013", "Vitu et al. 2013", "Vitu 2013"],
+    full: "Vitu E, Sharma S, Stampfer SD, Heldwein EE. Extensive mutagenesis of the HSV-1 gB ectodomain reveals remarkable stability of its postfusion form. J Mol Biol. 2013;425:2056–2071.",
+    doi: "10.1016/j.jmb.2013.03.001",
+  },
+  {
+    id: "muylaert-2012",
+    patterns: ["Muylaert et al. 2012", "Muylaert 2012"],
+    full: "Muylaert I, Zhao Z, Andersson T, Elias P. Identification of conserved amino acids in the herpes simplex virus type 1 UL8 protein required for DNA synthesis and UL52 primase interaction in the virus replisome. J Biol Chem. 2012;287:33142–33152.",
+    doi: "10.1074/jbc.M112.356782",
+  },
+  {
+    id: "barnard-1997",
+    patterns: ["Barnard, Brown & Stow 1997", "Barnard, Brown and Stow 1997", "Barnard et al. 1997", "Barnard 1997"],
+    full: "Barnard EC, Brown G, Stow ND. Deletion mutants of the herpes simplex virus type 1 UL8 protein: effect on DNA synthesis and ability to interact with and influence the intracellular localization of the UL5 and UL52 proteins. Virology. 1997;237:97–106.",
+    doi: "10.1006/viro.1997.8763",
+  },
+  {
+    id: "bai-2019",
+    patterns: ["Bai et al. 2019", "Bai 2019"],
+    full: "Bai L, Dong J, Liu Z, Rao Y, Feng P, Lan K. Viperin catalyzes methionine oxidation to promote protein expression and function of helicases. Sci Adv. 2019;5:eaax1031.",
+    doi: "10.1126/sciadv.aax1031",
+  },
+  {
+    id: "graves-woodward-1997",
+    patterns: ["Graves-Woodward et al. 1997", "Graves-Woodward 1997"],
+    full: "Graves-Woodward KL, Gottlieb J, Challberg MD, Weller SK. Biochemical analyses of mutations in the HSV-1 helicase-primase that alter ATP hydrolysis, DNA unwinding, and coupling between hydrolysis and unwinding. J Biol Chem. 1997;272:4623–4630.",
+    doi: "10.1074/jbc.272.7.4623",
+  },
+  {
+    id: "sjoberg-1985",
+    patterns: ["Sjöberg et al. 1985", "Sjoberg et al. 1985", "Sjöberg 1985", "Sjoberg 1985"],
+    full: "Sjöberg BM, Eklund H, Fuchs JA, Carlson J, Standart NM, Ruderman JV, Bray SJ, Hunt T. Identification of the stable free radical tyrosine residue in ribonucleotide reductase. FEBS Lett. 1985;183:99–102.",
+    doi: "10.1016/0014-5793(85)80962-5",
+  },
+  {
     id: "munoz-fontela-2003",
     patterns: ["Muñoz-Fontela et al. 2003", "Munoz-Fontela et al. 2003", "Muñoz-Fontela 2003", "Munoz-Fontela 2003"],
     full: "Muñoz-Fontela C, Rodríguez E, Nombela C, Arroyo J, Rivas C. Characterization of the bipartite nuclear localization signal of protein LANA2 from Kaposi's sarcoma-associated herpesvirus. Biochem J. 2003;374:545–550.",
