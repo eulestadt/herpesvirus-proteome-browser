@@ -63,9 +63,9 @@ Published experimental cuts other than the structure papers:
 
 Computational / pipeline cut, not a paper domain boundary:
 
-- Pipeline `fit.json` uses core 849–1077 from a pLDDT island (`coreSource: plddt_island`). That window sits inside the published upper domain and is not a Liu 2020 or Li 2020 domain bound.
+- Pipeline `fit.json` uses core 484–1042, the Liu et al. 2020 upper domain. The previous 849–1077 window was a pLDDT island.
 
-Recommended overlay core for a later rebuild (annotation only; this job does not rewrite PDBs): EBV 484–1042, labeled Liu et al. 2020 upper domain. If the pipeline keeps 849–1077, the fit note must say pLDDT island, not paper cut.
+Live overlay core is EBV 484–1042, labeled Liu et al. 2020 upper domain. The previous 849–1077 window was a pLDDT island.
 
 ## Ligands
 
@@ -147,7 +147,7 @@ homologNote: MSA pairs EBV 411–483 with KSHV 406–477 and HSV 408–485. Dai 
 
 ### upper 484–1042 — Upper domain
 
-function: Liu et al. 2020 upper domain is 484–1042. Li et al. 2020 use 487–1043. Liu et al. 2020: SCP binds the upper domain; the SCP stem helix inserts into a major groove and the bridging helix into a minor groove of the neighbouring MCP. Li et al. 2020: hexon SCP middle helix 36–60 binds one MCP groove. Pipeline pLDDT core 849–1077 overlaps this domain and the following Johnson-fold segment. No EBV upper-domain point mutant was read.
+function: Liu et al. 2020 upper domain is 484–1042. Li et al. 2020 use 487–1043. Liu et al. 2020: SCP binds the upper domain; the SCP stem helix inserts into a major groove and the bridging helix into a minor groove of the neighbouring MCP. Li et al. 2020: hexon SCP middle helix 36–60 binds one MCP groove. Live overlay core 484–1042 is this upper domain. No EBV upper-domain point mutant was read.
 
 homologNote: MSA pairs EBV 484–1042 with KSHV 478–1036 (n=559) and HSV 486–1048 (n=528). Dai et al. 2018 expressed KSHV MCPud 478–1033 and mapped SCP binding; KSHV helix 763–778 borders the SCP groove, whereas HSV-1 767–781 is a loop. Bowman et al. 2003 crystallized HSV-1 VP5ud 451–1054 (PDB 1NO7). Those constructs are homolog papers.
 
@@ -178,7 +178,7 @@ UniProt P03226 FUNCTION: self-assembles into a T=16 capsid of 150 hexons and 12 
 - Liu et al. 2020 and Li et al. 2020 domain bounds differ by a few residues. Section table follows Liu 2020.
 - UniProt P03226 has no domain or mutagenesis features.
 - No published EBV BcLF1 point-mutant paper was read.
-- Pipeline core 849–1077 is a pLDDT island, not a paper cut.
+- Pipeline core 484–1042 is the Liu et al. 2020 upper domain. HSV overlay n = 0.
 - HSV-1 strain 17 AlphaFold PDB is missing from this repo (`proteins.hsv.pdb` empty). Strain 17 experimental coverage on UniProt P06491 is only 1NO7 (upper domain). Full HSV-1 capsid PDB 6CGR maps to UniProt G8HBD2, not P06491.
 - KSHV capsid PDB 6B43 maps MCP to UniProt D0UZN7, not catalog Q2HRA7. Catalog Q2HRA7 PDBs are 6PPB, 6PPD, and 6PPH.
 - Wang et al. 2015 full author list was taken from the Crossref/PMC record; the DOI is 10.1128/jvi.01114-15.

@@ -29,7 +29,7 @@ Published EBV cuts:
 - Tomkinson & Kieff 1992: EBNA-3B is not important for lymphocyte infection or growth transformation in vitro. DOI 10.1128/jvi.66.5.2893-2903.1992
 - Petti et al. 1990: subnuclear localization and phosphorylation of latent nuclear proteins, including EBNA3B. DOI 10.1016/0042-6822(90)90027-o
 
-**Recommended overlay core:** none. Current trio JSON `fit.core` is `[230, 290]`, a pLDDT island, with note that models are not overlaid. That island is not a published EBNA4 domain cut. This pass does not rewrite that JSON.
+**Recommended overlay core:** none. Current trio JSON `fit` is null. Models are not overlaid. This pass does not rewrite that JSON.
 
 ## Ligands
 
@@ -58,7 +58,7 @@ EBNA-3B binds RBPJ (Robertson 1996) and is dispensable for in vitro B-cell trans
 
 - Thinner functional literature than EBNA3A or EBNA3C.
 - No full-length structure.
-- Pipeline pLDDT island 230–290 is not a literature core.
+- Trio JSON `fit` is null. Models are not overlaid.
 - Distinct from EBNA3 and EBNA6.
 
 ## Citations

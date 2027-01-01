@@ -31,7 +31,7 @@ Published EBV cuts on P03204:
 - Banerjee et al. 2014: PIM1 interaction; UniProt region 130–159. DOI 10.1371/journal.ppat.1004304
 - Tomkinson et al. 1993: EBNA-3C essential for transformation. DOI 10.1128/jvi.67.4.2014-2025.1993
 
-**Recommended overlay core:** none. Current trio JSON `fit.core` is `[234, 312]`, a pLDDT island. Not a published domain cut. This pass does not rewrite that JSON.
+**Recommended overlay core:** none. Current trio JSON `fit` is null. Not a published domain cut. This pass does not rewrite that JSON.
 
 ## Ligands
 
@@ -69,7 +69,7 @@ EBNA-3C is required for LCL outgrowth (Tomkinson 1993). It binds RBPJ (Robertson
 
 - No full-length structure.
 - W227 claim is recorded with incomplete primary-paper remapping in this pass.
-- Pipeline pLDDT island 234–312 is not a literature core.
+- Trio JSON `fit` is null.
 - Distinct from EBNA3 and EBNA4.
 
 ## Citations
