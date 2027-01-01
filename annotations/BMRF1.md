@@ -72,7 +72,7 @@ Zhang et al. 1999: residues 378–404 are required for transactivation and nucle
 
 UniProt P03191: region 1–300 homodimerization, DNA binding, and processivity (Murayama 2009); region 301–404 transcriptional activation (Zhang 1999); disordered 302–404 (MobiDB-lite).
 
-**Recommended overlay core for this trio:** EBV BMRF1 **1–299** (Murayama N- and C-terminal subdomains). Leave out the C-terminal tail 300–404. The current pipeline core on EBV BMRF1 **120–298** is a pLDDT island (`coreSource: plddt_island` in `pipeline/work/BMRF1/fit.json`), not this published cut. Current HSV fit has n = 0 and an empty HSV PDB path in `BMRF1.json`.
+**Recommended overlay core for this trio:** EBV BMRF1 **1–299** (Murayama N- and C-terminal subdomains). Leave out the C-terminal tail 300–404. Live pipeline core is EBV BMRF1 **1–299**, the Murayama processivity-factor fold. Current HSV fit has n = 0 and an empty HSV PDB path in `BMRF1.json`.
 
 ## Sections (EBV BMRF1 numbering)
 
@@ -173,7 +173,7 @@ RCSB UniProt search for P03191 returned only 2Z0L. No EBV BALF5–BMRF1 holoenzy
 - Salamun et al. 2019 calls the proline mutant P394A; UniProt and the B95-8 sequence place proline at 393. Both numbers are recorded.
 - Kiehl & Dorsky 1995 abstract and results use slightly different central-region bounds (194–217, 194–236, 194–238). All three phrases appear in the paper extract.
 - Chen, Lin & Ricciardi 2004 full text was not re-read; dimerization bounds 1–21 and 277–304 are from the Crossref/PubMed abstract and from Chen, Ciustea & Ricciardi 2005, which cites the 2004 paper.
-- Current pipeline core 120–298 and HSV fit n = 0 are annotation/pipeline gaps, not literature cuts.
+- Live pipeline core is 1–299. HSV fit n = 0.
 - InterPro IPR007013 / Pfam PF04929 are on UniProt P03191; residue ranges were not retrieved. Domain cuts above are from papers, not from Pfam.
 - Makhov et al. 2004 reported six-subunit rings by negative-stain EM. Murayama 2009 found dimers in solution and a tetrameric ring in the crystal. The physiological oligomer on DNA remains unsettled in the papers read here.
 - Paladino et al. 2014 (G1/S arrest) was not re-read beyond the UniProt citation.

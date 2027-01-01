@@ -28,7 +28,7 @@ Literature comparison, not a catalog edge:
 
 HSV-1 VP16 is UL48, catalog-unique, and is not a BLRF2 homolog.
 
-Current trio JSON: one EBV chain; pipeline pLDDT island 59–122; note “No shared globular core — models are not overlaid.” This pass does not rewrite JSON or PDBs.
+Current trio JSON: one EBV chain; `fit` is null. This pass does not rewrite JSON or PDBs.
 
 ## Published domain / core cut
 
@@ -40,7 +40,7 @@ Hara et al. 2022: BLRF2 knockout lowers infectious titer without blocking DNA re
 
 UniProt: coiled coil 12–43; disordered 118–162. Those UniProt bounds are not the Duarte 66–122 dimerization cut.
 
-**Recommended overlay core:** none. Catalog `hasCore` is false. Pipeline island 59–122 overlaps the Duarte dimerization window but is a pLDDT island, not a BLRF2 crystal.
+**Recommended overlay core:** none. Catalog `hasCore` is false. Live trio JSON `fit` is null.
 
 ## Sections (EBV BLRF2 numbering)
 

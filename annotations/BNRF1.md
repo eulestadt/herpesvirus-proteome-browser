@@ -26,7 +26,7 @@ Literature comparison, not a catalog edge:
 
 Why the overlay call stays none: the catalog does not list the edge, and this pass does not invent homolog edges. HSV-1 has no BNRF1 ortholog in ViralZone or the catalog. Do not overlay ORF75 or any HSV tegument protein on BNRF1.
 
-Current trio JSON `BNRF1.json`: one EBV chain; `fit.core` `[1035, 1288]` with note “No shared globular core — models are not overlaid.” That window is a pLDDT island, not a published domain cut. This pass does not rewrite that JSON or any PDB.
+Current trio JSON `BNRF1.json`: one EBV chain; `fit` is null. Models are not overlaid. This pass does not rewrite that JSON or any PDB.
 
 ## Published domain / core cut
 
@@ -41,7 +41,7 @@ Published experimental cuts on BNRF1:
 
 Strain note: 5KDM BNRF1 chain is UniProt Q1HVJ0, EBV strain AG876, not B95-8 P03179. Pairwise comparison of the two 1318-aa sequences: eight substitutions, including B95-8 S587 versus AG876 R587, inside the DID. Contact residues named by Huang et al. 2016 (Y390, P460, K461, G462, V546, L548, D568, D569) are identical in both sequences. Modeled Cα on 5KDM chain D: 383–400, 413–480, 488–581. UniProt P03179 has no PDB cross-reference; RCSB search by P03179 returned no hit; PDBe maps 5KDM to Q1HVJ0.
 
-Pipeline pLDDT island 1035–1288 is not a published BNRF1 domain. Recommended overlay core: none, until a catalog homolog edge exists. The only experimental globular fragment is the DID, approximately 381–599.
+Live trio JSON `fit` is null. Residues 1035–1288 are not a published BNRF1 domain. Recommended overlay core: none, until a catalog homolog edge exists. The only experimental globular fragment is the DID, approximately 381–599.
 
 ## Ligands
 
@@ -112,7 +112,7 @@ homologNote: No catalog homolog. FGARAT homology is shared with ORF75 (Tsai 2011
 
 ### cfrag 1035–1288 — C-terminal high-pLDDT island
 
-function: Pipeline pLDDT island only. No published BNRF1 point mutant in 1035–1288 was read here. Confidence `predicted`. Function copy: unstudied stretch at literature grain; the island is a computational observation, not a named motif.
+function: Computational high-pLDDT stretch only. No published BNRF1 point mutant in 1035–1288 was read here. Confidence `predicted`. Function copy: unstudied stretch at literature grain; the island is a computational observation, not a named motif.
 
 homologNote: No catalog homolog.
 
@@ -131,7 +131,7 @@ BNRF1 is the EBV major tegument protein. Feederle et al. 2006: required for effi
 - Catalog homolog call is none. ViralZone and several papers call KSHV ORF75 the gamma homolog. This pass records that disagreement and does not add an overlay edge.
 - 5KDM is AG876 Q1HVJ0, not B95-8 P03179. Eight substitutions distinguish the chains.
 - No experimental structure of full-length BNRF1. RCSB / PDBe / UniProt P03179 list no PDB.
-- Pipeline core 1035–1288 is a pLDDT island on a singleton chain that is not overlaid.
+- Trio JSON `fit` is null on a singleton chain that is not overlaid.
 - Yiu 2022 SMC5/6 contact residues were not mapped in this pass.
 - FGARAT enzymatic inactivity is a Tsai 2011 statement about orthologues; no BNRF1 active-site mutant was read here.
 - Current trio JSON is a single predicted segment. This file does not rewrite `public/data/trios/BNRF1.json`.

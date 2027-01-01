@@ -32,7 +32,7 @@ MAFFT of this trio (`pipeline/work/BMLF1/msa.afa`):
 | BMLF1 vs UL54 | 28.4% | 43.7% | 430 |
 | ORF57 vs UL54 | 18.5% | 31.1% | 399 |
 
-Current trio JSON `BMLF1.json`: `fit.core` is `[207, 463]` with KSHV n=208, RMSD 1.46 Å, and HSV n=0. That window is a pipeline core, not a published EBV crystal cut. This pass does not rewrite that JSON or any PDB.
+Current trio JSON `BMLF1.json`: `fit.core` is `[207, 478]` with KSHV n=218, RMSD 1.45 Å, and HSV n=92, RMSD 2.12 Å. That window is the MSA map of the crystallized ICP27-family C-terminal body, not a published EBV crystal cut. This pass does not rewrite that JSON or any PDB.
 
 ## Published domain / core cut
 
@@ -47,7 +47,7 @@ Published EBV cuts on Q04360:
 
 Sequence on Q04360: KR1 is KRRR at 127–130; KR2 is KRR at 143–145.
 
-**Recommended overlay core:** the C-terminal folded ICP27-family body, not the current pLDDT window alone. HSV UL54 C-terminal crystals start near 241 (PDB 4YXP, 5BQK). KSHV ORF57 crystals cover 168–455 (PDB 5ZB1, 5ZB3). Those are homolog structures. A later rebuild should justify any EBV core against those homolog cuts and against the EBV N-terminal NES/NLS papers. Do not treat 207–463 as a literature domain boundary.
+**Recommended overlay core:** the C-terminal folded ICP27-family body. Live overlay core is 207–478. HSV UL54 C-terminal crystals start near 241 (PDB 4YXP, 5BQK). KSHV ORF57 crystals cover 168–455 (PDB 5ZB1, 5ZB3). Those are homolog structures. A later rebuild should justify any EBV core against those homolog cuts and against the EBV N-terminal NES/NLS papers. Do not treat 207–478 as a literature domain boundary.
 
 ## Ligands
 
@@ -105,7 +105,7 @@ BMLF1 / SM / EB2 exports unspliced viral mRNA (Farjot et al. 2000; Ruvolo et al.
 
 - No BMLF1 crystal or cryo-EM structure.
 - CHC2 zinc-finger bounds and zinc ligands are UniProt similarity to HSV-1 ICP27.
-- Current pipeline core 207–463 is not a published EBV cut. HSV overlay n = 0.
+- Current pipeline core 207–478 is the homolog-map of the crystallized ICP27-family C-terminal body. HSV overlay n = 92, RMSD 2.12 Å.
 - Chen 2001 NES assignment and Hiriart 2003 REF reassignment are both recorded.
 - Exact RNA-binding arginine residues from Hiriart 2003 were not remapped residue-by-residue in this pass.
 
