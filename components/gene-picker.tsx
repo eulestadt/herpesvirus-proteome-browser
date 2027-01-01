@@ -7,6 +7,11 @@ import {
   PopoverContent,
   PopoverTrigger,
 } from "@/components/ui/popover";
+import {
+  Tooltip,
+  TooltipContent,
+  TooltipTrigger,
+} from "@/components/ui/tooltip";
 import { PROTEIN_COLORS } from "@/lib/colors";
 import { homologChip, searchGenes, VIRUS_LABEL } from "@/lib/catalog";
 import type { Catalog, CatalogGene, VirusId } from "@/lib/types";
@@ -18,6 +23,8 @@ type Props = {
   gene: CatalogGene;
   priority: VirusId;
   visible: Record<VirusId, boolean>;
+  /** True when that virus has a non-empty overlay PDB path. Omit while trio data is unknown. */
+  modelPresent?: Partial<Record<VirusId, boolean>>;
   onPriority: (priority: VirusId) => void;
   onGene: (gene: CatalogGene) => void;
   onToggleChain: (virus: VirusId) => void;
@@ -28,6 +35,7 @@ export function GenePicker({
   gene,
   priority,
   visible,
+  modelPresent,
   onPriority,
   onGene,
   onToggleChain,
@@ -159,6 +167,27 @@ export function GenePicker({
               >
                 {VIRUS_LABEL[virus]} —
               </span>
+            );
+          }
+          const hasModel = modelPresent ? Boolean(modelPresent[virus]) : true;
+          if (!hasModel) {
+            return (
+              <Tooltip key={virus}>
+                <TooltipTrigger
+                  delay={250}
+                  render={
+                    <span
+                      className="inline-flex cursor-not-allowed rounded-md px-1.5 py-0.5 font-mono text-[10px] text-muted-foreground ring-1 ring-dashed ring-foreground/20"
+                      aria-disabled="true"
+                    />
+                  }
+                >
+                  {VIRUS_LABEL[virus]} {chip} · no model
+                </TooltipTrigger>
+                <TooltipContent side="bottom" className="max-w-xs text-left">
+                  {VIRUS_LABEL[virus]} {chip} is a catalog homolog. This trio has no overlay PDB for that chain.
+                </TooltipContent>
+              </Tooltip>
             );
           }
           const on = visible[virus];

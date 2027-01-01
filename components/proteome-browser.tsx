@@ -280,17 +280,29 @@ export function ProteomeBrowser() {
     );
   }
 
+  const modelPresent = data
+    ? {
+        ebv: Boolean(data.proteins.ebv?.pdb),
+        kshv: Boolean(data.proteins.kshv?.pdb),
+        hsv: Boolean(data.proteins.hsv?.pdb),
+      }
+    : trioMissing
+      ? { ebv: false, kshv: false, hsv: false }
+      : undefined;
+
   const picker = (
     <GenePicker
       catalog={catalog}
       gene={gene}
       priority={priority}
       visible={visibleProteins}
+      modelPresent={modelPresent}
       onPriority={(next) => setQuery(gene.id, next)}
       onGene={(next: CatalogGene) => setQuery(next.id, next.virus)}
-      onToggleChain={(virus) =>
-        setVisibleProteins((prev) => ({ ...prev, [virus]: !prev[virus] }))
-      }
+      onToggleChain={(virus) => {
+        if (modelPresent && !modelPresent[virus]) return;
+        setVisibleProteins((prev) => ({ ...prev, [virus]: !prev[virus] }));
+      }}
     />
   );
 
