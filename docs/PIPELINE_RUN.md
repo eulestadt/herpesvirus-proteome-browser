@@ -27,7 +27,7 @@ Core EBV 291–561, 3.5 Å iterative cutoff. Ligands: 1KIM thymidine, 1VTK ADP.
 
 ## HSV-1 AlphaFold gap
 
-HSV-1 strain-17 Swiss-Prot accessions currently **404** on the EBI prediction API. Unlocked overlays are EBV→KSHV only. MSA still includes the HSV sequence when a homolog exists. HSV-unique genes have trio JSON and no `priority.pdb`.
+**Superseded opening note (2026-12-28).** At the first pipeline run, HSV-1 strain-17 Swiss-Prot accessions returned **404** on the EBI prediction API, unlocked overlays were EBV→KSHV only, and HSV-unique genes had trio JSON and no `priority.pdb`. That gap is not the current state. Live HSV land, empty-PDB list, UL42 unfitted ribbon, and RS1 unique land are in **Current status** below. Historical ingest notes later in this file keep the dated counts from each land.
 
 ## Short UniProt FASTA
 
@@ -35,53 +35,61 @@ Nine genes failed on the first pass because their FASTA files are 165–199 byte
 
 ## Structural overlays (iterative 3.5 Å Cα Kabsch)
 
-Cores are pLDDT islands (median ≥ 70, length ≥ 60) except locked BXLF1 (literature 291–561). Function strings on unlocked trios are **empty**.
+**Superseded opening note.** The first-run table used pLDDT islands (median ≥ 70, length ≥ 60) except locked BXLF1, and function strings on unlocked trios were empty. Live cores, Kabsch n, and RMSD below are read from current trio JSON. Function strings on all 171 trios are non-empty. Remaining overlay windows whose live `fit.note` still says the current window is a pLDDT island: BALF3 543–636, BBRF3 114–294, BGLF2 7–186, BGLF4 37–425, BXRF1 104–196, BaRF1 4–275.
+
+Live overlay cores. Envelope windows that store one contiguous `fit.core` pair are marked. BDLF1 Kabsch set is 1–191 and 282–299. BMRF1 HSV n is 0 because the UL42 literature-core overlay failed; the displayed HSV chain is the unfitted ribbon.
 
 | Trio | Core (priority) | Source | KSHV n | KSHV RMSD (Å) | HSV n | HSV RMSD (Å) |
 | --- | --- | --- | ---: | ---: | ---: | ---: |
 | BXLF1 | 291–561 | literature | 263 | 0.93 | 170 | 1.44 |
-| BALF2 | 9–351 | pLDDT island | 309 | 0.87 | — | — |
-| BALF3 | 543–636 | pLDDT island | 90 | 0.52 | — | — |
-| BALF4 | 477–622 | pLDDT island | 145 | 0.73 | — | — |
-| BALF5 | 179–417 | pLDDT island | 236 | 0.86 | — | — |
-| BBLF4 | 569–670 | pLDDT island | 99 | 0.65 | — | — |
-| BBRF1 | 477–574 | pLDDT island | 96 | 0.83 | — | — |
-| BBRF2 | 23–232 | pLDDT island | 172 | 0.94 | — | — |
-| BBRF3 | 114–294 | pLDDT island | 181 | 0.57 | — | — |
-| BDLF1 | 2–230 | pLDDT island | 214 | 1.01 | — | — |
-| BFLF1 | 44–211 | pLDDT island | 162 | 0.98 | — | — |
-| BFLF2 | 154–277 | pLDDT island | 113 | 0.72 | — | — |
-| BFRF1 | 27–101 | pLDDT island | 73 | 0.91 | — | — |
+| BALF2 | 9–981 | literature NTD | 876 | 1.10 | 612 | 1.74 |
+| BALF3 | 543–636 | pLDDT island | 90 | 0.52 | 88 | 1.24 |
+| BALF4 | 42–679 | 3FVC modeled envelope | 337 | 1.30 | 306 | 1.55 |
+| BALF5 | 88–1013 | literature / UL30 MSA map | 870 | 1.12 | 710 | 1.54 |
+| BBLF4 | 13–809 | homolog map | 705 | 1.15 | 604 | 1.42 |
+| BBRF1 | 18–571 | 7BQT modeled envelope | 345 | 1.11 | 304 | 1.56 |
+| BBRF2 | 17–277 | 6LQN modeled envelope | 204 | 1.00 | 114 | 1.78 |
+| BBRF3 | 114–294 | pLDDT island | 181 | 0.57 | 125 | 1.49 |
+| BDLF1 | 1–191 | literature clamp plus trunk | 208 | 0.87 | 141 | 1.68 |
+| BFLF1 | 44–525 | 6XFA modeled envelope | 388 | 1.10 | 289 | 1.69 |
+| BFLF2 | 77–318 | 7T7I modeled | 206 | 1.04 | 165 | 1.38 |
+| BFRF1 | 1–194 | 7T7I modeled NEC2 | 157 | 1.21 | 76 | 1.40 |
+| BGLF1 | 1–504 | 7BQX modeled envelope | 196 | 2.17 | 68 | 1.16 |
 | BGLF2 | 7–186 | pLDDT island | 140 | 1.20 | 66 | 1.59 |
-| BGLF4 | 37–425 | pLDDT island | 330 | 1.16 | — | — |
-| BGLF5 | 184–372 | pLDDT island | 180 | 0.76 | — | — |
-| BGRF1 | 524–628 | pLDDT island | 105 | 0.40 | — | — |
-| BKRF3 | 27–255 | pLDDT island | 226 | 0.56 | — | — |
-| BLLF3 | 3–223 | pLDDT island | 203 | 1.17 | — | — |
-| BMLF1 | 207–463 | pLDDT island | 208 | 1.46 | — | — |
-| BMRF1 | 120–298 | pLDDT island | 135 | 1.38 | — | — |
-| BOLF1 | 836–936 | pLDDT island | 83 | 1.50 | — | — |
-| BORF1 | 163–238 | pLDDT island | 69 | 0.87 | — | — |
-| BORF2 | 62–422 | pLDDT island | 329 | 0.82 | — | — |
-| BRLF1 | 162–230 | pLDDT island | 50 | 1.03 | — | — |
-| BSLF1 | 125–298 | pLDDT island | 158 | 0.96 | — | — |
+| BGLF4 | 37–425 | pLDDT island | 330 | 1.16 | 162 | 1.51 |
+| BGLF5 | 7–466 | literature crystal body | 409 | 1.23 | 257 | 1.38 |
+| BGRF1 | 24–685 | homolog map | 338 | 1.81 | 262 | 1.25 |
+| BKRF2 | 24–131 | literature gL | 85 | 1.13 | 6 | 1.32 |
+| BKRF3 | 26–255 | 2J8X modeled | 226 | 0.56 | — | — |
+| BLLF3 | 4–256 | literature crystal | 225 | 1.22 | 119 | 1.54 |
+| BMLF1 | 207–478 | homolog map | 218 | 1.45 | 92 | 2.12 |
+| BMRF1 | 1–299 | literature | 230 | 1.30 | — | — |
+| BOLF1 | 18–544 | homolog map | 236 | 2.00 | 44 | 2.07 |
+| BORF1 | 89–228 | literature trunk | 119 | 0.91 | 55 | 1.21 |
+| BORF2 | 6–730 | 7RW6 modeled | 648 | 0.87 | — | — |
+| BRLF1 | 1–232 | literature | 175 | 1.33 | — | — |
+| BSLF1 | 2–835 | homolog map | 500 | 2.01 | 203 | 2.14 |
 | BVRF1 | 10–93 | literature CATC | 64 | 1.05 | 37 | 1.51 |
-| BXLF2 | 51–386 | pLDDT island | 250 | 1.69 | — | — |
-| BXRF1 | 104–196 | pLDDT island | 86 | 1.05 | — | — |
-| BaRF1 | 4–275 | pLDDT island | 272 | 0.69 | — | — |
-| BcLF1 | 849–1077 | pLDDT island | 229 | 0.71 | — | — |
+| BVRF2 | 4–235 | 1O6E modeled envelope | 208 | 1.19 | 180 | 1.47 |
+| BXLF2 | 20–672 | literature ectodomain | 447 | 1.86 | 172 | 1.69 |
+| BXRF1 | 104–196 | pLDDT island | 86 | 1.05 | 62 | 1.22 |
+| BaRF1 | 4–275 | pLDDT island | 272 | 0.69 | 263 | 0.99 |
+| BcLF1 | 484–1042 | literature upper domain | 553 | 0.69 | — | — |
 
-Homolog pairs without a ≥60-residue pLDDT island were not overlaid (`fit: null`); priority (and KSHV, when present) models are still written. ORF73 (LANA) is a KSHV singleton with its own island; it is not fitted to EBNA1.
+Homolog pairs without a shared published core stay `fit: null`; priority models are still written. BBLF2 / ORF40 / UL8 remains unfitted. ORF73 (LANA) is a KSHV singleton and is not fitted to EBNA1. EBNA1 is an EBV singleton and is not fitted to ORF73.
 
 ## Counts
+
+Live counts from this tree. The first-run counts (182 overlay/singleton PDBs, 31 KSHV overlays, 1 HSV overlay) are superseded.
 
 | Artifact | n |
 | --- | ---: |
 | Trio JSON | 171 |
-| Overlay / singleton PDBs | 182 |
+| Overlay / singleton PDBs | 245 |
 | `pipeline/work/` gene dirs | 171 |
-| KSHV overlays (n Cα > 0) | 31 |
-| HSV overlays (n Cα > 0) | 1 (locked BXLF1 only) |
+| KSHV overlays (n Cα > 0) | 34 |
+| HSV overlays (n Cα > 0) | 29 |
+| HSV catalog genes with a non-empty PDB path | 68 of 73 |
 
 ## HSV-1 ColabFold ingest — 2026-12-31 (partial)
 
@@ -246,6 +254,8 @@ Mean pLDDT is the mean of Cα B-factors. Locked BXLF1 remains KSHV 263 / 0.93 an
 
 ## HSV-1 ColabFold ingest — 2026-12-31 (UL42, overlay failed)
 
+**Superseded land note.** This dated pass left the BMRF1 HSV pdb path empty after the failed literature-core overlay. The later unfitted-ribbon land wrote `/structures/BMRF1/homolog_hsv.pdb`. Live BMRF1 still has `fit.hsv` n=0 / RMSD null. Current UL42 state is in **Current status**.
+
 HSV-1 strain-17 ColabFold 1.6.3 rank-001 model P10226 matched the catalog FASTA (488 aa, mean Cα pLDDT 62.58). Homolog edges were not changed. BXLF1 was not rebuilt. BMRF1 literature core 1–299, KSHV overlay 230 / 1.30, literature segments, citations, function text, and the literature annotation badge were kept. UL23 was not touched. US3, UL10, and the citation fix were kept.
 
 The existing BMRF1 MSA plus iterative 3.5 Å Cα Kabsch on literature core 1–299 did not produce a usable UL42 overlay. The measured iterative fit was 140 Cα / 25.17 Å, with only 1 pair under 3.5 Å. Independent raw-cache checks: window 1–148 gave 95 Cα / 21.84 Å with 0 pairs under 3.5 Å; window 20–148 gave 8 Cα / 1.84 Å; window 50–250 gave 6 Cα / 1.81 Å. Those narrower windows were not substituted for the literature core. The failed transform was discarded. `public/structures/BMRF1/homolog_hsv.pdb` was not written. The BMRF1 HSV pdb path remains empty. UL42 crystal ligands were not seated.
@@ -368,6 +378,8 @@ Mean pLDDT is the mean of Cα B-factors. Locked BXLF1 remains KSHV 263 / 0.93 an
 
 ## HSV-1 ColabFold ingest — 2026-12-31 (UL6)
 
+**Superseded land note.** This dated pass fitted UL6 on literature core 253–515 with clip 285–432 omitted (KSHV 84 / 1.35, HSV 73 / 0.75). The later BBRF1 portal-core refit moved the live core to 7BQT modeled envelope 18–571 (KSHV 345 / 1.11, HSV 304 / 1.56). Current BBRF1 numbers are in the opening overlay table and **Current status**.
+
 HSV-1 strain-17 ColabFold 1.6.3 rank-001 model P10190 was ingested onto BBRF1. The sequence matched the catalog strain-17 FASTA (676 aa, mean Cα pLDDT 70.71). Homolog edges were not changed. BXLF1 was not rebuilt. BBRF1 literature, citations, segments, function text, literature core 253–515, KSHV overlay 84 / 1.35, and the literature annotation badge were kept. Clip 285–432 stayed omitted from the Kabsch fit, matching the current BBRF1 core method. UL23 was not touched. UL26, UL12, UL32, UL25, US8, UL13, UL54, UL44, UL48, UL41, US3, ligand PDBs, and the UL42 overlay-failure note were kept. BMRF1 HSV pdb path stays empty.
 
 The existing BBRF1 MSA plus iterative 3.5 Å Cα Kabsch on literature core 253–515, with clip 285–432 omitted, produced a usable UL6 overlay: 73 Cα / 0.75 Å, with 73 pairs under 3.5 Å. The literature core was not replaced. `public/structures/BBRF1/homolog_hsv.pdb` was written.
@@ -452,7 +464,7 @@ Verified from `public/data/catalog.json` and `public/data/trios/*.json` on this 
 - Trio annotation badges: 165 `literature`, 6 `uniprot`. Uniprot-badged trios: BWRF1_A0ACM8RH28, BWRF1_A0ACM8RH29, BWRF1_A0ACM8RH30, BWRF1_A0ACM8RH31, BWRF1_A0ACM8RH32, BWRF1_A0ACM8RH33.
 - Locked BXLF1: KSHV 263 / 0.93 and HSV 170 / 1.44. Ligands: thymidine (1KIM) and ADP (1VTK). Trio JSON SHA256 `ceaa55e16c0eb8a372c642528494e14bac69655ac0b7139401ddff31ba7fd8ce`. EBNA1 and ORF73/LANA are not overlaid.
 - Overlay cores whose live `fit.note` still says the current window is a pLDDT island: BALF3 543–636 (KSHV 90 / 0.52, HSV 88 / 1.24), BBRF3 114–294 (KSHV 181 / 0.57, HSV 125 / 1.49), BGLF2 7–186 (KSHV 140 / 1.20, HSV 66 / 1.59), BGLF4 37–425 (KSHV 330 / 1.16, HSV 162 / 1.51), BXRF1 104–196 (KSHV 86 / 1.05, HSV 62 / 1.22), BaRF1 4–275 (KSHV 272 / 0.69, HSV 263 / 0.99). BOLF1 is no longer an island: live core is homolog-map envelope 18–544 (KSHV 236 / 2.00, HSV 44 / 2.07). BGRF1 is no longer an island: live core is homolog-map envelope 24–685 (KSHV 338 / 1.81, HSV 262 / 1.25). The previous BOLF1 836–936 and BGRF1 524–628 windows are recorded in the fit notes as the earlier pLDDT islands.
-- Ligands now on main, with PDB ids from the trio JSON: BALF2 zinc/ssDNA (9BYP), BARF1 CSF-1 (3UEZ), BBRF2 BSRF1 (6LQO), BFLF1 zinc (6XFA), BFLF2 zinc (7T7I), BHRF1 Bak (2XPX) / Bid (7P33) / Puma (7P9W), BKRF3 Ugi (2J8X) / SAUGI (6LYJ) plus labeled KSHV ORF46 DNA (5NNU) / SAUGI (6LYV), BLLF1 CR2 (8SM0), BLLF3 dUMP (2BSY) / imino-dUTP (2BT1), BMLF1 labeled KSHV ORF57 zinc (5ZB1), BORF2 APOBEC3Bctd (7RW6), BVRF2 ISP (1O6E), BXLF1 thymidine (1KIM) / ADP (1VTK), BZLF1 DNA (2C9N), BZLF2 HLA-DR1 (1KG0), EBNA1 DNA (1B3T), K3 zinc (1VYX), ORF16 Bid (7QTW) / Puma (7QTX), ORF70 dUMP (5H39) / raltitrexed (5H3A), ORF73 LBS1 DNA (4UZB), ORF74 CXCL1 (8K4O), vIRF-1 DNA (4HLY).
+- Ligands now on main, with PDB ids from the trio JSON (36 seated toggles on 23 trios): BALF2 zinc/ssDNA (9BYP) plus labeled HSV UL29 zinc/ssDNA (28OV), BARF1 CSF-1 (3UEZ), BBLF4 labeled HSV UL5 DNA (9NQP), BBRF2 BSRF1 (6LQO), BFLF1 zinc (6XFA), BFLF2 zinc (7T7I), BHRF1 Bak (2XPX) / Bid (7P33) / Puma (7P9W), BKRF3 Ugi (2J8X) / SAUGI (6LYJ) plus labeled KSHV ORF46 DNA (5NNU) / SAUGI (6LYV), BLLF1 CR2 (8SM0), BLLF3 dUMP (2BSY) / imino-dUTP (2BT1), BMLF1 labeled KSHV ORF57 zinc (5ZB1) plus labeled HSV UL54 zinc (4YXP), BORF2 APOBEC3Bctd (7RW6), BVRF2 ISP (1O6E), BXLF1 thymidine (1KIM) / ADP (1VTK), BZLF1 DNA (2C9N), BZLF2 HLA-DR1 (1KG0), EBNA1 DNA (1B3T), K3 zinc (1VYX), ORF16 Bid (7QTW) / Puma (7QTX), ORF70 dUMP (5H39) / raltitrexed (5H3A), ORF73 LBS1 DNA (4UZB), ORF74 CXCL1 (8K4O), vIRF-1 DNA (4HLY).
 - HSV-1 strain-17 models landed: 68 of 73 catalog HSV genes. Still missing: 5. The proteome model set is not finished. US3, UL41, UL48, UL44, US8, UL47, UL46, UL9, and RS1 remain unfitted unique chains. BBLF2 / ORF40 / UL8 remains unfitted: no shared published core was found, and the strain-17 UL8 model is shown as an unfitted homolog ribbon. UL42 strain-17 model P10226 is landed on BMRF1 as an unfitted homolog ribbon because the literature-core overlay failed.
 
 HSV protein `pdb` path is non-empty on these trios. Source is taken from the trio `sources` string when it names one.
@@ -566,8 +578,8 @@ These poses are experimental complexes, not docked poses. Rejected complexes inc
 
 ## Next
 
-1. Literature cores are already recorded in trio `fit.note` for several overlays, including polymerase BALF5, MCP BcLF1, and gB BALF4. Remaining overlay windows whose notes still say no published cut include BGLF4 (CHPK), BaRF1, BGLF2, BXRF1, BGRF1, BALF3, and BBRF3.
-2. HSV-1 strain-17 models are still missing for the 5 genes listed above. UL42 left the empty-PDB list as an unfitted BMRF1 ribbon; the literature-core overlay failed.
+1. Literature cores are already recorded in trio `fit.note` for several overlays, including polymerase BALF5, MCP BcLF1, and gB BALF4. Remaining overlay windows whose live notes still say the current window is a pLDDT island: BGLF4 (CHPK) 37–425, BaRF1 4–275, BGLF2 7–186, BXRF1 104–196, BALF3 543–636, and BBRF3 114–294. BGRF1 is no longer an island; live core is homolog-map envelope 24–685.
+2. HSV-1 strain-17 models are still missing for the 5 genes listed above: RL2, UL2, UL19, UL36, UL39. UL42 left the empty-PDB list as an unfitted BMRF1 ribbon; the literature-core overlay failed. RS1 is landed as an unfitted unique chain. The proteome model set is not finished.
 3. Function sentences are already present on all 171 trios. Further literature refinement is annotation work, not this pipeline.
 
 ## BVRF1 CATC core refit — 2026-12-31
