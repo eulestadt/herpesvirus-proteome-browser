@@ -32,7 +32,7 @@ Published cuts (precursor / strain 17 numbering unless noted):
 - Basu et al. 1995: linker insertions between 235 and 380 lost monomeric IgG binding. Insertions at 235 and 264 lost gI co-precipitation. DOI 10.4049/jimmunol.154.1.260. PMID 7995945.
 - Rizvi & Raghavan 2001: protease boundary near mature residue 188 = UniProt 208. NgE binds gI; CgE is the Fc domain in Sprague 2006. DOI 10.1128/jvi.75.23.11897-11901.2001.
 - Sprague et al. 2006: CgE residues 213–390, precursor numbering with residue 1 as the leader start. CgE binds Fc at the CH2–CH3 interface. 2GIY 1.78 Å; 2GJ7 5 Å. DOI 10.1371/journal.pbio.0040148. PMID 16646632.
-- Johnson et al. 1988 and 2001; Sprague 2004; Farnsworth 2006: Fc receptor and junction sorting with gI.
+- Johnson et al. 1988 and Johnson et al. 2001; Sprague 2004; Farnsworth 2006: Fc receptor and junction sorting with gI.
 - Farnsworth, Wisner & Johnson 2007: cytoplasmic residues required for secondary envelopment and VP22 / UL11 binding. DOI 10.1128/jvi.01842-06. PMID 17035313.
 - O'Regan et al. 2007: VP22 interaction with gE tail. DOI 10.1016/j.virol.2006.08.024. PMID 16997344.
 - Stylianou et al. 2009: VP22 recruitment via gE. DOI 10.1128/jvi.00069-09. PMID 19279114.
