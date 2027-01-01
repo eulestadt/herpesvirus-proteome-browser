@@ -22,7 +22,7 @@ Literature comparison, not a catalog edge:
 
 - ViralZone tegument table, gamma row: BKRF4 (EBV) · ORF45 (KSHV), function “IRF7 inhibition”, conservation “Gamma”. https://viralzone.expasy.org/5636
 - Catalog lists KSHV ORF45 as its own gene. This pass does not invent a homolog edge and does not overlay ORF45.
-- Masud et al. 2019 BOLF1 paper cites Rozen et al. 2008 for a KSHV ORF63–ORF45 interaction and then tests EBV BOLF1–BKRF4. That is a labeled comparison.
+- Masud et al. 2019 Virology BOLF1 paper cites Rozen et al. 2008 for a KSHV ORF63–ORF45 interaction and then tests EBV BOLF1–BKRF4. That is a labeled comparison.
 
 HSV-1 has no BKRF4 ortholog in ViralZone or the catalog.
 

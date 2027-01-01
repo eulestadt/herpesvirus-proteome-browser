@@ -31,7 +31,7 @@ Pairwise identity / similarity on `pipeline/work/BALF4/msa.afa` (ungapped column
 - EBV–HSV-1: 29.2% id / 46.9% sim, n=815
 - KSHV–HSV-1: 27.9% id / 47.2% sim, n=809
 
-The MSA EBV–HSV-1 identity matches Backovic 2007/2009. Catalog homolog edge is “UniProt recommended name identity: envelope glycoprotein b.”
+The MSA EBV–HSV-1 identity matches Backovic et al. 2007 and Backovic et al. 2009. Catalog homolog edge is “UniProt recommended name identity: envelope glycoprotein b.”
 
 Do not overlay HCMV UL55 on this trio. Zmasek 2019 places UL55 in a separate SOG.
 

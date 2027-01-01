@@ -250,7 +250,7 @@ BGLF4 is the sole EBV protein kinase (Chen, Chang, Huang & Chen 2000; Gershburg 
 - Pipeline core 37–425 is a pLDDT island, not a paper cut.
 - Seeded trio JSON homolog ranges for ATP sites disagree with UniProt F5HGH5 / P04290 feature numbers.
 - HSV-1 UL13 strain-17 model is present on this trio (`proteins.hsv.pdb` non-empty). Overlay n = 162, RMSD 1.51 Å. UniProt AlphaFoldDB xref remains empty.
-- Davison 2007 NCBI Bookshelf core-gene table was not readable here (NCBI 403); pairing instead uses ViralZone, Kuny 2010, Gershburg 2008, and Zmasek 2019.
+- The 2007 NCBI Bookshelf core-gene table was not readable here (NCBI 403); pairing instead uses ViralZone, Kuny 2010, Gershburg 2008, and Zmasek 2019.
 
 ## Citations
 
