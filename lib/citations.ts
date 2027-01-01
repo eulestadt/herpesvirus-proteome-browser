@@ -1899,7 +1899,7 @@ export const CITATIONS: Citation[] = [
   },
     {
     id: "everly-feng-mian-read-2002",
-    patterns: ["Everly, Feng, Mian & Read 2002", "Everly et al. 2002", "Everly 2002"],
+    patterns: ["Everly, Feng, Mian & Read 2002", "Everly, Feng, Mian and Read 2002", "Everly et al. 2002", "Everly 2002"],
     full: "Everly, Feng, Mian & Read 2002. mRNA degradation by the virion host shutoff (Vhs) protein of herpes simplex virus: genetic and biochemical evidence that Vhs is a nuclease. J Virol 76:8560–8571.",
     doi: "10.1128/jvi.76.17.8560-8571.2002",
   },
@@ -2307,7 +2307,7 @@ export const CITATIONS: Citation[] = [
   },
     {
     id: "mardberg-2001",
-    patterns: ["Mårdberg et al. 2001", "Mardberg et al. 2001", "Mårdberg 2001"],
+    patterns: ["Mårdberg, Trybala, Glorioso & Bergström 2001", "Mardberg, Trybala, Glorioso & Bergstrom 2001", "Mårdberg, Trybala, Glorioso and Bergström 2001", "Mårdberg et al. 2001", "Mardberg et al. 2001", "Mårdberg 2001"],
     full: "Mårdberg K, Trybala E, Glorioso JC, Bergström T. Mutational analysis of the major heparan sulfate-binding domain of herpes simplex virus type 1 glycoprotein C. J Gen Virol. 2001;82:1941–1950.",
     doi: "10.1099/0022-1317-82-8-1941",
   },
@@ -4534,7 +4534,7 @@ export const CITATIONS: Citation[] = [
   },
     {
     id: "fischer-1997",
-    patterns: ["Fischer et al. 1997", "Fischer 1997"],
+    patterns: ["Fischer, Kremmer, Lautscham, Mueller-Lantzsch & Grässer 1997", "Fischer, Kremmer, Lautscham, Mueller-Lantzsch and Grässer 1997", "Fischer, Kremmer, Lautscham, Mueller-Lantzsch & Grasser 1997", "Fischer et al. 1997", "Fischer 1997"],
     full: "Fischer N, Kremmer E, Lautscham G, Mueller-Lantzsch N, Grässer FA. Epstein-Barr virus nuclear antigen 1 forms a complex with the nuclear transporter karyopherin alpha2. J Biol Chem. 1997;272:3999–4005.",
     doi: "10.1074/jbc.272.7.3999",
   },
@@ -4612,7 +4612,7 @@ export const CITATIONS: Citation[] = [
   },
     {
     id: "yin-2003",
-    patterns: ["Yin et al. 2003", "Yin 2003"],
+    patterns: ["Yin, Manoury & Fåhraeus 2003", "Yin, Manoury and Fåhraeus 2003", "Yin, Manoury & Fahraeus 2003", "Yin et al. 2003", "Yin 2003"],
     full: "Yin Y, Manoury B, Fåhraeus R. Self-inhibition of synthesis and antigen presentation by Epstein-Barr virus-encoded EBNA1. Science. 2003;301:1371–4.",
     doi: "10.1126/science.1088902",
   },
@@ -6718,7 +6718,7 @@ export const CITATIONS: Citation[] = [
   },
   {
     id: "g-sp-r-2002",
-    patterns: ["Gáspár, De Clercq & Neyts 2002", "Gaspar, De Clercq & Neyts 2002", "Clercq & Neyts 2002"],
+    patterns: ["Gáspár, De Clercq & Neyts 2002", "Gaspar, De Clercq & Neyts 2002", "Gáspár, De Clercq and Neyts 2002", "Gáspár et al. 2002", "Gaspar et al. 2002", "Gáspár 2002", "Clercq & Neyts 2002"],
     full: "Gáspár G, De Clercq E, Neyts J. Human herpesvirus 8 gene encodes a functional thymidylate synthase. J Virol. 2002;76:10530–10532.",
     doi: "10.1128/jvi.76.20.10530-10532.2002",
   },
@@ -6757,6 +6757,18 @@ export const CITATIONS: Citation[] = [
     patterns: ["Li, Liu & Cao 2007", "Li, Liu and Cao 2007"],
     full: "Li Y, Liu D, Cao R, Kumar S, Dong C, An J, Wilson SR, Gao YG, Huang Z. Crystal structure of chemically synthesized vMIP-II. Proteins. 2007;67:243–246.",
     doi: "10.1002/prot.21172",
+  },
+  {
+    id: "bagneris-2011",
+    patterns: ["Bagnéris, Briggs, Savva, Ebrahimi & Barrett 2011", "Bagneris, Briggs, Savva, Ebrahimi & Barrett 2011", "Bagnéris et al. 2011", "Bagneris et al. 2011", "Bagnéris 2011", "Bagneris 2011"],
+    full: "Bagnéris C, Briggs LC, Savva R, Ebrahimi B, Barrett TE. Crystal structure of a KSHV–SOX–DNA complex: insights into the molecular mechanisms underlying DNase activity and host shutoff. Nucleic Acids Res. 2011;39:5744–5756.",
+    doi: "10.1093/nar/gkr111",
+  },
+  {
+    id: "martinez-martin-2016",
+    patterns: ["Martínez-Martín, Viejo-Borbolla & Alcamí 2016", "Martinez-Martin, Viejo-Borbolla & Alcami 2016", "Martínez-Martín, Viejo-Borbolla and Alcamí 2016", "Martínez-Martín et al. 2016", "Martinez-Martin et al. 2016", "Martínez-Martín 2016"],
+    full: "Martínez-Martín N, Viejo-Borbolla A, Alcami A. Herpes simplex virus particles interact with chemokines and enhance cell migration. J Gen Virol. 2016;97:3007–3016.",
+    doi: "10.1099/jgv.0.000616",
   },
 ];
 

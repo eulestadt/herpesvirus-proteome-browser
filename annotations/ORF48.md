@@ -30,7 +30,7 @@ No ORF48 crystal. RCSB search for Q2HR85 returned no hit.
 
 Veronese et al. 2024: ORF48 deletion or knockdown impairs lytic gene transcription, genome replication, and infectious virions. Overexpressed ORF48 binds STING. ORF48-N (domain 1–228) binds STING; ORF48-C does not. ORF48-C, not ORF48-N, blocked cGAS-STING reporter signaling comparably to full-length ORF48. Loss of ORF48 in the iSLK lytic system did not induce IFNβ, so the authors leave the replication defect incompletely explained.
 
-Sathish et al. 2020 virion proteome detected ORF48 inside virions.
+Nabiee et al. 2020 virion proteome detected ORF48 inside virions.
 
 **Recommended overlay core:** none. Live trio JSON `fit` is null. The published split is 1–228 versus the C-terminal remainder.
 
@@ -62,4 +62,5 @@ None. No PDB.
 
 1. Glenn et al. 1999. DOI 10.1128/JVI.73.8.6953-6963.1999. PubMed 10400794.
 2. Veronese et al. 2024. ORF48 is required for optimal lytic replication of Kaposi’s sarcoma-associated herpesvirus. PLoS Pathog 20:e1012081. DOI 10.1371/journal.ppat.1012081. PubMed 39186813.
-3. Watanabe et al. 2017. DOI 10.3389/fmicb.2017.00125. BRRF2 comparison only.
+3. Nabiee et al. 2020. An Update of the Virion Proteome of Kaposi Sarcoma-Associated Herpesvirus. Viruses 12:1382. DOI 10.3390/v12121382. PubMed 33276600.
+4. Watanabe et al. 2017. DOI 10.3389/fmicb.2017.00125. BRRF2 comparison only.
