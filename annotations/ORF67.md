@@ -25,7 +25,7 @@ Catalog homologs: EBV BFRF1 and HSV-1 UL34. MSA: ORF67 vs BFRF1 40.7% id / 59.7%
 
 No KSHV ORF67 crystal. Homolog crystals: EBV 7T7I (BFRF1 1–195) and HSV-1 4ZXS (UL34 15–185).
 
-**Recommended overlay core:** the soluble NEC2 domain before the TM helix. Current EBV-priority fit uses BFRF1 27–101. This pass does not rewrite JSON.
+**Recommended overlay core:** the soluble NEC2 domain before the TM helix. Current EBV-priority fit uses BFRF1 1–194. This pass does not rewrite JSON.
 
 ## Ligands
 

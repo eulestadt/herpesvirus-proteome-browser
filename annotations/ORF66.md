@@ -18,7 +18,7 @@ Numbering: F5HG20 / GK18.
 
 Analog notes, not homolog edges: EBV BFRF2 and HSV-1 UL49. Catalog does not list those edges. HSV-1 VP22 tegument biology is not KSHV ORF66 function.
 
-Current trio JSON `ORF66.json`: pipeline `fit.core` `[251, 322]` is a pLDDT island. This pass does not rewrite that JSON or any PDB.
+Current trio JSON `ORF66.json`: pipeline `fit.core` `[251, 322]` with note “No shared globular core — models are not overlaid.” This pass does not rewrite that JSON or any PDB.
 
 ## Published domain / core cut
 
@@ -94,7 +94,7 @@ ORF66 is required for KSHV late gene expression and virion production and joins 
 ## Gaps
 
 - No experimental structure.
-- Pipeline core 251–322 is a pLDDT island and is not a paper cut.
+- Pipeline `fit.core` is `[251, 322]`. Models are not overlaid.
 - UniProt GO lists viral tegument; the late-gene papers localize ORF66 to nucleus and cytoplasm.
 - This file does not rewrite `public/data/trios/ORF66.json`.
 

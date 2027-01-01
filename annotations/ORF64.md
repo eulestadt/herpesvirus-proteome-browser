@@ -45,7 +45,7 @@ The central body stays quiet: UniProt Q2HR64 has few KSHV-specific residue paper
 
 - No ORF64 catalytic crystal.
 - UniProt entry is sparsely referenced.
-- Pipeline fit is null.
+- Live BPLF1 `fit.core` is 41–258; overlay n is 0. HSV-1 UL36 has no strain-17 model in this overlay yet.
 
 ## Citations
 

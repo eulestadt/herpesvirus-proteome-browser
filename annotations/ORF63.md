@@ -27,7 +27,7 @@ MSA on `pipeline/work/BOLF1/msa.afa`:
 | ORF63 vs BOLF1 | 27.1% | 42.7% | 892 |
 | ORF63 vs UL37 | 16.0% | 30.5% | 817 |
 
-Current EBV-priority fit superimposes KSHV with n = 83, RMSD 1.5 Å on EBV core 836–936. HSV fit n = 0.
+Current EBV-priority fit superimposes KSHV with n = 236, RMSD 2.00 Å on EBV homolog-map envelope 18–544. HSV fit n = 44, RMSD 2.07 Å.
 
 ## Published domain / core cut
 
