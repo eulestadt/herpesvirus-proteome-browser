@@ -11,7 +11,7 @@ This repository is the proteome-scale generalization of the thymidine-kinase bro
 
 This browser covers three reference strains: **EBV B95-8**, **KSHV GK18**, and **HSV-1 strain 17**. Open a gene with `/?gene=BXLF1&priority=ebv`. Priority is `ebv`, `kshv`, or `hsv`. Homolog chips overlay a model when that chain has a PDB; a dashed chip labeled `no model` means the catalog lists the homolog and this trio has no overlay PDB.
 
-HSV-1 strain-17 models are landed for 69 of 73 catalog HSV genes. Cite this repository ([eulestadt/herpesvirus-proteome-browser](https://github.com/eulestadt/herpesvirus-proteome-browser), `CITATION.cff`) and the thymidine-kinase browser ([eulestadt/ebv-tk-browser](https://github.com/eulestadt/ebv-tk-browser); live TK app [ebv-tk-browser-production.up.railway.app](https://ebv-tk-browser-production.up.railway.app/)) when you reuse the overlays or BXLF1 annotations.
+HSV-1 strain-17 models are landed for 70 of 73 catalog HSV genes. Cite this repository ([eulestadt/herpesvirus-proteome-browser](https://github.com/eulestadt/herpesvirus-proteome-browser), `CITATION.cff`) and the thymidine-kinase browser ([eulestadt/ebv-tk-browser](https://github.com/eulestadt/ebv-tk-browser); live TK app [ebv-tk-browser-production.up.railway.app](https://ebv-tk-browser-production.up.railway.app/)) when you reuse the overlays or BXLF1 annotations.
 
 ## Documents for rebuild agents
 
@@ -32,7 +32,7 @@ BXLF1 is locked: overlay coordinates are copied from the TK browser, including `
 
 `catalog.json` has 250 genes and 171 trios. Every trio JSON has non-empty segment function text. Trio annotation badges are `literature` or `uniprot`. The uniprot-badged trios are BWRF1_A0ACM8RH28, BWRF1_A0ACM8RH29, BWRF1_A0ACM8RH30, BWRF1_A0ACM8RH31, BWRF1_A0ACM8RH32, and BWRF1_A0ACM8RH33.
 
-HSV-1 strain-17 models are landed for 69 of 73 catalog HSV genes, including locked BXLF1 (UL23), US1, UL43, US6, UL38, UL10, US3, UL41, UL48, UL44, UL54, UL13, US8, UL25, UL32, UL12, UL26, UL6, UL47, UL17, UL46, UL15, UL8, UL28, UL22, UL9, UL5, UL27, UL52, UL37, UL29, UL30, UL42, RS1, and UL19. Unlocked trios still carry HSV sequence in the MSA when a homolog exists. These HSV genes still have an empty PDB path: RL2, UL2, UL36, and UL39. UL42 is landed on BMRF1 as an unfitted homolog ribbon because the BMRF1 literature-core overlay failed. The proteome model set is not finished. EBNA1 and ORF73/LANA are not overlaid.
+HSV-1 strain-17 models are landed for 70 of 73 catalog HSV genes, including locked BXLF1 (UL23), US1, UL43, US6, UL38, UL10, US3, UL41, UL48, UL44, UL54, UL13, US8, UL25, UL32, UL12, UL26, UL6, UL47, UL17, UL46, UL15, UL8, UL28, UL22, UL9, UL5, UL27, UL52, UL37, UL29, UL30, UL42, RS1, UL19, and UL2. Unlocked trios still carry HSV sequence in the MSA when a homolog exists. These HSV genes still have an empty PDB path: RL2, UL36, and UL39. UL42 is landed on BMRF1 as an unfitted homolog ribbon because the BMRF1 literature-core overlay failed. The proteome model set is not finished. EBNA1 and ORF73/LANA are not overlaid.
 
 If a catalog gene has no trio JSON yet, the picker still works and the canvas reports that overlay data is not loaded. If the trio exists and the PDB does not, the canvas reports that no AlphaFold model is available.
 

@@ -989,7 +989,11 @@
         "ugi",
         "saugi",
         "orf46_dna",
-        "orf46_saugi"
+        "orf46_saugi",
+        "hsv_ura",
+        "hsv_dna",
+        "hsv_saugi",
+        "hsv_p56"
       ],
       "locked": false,
       "trioId": "BKRF3",
