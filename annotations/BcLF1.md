@@ -178,8 +178,8 @@ UniProt P03226 FUNCTION: self-assembles into a T=16 capsid of 150 hexons and 12 
 - Liu et al. 2020 and Li et al. 2020 domain bounds differ by a few residues. Section table follows Liu 2020.
 - UniProt P03226 has no domain or mutagenesis features.
 - No published EBV BcLF1 point-mutant paper was read.
-- Pipeline core 484–1042 is the Liu et al. 2020 upper domain. HSV overlay n = 0.
-- HSV-1 strain 17 AlphaFold PDB is missing from this repo (`proteins.hsv.pdb` empty). Strain 17 experimental coverage on UniProt P06491 is only 1NO7 (upper domain). Full HSV-1 capsid PDB 6CGR maps to UniProt G8HBD2, not P06491.
+- Pipeline core 484–1042 is the Liu et al. 2020 upper domain. HSV overlay n = 305, RMSD 1.27 Å.
+- HSV-1 strain 17 ColabFold model P06491 is landed on this trio (`proteins.hsv.pdb` `/structures/BcLF1/homolog_hsv.pdb`). Strain 17 experimental coverage on UniProt P06491 is only 1NO7 (upper domain). Full HSV-1 capsid PDB 6CGR maps to UniProt G8HBD2, not P06491.
 - KSHV capsid PDB 6B43 maps MCP to UniProt D0UZN7, not catalog Q2HRA7. Catalog Q2HRA7 PDBs are 6PPB, 6PPD, and 6PPH.
 - Wang et al. 2015 full author list was taken from the Crossref/PMC record; the DOI is 10.1128/jvi.01114-15.
 - No small-molecule ligand on any P03226 PDB.
