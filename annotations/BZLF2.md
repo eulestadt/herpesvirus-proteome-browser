@@ -18,7 +18,7 @@ This file is EBV-priority. gp42 is an EBV tropism protein. Do not invent a KSHV 
 
 Li, Turk & Hutt-Fletcher 1995: BZLF2 has no apparent homolog in other known human herpesviruses. DOI 10.1128/jvi.69.7.3987-3994.1995
 
-No shared globular core with another catalog chain. Overlay core: none. Pipeline `fit.core` is `[88, 222]` with note “No shared globular core — models are not overlaid.” That window is a pLDDT island, not the published cleavage / lectin cut. This pass does not rewrite JSON or PDBs.
+No shared globular core with another catalog chain. Overlay core: none. Pipeline `fit.core` is `[86, 221]` with note “No shared globular core — models are not overlaid.” That window is the Mullen et al. 2002 HLA-bound crystal body. The previous 88–222 window was a pLDDT island. This pass does not rewrite JSON or PDBs.
 
 ## Published domain / core cut
 
@@ -31,7 +31,7 @@ No shared globular core with another catalog chain. Overlay core: none. Pipeline
 - Kirschner et al. 2009: unbound gp42 crystal 3FD4; 158 loop 156–161. DOI 10.1016/j.str.2008.12.010
 - UniProt mutagenesis: 107, 125, 160, 220 lose HLA binding and fusion; 210 binds HLA but cannot mediate fusion.
 
-Recommended overlay core: none for a multi-virus fit. The experimental ectodomain island is approximately 86–221 (1KG0 modeled Cα 86–221; 3FD4 modeled Cα 83–222). Pipeline 88–222 is close to that crystal body but is labeled pLDDT in the current fit note.
+Recommended overlay core: none for a multi-virus fit. The experimental ectodomain island is approximately 86–221 (1KG0 modeled Cα 86–221; 3FD4 modeled Cα 83–222). Live singleton `fit.core` is 86–221.
 
 ## Ligands
 
@@ -153,7 +153,7 @@ gp42 complexes with gH/gL and is required for B-cell infection; antibody F-2-1 b
 ## Gaps
 
 - Homolog call is none.
-- Pipeline core 88–222 is a pLDDT island on a singleton; crystal body is approximately 83–222.
+- Pipeline core 86–221 is the 1KG0 HLA-bound crystal body on a singleton.
 - 5T1D gp42 chain is P0C6Z5, not B95-8 P03205.
 - 6C5V gL chain is Q1HVF6, not P03212.
 - Catalog group `ie` does not match the glycoprotein literature.

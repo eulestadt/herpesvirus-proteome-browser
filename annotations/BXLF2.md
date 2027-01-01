@@ -56,9 +56,9 @@ Published experimental cuts:
 - Chen et al. 2018: EphA2 is a functional EBV entry receptor for gH/gL. DOI 10.1038/s41564-017-0081-7. PMID 29292384.
 - Zhang et al. 2018: EphA2 is an epithelial receptor for EBV entry. DOI 10.1038/s41564-017-0080-8. PMID 29292383.
 
-Pipeline `fit.json` core 51–386 is a pLDDT island (`coreSource: plddt_island`). That window overlaps D-I, the linker, D-II, and the start of D-III. It is not a Matsuura domain bound. HSV-1 UL22 is absent from the current overlay (`homologs` lists only KSHV).
+Pipeline `fit.json` core 20–672 is the Matsuura et al. 2010 3PHF modeled ectodomain. The previous 51–386 window was a pLDDT island. HSV-1 UL22 is superimposed on that core (n = 172, RMSD 1.69 Å).
 
-Recommended overlay core for a later rebuild: EBV 20–672, the 3PHF modeled ectodomain. If the pipeline keeps 51–386, the fit note must say pLDDT island.
+Live overlay core is EBV 20–672, the 3PHF modeled ectodomain. The previous 51–386 window was a pLDDT island.
 
 ## Ligands
 
@@ -129,7 +129,7 @@ UniProt P03231 FUNCTION: gH/gL heterodimer required for fusion with gB; targets 
 
 - 3PHF is 3.58 Å; side chains of the KGD loop are not a high-resolution map.
 - 6C5V gL is UniProt Q1HVF6, not B95-8 P03212.
-- Pipeline core 51–386 is a pLDDT island. HSV-1 chain is missing from the current overlay.
+- Pipeline core 20–672 is the 3PHF modeled ectodomain. HSV overlay n = 172, RMSD 1.69 Å.
 - 7YP1 and 7YP2 are localized refinements, not full ectodomains.
 - Integrin paper Chesnokova et al. 2009 is cited by Matsuura; this pass did not re-read that paper beyond the Matsuura KGD assignment.
 - UniProt P03231 FUNCTION EphA2 line cites PubMed 29292384; the matching Nature Microbiology papers are Chen 2018 and Zhang 2018.

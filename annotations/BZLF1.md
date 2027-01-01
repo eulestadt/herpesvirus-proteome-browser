@@ -18,7 +18,7 @@ This file is EBV-priority. KSHV K-bZIP biology is cited only as an analog note a
 
 Analog note, not a homolog edge: KSHV K-bZIP / K8. Sun et al. 1998: ORF K8 has weak homology to EBV BZLF1 (22% identity with gaps). Staudt & Dittmer call K-bZIP the sequence homolog of Zta. Catalog `homologs` for BZLF1 lists only `ebv: BZLF1`. `homologSource` is null. **Not superimposed.**
 
-Current trio JSON `BZLF1.json`: `fit.core` is `[163, 233]` with note “No shared globular core — models are not overlaid.” That window is a pLDDT island overlapping the bZIP domain, not a published overlay core. This pass does not rewrite that JSON or any PDB.
+Current trio JSON `BZLF1.json`: `fit.core` is `[175, 236]` with note “No shared globular core — models are not overlaid.” That window is the Petosa et al. 2006 bZIP crystal body. The previous 163–233 window was a pLDDT island. This pass does not rewrite that JSON or any PDB.
 
 ## Published domain / core cut
 
@@ -82,7 +82,7 @@ homologNote: No homolog window.
 
 ### acid 163–177 — Acidic spacer between BR1 and the basic motif
 
-function: Mikaelian et al. 1993: acidic block 163–178. Deletion of that block still allowed residues 178–201 to direct β-galactosidase to the nucleus, with residual cytoplasmic signal. Pipeline pLDDT core starts at 163; that start is not a paper cut.
+function: Mikaelian et al. 1993: acidic block 163–178. Deletion of that block still allowed residues 178–201 to direct β-galactosidase to the nucleus, with residual cytoplasmic signal. Live singleton fit.core starts at 175; that start is the crystal body, not the earlier pLDDT start.
 
 homologNote: No homolog window.
 
@@ -132,7 +132,7 @@ BZLF1 is the EBV immediate-early bZIP switch protein. It binds AP-1-like and met
 - Kouzarides 1991 has PMID 1847997 and no verified DOI.
 - 2C9L is Mutation(s): Yes. 5SZX and 7NX5 carry C189S.
 - 3SPV RCSB citation has no DOI or PMID on the entry record used here.
-- Pipeline core 163–233 is a pLDDT island, not a paper cut.
+- Pipeline core 175–236 is the Petosa et al. 2006 bZIP crystal body.
 - Current trio JSON sections are UniProt seeds with empty function text. This file does not rewrite `public/data/trios/BZLF1.json`.
 - HLA peptide structures are antigen-presentation complexes, not BZLF1 functional ligands.
 

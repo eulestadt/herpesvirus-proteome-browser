@@ -26,7 +26,7 @@ Catalog homologs: KSHV ORF20 and HSV-1 UL24.
 
 MAFFT: BXRF1 vs ORF20 35.3% id / 49.6% sim, n=238; BXRF1 vs UL24 28.7% id / 42.2% sim, n=230.
 
-Current trio JSON `BXRF1.json`: `fit.core` `[104, 196]`, KSHV n=86 RMSD 1.05 Å, HSV n=0. That window is a pLDDT island. This pass does not rewrite that JSON.
+Current trio JSON `BXRF1.json`: `fit.core` `[104, 196]`, KSHV n=86 RMSD 1.05 Å, HSV n=62 RMSD 1.22 Å. That window is a pLDDT island. This pass does not rewrite that JSON.
 
 ## Published domain / core cut
 
@@ -58,7 +58,7 @@ BXRF1 is the EBV UL24 homolog. Cai 2017 reports nucleolus-like localization. Uni
 
 - Thin EBV literature. Honest quiet note.
 - No structure, no EBV residue mutants.
-- Pipeline core is a pLDDT island. HSV overlay n=0.
+- Pipeline core is a pLDDT island. HSV overlay n = 62, RMSD 1.22 Å.
 
 ## Citations
 
