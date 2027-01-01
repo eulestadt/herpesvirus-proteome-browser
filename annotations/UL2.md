@@ -47,7 +47,7 @@ Kato et al. 2025, strain F: S302 phosphorylation is required for activity; Q177L
 
 UniProt disordered 1–63 and 79–104. No strain-17 AlphaFold model was returned for P10186. This repo’s BKRF3 trio JSON has `proteins.hsv.pdb` empty and HSV fit n = 0.
 
-Recommended overlay core if HSV-1 is priority: UL2 **91–334**, the Savva crystal fragment. Omit the disordered N-terminal extension from the Kabsch fit. Current pipeline core is EBV 27–255.
+Recommended overlay core if HSV-1 is priority: UL2 **91–334**, the Savva crystal fragment. Omit the disordered N-terminal extension from the Kabsch fit. Current pipeline core is EBV 26–255.
 
 ## Ligands (experimental PDB only)
 
