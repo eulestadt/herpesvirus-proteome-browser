@@ -26,7 +26,7 @@ Catalog `catalog.json` lists UL3 as an HSV-only singleton. No EBV or KSHV gene i
 | Protein | Nuclear phosphoprotein UL3 |
 | Sequence source | UniProt P10187; strain 17 proteome UP000009294 |
 
-UniProt FUNCTION is absent. UniProt SUBCELLULAR LOCATION Host nucleus is ECO:0000250 (by similarity). UniProt PTM Phosphorylated is ECO:0000250. UniProt PE 3, inferred from homology. UniProt CAUTION: it is uncertain whether Met-1 or Met-12 is the initiator. UniProt REGION 38–89 and 138–157 disordered (MobiDB-lite). UniProt P10187 has no PDB cross-reference and no AlphaFoldDB cross-reference. RCSB UniProt search for P10187 returned HTTP 204. AlphaFold API for P10187 returned HTTP 404. Current trio JSON `UL3.json` has `proteins.hsv.pdb` empty and `fit` null.
+UniProt FUNCTION is absent. UniProt SUBCELLULAR LOCATION Host nucleus is ECO:0000250 (by similarity). UniProt PTM Phosphorylated is ECO:0000250. UniProt PE 3, inferred from homology. UniProt CAUTION: it is uncertain whether Met-1 or Met-12 is the initiator. UniProt REGION 38–89 and 138–157 disordered (MobiDB-lite). UniProt P10187 has no PDB cross-reference and no AlphaFoldDB cross-reference. RCSB UniProt search for P10187 returned HTTP 204. AlphaFold API for P10187 returned HTTP 404. Current trio JSON `UL3.json` has `proteins.hsv.pdb` `/structures/UL3/priority.pdb` and `fit` null.
 
 ## Published domain / core cut
 
@@ -90,7 +90,7 @@ HSV-2 Yamada et al. 1999 reported nucleolar localization of HSV-2 UL3. That is a
 
 ## Gaps
 
-- No experimental structure, no experimental ligand, and no strain-17 AlphaFold model in UniProt, RCSB, or this repo.
+- No experimental structure and no experimental ligand. This repo has the strain-17 UL3 model.
 - UniProt localization and phosphorylation comments are by similarity; the HSV-1 papers above are the experimental sources.
 - Zheng 2011 used HSV-1 F. Residue windows match P10187; a strain-17 versus F UL3 alignment was not tabulated in this pass.
 - Function of UL3 remains thin.
