@@ -10,7 +10,11 @@
     "kshv": {
       "n": 870,
       "rmsd": 1.12
+    },
+    "hsv": {
+      "n": 710,
+      "rmsd": 1.54
     }
   },
-  "note": "Homolog AlphaFold models superimposed on EBV BALF5 core 88\u20131013 (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). Residues outside that window ride along in AlphaFold geometry. No BALF5 polymerase crystal exists. 88\u20131013 is the MSA map of HSV-1 UL30 NH2-terminal domain through the thumb (Liu et al. 2006 / Weller and Coen 2012 bounds 141\u20131197). The polymerase palm is discontinuous on BALF5 (mapped 568\u2013635 and 696\u2013825) and is not a single overlay window. PDB 2GV9 models HSV-1 UL30 from about 59\u20131197; that modeled span maps to BALF5 22\u20131013 and was not used as the EBV core. Pre-NH2 residues 1\u201387, including FYNPFL 6\u201311, sit outside the fit. HSV-1 UL30 has no strain-17 model in this overlay yet."
+  "note": "Homolog AlphaFold models superimposed on EBV BALF5 core 88\u20131013 (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). Residues outside that window ride along in AlphaFold geometry. No BALF5 polymerase crystal exists. 88\u20131013 is the MSA map of HSV-1 UL30 NH2-terminal domain through the thumb (Liu et al. 2006 / Weller and Coen 2012 bounds 141\u20131197). The polymerase palm is discontinuous on BALF5 (mapped 568\u2013635 and 696\u2013825) and is not a single overlay window. PDB 2GV9 models HSV-1 UL30 from about 59\u20131197; that modeled span maps to BALF5 22\u20131013 and was not used as the EBV core. Pre-NH2 residues 1\u201387, including FYNPFL 6\u201311, sit outside the fit. HSV-1 UL30 strain-17 ColabFold model (P04293, mean pLDDT 80.22) was superimposed on that literature core. UL30 crystal ligands were not seated."
 }
