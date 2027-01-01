@@ -454,7 +454,7 @@ Unique chains stay unfitted. Overlay coordinates were not recomputed. Published 
 | BZLF2 | 88–222 pLDDT island | 86–221 | Mullen et al. 2002 / PDB 1KG0 Cα 86–221 | none |
 | ORF71 | 3–122 pLDDT island | 1–188 | Briggs et al. 2017 / PDB 5LDE construct 1–188 | none |
 
-Remaining overlay pLDDT islands with no EBV experimental cut were left unchanged: BALF3 543–636 (KSHV 90 / 0.52, HSV 88 / 1.24), BBRF3 114–294 (KSHV 181 / 0.57), BGRF1 524–628 (KSHV 105 / 0.40, HSV 91 / 1.04), BGLF2 7–186 (KSHV 140 / 1.20, HSV 66 / 1.59), BOLF1 836–936 (KSHV 83 / 1.50), BXRF1 104–196 (KSHV 86 / 1.05, HSV 62 / 1.22), BGLF4 37–425 (KSHV 330 / 1.16), BaRF1 4–275 (KSHV 272 / 0.69, HSV 263 / 0.99). HSV homolog crystal cuts were not copied onto those EBV chains.
+Remaining overlay pLDDT islands with no EBV experimental cut were left unchanged: BALF3 543–636 (KSHV 90 / 0.52, HSV 88 / 1.24), BBRF3 114–294 (KSHV 181 / 0.57), BGRF1 524–628 (KSHV 105 / 0.40, HSV 91 / 1.04), BGLF2 7–186 (KSHV 140 / 1.20, HSV 66 / 1.59), BOLF1 836–936 (KSHV 83 / 1.50), BXRF1 104–196 (KSHV 86 / 1.05, HSV 62 / 1.22), BGLF4 37–425 (KSHV 330 / 1.16), BaRF1 4–275 (KSHV 272 / 0.69, HSV 263 / 0.99). **Superseded.** BALF3, BGRF1, and BOLF1 are no longer pLDDT islands; live cores are in **Current status**. HSV homolog crystal cuts were not copied onto those EBV chains.
 
 ## Current status — 2026-12-31
 
@@ -565,7 +565,7 @@ These poses are experimental complexes, not docked poses. **Superseded.** HSV-1 
 
 ## Overlay cores and remaining ligands — 2026-12-31
 
-Remaining overlay windows whose `fit.note` still keeps a pLDDT island were rechecked against papers and RCSB. No published EBV domain or construct cut was found for BALF3, BBRF3, BGLF2, BGLF4, BGRF1, BOLF1, BXRF1, or BaRF1, so those islands were left unchanged. HSV homolog crystal cuts were not copied onto those EBV chains. Unique proteins stayed single-chain. BMRF1 remains the Murayama 2009 crystal core 1–299; PDB 2Z0L is apo, and chloride was not seated. BMRF1 HSV overlay coordinates and HSV fit numbers were not changed.
+Remaining overlay windows whose `fit.note` still keeps a pLDDT island were rechecked against papers and RCSB. No published EBV domain or construct cut was found for BALF3, BBRF3, BGLF2, BGLF4, BGRF1, BOLF1, BXRF1, or BaRF1, so those islands were left unchanged. **Superseded.** BALF3, BGRF1, and BOLF1 are no longer pLDDT islands; live cores are in **Current status**. HSV homolog crystal cuts were not copied onto those EBV chains. Unique proteins stayed single-chain. BMRF1 remains the Murayama 2009 crystal core 1–299; PDB 2Z0L is apo, and chloride was not seated. BMRF1 HSV overlay coordinates and HSV fit numbers were not changed.
 
 | Trio | Ligand | PDB | Transform |
 | --- | --- | --- | --- |
