@@ -111,6 +111,7 @@ LIGANDS: dict[str, list[str]] = {
     "BLLF1": ["cr2"],
     "BMLF1": ["orf57_zn", "hsv_zn"],
     "BZLF2": ["hladr1"],
+    "BBLF4": ["hsv_dna"],
 }
 
 GROUP_KEYWORDS: list[tuple[str, tuple[str, ...]]] = [

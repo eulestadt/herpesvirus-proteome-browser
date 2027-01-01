@@ -737,3 +737,19 @@ The existing BALF5 MSA plus iterative 3.5 Å Cα Kabsch on live literature core 
 | UL30 | P04293 | BALF5 | 80.22 | HSV 710 Cα / 1.54 Å (KSHV unchanged 870 / 1.12); literature core 88–1013 |
 
 Mean pLDDT is the mean of Cα B-factors. Locked BXLF1 remains KSHV 263 / 0.93 and HSV 170 / 1.44. Landed count is 66 of 73. UL30 left the empty-PDB list.
+
+## Helicase–primase ligand recheck — 2026-12-31
+
+RCSB UniProt and full-text search covered BBLF4 / ORF44 / UL5, BSLF1 / ORF56 / UL52, and BBLF2 / ORF40 / UL8. Catalog EBV and KSHV accessions have no current PDB. HSV ligands were seated only when the deposit matched the catalog strain-17 protein, the experimental chain-to-overlay Cα transform stayed under 5 Å, and the transformed pose did not clash with the HSV overlay ribbon. Overlay coordinates were not rewritten. `catalog.json`, locked BXLF1, BALF5, `annotations/*.md`, and literature function text were not edited. BBLF4 `sources` gained one sentence for the seated DNA.
+
+| Trio | Ligand | PDB | Transform |
+| --- | --- | --- | --- |
+| BBLF4 | HSV UL5 forked DNA | 9NQP chain D | HSV cryo-EM UL5 Cα onto overlay HSV chain; n=797, RMSD 4.43 Å; 7 modeled nt, each with P and C1′ |
+
+This pose is experimental, not docked, and is labeled as an HSV cryo-EM pose in the overlay frame. The 9NQP DNA entity is a 43-mer; only the 7 modeled nucleotides were written. After the transform, DNA minimum distance to the UL5 overlay is 2.06 Å, and 99 of 113 crystal contacts remain within 5 Å of the overlay. 9NQP pritelivir uses the same 4.43 Å transform and clashes with the overlay ribbon (minimum 0.96 Å to Lys356 O), so it was not seated. 9NN2 amenamevir transform is 3.95 Å and clashes (minimum 0.91 Å). 9NNP DNA transform is 3.83 Å and clashes (minimum 0.58 Å). Prior 9VLQ rejection remains: ADP+Mg transform is 8.87 Å and ADP clashes (minimum 0.61 Å).
+
+BSLF1 UL52 overlays of the full helicase–primase complexes stay above 5 Å: 9NQP 9.62 Å, 9VLQ 11.32 Å, 9UT5 7.68 Å. Zinc, DNA, pritelivir, amenamevir, and IM-250 were not seated on BSLF1. Rigid UL52 fragments 9NDA / 9NDQ / 9NDZ transform at 1.29–1.33 Å but those coordinates contain no ligand. 9NEB and 9NEE UL52 chains have catalog sequence mismatches.
+
+BBLF2 / UL8 remains an unfitted homolog ribbon with no shared published core. Experimental UL8 coordinates are not in the displayed ColabFold frame (9NQP untransformed RMSD 388.70 Å). A Kabsch of experimental UL8 onto that ribbon was not invented to seat a ligand. Strain R-15 deposits 9YC9 / 9YCP / 9YCT / 9YCV, non-catalog 9NTD / 9NRL / 9NX8, and 9VLQ UL8 G8HBC1 were rejected. 9UT* deposits do not name strain 17.
+
+Locked BXLF1 remains KSHV 263 / 0.93 and HSV 170 / 1.44. Trio hash `ceaa55e16c0eb8a372c642528494e14bac69655ac0b7139401ddff31ba7fd8ce`. EBNA1 was not overlaid on ORF73. BALF5 UL30 overlay files were kept.
