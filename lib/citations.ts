@@ -4827,6 +4827,12 @@ export const CITATIONS: Citation[] = [
     doi: "10.1016/j.jmb.2003.10.064",
   },
     {
+    id: "wang-sun-2016-orf36",
+    patterns: ["Wang, Wang, Guo, Long, Wang & Sun 2016", "Wang, Wang, Guo, Long, Wang and Sun 2016"],
+    full: "Wang C, Wang J, Guo W, Long C, Wang H, Sun X. Amino acids essential for the interaction between cellular heat shock protein 90 and a Kaposi's sarcoma-associated herpesvirus-encoded protein kinase ORF36. Virol Sin. 2016;31:509–512.",
+    doi: "10.1007/s12250-016-3839-9",
+  },
+    {
     id: "avey-2016",
     patterns: ["Avey, Tepper, Pifer, Bahga, Williams, Gillen, Li, Ogden & Zhu 2016", "Avey et al. 2016", "Avey 2016"],
     full: "Avey D, Tepper S, Pifer B, Bahga A, Williams H, Gillen J, Li W, Ogden S, Zhu F. Discovery of a Coregulatory Interaction between Kaposi's Sarcoma-Associated Herpesvirus ORF45 and the Viral Protein Kinase ORF36. J Virol. 2016;90:5953–5964.",

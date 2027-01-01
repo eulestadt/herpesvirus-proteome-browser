@@ -32,6 +32,7 @@ Published experimental cuts on ORF36:
 - Park et al. 2000: K108Q loses autophosphorylation; protein is nuclear in transfected cells. Abstract + UniProt mutagenesis; full methods were not re-read (publisher page is subscription). DOI 10.1099/0022-1317-81-4-1067
 - Bhatt, Wong, Weinberg & Host 2016: K108A abolishes S6 phosphorylation; in silico model of ORF36 78–369 on human S6KB1. DOI 10.1073/pnas.1600587113
 - Avey et al. 2016: GST truncations; N-terminal 83 aa of ORF36 are critical for ORF45 binding; constructs named kinase domain 83–244 and C-terminal 244–444 for that pulldown, not as a crystal domain map. DOI 10.1128/jvi.00516-16
+- Wang, Wang, Guo, Long, Wang & Sun 2016: split-luciferase Hsp90 assay. Deletion of ORF36 215–257 restored 22.90% of the interaction signal. M216A, L221A, D225A, F226A, W237A, and T238A reduced the signal; R220A and S228A did not. The assay scored Hsp90 interaction, not kinase activity. DOI 10.1007/s12250-016-3839-9. PMID 27838882.
 
 Database / computational:
 
@@ -60,8 +61,10 @@ None. No ORF36 PDB. Bhatt et al. 2016 used S6KB1 PDBs 3A60, 3A61, 3A62 as modeli
 | tocat | 193–198 | Approach to the catalytic loop | predicted |
 | catloop | 199–207 | Catalytic loop D201 | uniprot |
 | mg | 208–224 | Approach to DFG | predicted |
-| dfg | 225–227 | DFG | predicted |
+| dfg | 225–227 | DFG, D225 and F226 named in the Hsp90 assay | literature |
+| hsp90 | 215–257 | Hsp90-interaction window | literature |
 | clobe | 228–352 | C-lobe body | predicted |
+| cdom | 244–444 | C-terminal window dispensable for ORF45 binding | literature |
 | ctail | 353–444 | C-terminal tail | predicted |
 
 Avey 1–83 is a parent window overlapping nterm, nbasic, and approach. Isolate of orf45 should keep those children visible.
@@ -128,31 +131,43 @@ homologNote: MSA pairs KSHV D201 with EBV D195 and HSV D277.
 
 ### mg 208–224 — Approach to DFG
 
-function: No published KSHV mutant. Holds the catalytic loop relative to DFG225.
+function: No published KSHV mutant of 208–224. Holds the catalytic loop relative to DFG225. Wang, Wang, Guo, Long, Wang & Sun 2016 mutated D225 in the neighboring DFG window for Hsp90 binding, not for kinase activity.
 
 homologNote: MSA pairs KSHV 208–224 with EBV 202–218 and HSV 284–300. EBV Mg mutant is D219E (Chang et al. 2012); KSHV pair is D225.
 
 ### dfg 225–227 — DFG
 
-function: ORF36 carries DFG at 225–227. Bhatt et al. 2016 motif L223–G227 (LTDFG). No published ORF36 D225 mutant was read. Assignment is sequence plus the Bhatt model, not a crystal.
+function: Sequence at 225–227 is DFG. Wang, Wang, Guo, Long, Wang & Sun 2016: D225A and F226A reduced the Hsp90 split-luciferase signal by 35.10% and 57.19%. G227 was not mutated. The assay scored Hsp90 interaction, not kinase activity. Bhatt et al. 2016 motif L223–G227 is a computational model.
 
-homologNote: MSA pairs KSHV D225 with EBV D219 and HSV D301. EBV local sequence is DFT204, not DFG; the EBV Mg-chelating mutant is D219E.
+homologNote: MSA pairs KSHV D225 with EBV D219 and HSV D301. EBV local sequence is DFT204, not DFG; the EBV Mg-chelating mutant is D219E. Do not treat the KSHV D225A Hsp90 result as an EBV or HSV kinase assay.
+
+### hsp90 215–257 — Hsp90-interaction window
+
+function: Wang, Wang, Guo, Long, Wang & Sun 2016: deletion of ORF36 215–257 restored 22.90% of the Hsp90 split-luciferase signal. M216A, L221A, D225A, F226A, W237A, and T238A reduced that signal by 22.55%, 47.97%, 35.10%, 57.19%, 69.44%, and 49.80%. R220A and S228A did not change the signal. Sequence 215–257 is PMNPGRLVLTDFGSVALHSGSKWTNLVVTSNLGFKQHCYDFRV. The assay scored Hsp90 interaction, not kinase activity.
+
+homologNote: MSA pairs KSHV 215–257 with EBV 209–251 and HSV 291–321. Those homolog spans are alignment maps, not published EBV or HSV Hsp90 mutants.
 
 ### clobe 228–352 — C-lobe body
 
-function: No published ORF36 point mutant in 228–352 in the papers read here. Avey et al. 2016 C-terminal construct 244–444 was dispensable for ORF45 binding; that is an interaction result, not a catalytic dispensability result. Izumiya et al. 2007: full-length vPK phosphorylates K-bZIP T111; they did not map the contact to a C-lobe residue.
+function: Wang, Wang, Guo, Long, Wang & Sun 2016 mutated W237 and T238 inside this window for Hsp90 binding. No published ORF36 kinase-activity mutant of 228–352 was read. Avey et al. 2016 C-terminal construct 244–444 was dispensable for ORF45 binding; that is an interaction result, not a catalytic dispensability result. Izumiya et al. 2007: full-length vPK phosphorylates K-bZIP T111; they did not map the contact to a C-lobe residue.
 
 homologNote: MSA pairs KSHV 228–352 with EBV 222–343 and HSV 304–432. EBV SIM-C / NES (Li et al. 2012) starts at EBV 342; do not transfer that cassette onto ORF36 353 without a KSHV paper.
 
+### cdom 244–444 — C-terminal window dispensable for ORF45 binding
+
+function: Avey et al. 2016: ORF36 244–444 was dispensable for the ORF45 pulldown. ORF36 1–244 bound ORF45 almost as well as full-length protein. This is an ORF45-binding result, not an NLS, SIM, or NES map.
+
+homologNote: Do not write this KSHV ORF45 result onto BGLF4 or UL13.
+
 ### ctail 353–444 — C-terminal tail
 
-function: AlphaFold pLDDT < 50 at 439–444. No published ORF36 NLS, SIM, or NES mutagenesis in this tail was found. Park et al. 2000 nuclear localization is full-length protein. Avey et al. 2016: 244–444 dispensable for ORF45 binding.
+function: AlphaFold pLDDT < 50 at 439–444. No published ORF36 NLS, SIM, or NES mutagenesis in this tail was found. Park et al. 2000 nuclear localization is full-length protein. Avey et al. 2016 named the larger window 244–444 as dispensable for ORF45 binding; that cut is the cdom segment.
 
 homologNote: MSA pairs KSHV 353–444 with EBV 344–429 and HSV 433–518. EBV RSLKKRFK 386–393 and HSV NES 492–502 are homolog localization papers, not ORF36 maps. MSA pairs EBV 386–393 with KSHV 395–402 (YLYKANQK), which is not a basic NLS string.
 
 ## Whole-protein KSHV function
 
-ORF36 / vPK is a nuclear serine kinase (Park et al. 2000). It activates JNK signaling (Hamza et al. 2004), binds and phosphorylates K-bZIP T111 (Izumiya et al. 2007), phosphorylates ORF59 and changes ORF59–RTA/oriLyt association (McDowell et al. 2013), induces chromosome condensation and H3 phosphorylation (Kim et al. 2013; abstract-level for this pass), inhibits Wnt by binding β-catenin without requiring kinase activity for that block (Cha, Kang & Seo 2018), phosphorylates SAMHD1 (Zhang, Lv & Li 2019), mimics S6KB1 toward S6 (Bhatt et al. 2016), and binds ORF45 (Avey et al. 2016). Kuny et al. 2010: Rb/lamin phosphorylation without yeast Cdk complementation.
+ORF36 / vPK is a nuclear serine kinase (Park et al. 2000). It activates JNK signaling (Hamza et al. 2004), binds and phosphorylates K-bZIP T111 (Izumiya et al. 2007), phosphorylates ORF59 and changes ORF59–RTA/oriLyt association (McDowell et al. 2013), induces chromosome condensation and H3 phosphorylation (Kim et al. 2013; abstract-level for this pass), inhibits Wnt by binding β-catenin without requiring kinase activity for that block (Cha, Kang & Seo 2018), phosphorylates SAMHD1 (Zhang, Lv & Li 2019), mimics S6KB1 toward S6 (Bhatt et al. 2016), binds ORF45 (Avey et al. 2016), and binds Hsp90 through ORF36 215–257 (Wang, Wang, Guo, Long, Wang & Sun 2016). Kuny et al. 2010: Rb/lamin phosphorylation without yeast Cdk complementation.
 
 ## Gaps
 
@@ -160,7 +175,8 @@ ORF36 / vPK is a nuclear serine kinase (Park et al. 2000). It activates JNK sign
 - Park 2000 full text not re-read (abstract + UniProt).
 - Kim 2013 Acta Virol full text not re-read (UniProt cites chromosome condensation / H3).
 - No published ORF36 NLS, SIM, or NES residue map.
-- VIa and DFG cuts on ORF36 are MSA/sequence, not KSHV mutagenesis.
+- VIa on ORF36 remains an MSA pair of the EBV cluster. No ORF36 VIa mutant was read.
+- D225A and F226A were scored for Hsp90 binding, not for kinase activity. No ORF36 D201 mutant was read.
 - Bhatt 2016 S6KB1 model is computational; loops omitted.
 - Avey 83–244 / 244–444 are pulldown constructs, not crystal domains.
 - Pipeline trio JSON has HSV overlay n = 162, RMSD 1.51 Å, on BGLF4 pLDDT island 37–425.
@@ -179,6 +195,7 @@ ORF36 / vPK is a nuclear serine kinase (Park et al. 2000). It activates JNK sign
 - Kuny, Chinchilla, Culbertson & Kalejta 2010. Cyclin-dependent kinase-like function is shared by the beta- and gamma-subset of the conserved herpesvirus protein kinases. PLoS Pathog 6:e1001092. DOI 10.1371/journal.ppat.1001092.
 - McDowell, Purushothaman, Rossetto, Pari & Verma 2013. Phosphorylation of Kaposi's sarcoma-associated herpesvirus processivity factor ORF59 by a viral kinase modulates its ability to associate with RTA and oriLyt. J Virol 87:8038–8052. DOI 10.1128/JVI.03460-12. PMID 23678174.
 - Park, Lee, Seo, Chung & Choe 2000. Kaposi's sarcoma-associated herpesvirus (human herpesvirus-8) open reading frame 36 protein is a serine protein kinase. J Gen Virol 81:1067–1071. DOI 10.1099/0022-1317-81-4-1067. PMID 10725434.
+- Wang, Wang, Guo, Long, Wang & Sun 2016. Amino acids essential for the interaction between cellular heat shock protein 90 and a Kaposi's sarcoma-associated herpesvirus-encoded protein kinase ORF36. Virol Sin 31:509–512. DOI 10.1007/s12250-016-3839-9. PMID 27838882.
 - Zhang, Lv & Li 2019. Conserved herpesvirus protein kinases target SAMHD1 to facilitate virus replication. Cell Rep 28:449–459. DOI 10.1016/j.celrep.2019.04.020.
 - Chang, Lee, Huang, Yang, Wang & Chen 2012. Epstein-Barr virus protein kinase BGLF4 targets the nucleus through interaction with nucleoporins. J Virol 86:8072–8085. DOI 10.1128/JVI.01058-12. PMID 22623767.
 - Li, Wang, Liao, Guzzo, Matunis, Zhu & Hayward 2012. SUMO binding by the Epstein-Barr virus protein kinase BGLF4 is crucial for BGLF4 function. J Virol 86:5412–5421. DOI 10.1128/JVI.00314-12. PMID 22398289.

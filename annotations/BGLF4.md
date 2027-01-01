@@ -173,7 +173,7 @@ homologNote: MSA pairs EBV D195 with KSHV D201 and HSV D277 (UniProt proton acce
 
 function: Chang et al. 2012 treat D219 as the Mg-chelating residue; D219E loses histone H1 phosphorylation and remains nuclear. BGLF4 does not carry a canonical DFG; the local sequence is DFT204. Gershburg et al. 2010 list DFG-motif aspartate as a core kinase element by alignment, but the EBV mutant that was actually made in Chang et al. 2012 is D219E. D204 itself has no published point mutant in the papers read here.
 
-homologNote: MSA pairs EBV D219 with KSHV D225 (DFG225) and HSV D301. KSHV has a canonical DFG; EBV has DFT. Do not rewrite EBV 204–206 as DFG.
+homologNote: MSA pairs EBV D219 with KSHV D225 (DFG225) and HSV D301. KSHV has a canonical DFG; EBV has DFT. Do not rewrite EBV 204–206 as DFG. Wang, Wang, Guo, Long, Wang & Sun 2016 mutated KSHV ORF36 D225A in an Hsp90-binding assay, not in an EBV kinase assay.
 
 ### clobe 220–288 — C-lobe body
 
@@ -281,6 +281,7 @@ Every Author-year token above resolves here. DOIs were checked against Crossref 
 - Smith & Smith 1989. Identification of new protein kinase-related genes in three herpesviruses, herpes simplex virus, varicella-zoster virus, and Epstein-Barr virus. J Virol 63:450–455. DOI 10.1128/jvi.63.1.450-455.1989. PMID 2535748.
 - Soh, Ognibene, Sanders, Schäper, Kaufer & Bosse 2024. A proteome-wide structural systems approach reveals insights into protein families of all human herpesviruses. Nat Commun 15:10230. DOI 10.1038/s41467-024-54668-2. PMID 39592652.
 - Wang, Doong, Teng, Lee, Tsai & Chen 2009. Epstein-Barr virus BGLF4 kinase suppresses the interferon regulatory factor 3 signaling pathway. J Virol 83:1856–1869. DOI 10.1128/JVI.01099-08. PMID 19052084.
+- Wang, Wang, Guo, Long, Wang & Sun 2016. Amino acids essential for the interaction between cellular heat shock protein 90 and a Kaposi's sarcoma-associated herpesvirus-encoded protein kinase ORF36. Virol Sin 31:509–512. DOI 10.1007/s12250-016-3839-9. PMID 27838882.
 - Wang, Yang, Lee, Han, Tsai & Chen 2005. Detection of Epstein-Barr virus BGLF4 protein kinase in virus replication compartments and virus particles. J Gen Virol 86:3215–3225. DOI 10.1099/vir.0.81313-0. PMID 16298966.
 - Zhang, Lv & Li 2019. Conserved herpesvirus protein kinases target SAMHD1 to facilitate virus replication. Cell Rep 28:449–459. DOI 10.1016/j.celrep.2019.04.020. PMID 31291580.
 - Zhu, Liao, Shan, Zhang, Chen, Hayward, Hayward, Desai & Zhu 2009. Protein array identification of substrates of the Epstein-Barr virus protein kinase BGLF4. J Virol 83:5219–5231. DOI 10.1128/JVI.02378-08. PMID 19244323.
