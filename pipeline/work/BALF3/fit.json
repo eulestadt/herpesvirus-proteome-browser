@@ -2,19 +2,19 @@
   "trioId": "BALF3",
   "priority": "ebv",
   "core": [
-    543,
-    636
+    2,
+    679
   ],
-  "coreSource": "plddt_island",
+  "coreSource": "literature",
   "homologs": {
     "kshv": {
-      "n": 90,
-      "rmsd": 0.52
+      "n": 495,
+      "rmsd": 1.37
     },
     "hsv": {
-      "n": 88,
-      "rmsd": 1.24
+      "n": 430,
+      "rmsd": 1.79
     }
   },
-  "note": "Homolog models superimposed on EBV BALF3 543\u2013636, a pLDDT island (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). Chiu et al. 2014 used full-length His-BALF3 and named zinc-finger residues C173/C176/C199/H201 and ATP-motif G624; those are motif calls, not a published domain cut. No experimental BALF3 structure exists, so the island is kept. HSV-1 UL28 strain-17 ColabFold model was superimposed on the existing island. HSV-1 Yang et al. 2020 UL28 domains were not copied onto BALF3."
+  "note": "Homolog structure map: KSHV ORF7 AlphaFold and HSV-1 UL28 ColabFold superimposed on the MSA map of HSV-1 UL28 modeled C\u03b1 from PDB 6M5R chain B (689 C\u03b1; envelope 2\u2013775; modeled segments 2\u2013267, 306\u2013432, 478\u2013651, 654\u2013775; gaps 268\u2013305, 433\u2013477, 652\u2013653). Those HSV residues map to EBV BALF3 envelope 2\u2013679 (610 pairs). The Kabsch set is that MSA map of 6M5R modeled C\u03b1, not an EBV crystal cut (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). Internal unmapped gaps inside 2\u2013679 were omitted from the Kabsch fit. Contiguous 2\u2013679 and HSV residue numbers 2\u2013775 were not used as the Kabsch set. This is not an EBV published domain cut. Yang et al. 2020 UL28 domain bounds were not pasted onto BALF3. No published BALF3 domain cut exists. Chiu et al. 2014 used full-length His-BALF3 and named zinc-finger residues C173/C176/C199/H201 and ATP-motif G624; those are motif calls, not a published domain cut. The previous 543\u2013636 window was a pLDDT island. HSV-1 UL28 strain-17 ColabFold model was superimposed on the mapped 6M5R Kabsch set. Residues 1 and 680\u2013685 ride along outside the fit. PDB 6M5R/6M5U Zn and ADP ligands were not seated. 6M5R chain B carries two deposited substitutions versus catalog P10212 (S216 and Q312); residue numbering still matches P10212."
 }

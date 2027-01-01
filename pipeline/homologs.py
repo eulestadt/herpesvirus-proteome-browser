@@ -27,6 +27,9 @@ EXTRA_TRIADS: list[tuple[str | None, str | None, str | None, str, str]] = [
 # Literature core windows on the EBV (or singleton) sequence, 1-based inclusive.
 LITERATURE_CORES: dict[str, list[int]] = {
     "BXLF1": [291, 561],
+    # BALF3 MSA map of HSV-1 UL28 modeled Cα from PDB 6M5R chain B; homolog structure map, not an EBV crystal.
+    # Envelope 2–679; internal unmapped gaps omitted from Kabsch.
+    "BALF3": [2, 679],
     # BALF5 polymerase body: Narita 2015 / Rosemarie 2023 windows; HSV domain map is labeled homology.
     "BALF5": [88, 1013],
     # BMRF1 crystal construct 1–299 (Murayama 2009); C-terminal tail omitted from the fit.
