@@ -1986,7 +1986,8 @@
       "hasCore": false,
       "annotation": "literature",
       "ligands": [
-        "dna"
+        "dna",
+        "qx4"
       ],
       "locked": false,
       "trioId": "EBNA1",
@@ -5447,7 +5448,9 @@
       },
       "hasCore": false,
       "annotation": "literature",
-      "ligands": [],
+      "ligands": [
+        "ikkg"
+      ],
       "locked": false,
       "trioId": "ORF71",
       "homologSource": null
