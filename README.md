@@ -7,6 +7,12 @@ This repository is the proteome-scale generalization of the thymidine-kinase bro
 - Gold standard (BXLF1 · ORF21 · UL23): [eulestadt/ebv-tk-browser](https://github.com/eulestadt/ebv-tk-browser)
 - Live TK app: [ebv-tk-browser-production.up.railway.app](https://ebv-tk-browser-production.up.railway.app/)
 
+## For researchers
+
+This browser covers three reference strains: **EBV B95-8**, **KSHV GK18**, and **HSV-1 strain 17**. Open a gene with `/?gene=BXLF1&priority=ebv`. Priority is `ebv`, `kshv`, or `hsv`. Homolog chips overlay a model when that chain has a PDB; a dashed chip labeled `no model` means the catalog lists the homolog and this trio has no overlay PDB.
+
+HSV-1 strain-17 models are landed for 68 of 73 catalog HSV genes. Cite this repository ([eulestadt/herpesvirus-proteome-browser](https://github.com/eulestadt/herpesvirus-proteome-browser), `CITATION.cff`) and the thymidine-kinase browser ([eulestadt/ebv-tk-browser](https://github.com/eulestadt/ebv-tk-browser); live TK app [ebv-tk-browser-production.up.railway.app](https://ebv-tk-browser-production.up.railway.app/)) when you reuse the overlays or BXLF1 annotations.
+
 ## Documents for rebuild agents
 
 Paste both files into a coding agent.
