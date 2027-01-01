@@ -18,7 +18,7 @@ Numbering: Q2HRB4 / GK18.
 
 Analog notes, not homolog edges: EBV BVLF1 and HSV-1 UL79 are the beta/gamma late-gene family names used by UniProt and by Davis et al. 2016. Catalog does not list those edges.
 
-Current trio JSON `ORF18.json`: pipeline `fit.core` `[1, 229]` is a pLDDT island. This pass does not rewrite that JSON or any PDB.
+Current trio JSON `ORF18.json`: pipeline `fit.core` `[1, 229]` with note “No shared globular core — models are not overlaid.” This pass does not rewrite that JSON or any PDB.
 
 ## Published domain / core cut
 
@@ -90,7 +90,7 @@ homologNote: No homolog window.
 
 ### ctail 172–257 — C-terminus after W170/G171
 
-function: No published point mutant of 172–257 was singled out here. Pipeline island ends at 229.
+function: No published point mutant of 172–257 was singled out here. Live `fit.core` ends at 229.
 
 homologNote: No homolog window. Confidence `predicted`.
 
@@ -102,7 +102,7 @@ ORF18 is required for KSHV late gene expression and virion production and acts w
 
 - No experimental structure.
 - ORF31/ORF34/ORF66 contact residues were not mapped to single sites in the papers read here.
-- Pipeline core 1–229 is a pLDDT island.
+- Pipeline `fit.core` is `[1, 229]`. Models are not overlaid.
 - This file does not rewrite `public/data/trios/ORF18.json`.
 
 ## Citations

@@ -20,7 +20,7 @@ Numbering: F5HGJ3 / GK18. Experimental structures map to UniProt Q76RI8, whose s
 
 Analog notes, not homolog edges: cellular Bcl-2 / Bcl-xL fold (Huang et al. 2002); EBV BHRF1 is a different viral Bcl-2 and is not overlaid.
 
-Current trio JSON `ORF16.json`: pipeline `fit.core` `[31, 152]` is a pLDDT island. This pass does not rewrite that JSON or any PDB.
+Current trio JSON `ORF16.json`: pipeline `fit.core` `[31, 152]` with note “No shared globular core — models are not overlaid.” This pass does not rewrite that JSON or any PDB.
 
 ## Published domain / core cut
 
@@ -114,7 +114,7 @@ ORF16 / vBcl-2 inhibits apoptosis (Cheng et al. 1997) and autophagy through Becl
 
 - Structures map to Q76RI8, sequence-identical to GK18 F5HGJ3, but 1K3K carries N76D and V117A and 7QTW/7QTX carry V117A.
 - Cheng 1997 Bax/Bak negative binding versus later BH3-groove structures is an assay debate.
-- Pipeline core 31–152 is a pLDDT island.
+- Pipeline `fit.core` is `[31, 152]`. Models are not overlaid.
 - This file does not rewrite `public/data/trios/ORF16.json`.
 
 ## Citations

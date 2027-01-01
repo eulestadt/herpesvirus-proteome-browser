@@ -23,7 +23,7 @@ Catalog homologs: EBV BVRF1 and HSV-1 UL25. MSA: ORF19 vs BVRF1 42.8% id / 58.7%
 - Gong et al. 2019: PDB 6PPB / 6PPH; ORF19 chains l/m = 1–549. RCSB maps to Q2HRB3. DOI 10.1016/j.cell.2019.07.035
 - Naniima et al. 2021: crystal of the pentameric C-terminal domain, PDB 7NXQ, 2.42 Å, chains A–J = 123–549. RCSB maps to Q2HRB3. Acetate is a crystallization ligand, not a physiological ligand toggle. DOI 10.1371/journal.pbio.3001423
 
-**Recommended overlay core:** ORF19 **123–549**, the crystallized C-terminal pentamer. Current EBV-priority fit uses BVRF1 489–566. This pass does not rewrite JSON.
+**Recommended overlay core:** ORF19 **123–549**, the crystallized C-terminal pentamer. Current EBV-priority fit uses BVRF1 10–93. This pass does not rewrite JSON.
 
 ## Ligands
 
@@ -46,7 +46,7 @@ homologNote: HSV-1 UL25 crystal 2F5U covers UL25 134–580. EBV BVRF1 has no iso
 ## Gaps
 
 - Thin KSHV mutagenesis literature beyond the 2021 assembly paper.
-- Current overlay uses a C-terminal pLDDT island.
+- Current overlay uses BVRF1 CATC core 10–93. HSV overlay n = 37, RMSD 1.51 Å.
 
 ## Citations
 
