@@ -79,7 +79,7 @@ homologNote: MSA pairs EBV Glu61 with KSHV Glu64 and HSV Asp94. The HSV aspartat
 
 ### y98 98
 
-function: UniProt P0CAP6 lists Tyr98 as the active site (HAMAP). Sequence at 98 is Y. Tomter et al. 2011 measured the EBV R2 tyrosyl radical without naming Tyr98 in the text read here.
+function: UniProt P0CAP6 lists Tyr98 as the active site (HAMAP). Sequence at 98 is Y. Tomter et al. 2011 measured the EBV R2 tyrosyl radical without naming Tyr98 in the text read here. Sjöberg et al. 1985 aligned EBV R2 with E. coli and proposed Tyr-122, in E. coli numbering, as the radical tyrosine. That paper did not print an EBV residue number. Confidence stays UniProt.
 
 ### r1bind 294–302
 
@@ -106,5 +106,6 @@ homologNote: The Gaudreau assay used the EBV peptide against HSV-1 reductase. Fi
 - Gibson, Stockwell, Ginsburg & Barrell 1984. DOI 10.1093/nar/12.12.5087. PMID 6330697.
 - Schmitzberger et al. 2012. Retraction notice. DOI 10.1021/cb300098t. Cited only as a retracted structure report.
 - Shaban et al. 2022. DOI 10.1126/sciadv.abm2827. PMID 35476445.
+- Sjöberg et al. 1985. FEBS Lett 183:99–102. DOI 10.1016/0014-5793(85)80962-5. PMID 2984052. Alignment proposal only; no EBV residue number.
 - Tomter et al. 2011. PLoS One 6:e25022. DOI 10.1371/journal.pone.0025022. PMID 21980375.
 - Zmasek et al. 2019. DOI 10.1016/j.virol.2019.01.005.

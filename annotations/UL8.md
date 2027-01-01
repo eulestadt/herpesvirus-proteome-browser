@@ -85,6 +85,10 @@ Do not seat these inhibitors on EBV BBLF2 or KSHV ORF40. Do not treat Zn as a UL
 | palm2 | 469–582 | Palm, second piece | literature |
 | thumb | 582–750 | Thumb | literature |
 | r640 | 640–640 | UL52-contact salt-bridge residue | literature |
+| ndel | 1–23 | N-terminal 23-residue deletion | literature |
+| a23 | 254–257 | Muylaert A23 R254 D255 D257 | literature |
+| a53 | 677–678 | A53 R677 R678 | literature |
+| cdel | 718–750 | C-terminal 33-residue deletion | literature |
 
 Baranovskiy Fig. 1A uses overlapping boundary residues (146, 352, 429, 469, 582). Sections keep those published bounds.
 
@@ -96,7 +100,7 @@ homologNote: MSA maps of these UL8 windows onto BBLF2 and ORF40 are alignment ou
 
 ### thumb 582–750 and r640
 
-function: Baranovskiy et al. 2025: thumb contacts UL52 MD; R640A breaks a salt bridge. Sato et al. 2026: R640 and L748 contact UL52. Marsden et al. 1997: UL30 binds the UL8 C terminus.
+function: Baranovskiy et al. 2025: thumb contacts UL52 MD; R640A breaks a salt bridge; A49 is R640A–D642A–E644A. Muylaert et al. 2012: A49 was temperature-sensitive and did not co-immunoprecipitate UL52. Sato et al. 2026: R640 and L748 contact UL52. Marsden et al. 1997: UL30 binds the UL8 C terminus. Barnard, Brown & Stow 1997: deleting the N-terminal 23 residues or the C-terminal 33 residues abolished transient replication. Muylaert et al. 2012: A23 R254A/D255A/D257A was lethal for replication and still bound UL52.
 
 homologNote: MSA pairs UL8 R640 with EBV 616 and KSHV 574. Those homolog residues were not shown here to contact primase.
 
@@ -116,7 +120,9 @@ Crute et al. 1989: UL5, UL8, and UL52 form the helicase-primase complex. UniProt
 
 ## Citations
 
+- Barnard, Brown & Stow 1997. Virology 237:97–106. DOI 10.1006/viro.1997.8763. PMID 9344911.
 - Baranovskiy et al. 2025. Sci Adv 11:eadz1989. DOI 10.1126/sciadv.adz1989. PMID 41202142.
+- Muylaert et al. 2012. J Biol Chem 287:33142–33152. DOI 10.1074/jbc.M112.356782. PMID 22851167.
 - Crute et al. 1989. Proc Natl Acad Sci U S A 86:2186–2189. DOI 10.1073/pnas.86.7.2186. PMID 2538835.
 - Fixman, Hayward & Hayward 1992. J Virol 66:5030–5039. DOI 10.1128/JVI.66.8.5030-5039.1992. PMID 1321285.
 - Marsden et al. 1997. J Virol 71:6390–6397. DOI 10.1128/JVI.71.9.6390-6397.1997. PMID 9261356.

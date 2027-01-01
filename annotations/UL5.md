@@ -50,8 +50,14 @@ Experimental complexes only, on HSV-1 structures. Not seated on this trio.
 | hpi | 343–359 | HPI-contact residues N343, K356, E359 | literature |
 | g815 | 815 | Motif V G815 | literature |
 | y882 | 882 | Y882, HPI contact | literature |
+| g102 | 102 | Gly102, motif I | literature |
+| motif3 | 290–294 | Motif III G290 and Q294 | literature |
+| r345 | 345 | Arg345, motif IV | literature |
+| t809 | 809 | Thr809, motif V | literature |
+| y836 | 836 | Tyr836, motif VI | literature |
+| r841 | 841 | Arg841, motif VI | literature |
 
-function: Zhu & Weller 1992 for motif requirement; Graves-Woodward & Weller 1996 for G815A; Yao et al. 2025 and Baranovskiy et al. 2025 for HPI contacts and modeled span; Wu et al. 2025 for ADP/Mg at the ATPase site.
+function: Zhu & Weller 1992 for motif requirement, including G102V and K103A; Graves-Woodward & Weller 1996 for G815A; Graves-Woodward et al. 1997 for G102V, DE249/250AA, G290S, R345K, T809I, and Y836A; Yao et al. 2025 and Baranovskiy et al. 2025 for HPI contacts, named motif residues, and modeled span; Wu et al. 2025 for ADP/Mg at the ATPase site.
 
 homologNote: MSA pairs UL5 K103 with BBLF4 K78 and ORF44 K79. Those EBV/KSHV lysines have no published HPI mutant. Do not transfer pritelivir resistance onto BBLF4 or ORF44.
 
@@ -66,6 +72,7 @@ homologNote: MSA pairs UL5 K103 with BBLF4 K78 and ORF44 K79. Those EBV/KSHV lys
 - Crute et al. 1989. DOI 10.1073/pnas.86.7.2186. PMID 2538835.
 - Gatherer et al. 2021. DOI 10.1099/jgv.0.001673.
 - Graves-Woodward & Weller 1996. J Biol Chem 271:13629–13635. DOI 10.1074/jbc.271.23.13629. PMID 8662872.
+- Graves-Woodward et al. 1997. J Biol Chem 272:4623–4630. DOI 10.1074/jbc.272.7.4623. PMID 9020191.
 - Sato et al. 2026. DOI 10.1016/j.chembiol.2026.03.006. PMID 41990739.
 - Wu et al. 2025. Cell Discov. DOI 10.1038/s41421-025-00855-4. PDB 9VLQ.
 - Yao et al. 2025. DOI 10.1038/s41564-025-02168-4.
