@@ -80,9 +80,11 @@ Do not seat EBV gp42 or an HSV-1 gH glycan on ORF22. Antibodies are not counted 
 | tm | 707–727 | Transmembrane helix | uniprot |
 | ctail | 728–730 | Intravirion tail | uniprot |
 
+This table is written to `segmentsByPriority.kshv` on `BXLF2.json`. The EBV primary table is unchanged. Live KSHV D-I is 22–87, not the MSA map 32–87 of EBV 19–65.
+
 ### di 22–87
 
-function: Su et al. 2020 D-I A22–I87. gL binds D-I. EphA2 LBD contacts the tip of D-I and gL. Hahn et al. 2012: EphA2 is a KSHV receptor.
+function: Su et al. 2020 D-I A22–I87. gL binds D-I. EphA2 LBD contacts the tip of D-I and gL. Hahn et al. 2012: EphA2 is a KSHV receptor. Catalog F5HAK9 residue 87 is L; Su et al. 2020 printed I87. The numbered window stays 22–87.
 
 homologNote: MSA pairs KSHV 22–87 with EBV 15–65. Matsuura 2010 EBV D-I is gH 20–65. Do not paste EBV L65/L69 onto ORF22.
 

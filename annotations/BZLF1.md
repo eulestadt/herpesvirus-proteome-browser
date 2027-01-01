@@ -65,6 +65,8 @@ Ranges are inclusive on P03206. Homolog windows: none.
 | basic | 178–195 | Basic DNA-binding motif | literature |
 | s186 | 186 | Ser186 methylation / latency switch (nested in basic) | literature |
 | bzip | 170–228 | bZIP domain | uniprot |
+
+Live `bzip` stays 170–228 `uniprot`. Taylor et al. 1991 named DNA-binding fragment 172–227. Petosa et al. 2006 crystallized 175–245, deleted 237–245 for the 2.25 Å form, and described the bZIP domain as approximately 175–220. Those named windows do not cover 170–228. The live window was not rewritten to 172–227 or 175–236.
 | zipper | 196–228 | Coiled-coil dimerization region | literature |
 | ctail | 229–245 | C-terminal accessory activation / tail | literature |
 
@@ -106,7 +108,7 @@ homologNote: No homolog window.
 
 ### bzip 170–228 — bZIP domain
 
-function: UniProt domain 170–228. Petosa et al. 2006: variant bZIP fold; C-terminal moiety stabilizes the coiled coil; crystals cover 175–236. Taylor et al. 1991 DNA-binding fragment 172–227.
+function: UniProt domain 170–228. Petosa et al. 2006: variant bZIP fold; C-terminal moiety stabilizes the coiled coil; crystals cover 175–236. Taylor et al. 1991 DNA-binding fragment 172–227. Confidence stays `uniprot` because those named windows do not cover 170–228.
 
 homologNote: No homolog window. Do not fit this bZIP onto K-bZIP.
 
