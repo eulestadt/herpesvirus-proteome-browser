@@ -22,7 +22,7 @@ MSA identity / similarity (pipeline MAFFT, ungapped columns, BLOSUM62 > 0):
 - KSHV–EBV: 43.9% id / 64.0% sim, n=394
 - KSHV–HSV-1: 19.9% id / 41.5% sim, n=376
 
-Akewushola & Chandran 2005 listed ORF39 as 399 aa and reported virion peptides 350–363 TPTVHQKPPPLPAK and 372–379 DISTPAPR. UniProt F5HDD0 is 400 aa. Those peptide sequences are present in the F5HDD0 sequence used here. DOI 10.1128/jvi.79.2.800-811.2005. PMID 15613308.
+Zhu et al. 2005 listed ORF39 as 399 aa and reported virion peptides 350–363 TPTVHQKPPPLPAK and 372–379 DISTPAPR. UniProt F5HDD0 is 400 aa. Those peptide sequences are present in the F5HDD0 sequence used here. DOI 10.1128/jvi.79.2.800-811.2005. PMID 15613308.
 
 ## Domain / core cut
 
@@ -38,7 +38,7 @@ UniProt F5HDD0 topology (predicted):
 Published experimental observations:
 
 - Koyano et al. 2003: gM8 appears as 46 kDa and 80 kDa species in TPA-treated BCBL-1 cells; tunicamycin shifts those masses, supporting N-glycosylation. gM8 is a virion component. gM8 forms a complex with gN8. gN8 is required for functional processing of gM8. Coexpression of gM8 and gN8 inhibited cell fusion induced by HSV-1 glycoproteins or by Moloney MLV envelope. DOI 10.1099/vir.0.18941-0.
-- Akewushola & Chandran 2005: ORF39 peptides recovered from purified KSHV virions.
+- Zhu et al. 2005: ORF39 peptides recovered from purified KSHV virions.
 - Arias et al. 2014 KSHV 2.0: ORF39 annotated as glycoprotein M, delayed-early timing 24–48 h. DOI 10.1371/journal.ppat.1003847. PMID 24453964.
 - 2025 J Virol chimera paper: RRV gM or gN nonsense mutants were noninfectious; KSHV gM or gN restored RRV replication. Substitution of RRV gN into a KSHV BAC impaired KSHV assembly. DOI 10.1128/jvi.01922-24. PMID 39998253. That paper is a KSHV/RRV chimera study, not a residue scan of ORF39.
 
@@ -72,7 +72,7 @@ homologNote: HSV-1 disulfide is gM Cys59–gN Cys46 (Striebinger et al. 2016). E
 
 ### pep350 and pep372
 
-function: Akewushola & Chandran 2005 recovered these ORF39 peptides from KSHV virions. They confirm virion incorporation. They are mass-spectrometry peptides, not functional motifs.
+function: Zhu et al. 2005 recovered these ORF39 peptides from KSHV virions. They confirm virion incorporation. They are mass-spectrometry peptides, not functional motifs.
 
 homologNote: No matching EBV or HSV-1 peptide mapping was used here.
 
@@ -84,19 +84,19 @@ homologNote: EBV Lake 2000 tail hypothesis and HSV-1 Striebinger 2015 TM-core ma
 
 ## Whole-protein KSHV function
 
-UniProt F5HDD0 FUNCTION copies the family gM statement. Koyano et al. 2003: gM8 is N-glycosylated, virion-associated, complexed with gN8, and coexpression inhibits cell fusion in transfection assays. Akewushola 2005: gM is a KSHV virion protein. The 2025 chimera paper supports a KSHV assembly role for the gM/gN pair without mapping residues.
+UniProt F5HDD0 FUNCTION copies the family gM statement. Koyano et al. 2003: gM8 is N-glycosylated, virion-associated, complexed with gN8, and coexpression inhibits cell fusion in transfection assays. Zhu 2005: gM is a KSHV virion protein. The 2025 chimera paper supports a KSHV assembly role for the gM/gN pair without mapping residues.
 
 ## Gaps
 
 - No experimental structure.
 - Topology is HAMAP prediction.
 - No published ORF39 point mutant.
-- Akewushola 2005 listed 399 aa; catalog F5HDD0 is 400 aa.
+- Zhu 2005 listed 399 aa; catalog F5HDD0 is 400 aa.
 - Pipeline core is an EBV pLDDT island.
 
 ## Citations
 
-- Akewushola & Chandran 2005. J Virol 79:800–811. DOI 10.1128/jvi.79.2.800-811.2005. PMID 15613308.
+- Zhu et al. 2005. J Virol 79:800–811. DOI 10.1128/jvi.79.2.800-811.2005. PMID 15613308.
 - Arias et al. 2014. PLoS Pathog 10:e1003847. DOI 10.1371/journal.ppat.1003847. PMID 24453964.
 - Koyano, Mar, Stamey & Inoue 2003. J Gen Virol 84:1485–1491. DOI 10.1099/vir.0.18941-0. PMID 12771417.
 - Striebinger et al. 2016. Viruses 8:83. DOI 10.3390/v8030083. PMID 26999189.

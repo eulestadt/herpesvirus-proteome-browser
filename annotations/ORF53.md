@@ -11,7 +11,7 @@ Same glycoprotein N set as BLRF1.md. Catalog edge: UniProt recommended name iden
 
 MSA: KSHV–EBV 42.1% id / 64.2% sim, n=95; KSHV–HSV-1 21.5% id / 34.2% sim, n=79.
 
-Akewushola & Chandran 2005: ORF53 gN, 110 aa, virion peptide 103–110 FVDEVVHA. DOI 10.1128/jvi.79.2.800-811.2005.
+Zhu et al. 2005: ORF53 gN, 110 aa, virion peptide 103–110 FVDEVVHA. DOI 10.1128/jvi.79.2.800-811.2005.
 
 ## Domain / core cut
 
@@ -27,7 +27,7 @@ UniProt F5HFQ0:
 Published observations:
 
 - Koyano et al. 2003: gN8 is N-glycosylated (tunicamycin, Endo H, PNGase F; O-glycosidase did not shift the mass). gN8 complexes with gM8. gN8 is required for functional processing of gM8. Coexpression inhibits cell fusion. DOI 10.1099/vir.0.18941-0.
-- Akewushola 2005: gN peptide in virions.
+- Zhu 2005: gN peptide in virions.
 - Arias et al. 2014: ORF53 late gene, 48–72 h. DOI 10.1371/journal.ppat.1003847.
 - Golas, Park & Wong 2025: RRV gN is required for infectivity; KSHV gN can restore RRV; RRV gN in a KSHV BAC impaired KSHV assembly. DOI 10.1128/jvi.01922-24.
 
@@ -57,7 +57,7 @@ homologNote: EBV gN is sialylated and processed to 15 kDa with gM (Lake 1998). H
 
 ### pep103 103–110
 
-function: Akewushola 2005 virion peptide. Mass-spectrometry confirmation of incorporation, not a functional motif.
+function: Zhu 2005 virion peptide. Mass-spectrometry confirmation of incorporation, not a functional motif.
 
 homologNote: none mapped here.
 
@@ -69,7 +69,7 @@ homologNote: HSV-1 NMR covers the UL49.5 N-terminus, not ORF53.
 
 ## Whole-protein KSHV function
 
-Koyano 2003 and Akewushola 2005 establish KSHV gN as an N-glycosylated virion partner of gM. Residue-level cuts are sparse.
+Koyano 2003 and Zhu 2005 establish KSHV gN as an N-glycosylated virion partner of gM. Residue-level cuts are sparse.
 
 ## Gaps
 
@@ -79,7 +79,7 @@ Koyano 2003 and Akewushola 2005 establish KSHV gN as an N-glycosylated virion pa
 
 ## Citations
 
-- Akewushola & Chandran 2005. DOI 10.1128/jvi.79.2.800-811.2005. PMID 15613308.
+- Zhu et al. 2005. DOI 10.1128/jvi.79.2.800-811.2005. PMID 15613308.
 - Arias et al. 2014. DOI 10.1371/journal.ppat.1003847. PMID 24453964.
 - Golas, Park & Wong 2025. DOI 10.1128/jvi.01922-24. PMID 39998253.
 - Koyano et al. 2003. DOI 10.1099/vir.0.18941-0. PMID 12771417.
