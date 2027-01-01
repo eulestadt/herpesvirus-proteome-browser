@@ -29,7 +29,7 @@ No experimental structure of ORF61. RCSB UniProt search for Q2HR67 returned no h
 
 Published experimental cuts on ORF61:
 
-- Luoto et al. 2025: C-terminal IPAM is required for filamentous aggregates, A3B co-IP, A3B relocalization, and efficient replication in A3B-positive cells. Two alanine substitutions make ORF61 mut IPAM. The paper figure aligns IPAM sequences; this pass did not extract the KSHV residue numbers from Fig. 1A. DOI 10.1128/jvi.00789-25.
+- Luoto et al. 2025: C-terminal IPAM is required for filamentous aggregates, A3B co-IP, A3B relocalization, and efficient replication in A3B-positive cells. Methods: the IPAM within ORF61 (aa positions 697–701) was mutated by two alanine substitutions (PFVDQ to PFVAA) in the recombinant virus, and by four alanine substitutions (PFVDQ to PAAAA) in a plasmid construct. Catalog Q2HR67 residues 697–701 are PFVDQ. DOI 10.1128/jvi.00789-25.
 - Cheng et al. 2019: ORF61 binds and relocalizes A3B. No ORF61 deletion map in that paper.
 
 Database / computational:
@@ -51,6 +51,7 @@ None. No ORF61 PDB. Do not seat APOBEC3B from 7RW6 onto ORF61. 7RW6 is an EBV BO
 | core | 36–742 | MSA map of BORF2 7RW6 span 6–730 | predicted |
 | cat | 415–431 | UniProt catalytic cysteines | uniprot |
 | yy | 737–738 | UniProt electron-transfer tyrosines | uniprot |
+| ipam | 697–701 | IPAM PFVDQ, mutated by Luoto et al. 2025 | literature |
 | ctail | 743–792 | C-terminus including UniProt disorder 758–781 | uniprot |
 
 ### nterm 1–35
@@ -65,9 +66,15 @@ function: No KSHV crystal. UniProt catalytic cysteines 415/417/419 and disulfide
 
 homologNote: EBV Y134, Y481, and R484 are BORF2 A3B-contact residues (Shaban et al. 2022). MSA pairs EBV Y134 with KSHV Y165; EBV Y481 with KSHV E491; EBV R484 with KSHV Q494. Those KSHV residues have no published ORF61 mutant in the papers read here.
 
+### ipam 697–701
+
+function: Luoto et al. 2025 mutated ORF61 residues 697–701 from PFVDQ to PFVAA in the recombinant virus. The IPAM mutant lost filamentous aggregates, A3B co-IP, A3B relocalization, and efficient replication in A3B-positive cells. Catalog Q2HR67 residues 697–701 are PFVDQ.
+
+homologNote: Luoto et al. 2025 aligned the IPAM across herpesvirus R1 proteins. EBV BORF2 and HSV-1 UL39 IPAM numbers stay on those pages. Do not copy EBV BORF2 residue cuts onto ORF61.
+
 ### ctail 743–792
 
-function: Luoto et al. 2025: IPAM mutation abolishes aggregates and A3B sequestration. Residue numbers of the two alanines were not extracted. UniProt disordered 758–781; Cys788 and Cys791.
+function: UniProt disordered 758–781; Cys788 and Cys791. The Luoto et al. 2025 IPAM cut is nested at 697–701, inside the MSA map of the BORF2 7RW6 span, not inside this C-terminal window. Confidence of 743–792 stays UniProt.
 
 homologNote: MSA pairs KSHV 743–792 with EBV 731–826. EBV 7RW6 does not model 731–826.
 
@@ -78,7 +85,7 @@ ORF61 is the KSHV RNR large subunit (ICTV; Wang et al. 2010; UniProt Q2HR67). Lu
 ## Gaps
 
 - No ORF61 structure and no ligand.
-- IPAM residue numbers not extracted from Luoto Fig. 1A.
+- Luoto et al. 2025 methods name IPAM 697–701 PFVDQ. Fig. 1A was not used as a second numbering source.
 - No KSHV catalytic-site mutant paper was read.
 - Pipeline core on the EBV-priority trio is BORF2 6–730. HSV-1 UL39 has no strain-17 model in this overlay yet.
 
