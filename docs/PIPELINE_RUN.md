@@ -466,7 +466,7 @@ Verified from `public/data/catalog.json` and `public/data/trios/*.json` on this 
 - Primary segment confidence: 738 `literature`, 209 `predicted`, 283 `uniprot` (1230 segments). `segmentsByPriority` confidence: 216 `literature`, 43 `predicted`, 91 `uniprot` (350 segments on 23 trios). A literature trio badge does not mean every section is a literature cut.
 - Locked BXLF1: KSHV 263 / 0.93 and HSV 170 / 1.44. Ligands: thymidine (1KIM) and ADP (1VTK). Trio JSON SHA256 `ceaa55e16c0eb8a372c642528494e14bac69655ac0b7139401ddff31ba7fd8ce`. EBNA1 and ORF73/LANA are not overlaid.
 - Overlay cores whose live `fit.note` still says the current window is a pLDDT island: BBRF3 114–294 (KSHV 181 / 0.57, HSV 125 / 1.49), BGLF2 7–186 (KSHV 140 / 1.20, HSV 66 / 1.59), BGLF4 37–425 (KSHV 330 / 1.16, HSV 162 / 1.51), BXRF1 104–196 (KSHV 86 / 1.05, HSV 62 / 1.22), BaRF1 4–275 (KSHV 272 / 0.69, HSV 263 / 0.99). BALF3 is no longer an island: live core is homolog-map envelope 2–679 (KSHV 495 / 1.37, HSV 430 / 1.79). BOLF1 is no longer an island: live core is homolog-map envelope 18–544 (KSHV 236 / 2.00, HSV 44 / 2.07). BGRF1 is no longer an island: live core is homolog-map envelope 24–685 (KSHV 338 / 1.81, HSV 262 / 1.25). The previous BALF3 543–636, BOLF1 836–936, and BGRF1 524–628 windows are recorded in the fit notes as the earlier pLDDT islands.
-- Ligands now on main, with PDB ids from the trio JSON (40 seated toggles on 23 trios): BALF2 zinc/ssDNA (9BYP) plus labeled HSV UL29 zinc/ssDNA (28OV), BARF1 CSF-1 (3UEZ), BBLF4 labeled HSV UL5 DNA (9NQP), BBRF2 BSRF1 (6LQO), BFLF1 zinc (6XFA), BFLF2 zinc (7T7I), BHRF1 Bak (2XPX) / Bid (7P33) / Puma (7P9W), BKRF3 Ugi (2J8X) / SAUGI (6LYJ) plus labeled KSHV ORF46 DNA (5NNU) / SAUGI (6LYV) plus labeled HSV UL2 uracil (1UDH) / DNA trinucleotide (1LAU) / SAUGI (5AYS) / p56 (4L5N), BLLF1 CR2 (8SM0), BLLF3 dUMP (2BSY) / imino-dUTP (2BT1), BMLF1 labeled KSHV ORF57 zinc (5ZB1) plus labeled HSV UL54 zinc (4YXP), BORF2 APOBEC3Bctd (7RW6), BVRF2 ISP (1O6E), BXLF1 thymidine (1KIM) / ADP (1VTK), BZLF1 DNA (2C9N), BZLF2 HLA-DR1 (1KG0), EBNA1 DNA (1B3T), K3 zinc (1VYX), ORF16 Bid (7QTW) / Puma (7QTX), ORF70 dUMP (5H39) / raltitrexed (5H3A), ORF73 LBS1 DNA (4UZB), ORF74 CXCL1 (8K4O), vIRF-1 DNA (4HLY).
+- Ligands now on main, with PDB ids from the trio JSON (42 seated toggles on 24 trios): BALF2 zinc/ssDNA (9BYP) plus labeled HSV UL29 zinc/ssDNA (28OV), BARF1 CSF-1 (3UEZ), BBLF4 labeled HSV UL5 DNA (9NQP), BBRF2 BSRF1 (6LQO), BFLF1 zinc (6XFA), BFLF2 zinc (7T7I), BHRF1 Bak (2XPX) / Bid (7P33) / Puma (7P9W), BKRF3 Ugi (2J8X) / SAUGI (6LYJ) plus labeled KSHV ORF46 DNA (5NNU) / SAUGI (6LYV) plus labeled HSV UL2 uracil (1UDH) / DNA trinucleotide (1LAU) / SAUGI (5AYS) / p56 (4L5N), BLLF1 CR2 (8SM0), BLLF3 dUMP (2BSY) / imino-dUTP (2BT1), BMLF1 labeled KSHV ORF57 zinc (5ZB1) plus labeled HSV UL54 zinc (4YXP), BORF2 APOBEC3Bctd (7RW6), BVRF2 ISP (1O6E), BXLF1 thymidine (1KIM) / ADP (1VTK), BZLF1 DNA (2C9N), BZLF2 HLA-DR1 (1KG0), EBNA1 DNA (1B3T) / fragment QX4 (6VH6), K3 zinc (1VYX), ORF16 Bid (7QTW) / Puma (7QTX), ORF70 dUMP (5H39) / raltitrexed (5H3A), ORF71 IKKγ stapled peptide (5LDE), ORF73 LBS1 DNA (4UZB), ORF74 CXCL1 (8K4O), vIRF-1 DNA (4HLY).
 - HSV-1 strain-17 models landed: 73 of 73 catalog HSV genes. The proteome model set has the strain-17 models that ColabFold produced. US3, UL41, UL48, UL44, US8, UL47, UL46, UL9, RS1, and RL2 remain unfitted unique chains. BBLF2 / ORF40 / UL8 remains unfitted: no shared published core was found, and the strain-17 UL8 model is shown as an unfitted homolog ribbon. UL42 strain-17 model P10226 is landed on BMRF1 as an unfitted homolog ribbon because the literature-core overlay failed. UL36 strain-17 model P10220 is landed on BPLF1 as an unfitted homolog ribbon because the literature-core overlay failed (138 Cα / 39.13 Å). RL2 mean Cα pLDDT 37.58 and UL36 mean Cα pLDDT 43.23 are recorded as measured; those low-confidence models were kept.
 
 HSV protein `pdb` path is non-empty on these trios. Source is taken from the trio `sources` string, `fit.note`, `overlayNote`, annotation markdown, or an existing ingest table in this file when that record names ColabFold, AlphaFold DB, or the locked TK overlay. If none of those name a source, the cell reads `source not recorded in trio JSON`.
@@ -866,3 +866,54 @@ The existing BPLF1 MSA plus iterative 3.5 Å Cα Kabsch on literature core 41–
 | UL36 | P10220 | BPLF1 | 43.23 | overlay failed; literature core 41–258 measured 138 Cα / 39.13 Å with 0 pairs under 3.5 Å; unfitted ribbon landed (KSHV unchanged n=0) |
 
 Mean pLDDT is the mean of Cα B-factors. Locked BXLF1 remains KSHV 263 / 0.93 and HSV 170 / 1.44. Landed count is 73 of 73. UL36 left the empty-PDB list. UL42 remains the unfitted BMRF1 ribbon. The proteome model set has the strain-17 models that ColabFold produced.
+
+## Exact-match ligand seat pass — 2026-12-31
+
+Open exact-match complexes from the ligand-core audit were remeasured on the live ribbons. A pose was seated only when the experimental chain matched the catalog sequence, the core transform onto the displayed ribbon was under 5 Å, and the transformed pose did not clash with that ribbon. Overlay coordinates, literature segments, function text, and `annotations/*.md` were not rewritten. UL9, BNLF2b, UL49, UL43, US7, K8_F5HB98, EBNA6, and BPLF1 / UL36 were not edited. Locked BXLF1 coordinates and ligands were not changed. EBNA1 was not overlaid on ORF73. MHC / TCR peptides, antibody-only poses, glycan-only poses, NMR models, and docked poses were not seated.
+
+| Trio | Ligand | PDB | Transform |
+| --- | --- | --- | --- |
+| EBNA1 | fragment QX4 | 6VH6 chain B | EBV crystal Cα onto priority chain; n=134, RMSD 2.63 Å; fragment minimum 1.72 Å |
+| ORF71 | IKKγ stapled peptide | 5LDE chain R | KSHV crystal Cα onto priority chain after author-to-UniProt mapping; n=169, RMSD 0.87 Å; peptide minimum 2.18 Å |
+
+These poses are experimental crystal complexes, not docked poses. 6NPP chain B is an equivalent exact EBNA1 fragment complex (n=134, RMSD 2.63 Å) but KWG clashes (minimum 0.24 Å). 5LDE chain S contacts the other vFLIP copy and was not written as a second toggle.
+
+Rejected after measurement:
+
+| PDB | Trio | Transform | Decision |
+| --- | --- | --- | --- |
+| 9BYQ / 9BYR / 9RU0 | BALF2 | 1.16 / 1.16 / 0.93 Å | Equivalent to seated 9BYP zinc/ssDNA. 9BYQ and 9BYR DNA clash (minimum 0.58 Å). 9RU0 DNA minimum 1.59 Å. No second toggle. |
+| 9RU2 | BALF2 | HSV core 828 / 2.07 Å; full chain 15.59 Å | Equivalent to seated 28OV zinc. No second toggle. |
+| 28OU / 9ZGF | BALF2 | HSV core 2.43 / 2.56 Å | Equivalent to seated 28OV. DNA clashes (minimum 0.47 / 0.29 Å). UL9 was not edited. |
+| 8SM5 | BHRF1 | 156 / 0.98 Å | Bid already seated from 7P33. Transformed Bid clashes (minimum 0.28 Å). |
+| 2WE3 | BLLF3 | core 237 / 1.28 Å | SEQRES is a tagged motif-V deletion, not catalog P03195. dUMP and imino-dUTP stay seated. |
+| 4P2T / 4P3H | BVRF2 | KSHV 192 / 4.15 Å; 190 / 3.97 Å | ORF17 inhibitors clash (minimum 0.75 / 0.53 Å). |
+| 5ZB3 | BMLF1 | KSHV core 264 / 0.95 Å | Equivalent to seated 5ZB1 zinc. |
+| 6FAD | BMLF1 | peptide 12 / 2.60 Å | RGG peptide is outside the live core. SRPK1 clashes (minimum 0.79 Å). |
+| 5HUW | BGRF1 | peptide 10 / 1.89 Å | Importin clashes (minimum 0.36 Å). |
+| 6M5R / 6M5S | BGRF1 | HSV core 627 / 20.32 Å | Not under 5 Å. Zinc sits on UL28, not UL15. |
+| 5MHK | RS1 | 197 / 5.91 Å | Not under 5 Å. DNA clashes (minimum 0.17 Å). |
+| 4WPH / 4WPI / 5C56 | RL2 | peptide 2.46 / 2.11 / 3.43 Å | USP7 clashes. 5C56 peptide is not an exact catalog match. |
+| 6JXU–6JXX | RL2 | peptide 2.43–2.69 Å | NMR. SUMO clashes. |
+| 2PHE / 2PHG | UL48 | 6.88 / 7.00 Å | NMR and not under 5 Å. |
+| 1YY6 / 5WUM / 5WUN | EBNA1 | peptide 1.87 / 1.39 / 0.91 Å | USP7 or importin clashes with the full-length ribbon. |
+| 6NPP | EBNA1 | chain B 134 / 2.63 Å | KWG clashes (minimum 0.24 Å). Chain A has construct mismatches. |
+| 6PW2 / 8DLF | EBNA1 | 3.63 / 4.90 Å | DNA already seated from 1B3T. Transformed DNA clashes (minimum 0.29 / 0.27 Å). |
+| 7U1T | EBNA1 | 176 / 10.69 Å | Not under 5 Å. DNA clashes. |
+| 5HDA | EBNA2 | peptide 9 / 1.28 Å | BS69 clashes (minimum 0.31 Å). |
+| 2MKR / 2JO9 / 2ND0 | EBNA2 / LMP2 / ORF73 | peptide transforms recorded | NMR. Host partners clash. 2ND0 peptide is not an exact catalog match. |
+| 4YSI / 2XXN | vIRF-1 / vIRF-4 | 2.76 / 4.10 Å | USP7 clashes (minimum 1.26 / 0.42 Å). |
+| 7OPM | ORF45 | peptide 11 / 4.82 Å | MAPK1 clashes (minimum 0.32 Å). |
+| 7NXE | K15 | peptide 7 / 2.02 Å | PLCG1 clashes (minimum 0.27 Å). |
+| 7VCQ | BKRF4 | 19 / 24.24 Å | Not under 5 Å. Histone / ASF1B clash. |
+| 5T1D / 7CZE | BXLF2 | gH core 2.03 / 2.10 Å | gp42, EphA2, and gL clash with the gH ribbon. 5T1D also contains antibody chains, which were not seated. |
+| 8K4P | ORF74 | 294 / 2.89 Å | Gα clashes (minimum 0.60 Å to Lys156). CXCL1 stays seated. |
+| 5X8N | EBNA-LP | peptide 8 / 1.28 Å | Importin clashes (minimum 0.15 Å). |
+| 6PPD / 6PPH | BORF1 | KSHV core 1.46 / 1.43 Å; full chain ~12 Å | Capsid triplex partners clash. |
+| 8X9W / 8X9Z / 8XA0 | BVRF1 | HSV core 15.24 / 15.75 / 15.48 Å | Not under 5 Å. UL36 was not edited. |
+| 9NE0 / 9NEL | BBLF4 | HSV core 2.01 / 1.73 Å | UL5 modeled sequence is not exact. Inhibitors clash. |
+| 9NEE | BBLF4 | HSV 381 / 1.58 Å | Pritelivir clashes (minimum 0.27 Å). |
+| 9UT1 / 9UT3 / 9UT5 / 9UT6 | BBLF4 | HSV full chain 2.76–3.42 Å | Inhibitors clash. DNA is the same class as seated 9NQP. Strain 17 is not named. |
+| 9YC9 / 9YCP / 9YCT / 9YCV | BBLF2 | UL8 746 / 1.31 Å onto the unfitted ribbon | Strain R-15. Inhibitors sit 25–29 Å from UL8. No shared core. |
+
+Live ligand count is 42 seated toggles on 24 trios. Locked BXLF1 remains KSHV 263 / 0.93 and HSV 170 / 1.44. Trio hash `ceaa55e16c0eb8a372c642528494e14bac69655ac0b7139401ddff31ba7fd8ce`.
