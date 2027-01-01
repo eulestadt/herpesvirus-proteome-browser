@@ -24,7 +24,7 @@ Literature comparison, not a catalog edge:
 - Catalog lists EBV BLRF2 as unique. This pass does not overlay BLRF2.
 - Hew et al. 2015 compared HSV-1 VP22 core with gamma ORF52 folds. That is a labeled structure comparison, not a catalog edge. VP22 is HSV-1 UL49, catalog-unique.
 
-Current trio JSON: one KSHV chain; pipeline pLDDT island 42–103; no shared globular core overlay.
+Current trio JSON: one KSHV chain; `fit` is null; no shared globular core overlay.
 
 ## Published domain / core cut
 
@@ -38,7 +38,7 @@ Bhowmik et al. 2022 (PDB 7TDQ, 2.50 Å): KicGAS 9–95, L62M. L-shaped monomer; 
 
 Xu et al. 2021: ORF52 and other viral tegument proteins restrict cGAS-DNA phase separation.
 
-**Recommended overlay core:** none for a catalog overlay. Experimental fragment is ORF52 9–95 in 7TDQ. Pipeline island 42–103 is not the crystal cut.
+**Recommended overlay core:** none for a catalog overlay. Experimental fragment is ORF52 9–95 in 7TDQ. Live trio JSON `fit` is null.
 
 ## Sections (KSHV ORF52 numbering)
 
@@ -68,7 +68,7 @@ No small-molecule ligand. 7TDQ is apo ORF52 9–95 L62M.
 ## Honest gaps
 
 - 7TDQ construct carries L62M.
-- Pipeline island 42–103 is not the crystal cut.
+- Trio JSON `fit` is null.
 - BLRF2 remains catalog-unique.
 
 ## Citations (DOI or PubMed verified)

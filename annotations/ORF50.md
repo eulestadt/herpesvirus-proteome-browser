@@ -37,7 +37,7 @@ Published experimental cuts on KSHV ORF50 (F5HCV3 / 691-aa numbering):
 - Bu et al. 2008: NLS2 aa 516–530 is necessary and sufficient for nuclear localization; putative NLS1 aa 6–12 is dispensable in their assays. DOI 10.1128/jvi.01012-08
 - UniProt F5HCV3: disordered 482–582 and 626–677; O-GlcNAc Thr366/Thr367; mutagenesis C141, H145, K152.
 
-Recommended overlay core for a later rebuild: none that is a crystal cut. Experimental DNA-binding window is 1–272 (Lukac 2001). Tetramerization window is 244–414 (Bu 2007). Pipeline core 162–230 is an EBV pLDDT island and must not be labeled an ORF50 paper cut.
+Recommended overlay core for a later rebuild: none that is a crystal cut. Experimental DNA-binding window is 1–272 (Lukac 2001). Tetramerization window is 244–414 (Bu 2007). Pipeline core on the EBV-priority trio is BRLF1 1–232 and must not be labeled an ORF50 paper cut.
 
 ## Ligands
 

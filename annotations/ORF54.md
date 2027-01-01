@@ -105,7 +105,7 @@ Kremmer et al. 1999: ORF54 encodes a functional dUTPase; the protein is expresse
 - UniProt Q2HR78 cites only genome papers. Function sentences above are from KSHV or labeled homolog papers, not from the HAMAP comment.
 - No residue map for NKp44L or TLR2 binding.
 - Farhat 2019 UCLA dissertation on ORF54–IFNAR1–UBAP1 was not used; it is not a paper.
-- Pipeline overlay of this trio is EBV-priority; HSV fit n = 0.
+- Pipeline overlay of this trio is EBV-priority BLLF3 4–256; HSV fit n = 119, RMSD 1.54 Å.
 
 ## Citations (DOI or PubMed verified)
 

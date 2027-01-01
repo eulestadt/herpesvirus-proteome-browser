@@ -18,7 +18,7 @@ Numbering: Q2HR83 / GK18.
 
 Analog note, not a homolog edge: EBV BRRF1. González et al. 2006: limited sequence homology; same relative orientation next to RTA. Catalog does not list that edge. ORF50 / RTA is a different catalog gene and is not rewritten here.
 
-Current trio JSON `ORF49.json`: pipeline `fit.core` `[14, 132]` is a pLDDT island. This pass does not rewrite that JSON or any PDB.
+Current trio JSON `ORF49.json`: pipeline `fit.core` `[14, 132]` with note “No shared globular core — models are not overlaid.” This pass does not rewrite that JSON or any PDB.
 
 ## Published domain / core cut
 
@@ -39,7 +39,7 @@ No experimental ORF49 complex was found.
 
 ### chain 1–302 — Full chain; no published residue cut
 
-function: González et al. 2006 characterize the full-length protein. No domain deletion or point mutant was read here. Pipeline island 14–132 is a pLDDT prediction.
+function: González et al. 2006 characterize the full-length protein. No domain deletion or point mutant was read here. Live `fit.core` is 14–132. Models are not overlaid.
 
 homologNote: No homolog window. Confidence `predicted`.
 
@@ -51,7 +51,7 @@ ORF49 is an early KSHV lytic protein that cooperates with RTA on AP-1-containing
 
 - Thin residue-level literature.
 - No experimental structure.
-- Pipeline core 14–132 is a pLDDT island.
+- Pipeline `fit.core` is `[14, 132]`. Models are not overlaid.
 - This file does not rewrite `public/data/trios/ORF49.json`.
 
 ## Citations
