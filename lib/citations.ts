@@ -2853,6 +2853,18 @@ export const CITATIONS: Citation[] = [
     doi: "10.1371/journal.ppat.1012141",
   },
     {
+    id: "awazawa-2017",
+    patterns: ["Awazawa et al. 2017", "Awazawa 2017"],
+    full: "Awazawa R, Utsumi D, Katano H, Awazawa T, Miyagi T, Hayashi K, Matori S, Uezato H, and Takahashi K. High Prevalence of Distinct Human Herpesvirus 8 Contributes to the High Incidence of Non-acquired Immune Deficiency Syndrome-Associated Kaposi’s Sarcoma in Isolated Japanese Islands. Journal of Infectious Diseases. 2017;216:850-858.",
+    doi: "10.1093/infdis/jix424",
+  },
+    {
+    id: "kuriyama-2024",
+    patterns: ["Kuriyama, Watanabe & Ohno 2024", "Kuriyama, Watanabe and Ohno 2024", "Kuriyama et al. 2024", "Kuriyama 2024"],
+    full: "Kuriyama K, Watanabe T, and Ohno S. Analysis of the interaction between the ORF42 and ORF55 proteins encoded by Kaposi’s sarcoma-associated herpesvirus. Archives of Virology. 2024;169:98.",
+    doi: "10.1007/s00705-024-06021-7",
+  },
+    {
     id: "albecka-2017",
     patterns: ["Albecka et al. 2017", "Albecka 2017"],
     full: "Albecka A, Owen DJ, Ivanova L, Brun J, Liman R, Davies L, Ahmed MF, Colaco S, Hollinshead M, Graham SC, and Crump CM. Dual Function of the pUL7-pUL51 Tegument Protein Complex in Herpes Simplex Virus 1 Infection. Journal of Virology. 2017;91:e02196-16.",
