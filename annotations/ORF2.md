@@ -95,7 +95,7 @@ ORF2 encodes a catalytically active DHFR (Cinquina et al. 2000). It is expressed
 - UniProt still labels the protein putative and inferred from homology, despite the Cinquina 2000 enzyme paper.
 - No KSHV ORF2 crystal or NMR structure was found.
 - No published KSHV D31 mutant.
-- Pipeline core 3–185 is a pLDDT / domain overlap, not a paper cut.
+- Pipeline `fit.core` is `[3, 185]`. Models are not overlaid. That window is not a paper cut.
 - This file does not rewrite `public/data/trios/ORF2.json`.
 
 ## Citations
