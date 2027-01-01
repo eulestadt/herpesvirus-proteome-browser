@@ -35,7 +35,7 @@ Published experimental cuts on ORF61:
 Database / computational:
 
 - UniProt Q2HR67: active sites 415, 417, 419; disulfide 216–431; electron-transfer sites 737–738; thioredoxin sites 788 and 791; disordered 758–781. HAMAP features, not a KSHV crystal.
-- AlphaFold of Q2HR67: pLDDT < 50 at 1–8 and 785–792. Pipeline overlay of this trio is EBV-priority core 62–422.
+- AlphaFold of Q2HR67: pLDDT < 50 at 1–8 and 785–792. Pipeline overlay of this trio is EBV-priority core 6–730.
 
 Recommended overlay core if KSHV is priority: ORF61 residues that MSA-pair with EBV 6–730, labeled homolog map of the BORF2 7RW6 span, not a KSHV crystal cut. That MSA span is KSHV 36–742.
 
@@ -80,7 +80,7 @@ ORF61 is the KSHV RNR large subunit (ICTV; Wang et al. 2010; UniProt Q2HR67). Lu
 - No ORF61 structure and no ligand.
 - IPAM residue numbers not extracted from Luoto Fig. 1A.
 - No KSHV catalytic-site mutant paper was read.
-- Pipeline core remains the EBV pLDDT island.
+- Pipeline core on the EBV-priority trio is BORF2 6–730. HSV-1 UL39 has no strain-17 model in this overlay yet.
 
 ## Citations
 

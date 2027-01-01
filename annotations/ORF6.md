@@ -53,7 +53,7 @@ function nls: UniProt 1103–1132. Chao et al. 2023 mapped an EBV BALF2 NLS; tha
 
 - No ORF6 crystal or cryo-EM model.
 - UniProt FUNCTION on Q2HRD3 is HAMAP family copy shared with BALF2 and UL29.
-- Pipeline overlay currently fits KSHV onto EBV pLDDT island 9–351.
+- Pipeline overlay currently fits KSHV onto EBV BALF2 9–981. HSV overlay n = 612, RMSD 1.74 Å.
 
 ## Citations
 

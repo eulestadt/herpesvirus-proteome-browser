@@ -38,7 +38,7 @@ Gong et al. 2019: CATC-decorated Ta triplexes rotate ~120°; Tri1 N-anchor orien
 
 UniProt F5H8Y5: chain 1–331; no domain or mutagenesis features on the REST record.
 
-Recommended overlay core if KSHV is priority: no published KSHV ORF62 trunk table was read. Do not copy EBV Liu 2020 89–228 onto ORF62 as if it were a KSHV paper cut. Pipeline core on the EBV-priority trio is BORF1 163–238, a pLDDT island.
+Recommended overlay core if KSHV is priority: no published KSHV ORF62 trunk table was read. Do not copy EBV Liu 2020 89–228 onto ORF62 as if it were a KSHV paper cut. Pipeline core on the EBV-priority trio is BORF1 89–228.
 
 ## Ligands
 

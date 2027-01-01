@@ -68,7 +68,7 @@ Chen, Ciustea & Ricciardi 2005: NLS 369-KRPHKRRSD-377; KRR 373–375 required; r
 
 UniProt F5HID2: disordered 306–396 (MobiDB-lite).
 
-**Recommended overlay core for a KSHV-priority rebuild:** ORF59 **4–300** (Baltz ordered core). Leave out disordered 1–3, loop 113–122 if the fit is poor, and tail 301–396. Current pipeline fit is EBV-priority on BMRF1 120–298.
+**Recommended overlay core for a KSHV-priority rebuild:** ORF59 **4–300** (Baltz ordered core). Leave out disordered 1–3, loop 113–122 if the fit is poor, and tail 301–396. Current pipeline fit is EBV-priority on BMRF1 1–299.
 
 ## Sections (KSHV ORF59 numbering)
 
