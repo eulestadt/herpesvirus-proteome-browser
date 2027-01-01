@@ -122,7 +122,7 @@ UniProt Q2HRA7 FUNCTION: same T=16 hexon/penton self-assembly statement as the o
 
 - Dai et al. 2018 did not publish a complete numbered domain table in the main text read here.
 - 6B43 MCP UniProt is D0UZN7; catalog and Gong 2019 PDBs use Q2HRA7.
-- Pipeline overlay for this trio is EBV-priority; HSV fit n = 0.
+- Pipeline overlay for this trio is EBV-priority BcLF1 484–1042; HSV fit n = 0.
 - No small-molecule ligand.
 - Gong et al. 2019 full domain text was not re-read beyond the RCSB citation.
 

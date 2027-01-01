@@ -18,7 +18,7 @@ Numbering: F5HFD2 / GK18.
 
 Analog notes, not homolog edges: EBV BcRF1, HCMV UL87, MHV-68 ORF24. Davis et al. 2015 show those proteins also bind Pol II. Catalog does not list those edges.
 
-Current trio JSON `ORF24.json`: pipeline `fit.core` `[220, 340]` is a pLDDT island and is not the TBP-like DNA domain. This pass does not rewrite that JSON or any PDB.
+Current trio JSON `ORF24.json`: pipeline `fit.core` `[220, 340]` with note “No shared globular core — models are not overlaid.” That window is not the TBP-like DNA domain. This pass does not rewrite that JSON or any PDB.
 
 ## Published domain / core cut
 

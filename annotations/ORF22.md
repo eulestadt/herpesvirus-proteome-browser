@@ -51,7 +51,7 @@ Published experimental cuts:
 - Light et al. 2021: KSHV gH/gL–EphA2 structure 7B7N. DOI 10.1371/journal.pbio.3001392. PMID 34499637. 7B7N gH also maps to Q98142, not F5HAK9.
 - Wan et al. 2026: neutralizing mAbs map to five epitope clusters on KSHV gH/gL; MLKH1 and MLKH5 block EphA2 binding. 9Z3Q is MLKH3/MLKH10, not the EphA2-site antibodies.
 
-No published KSHV gH core cut other than the Su 2020 domain bounds was found. Pipeline fit.json core 51–386 is the EBV pLDDT island, not a KSHV paper cut.
+No published KSHV gH core cut other than the Su 2020 domain bounds was found. Pipeline fit.json core on the EBV-priority trio is BXLF2 20–672, not a KSHV paper cut.
 
 ## Ligands
 
@@ -113,8 +113,8 @@ UniProt F5HAK9 FUNCTION: gH/gL required for fusion with gB; targets host EPHA2. 
 - 7CZF and 7B7N map to UniProt Q98142, not catalog F5HAK9. Sequences are identical; accessions are not.
 - 9Z3Q has no deposited glycan.
 - No KSHV gH residue mutagenesis table equivalent to Matsuura L65/L69 was read here.
-- Pipeline core is the EBV pLDDT island 51–386.
-- HSV-1 UL22 is missing from the current overlay.
+- Pipeline core on the EBV-priority trio is BXLF2 20–672.
+- HSV overlay n = 172, RMSD 1.69 Å.
 
 ## Citations
 

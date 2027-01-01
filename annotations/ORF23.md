@@ -18,7 +18,7 @@ Numbering: F5HIM6 / GK18.
 
 Analog notes, not homolog edges: EBV BTRF1 and MHV-68 ORF23. Nishimura et al. 2017 note that MHV-68 ORF23 is dispensable for virus production. Catalog does not list those edges.
 
-Current trio JSON `ORF23.json`: pipeline `fit.core` `[58, 149]` is a pLDDT island. This pass does not rewrite that JSON or any PDB.
+Current trio JSON `ORF23.json`: pipeline `fit.core` `[58, 149]` with note “No shared globular core — models are not overlaid.” This pass does not rewrite that JSON or any PDB.
 
 ## Published domain / core cut
 
@@ -42,7 +42,7 @@ No experimental ORF23 complex was found.
 
 ### chain 1–404 — Full chain; no published residue cut
 
-function: Nishimura et al. 2017 detect ORF23–ORF34 binding and leave ORF23 function unresolved. Davis et al. 2015 supply the PP1A interaction cited by Nishimura. Pipeline island 58–149 is a pLDDT prediction.
+function: Nishimura et al. 2017 detect ORF23–ORF34 binding and leave ORF23 function unresolved. Davis et al. 2015 supply the PP1A interaction cited by Nishimura. Live `fit.core` is 58–149. Models are not overlaid.
 
 homologNote: No homolog window. Confidence `predicted`.
 
@@ -55,7 +55,7 @@ ORF23 is a KSHV protein that binds ORF34 and PP1A (Davis et al. 2015; Nishimura 
 - Thin functional literature. No KSHV ORF23-null phenotype was read.
 - No residue map of the ORF34 or PP1A interfaces.
 - No experimental structure.
-- Pipeline core 58–149 is a pLDDT island.
+- Pipeline `fit.core` is `[58, 149]`. Models are not overlaid.
 - This file does not rewrite `public/data/trios/ORF23.json`.
 
 ## Citations
