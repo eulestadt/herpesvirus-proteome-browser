@@ -36,7 +36,7 @@ Russo et al. 1996: KSHV genome sequence that identified the TS gene. DOI 10.1073
 
 **Recommended overlay core:** none with another herpesvirus chain. The experimental globule is 51–337.
 
-Current trio JSON `ORF70.json`: `fit.core` is `[50, 337]` with note “No shared globular core — models are not overlaid.” That window matches the Choi 2016 construct. This pass does not rewrite that JSON.
+Current trio JSON `ORF70.json`: `fit.core` is `[51, 337]` with note that Choi et al. 2016 crystallized KSHV thymidylate synthase 51–337. That window matches the Choi 2016 construct. This pass does not rewrite that JSON.
 
 ## Ligands
 
@@ -81,7 +81,7 @@ homologNote: No catalog homolog.
 ## Gaps
 
 - UniProt dUMP contact list is largely by similarity to E. coli TS; Choi 2016 is the KSHV structure source.
-- Pipeline core 50–337 matches the crystal construct and is not a homolog fit.
+- Pipeline core 51–337 matches the Choi et al. 2016 crystal construct and is not a homolog fit.
 - ORF70 is not TK.
 
 ## Citations

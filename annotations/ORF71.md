@@ -20,7 +20,7 @@ Why the call is none:
 - UniProt F5HEZ4 has no EBV or HSV-1 ortholog cross-reference.
 - Cellular cFLIP similarity is host mimicry, not a reciprocal herpesvirus ortholog call.
 
-Current trio JSON `ORF71.json`: `fit.core` is `[3, 122]` with note “No shared globular core — models are not overlaid.” That window is a pLDDT island, not a published DED cut. This pass does not rewrite that JSON or any PDB.
+Current trio JSON `ORF71.json`: `fit.core` is `[1, 188]` with note “No shared globular core — models are not overlaid.” That window is full-length vFLIP 1–188. The previous 3–122 window was a pLDDT island. This pass does not rewrite that JSON or any PDB.
 
 ## Published domain / core cut
 
@@ -72,7 +72,7 @@ homologNote: No homolog window.
 
 ### ded1 2–74 — Death effector domain 1
 
-function: Bagneris et al. 2008 / PDB 3CL3: tandem DED fold; the IKKγ interface covers the front face of DED1. P54G reduced IKKγ pulldown; A57L was the most impaired cleft1 mutant; Y90F retained almost wild-type binding. Chaudhary et al. 1999: vFLIPs interact with TRAFs, RIP, NIK, and IKKs and modulate NF-κB. UniProt DED1 2–74. 3CL3 vFLIP sequence matches F5HEZ4 through residue 178. Pipeline core 3–122 is a pLDDT island, not this cut.
+function: Bagneris et al. 2008 / PDB 3CL3: tandem DED fold; the IKKγ interface covers the front face of DED1. P54G reduced IKKγ pulldown; A57L was the most impaired cleft1 mutant; Y90F retained almost wild-type binding. Chaudhary et al. 1999: vFLIPs interact with TRAFs, RIP, NIK, and IKKs and modulate NF-κB. UniProt DED1 2–74. 3CL3 vFLIP sequence matches F5HEZ4 through residue 178. Live singleton `fit.core` is 1–188, not this DED cut.
 
 homologNote: No homolog window. Do not overlay cellular cFLIP.
 
@@ -116,7 +116,7 @@ vFLIP activates classical and alternative NF-κB and supports survival of KSHV-i
 - UniProt DED bounds are PROSITE predictions; crystals confirm the tandem DED fold but this pass did not re-cut helices from the PDB.
 - 3CL3 maps to Q76RF1, sequence-identical to F5HEZ4.
 - 7PDJ is R12E, not wild type.
-- Pipeline core 3–122 is a pLDDT island.
+- Pipeline core 1–188 is full-length vFLIP.
 - Current trio JSON sections are UniProt seeds with empty function text. This file does not rewrite `public/data/trios/ORF71.json`.
 
 ## Citations

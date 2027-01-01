@@ -24,7 +24,7 @@ Gardner & Glaunsinger 2018: ORF68 is a DNA-binding protein required for genome c
 
 Didychuk et al. 2021: pentameric ring; zinc-binding residues required for stability. UniProt mutagenesis 52, 373, 415, 452: strong loss of stability. DOI 10.7554/elife.62261. UniProt F5HF47 lists no PDB. The EBV homolog structure is 6XFA; HSV-1 homolog structure is 9ZLY. Those are homolog structures, not ORF68 coordinates.
 
-**Recommended overlay core:** the ORF68 pentamer body. Current EBV-priority fit uses BFLF1 44–211. This pass does not rewrite JSON.
+**Recommended overlay core:** the ORF68 pentamer body. Current EBV-priority fit uses BFLF1 envelope 44–525. This pass does not rewrite JSON.
 
 ## Ligands
 
@@ -49,7 +49,7 @@ ORF68 binds DNA and is required for cleavage and packaging (Gardner 2018). Didyc
 
 - No ORF68 PDB on the catalog accession.
 - Zinc-finger bounds are PROSITE.
-- HSV overlay n=0 on the current BFLF1 fit.
+- HSV overlay n = 289, RMSD 1.69 Å on the current BFLF1 fit.
 
 ## Citations
 

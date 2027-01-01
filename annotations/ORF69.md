@@ -24,7 +24,7 @@ Luitweiler et al. 2013: ORF69 is a potent nuclear-rim targeting factor for the K
 
 No KSHV ORF69 crystal is on UniProt. EBV NEC crystal is 7T7I; HSV-1 NEC crystal is 4ZXS. Those are homolog structures.
 
-**Recommended overlay core:** the globular NEC1 body after the disordered N-terminus. Current EBV-priority fit uses BFLF2 154–277. This pass does not rewrite JSON.
+**Recommended overlay core:** the globular NEC1 body after the disordered N-terminus. Current EBV-priority fit uses BFLF2 77–318. This pass does not rewrite JSON.
 
 ## Ligands
 
@@ -44,7 +44,7 @@ Zinc-finger bounds are HAMAP. Confidence `uniprot`.
 
 - No ORF69 structure.
 - Thin KSHV residue-level literature.
-- HSV overlay n=0 on the current fit.
+- HSV overlay n = 165, RMSD 1.38 Å on the current BFLF2 fit.
 
 ## Citations
 
