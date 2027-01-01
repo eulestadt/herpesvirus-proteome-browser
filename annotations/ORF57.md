@@ -31,7 +31,7 @@ MAFFT of this trio:
 | ORF57 vs BMLF1 | 26.8% | 42.8% | 418 |
 | ORF57 vs UL54 | 18.5% | 31.1% | 399 |
 
-Current overlay lives under `BMLF1.json`. HSV n=0 in that fit. This pass does not rewrite trio JSON or PDBs.
+Current overlay lives under `BMLF1.json`. Live `fit.core` is `[207, 478]`. HSV n=92, RMSD 2.12 Å. This pass does not rewrite trio JSON or PDBs.
 
 ## Published domain / core cut
 
@@ -96,7 +96,7 @@ ORF57 / MTA is required for lytic KSHV gene expression. It binds ALYREF and TAP/
 
 - NLS bounds are the Majerciak, Yamanegi, Nie & Zheng 2006 cuts.
 - Zinc-contact residues are UniProt similarity plus crystal zinc, not a remapped contact table.
-- Pipeline overlay is EBV-priority BMLF1 207–463; HSV n=0.
+- Pipeline overlay is EBV-priority BMLF1 207–478; HSV n=92, RMSD 2.12 Å.
 - Hunter 2013 is cited for K-bZIP cooperation; K-bZIP itself is annotated on K8.md, not collapsed into ORF57.
 
 ## Citations

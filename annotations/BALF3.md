@@ -49,7 +49,7 @@ Chiu et al. 2014 experimental results:
 
 UniProt P25939: chain 1–685; zinc finger 173–201 C3H1-type (HAMAP); binding site 619–626 (HAMAP); disordered 231–254 and 394–423 (MobiDB-lite). FUNCTION cites Chiu 2014 plus HAMAP, including an endonuclease claim.
 
-Pipeline `fit.json` core 543–636 is a pLDDT island, not a paper cut.
+Pipeline `fit.json` core 543–636 is a pLDDT island, not a paper cut. KSHV n = 90, RMSD 0.52 Å; HSV n = 88, RMSD 1.24 Å. HSV-1 Yang et al. 2020 UL28 domain bounds were not copied onto BALF3.
 
 Recommended overlay core for a later rebuild: none from an EBV paper. If the pipeline keeps 543–636, the fit note must say pLDDT island. HSV-1 Yang et al. 2020 UL28 domains must not be copied onto BALF3 as EBV paper cuts.
 
@@ -108,7 +108,7 @@ Chiu et al. 2014: BALF3 has endonuclease activity on an EBV terminal-repeat subs
 - No EBV BALF3 domain paper or PDB.
 - Zinc-finger and G624 cuts are Chiu et al. 2014 mutagenesis results, not a crystal domain table.
 - The putative leucine zipper 599–620 was named by sequence comparison and was not mutated in that paper.
-- Pipeline core 543–636 is a pLDDT island.
+- Pipeline core 543–636 is a pLDDT island. HSV overlay n = 88, RMSD 1.24 Å.
 - HSV-1 terminase structures 6M5R–6M5V are UL28 / P10212, not BALF3.
 - No ligand.
 

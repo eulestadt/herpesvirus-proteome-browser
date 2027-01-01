@@ -18,7 +18,7 @@ Numbering: F5HAD1 / GK18.
 
 Analog notes, not homolog edges: EBV BMRF2 and MHV-68 ORF58. Gill et al. 2008 measure MHV-68 ORF58 / gp48 actin fronds and also test EBV BDLF2/BMRF2. Those are not KSHV ORF58 measurements. Catalog does not list those edges.
 
-Current trio JSON `ORF58.json`: pipeline `fit.core` `[265, 355]` is a pLDDT island overlapping C-terminal TM helices. UniProt seeds eleven TM helices. This pass does not rewrite that JSON or any PDB.
+Current trio JSON `ORF58.json`: pipeline `fit.core` `[265, 355]` with note “No shared globular core — models are not overlaid.” That window overlaps C-terminal TM helices. UniProt seeds eleven TM helices. This pass does not rewrite that JSON or any PDB.
 
 ## Published domain / core cut
 
@@ -75,7 +75,7 @@ KSHV ORF58 is a 357-aa multi-span membrane protein detected on virions (Nabiee e
 - UniProt function text tracks MHV-68 / EBV work and is not treated as a KSHV assay.
 - TM bounds are UniProt predictions.
 - No experimental structure.
-- Pipeline core 265–355 is a pLDDT island.
+- Pipeline `fit.core` is `[265, 355]`. Models are not overlaid.
 - This file does not rewrite `public/data/trios/ORF58.json`.
 
 ## Citations
