@@ -23,7 +23,7 @@ Why the call is none:
 - Catalog `homologs` for ORF74 lists only `kshv: ORF74`. `homologSource` is null.
 - Arvanitakis et al. 1997: ORF74 is a constitutively active GPCR related to IL-8 receptors and binds chemokines. BILF1 ligands remain unknown in Tsutsumi et al. 2021. DOI 10.1038/385347a0
 
-Current trio JSON `ORF74.json`: `fit.core` is `[46, 241]` with note “No shared globular core — models are not overlaid.” That window is a pLDDT island. This pass does not rewrite that JSON or any PDB.
+Current trio JSON `ORF74.json`: `fit` is null. Models are not overlaid. This pass does not rewrite that JSON or any PDB.
 
 ## Published domain / core cut
 
@@ -120,7 +120,7 @@ ORF74 is a constitutively active chemokine-binding GPCR that drives proliferatio
 ## Gaps
 
 - Homolog call is none. BILF1 is an analog only.
-- Pipeline core 46–241 is a pLDDT island.
+- Trio JSON `fit` is null. Models are not overlaid.
 - 8W1A is marked Mutation(s): Yes.
 - Microswitch residue numbers were not remapped from Park 2025 in this pass.
 - C-tail 315–342 stays UniProt because 341–342 are outside the Liu maps.

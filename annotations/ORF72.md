@@ -24,7 +24,7 @@ Why the call is none:
 - Catalog `homologs` for ORF72 lists only `kshv: ORF72`. `homologSource` is null.
 - EBV and HSV-1 do not encode a cyclin D ortholog in this catalog.
 
-Current trio JSON `ORF72.json`: `fit.core` is `[13, 212]` with note “No shared globular core — models are not overlaid.” That window is a pLDDT island, not the crystal observed range. This pass does not rewrite that JSON or any PDB.
+Current trio JSON `ORF72.json`: `fit.core` is `[13, 212]` with note “No shared globular core — models are not overlaid.” That window is not the crystal observed range. This pass does not rewrite that JSON or any PDB.
 
 ## Published domain / core cut
 
@@ -90,7 +90,7 @@ v-cyclin binds CDK6 and drives Rb phosphorylation and S-phase entry (Li et al. 1
 
 - Homolog call is none versus EBV and HSV-1.
 - 1G3N maps to UniProt Q98147, which differs from GK18 Q77Q36 at residue 163.
-- Pipeline core 13–212 is a pLDDT island, not the crystal observed range.
+- Pipeline `fit.core` is `[13, 212]`. Models are not overlaid. That window is not the crystal observed range.
 - p27 sensitivity debate (Swanton 1997 versus Godden-Kent 1997) is recorded, not settled. Jeffrey 2000 ties INK4 resistance to CDK6 phosphorylation.
 - Ojala 1999 Cancer Res has PMID 10519412 and no DOI on the PubMed record.
 - Current trio JSON has one predicted section with empty function text. This file does not rewrite `public/data/trios/ORF72.json`.

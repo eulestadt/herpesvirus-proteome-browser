@@ -18,7 +18,7 @@ Numbering: Q9QR70 / GK18.
 
 Analog note, not a homolog edge: EBV BNRF1. Full et al. 2014 and Tsai, Messick & Lieberman 2015 discuss viral FGARAT-family proteins across gammaherpesviruses. BNRF1 binds Daxx and does not degrade PML components in the assays reviewed by Tsai et al. 2015. Those are EBV measurements. They are not superimposed here.
 
-Current trio JSON `ORF75.json`: pipeline `fit.core` `[792, 1128]` is a pLDDT island. This pass does not rewrite that JSON or any PDB.
+Current trio JSON `ORF75.json`: pipeline `fit.core` `[792, 1128]` with note “No shared globular core — models are not overlaid.” This pass does not rewrite that JSON or any PDB.
 
 ## Published domain / core cut
 
@@ -29,7 +29,7 @@ No experimental KSHV ORF75 structure was found. Overlay core: none. `hasCore` st
 - Nair et al. 2025: ORF75 is highly expressed in KS lesions; a GC-rich promoter element drives that expression.
 - UniProt Q9QR70: virion tegument. No FUNCTION comment.
 
-Recommended overlay core: none. Pipeline island 792–1128 is not a paper cut and is not a BNRF1 fit window.
+Recommended overlay core: none. Live `fit.core` 792–1128 is not a paper cut and is not a BNRF1 fit window.
 
 ## Ligands
 
@@ -43,7 +43,7 @@ No experimental ORF75 complex was found on RCSB for Q9QR70.
 
 ### chain 1–1296 — Full chain; no published KSHV residue cut
 
-function: Full et al. 2014 use a stop codon at the start of ORF75 and tagged full-length viruses. No ORF75 domain deletion or point mutant was read here. Pipeline island 792–1128 is a pLDDT prediction.
+function: Full et al. 2014 use a stop codon at the start of ORF75 and tagged full-length viruses. No ORF75 domain deletion or point mutant was read here. Live `fit.core` is 792–1128. Models are not overlaid.
 
 homologNote: No homolog window. BNRF1 is not superimposed. Confidence `predicted`.
 
@@ -55,7 +55,7 @@ ORF75 is a KSHV tegument protein required for lytic replication and immediate-ea
 
 - No KSHV ORF75 residue map or experimental structure.
 - BNRF1 homology language in ViralZone and reviews is recorded and not used as an overlay edge.
-- Pipeline core 792–1128 is a pLDDT island.
+- Pipeline `fit.core` is `[792, 1128]`. Models are not overlaid.
 - This file does not rewrite `public/data/trios/ORF75.json`.
 - Catalog edges are unchanged.
 

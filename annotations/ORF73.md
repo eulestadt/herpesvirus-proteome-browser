@@ -30,7 +30,7 @@ Why the call is none:
 
 Those papers support an analog comparison. They do not create a reciprocal ortholog edge, and the models are not overlaid.
 
-Current trio JSON `ORF73.json`: one KSHV chain; UniProt-seeded sections with empty function text. `fit.core` is `[619, 881]` with note “No shared globular core — models are not overlaid.” That 619–881 window is a pLDDT island inside the acidic/EQE repeats, not a published globular core. This pass does not rewrite that JSON or any PDB.
+Current trio JSON `ORF73.json`: one KSHV chain. `fit` is null. EBNA1 is not overlaid on ORF73. This pass does not rewrite that JSON or any PDB.
 
 ## Published domain / core cut
 
@@ -49,7 +49,7 @@ Published experimental cuts, remapped onto Q9QR71 where the paper used 1162-aa n
 - Hellert et al. 2015 construct LANA(1008–1146) is Q76SB0 numbering; UniProt maps PDB 4UZB to Q9QR71 975–1113. DNA-contact residues in that paper (H1011, P1012, R1013, K1030, Y1066) map to Q9QR71 H978, P979, R980, K997, Y1033.
 - Domsic et al. 2013 construct 1011–1153 is 1162-aa numbering; maps to Q9QR71 978–1120. Oligomer-interface residues F1037, F1041, M1117 map to F1004, F1008, M1084. BRD lysines K1138/K1140/K1141 map to K1105/K1107/K1108.
 
-Recommended overlay core for a later rebuild: none. The ordered island is the C-terminal DBD, approximately 975–1113 (Hellert 4UZB map) or UniProt 1008–1129. That island has no herpesvirus homolog to fit. Pipeline core 619–881 must not be labeled a paper cut.
+Recommended overlay core for a later rebuild: none. The ordered island is the C-terminal DBD, approximately 975–1113 (Hellert 4UZB map) or UniProt 1008–1129. That island has no herpesvirus homolog to fit. Live trio JSON `fit` is null.
 
 ## Ligands
 
@@ -184,7 +184,7 @@ homologNote: No homolog window.
 
 ### repeats 487–896 — Internal repeats required for genome persistence
 
-function: Alkharsah & Schulz 2012: LANAΔ329–931 did not support stable KSHV cell lines; 1162-aa 931 maps to Q9QR71 898. De León Vázquez et al. 2013: Δ332–929 and Δ465–929 had modest plasmid-maintenance effects; 1162-aa 929 maps to Q9QR71 896. The pLDDT island 619–881 is not a published domain boundary.
+function: Alkharsah & Schulz 2012: LANAΔ329–931 did not support stable KSHV cell lines; 1162-aa 931 maps to Q9QR71 898. De León Vázquez et al. 2013: Δ332–929 and Δ465–929 had modest plasmid-maintenance effects; 1162-aa 929 maps to Q9QR71 896. Live trio JSON `fit` is null; 619–881 is not a published domain boundary.
 
 homologNote: No homolog window.
 
@@ -246,7 +246,7 @@ LANA / ORF73 is the KSHV latency protein required for TR-dependent episome persi
 - Q9QR71 is 1129 aa. Many papers use 1162-aa numbering. C-terminal paper residues after the repeat junction were remapped by −33; internal repeat coordinates were not copied from 1162-aa maps.
 - 4K2J maps to UniProt Q9DUN0 (976 aa), not Q9QR71. 1ZLA LANA peptide maps to Q9DUM3. 2YPY maps to Q76SB0. GK18 numbering is used for sections.
 - 4UZB is a nine-point surface mutant. DNA contacts reported by Hellert 2015 are from that mutant structure.
-- Pipeline `fit.core` 619–881 is a pLDDT island in the EQE repeats, not a literature core. `hasCore` should remain false.
+- Trio JSON `fit` is null. `hasCore` remains false. EBNA1 is not overlaid.
 - Trio JSON `ORF73.json` now carries these literature sections. Residue 23, the 31–40 gap, and disordered tail 1110–1129 stay predicted or UniProt.
 - 1162-aa repeat numbers after residue 369 are not 1:1 on Q9QR71. Juillard et al. 2020 windows 332–465 and 330–421 map to Q9QR71 332–455 and 330–410.
 - C-terminal NLS is mentioned as unmapped by De León Vázquez et al. 2013.
