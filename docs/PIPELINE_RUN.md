@@ -258,15 +258,15 @@ Mean pLDDT is the mean of Cα B-factors. Locked BXLF1 remains KSHV 263 / 0.93 an
 
 HSV-1 strain-17 ColabFold 1.6.3 rank-001 model P10226 matched the catalog FASTA (488 aa, mean Cα pLDDT 62.58). Homolog edges were not changed. BXLF1 was not rebuilt. BMRF1 literature core 1–299, KSHV overlay 230 / 1.30, literature segments, citations, function text, and the literature annotation badge were kept. UL23 was not touched. US3, UL10, and the citation fix were kept.
 
-The existing BMRF1 MSA plus iterative 3.5 Å Cα Kabsch on literature core 1–299 did not produce a usable UL42 overlay. The measured iterative fit was 140 Cα / 25.17 Å, with only 1 pair under 3.5 Å. Independent raw-cache checks: window 1–148 gave 95 Cα / 21.84 Å with 0 pairs under 3.5 Å; window 20–148 gave 8 Cα / 1.84 Å; window 50–250 gave 6 Cα / 1.81 Å. Those narrower windows were not substituted for the literature core. The failed transform was discarded. `public/structures/BMRF1/homolog_hsv.pdb` was not written. The BMRF1 HSV pdb path remains empty. UL42 crystal ligands were not seated.
+The existing BMRF1 MSA plus iterative 3.5 Å Cα Kabsch on literature core 1–299 did not produce a usable UL42 overlay. The measured iterative fit was 140 Cα / 25.17 Å, with only 1 pair under 3.5 Å. Independent raw-cache checks: window 1–148 gave 95 Cα / 21.84 Å with 0 pairs under 3.5 Å; window 20–148 gave 8 Cα / 1.84 Å; window 50–250 gave 6 Cα / 1.81 Å. Those narrower windows were not substituted for the literature core. The failed transform was discarded. `public/structures/BMRF1/homolog_hsv.pdb` was not written. The BMRF1 HSV pdb path remains empty. **Superseded.** Current BMRF1 HSV pdb path is in **Current status**. UL42 crystal ligands were not seated.
 
 | Gene | UniProt | Trio | Mean pLDDT | Fit n / RMSD |
 | --- | --- | --- | ---: | --- |
-| UL42 | P10226 | BMRF1 | 62.58 | overlay failed; literature core 1–299 measured 140 Cα / 25.17 Å with 1 pair under 3.5 Å; HSV pdb path left empty (KSHV unchanged 230 / 1.30) |
+| UL42 | P10226 | BMRF1 | 62.58 | overlay failed; literature core 1–299 measured 140 Cα / 25.17 Å with 1 pair under 3.5 Å; HSV pdb path left empty (KSHV unchanged 230 / 1.30). **Superseded.** Current BMRF1 HSV pdb path is in **Current status**. |
 
 ## HSV-1 ColabFold ingest — 2026-12-31 (UL41)
 
-HSV-1 strain-17 ColabFold 1.6.3 rank-001 model P10225 was ingested as a single unfitted chain. The sequence matched the catalog strain-17 FASTA (489 aa, mean Cα pLDDT 71.46). Homolog edges were not changed. BXLF1 was not rebuilt. UL41 literature, citations, segments, overlay note, and the literature annotation badge were kept. UL23 was not touched. US3, the citation fix, ligand PDBs, and the UL42 overlay-failure note were kept. BMRF1 HSV pdb path stays empty.
+HSV-1 strain-17 ColabFold 1.6.3 rank-001 model P10225 was ingested as a single unfitted chain. The sequence matched the catalog strain-17 FASTA (489 aa, mean Cα pLDDT 71.46). Homolog edges were not changed. BXLF1 was not rebuilt. UL41 literature, citations, segments, overlay note, and the literature annotation badge were kept. UL23 was not touched. US3, the citation fix, ligand PDBs, and the UL42 overlay-failure note were kept. BMRF1 HSV pdb path stays empty. **Superseded.** Current BMRF1 HSV pdb path is in **Current status**.
 
 | Gene | UniProt | Trio | Mean pLDDT | Fit n / RMSD |
 | --- | --- | --- | ---: | --- |
@@ -276,7 +276,7 @@ Mean pLDDT is the mean of Cα B-factors. Locked BXLF1 remains KSHV 263 / 0.93 an
 
 ## HSV-1 ColabFold ingest — 2026-12-31 (UL48)
 
-HSV-1 strain-17 ColabFold 1.6.3 rank-001 model P06492 was ingested as a single unfitted chain. The sequence matched the catalog strain-17 FASTA (490 aa, mean Cα pLDDT 71.44). Homolog edges were not changed. BXLF1 was not rebuilt. UL48 literature, citations, segments, and the literature annotation badge were kept. UL23 was not touched. UL41, US3, ligand PDBs, and the UL42 overlay-failure note were kept. BMRF1 HSV pdb path stays empty.
+HSV-1 strain-17 ColabFold 1.6.3 rank-001 model P06492 was ingested as a single unfitted chain. The sequence matched the catalog strain-17 FASTA (490 aa, mean Cα pLDDT 71.44). Homolog edges were not changed. BXLF1 was not rebuilt. UL48 literature, citations, segments, and the literature annotation badge were kept. UL23 was not touched. UL41, US3, ligand PDBs, and the UL42 overlay-failure note were kept. BMRF1 HSV pdb path stays empty. **Superseded.** Current BMRF1 HSV pdb path is in **Current status**.
 
 | Gene | UniProt | Trio | Mean pLDDT | Fit n / RMSD |
 | --- | --- | --- | ---: | --- |
@@ -286,7 +286,7 @@ Mean pLDDT is the mean of Cα B-factors. Locked BXLF1 remains KSHV 263 / 0.93 an
 
 ## HSV-1 ColabFold ingest — 2026-12-31 (UL44)
 
-HSV-1 strain-17 ColabFold 1.6.3 rank-001 model P10228 was ingested as a single unfitted chain. The sequence matched the catalog strain-17 FASTA (511 aa, mean Cα pLDDT 72.43). Homolog edges were not changed. BXLF1 was not rebuilt. UL44 literature, citations, segments, overlay note, and the literature annotation badge were kept. UL23 was not touched. UL41, UL48, US3, ligand PDBs, and the UL42 overlay-failure note were kept. BMRF1 HSV pdb path stays empty.
+HSV-1 strain-17 ColabFold 1.6.3 rank-001 model P10228 was ingested as a single unfitted chain. The sequence matched the catalog strain-17 FASTA (511 aa, mean Cα pLDDT 72.43). Homolog edges were not changed. BXLF1 was not rebuilt. UL44 literature, citations, segments, overlay note, and the literature annotation badge were kept. UL23 was not touched. UL41, UL48, US3, ligand PDBs, and the UL42 overlay-failure note were kept. BMRF1 HSV pdb path stays empty. **Superseded.** Current BMRF1 HSV pdb path is in **Current status**.
 
 | Gene | UniProt | Trio | Mean pLDDT | Fit n / RMSD |
 | --- | --- | --- | ---: | --- |
@@ -296,7 +296,7 @@ Mean pLDDT is the mean of Cα B-factors. Locked BXLF1 remains KSHV 263 / 0.93 an
 
 ## HSV-1 ColabFold ingest — 2026-12-31 (UL54)
 
-HSV-1 strain-17 ColabFold 1.6.3 rank-001 model P10238 was ingested onto BMLF1. The sequence matched the catalog strain-17 FASTA (512 aa, mean Cα pLDDT 64.55). Homolog edges were not changed. BXLF1 was not rebuilt. BMLF1 literature, citations, segments, function text, literature core 207–478, KSHV overlay 218 / 1.45, labeled KSHV ORF57 zinc from 5ZB1, and the literature annotation badge were kept. UL23 was not touched. UL44, UL48, UL41, US3, ligand PDBs, and the UL42 overlay-failure note were kept. BMRF1 HSV pdb path stays empty.
+HSV-1 strain-17 ColabFold 1.6.3 rank-001 model P10238 was ingested onto BMLF1. The sequence matched the catalog strain-17 FASTA (512 aa, mean Cα pLDDT 64.55). Homolog edges were not changed. BXLF1 was not rebuilt. BMLF1 literature, citations, segments, function text, literature core 207–478, KSHV overlay 218 / 1.45, labeled KSHV ORF57 zinc from 5ZB1, and the literature annotation badge were kept. UL23 was not touched. UL44, UL48, UL41, US3, ligand PDBs, and the UL42 overlay-failure note were kept. BMRF1 HSV pdb path stays empty. **Superseded.** Current BMRF1 HSV pdb path is in **Current status**.
 
 The existing BMLF1 MSA plus iterative 3.5 Å Cα Kabsch on literature core 207–478 produced a usable UL54 overlay: 92 Cα / 2.12 Å, with 92 pairs under 3.5 Å. The literature core was not replaced. `public/structures/BMLF1/homolog_hsv.pdb` was written.
 
@@ -308,7 +308,7 @@ Mean pLDDT is the mean of Cα B-factors. Locked BXLF1 remains KSHV 263 / 0.93 an
 
 ## HSV-1 ColabFold ingest — 2026-12-31 (UL13)
 
-HSV-1 strain-17 ColabFold 1.6.3 rank-001 model P04290 was ingested onto BGLF4. The sequence matched the catalog strain-17 FASTA (518 aa, mean Cα pLDDT 77.80). Homolog edges were not changed. BXLF1 was not rebuilt. BGLF4 literature, citations, segments, function text, pLDDT-island core 37–425, KSHV overlay 330 / 1.16, and the literature annotation badge were kept. UL23 was not touched. UL54, UL44, UL48, UL41, US3, ligand PDBs, and the UL42 overlay-failure note were kept. BMRF1 HSV pdb path stays empty. BGLF4 / ORF36 / UL13 still have no experimental complex, so no nucleotide ligand was added.
+HSV-1 strain-17 ColabFold 1.6.3 rank-001 model P04290 was ingested onto BGLF4. The sequence matched the catalog strain-17 FASTA (518 aa, mean Cα pLDDT 77.80). Homolog edges were not changed. BXLF1 was not rebuilt. BGLF4 literature, citations, segments, function text, pLDDT-island core 37–425, KSHV overlay 330 / 1.16, and the literature annotation badge were kept. UL23 was not touched. UL54, UL44, UL48, UL41, US3, ligand PDBs, and the UL42 overlay-failure note were kept. BMRF1 HSV pdb path stays empty. **Superseded.** Current BMRF1 HSV pdb path is in **Current status**. BGLF4 / ORF36 / UL13 still have no experimental complex, so no nucleotide ligand was added.
 
 The existing BGLF4 MSA plus iterative 3.5 Å Cα Kabsch on pLDDT-island core 37–425 produced a usable UL13 overlay: 162 Cα / 1.51 Å, with 162 pairs under 3.5 Å. The 37–425 window was not replaced. `public/structures/BGLF4/homolog_hsv.pdb` was written.
 
@@ -320,7 +320,7 @@ Mean pLDDT is the mean of Cα B-factors. Locked BXLF1 remains KSHV 263 / 0.93 an
 
 ## HSV-1 ColabFold ingest — 2026-12-31 (US8)
 
-HSV-1 strain-17 ColabFold 1.6.3 rank-001 model P04488 was ingested as a single unfitted unique chain. The sequence matched the catalog strain-17 FASTA (550 aa, mean Cα pLDDT 64.86). Homolog edges were not changed. BXLF1 was not rebuilt. US8 literature, citations, segments, function text, overlay note, and the literature annotation badge were kept. UL23 was not touched. UL13, UL54, UL44, UL48, UL41, US3, ligand PDBs, and the UL42 overlay-failure note were kept. BMRF1 HSV pdb path stays empty. No homolog overlay was written.
+HSV-1 strain-17 ColabFold 1.6.3 rank-001 model P04488 was ingested as a single unfitted unique chain. The sequence matched the catalog strain-17 FASTA (550 aa, mean Cα pLDDT 64.86). Homolog edges were not changed. BXLF1 was not rebuilt. US8 literature, citations, segments, function text, overlay note, and the literature annotation badge were kept. UL23 was not touched. UL13, UL54, UL44, UL48, UL41, US3, ligand PDBs, and the UL42 overlay-failure note were kept. BMRF1 HSV pdb path stays empty. **Superseded.** Current BMRF1 HSV pdb path is in **Current status**. No homolog overlay was written.
 
 | Gene | UniProt | Trio | Mean pLDDT | Fit n / RMSD |
 | --- | --- | --- | ---: | --- |
@@ -330,7 +330,7 @@ Mean pLDDT is the mean of Cα B-factors. Locked BXLF1 remains KSHV 263 / 0.93 an
 
 ## HSV-1 ColabFold ingest — 2026-12-31 (UL25)
 
-HSV-1 strain-17 ColabFold 1.6.3 rank-001 model P10209 was ingested onto BVRF1. The sequence matched the catalog strain-17 FASTA (580 aa, mean Cα pLDDT 73.52). Homolog edges were not changed. BXLF1 was not rebuilt. BVRF1 literature, citations, segments, function text, literature core 1–570, KSHV overlay 386 / 1.21, and the literature annotation badge were kept. 2F5U was not seated. 6CGR UL25 remains unseated. UL23 was not touched. US8, UL13, UL54, UL44, UL48, UL41, US3, ligand PDBs, and the UL42 overlay-failure note were kept. BMRF1 HSV pdb path stays empty.
+HSV-1 strain-17 ColabFold 1.6.3 rank-001 model P10209 was ingested onto BVRF1. The sequence matched the catalog strain-17 FASTA (580 aa, mean Cα pLDDT 73.52). Homolog edges were not changed. BXLF1 was not rebuilt. BVRF1 literature, citations, segments, function text, literature core 1–570, KSHV overlay 386 / 1.21, and the literature annotation badge were kept. 2F5U was not seated. 6CGR UL25 remains unseated. UL23 was not touched. US8, UL13, UL54, UL44, UL48, UL41, US3, ligand PDBs, and the UL42 overlay-failure note were kept. BMRF1 HSV pdb path stays empty. **Superseded.** Current BMRF1 HSV pdb path is in **Current status**.
 
 The existing BVRF1 MSA plus iterative 3.5 Å Cα Kabsch on literature core 1–570 produced a usable UL25 overlay: 260 Cα / 1.66 Å, with 260 pairs under 3.5 Å. The literature core was not replaced. `public/structures/BVRF1/homolog_hsv.pdb` was written.
 
@@ -342,7 +342,7 @@ Mean pLDDT is the mean of Cα B-factors. Locked BXLF1 remains KSHV 263 / 0.93 an
 
 ## HSV-1 ColabFold ingest — 2026-12-31 (UL32)
 
-HSV-1 strain-17 ColabFold 1.6.3 rank-001 model P10216 was ingested onto BFLF1. The sequence matched the catalog strain-17 FASTA (596 aa, mean Cα pLDDT 81.99). Homolog edges were not changed. BXLF1 was not rebuilt. BFLF1 literature, citations, segments, function text, literature core 42–525, KSHV overlay 393 / 1.11, labeled zinc from 6XFA, and the literature annotation badge were kept. UL23 was not touched. UL25, US8, UL13, UL54, UL44, UL48, UL41, US3, ligand PDBs, and the UL42 overlay-failure note were kept. BMRF1 HSV pdb path stays empty.
+HSV-1 strain-17 ColabFold 1.6.3 rank-001 model P10216 was ingested onto BFLF1. The sequence matched the catalog strain-17 FASTA (596 aa, mean Cα pLDDT 81.99). Homolog edges were not changed. BXLF1 was not rebuilt. BFLF1 literature, citations, segments, function text, literature core 42–525, KSHV overlay 393 / 1.11, labeled zinc from 6XFA, and the literature annotation badge were kept. UL23 was not touched. UL25, US8, UL13, UL54, UL44, UL48, UL41, US3, ligand PDBs, and the UL42 overlay-failure note were kept. BMRF1 HSV pdb path stays empty. **Superseded.** Current BMRF1 HSV pdb path is in **Current status**.
 
 The existing BFLF1 MSA plus iterative 3.5 Å Cα Kabsch on literature core 42–525 produced a usable UL32 overlay: 291 Cα / 1.69 Å, with 291 pairs under 3.5 Å. The literature core was not replaced. `public/structures/BFLF1/homolog_hsv.pdb` was written.
 
@@ -354,7 +354,7 @@ Mean pLDDT is the mean of Cα B-factors. Locked BXLF1 remains KSHV 263 / 0.93 an
 
 ## HSV-1 ColabFold ingest — 2026-12-31 (UL12)
 
-HSV-1 strain-17 ColabFold 1.6.3 rank-001 model P04294 was ingested onto BGLF5. The sequence matched the catalog strain-17 FASTA (626 aa, mean Cα pLDDT 70.84). Homolog edges were not changed. BXLF1 was not rebuilt. BGLF5 literature, citations, segments, function text, literature core 7–466, KSHV overlay 409 / 1.23, and the literature annotation badge were kept. UL23 was not touched. UL32, UL25, US8, UL13, UL54, UL44, UL48, UL41, US3, ligand PDBs, and the UL42 overlay-failure note were kept. BMRF1 HSV pdb path stays empty.
+HSV-1 strain-17 ColabFold 1.6.3 rank-001 model P04294 was ingested onto BGLF5. The sequence matched the catalog strain-17 FASTA (626 aa, mean Cα pLDDT 70.84). Homolog edges were not changed. BXLF1 was not rebuilt. BGLF5 literature, citations, segments, function text, literature core 7–466, KSHV overlay 409 / 1.23, and the literature annotation badge were kept. UL23 was not touched. UL32, UL25, US8, UL13, UL54, UL44, UL48, UL41, US3, ligand PDBs, and the UL42 overlay-failure note were kept. BMRF1 HSV pdb path stays empty. **Superseded.** Current BMRF1 HSV pdb path is in **Current status**.
 
 The existing BGLF5 MSA plus iterative 3.5 Å Cα Kabsch on literature core 7–466 produced a usable UL12 overlay: 257 Cα / 1.38 Å, with 257 pairs under 3.5 Å. The literature core was not replaced. `public/structures/BGLF5/homolog_hsv.pdb` was written.
 
@@ -366,7 +366,7 @@ Mean pLDDT is the mean of Cα B-factors. Locked BXLF1 remains KSHV 263 / 0.93 an
 
 ## HSV-1 ColabFold ingest — 2026-12-31 (UL26)
 
-HSV-1 strain-17 ColabFold 1.6.3 rank-001 model P10210 was ingested onto BVRF2. The sequence matched the catalog strain-17 FASTA (635 aa, mean Cα pLDDT 55.16). Homolog edges were not changed. BXLF1 was not rebuilt. BVRF2 literature, citations, segments, function text, literature core 1–235, KSHV overlay 210 / 1.20, ISP ligand from 1O6E, and the literature annotation badge were kept. UL23 was not touched. UL12, UL32, UL25, US8, UL13, UL54, UL44, UL48, UL41, US3, ligand PDBs, and the UL42 overlay-failure note were kept. BMRF1 HSV pdb path stays empty.
+HSV-1 strain-17 ColabFold 1.6.3 rank-001 model P10210 was ingested onto BVRF2. The sequence matched the catalog strain-17 FASTA (635 aa, mean Cα pLDDT 55.16). Homolog edges were not changed. BXLF1 was not rebuilt. BVRF2 literature, citations, segments, function text, literature core 1–235, KSHV overlay 210 / 1.20, ISP ligand from 1O6E, and the literature annotation badge were kept. UL23 was not touched. UL12, UL32, UL25, US8, UL13, UL54, UL44, UL48, UL41, US3, ligand PDBs, and the UL42 overlay-failure note were kept. BMRF1 HSV pdb path stays empty. **Superseded.** Current BMRF1 HSV pdb path is in **Current status**.
 
 The existing BVRF2 MSA plus iterative 3.5 Å Cα Kabsch on literature core 1–235 produced a usable UL26 overlay: 181 Cα / 1.47 Å, with 181 pairs under 3.5 Å. The literature core was not replaced. `public/structures/BVRF2/homolog_hsv.pdb` was written.
 
@@ -380,7 +380,7 @@ Mean pLDDT is the mean of Cα B-factors. Locked BXLF1 remains KSHV 263 / 0.93 an
 
 **Superseded land note.** This dated pass fitted UL6 on literature core 253–515 with clip 285–432 omitted (KSHV 84 / 1.35, HSV 73 / 0.75). The later BBRF1 portal-core refit moved the live core to 7BQT modeled envelope 18–571 (KSHV 345 / 1.11, HSV 304 / 1.56). Current BBRF1 numbers are in the opening overlay table and **Current status**.
 
-HSV-1 strain-17 ColabFold 1.6.3 rank-001 model P10190 was ingested onto BBRF1. The sequence matched the catalog strain-17 FASTA (676 aa, mean Cα pLDDT 70.71). Homolog edges were not changed. BXLF1 was not rebuilt. BBRF1 literature, citations, segments, function text, literature core 253–515, KSHV overlay 84 / 1.35, and the literature annotation badge were kept. Clip 285–432 stayed omitted from the Kabsch fit, matching the current BBRF1 core method. UL23 was not touched. UL26, UL12, UL32, UL25, US8, UL13, UL54, UL44, UL48, UL41, US3, ligand PDBs, and the UL42 overlay-failure note were kept. BMRF1 HSV pdb path stays empty.
+HSV-1 strain-17 ColabFold 1.6.3 rank-001 model P10190 was ingested onto BBRF1. The sequence matched the catalog strain-17 FASTA (676 aa, mean Cα pLDDT 70.71). Homolog edges were not changed. BXLF1 was not rebuilt. BBRF1 literature, citations, segments, function text, literature core 253–515, KSHV overlay 84 / 1.35, and the literature annotation badge were kept. Clip 285–432 stayed omitted from the Kabsch fit, matching the current BBRF1 core method. UL23 was not touched. UL26, UL12, UL32, UL25, US8, UL13, UL54, UL44, UL48, UL41, US3, ligand PDBs, and the UL42 overlay-failure note were kept. BMRF1 HSV pdb path stays empty. **Superseded.** Current BMRF1 HSV pdb path is in **Current status**.
 
 The existing BBRF1 MSA plus iterative 3.5 Å Cα Kabsch on literature core 253–515, with clip 285–432 omitted, produced a usable UL6 overlay: 73 Cα / 0.75 Å, with 73 pairs under 3.5 Å. The literature core was not replaced. `public/structures/BBRF1/homolog_hsv.pdb` was written.
 
@@ -392,7 +392,7 @@ Mean pLDDT is the mean of Cα B-factors. Locked BXLF1 remains KSHV 263 / 0.93 an
 
 ## HSV-1 ColabFold ingest — 2026-12-31 (UL47)
 
-HSV-1 strain-17 ColabFold 1.6.3 rank-001 model P10231 was ingested as a single unfitted unique chain. The sequence matched the catalog strain-17 FASTA (693 aa, mean Cα pLDDT 73.26). Homolog edges were not changed. BXLF1 was not rebuilt. UL47 literature, citations, segments, function text, and the literature annotation badge were kept. UL23 was not touched. UL6, UL26, UL12, UL32, UL25, US8, UL13, UL54, UL44, UL48, UL41, US3, ligand PDBs, and the UL42 overlay-failure note were kept. BMRF1 HSV pdb path stays empty. No homolog overlay was written.
+HSV-1 strain-17 ColabFold 1.6.3 rank-001 model P10231 was ingested as a single unfitted unique chain. The sequence matched the catalog strain-17 FASTA (693 aa, mean Cα pLDDT 73.26). Homolog edges were not changed. BXLF1 was not rebuilt. UL47 literature, citations, segments, function text, and the literature annotation badge were kept. UL23 was not touched. UL6, UL26, UL12, UL32, UL25, US8, UL13, UL54, UL44, UL48, UL41, US3, ligand PDBs, and the UL42 overlay-failure note were kept. BMRF1 HSV pdb path stays empty. **Superseded.** Current BMRF1 HSV pdb path is in **Current status**. No homolog overlay was written.
 
 | Gene | UniProt | Trio | Mean pLDDT | Fit n / RMSD |
 | --- | --- | --- | ---: | --- |
@@ -402,7 +402,7 @@ Mean pLDDT is the mean of Cα B-factors. Locked BXLF1 remains KSHV 263 / 0.93 an
 
 ## HSV-1 ColabFold ingest — 2026-12-31 (UL46)
 
-HSV-1 strain-17 ColabFold 1.6.3 rank-001 model P10230 was ingested as a single unfitted unique chain. The sequence matched the catalog strain-17 FASTA (718 aa, mean Cα pLDDT 62.04). Homolog edges were not changed. BXLF1 was not rebuilt. UL46 literature, citations, segments, function text, and the literature annotation badge were kept. UL23 was not touched. UL6, UL26, UL12, UL32, UL25, UL17, US8, UL13, UL54, UL44, UL48, UL47, UL41, US3, ligand PDBs, and the UL42 overlay-failure note were kept. BMRF1 HSV pdb path stays empty. No homolog overlay was written.
+HSV-1 strain-17 ColabFold 1.6.3 rank-001 model P10230 was ingested as a single unfitted unique chain. The sequence matched the catalog strain-17 FASTA (718 aa, mean Cα pLDDT 62.04). Homolog edges were not changed. BXLF1 was not rebuilt. UL46 literature, citations, segments, function text, and the literature annotation badge were kept. UL23 was not touched. UL6, UL26, UL12, UL32, UL25, UL17, US8, UL13, UL54, UL44, UL48, UL47, UL41, US3, ligand PDBs, and the UL42 overlay-failure note were kept. BMRF1 HSV pdb path stays empty. **Superseded.** Current BMRF1 HSV pdb path is in **Current status**. No homolog overlay was written.
 
 | Gene | UniProt | Trio | Mean pLDDT | Fit n / RMSD |
 | --- | --- | --- | ---: | --- |
@@ -412,7 +412,7 @@ Mean pLDDT is the mean of Cα B-factors. Locked BXLF1 remains KSHV 263 / 0.93 an
 
 ## HSV-1 ColabFold ingest — 2026-12-31 (UL15)
 
-HSV-1 strain-17 ColabFold model P04295 was ingested onto BGRF1. The sequence matched the catalog strain-17 FASTA (735 aa, mean Cα pLDDT 69.09). Homolog edges were not changed. BXLF1 was not rebuilt. BGRF1 literature, citations, segments, function text, pLDDT-island core 524–628, KSHV overlay 105 / 0.40, and the literature annotation badge were kept. HSV-1 Yang et al. 2020 UL15 domains were not copied onto BGRF1. UL23 was not touched. UL46, UL17, UL6, UL26, UL12, UL32, UL25, US8, UL13, UL54, UL44, UL48, UL47, UL41, US3, ligand PDBs, and the UL42 overlay-failure note were kept. BMRF1 HSV pdb path stays empty.
+HSV-1 strain-17 ColabFold model P04295 was ingested onto BGRF1. The sequence matched the catalog strain-17 FASTA (735 aa, mean Cα pLDDT 69.09). Homolog edges were not changed. BXLF1 was not rebuilt. BGRF1 literature, citations, segments, function text, pLDDT-island core 524–628, KSHV overlay 105 / 0.40, and the literature annotation badge were kept. HSV-1 Yang et al. 2020 UL15 domains were not copied onto BGRF1. UL23 was not touched. UL46, UL17, UL6, UL26, UL12, UL32, UL25, US8, UL13, UL54, UL44, UL48, UL47, UL41, US3, ligand PDBs, and the UL42 overlay-failure note were kept. BMRF1 HSV pdb path stays empty. **Superseded.** Current BMRF1 HSV pdb path is in **Current status**.
 
 The existing BGRF1 MSA plus iterative 3.5 Å Cα Kabsch on pLDDT island 524–628 produced a usable UL15 overlay: 91 Cα / 1.04 Å, with 91 pairs under 3.5 Å. The island was not replaced. `public/structures/BGRF1/homolog_hsv.pdb` was written.
 
@@ -424,7 +424,7 @@ Mean pLDDT is the mean of Cα B-factors. Locked BXLF1 remains KSHV 263 / 0.93 an
 
 ## HSV-1 ColabFold ingest — 2026-12-31 (UL8)
 
-HSV-1 strain-17 ColabFold 1.6.3 rank-001 model P10192 was ingested onto BBLF2 as an unfitted homolog ribbon. The sequence matched the catalog strain-17 FASTA (750 aa, mean Cα pLDDT 86.24). Homolog edges were not changed. BXLF1 was not rebuilt. BBLF2 literature, citations, segments, function text, and the literature annotation badge were kept. No shared published core was found, so UL8 was not Kabsch-overlaid onto BBLF2. `fit` remains null and `hasCore` remains false. The KSHV ORF40 chain stays unfitted. UL23 was not touched. The BDLF1 clamp-plus-trunk refit, ORF74 and BKRF2 literature, BDLF2 segments, BBRF1, UL15, UL46, UL17, UL6, UL26, UL12, UL32, UL25, US8, UL13, UL54, UL44, UL48, UL47, UL41, US3, ligand PDBs, and the UL42 overlay-failure note were kept. BMRF1 HSV pdb path stays empty. `public/structures/BBLF2/homolog_hsv.pdb` was written with all 750 Cα.
+HSV-1 strain-17 ColabFold 1.6.3 rank-001 model P10192 was ingested onto BBLF2 as an unfitted homolog ribbon. The sequence matched the catalog strain-17 FASTA (750 aa, mean Cα pLDDT 86.24). Homolog edges were not changed. BXLF1 was not rebuilt. BBLF2 literature, citations, segments, function text, and the literature annotation badge were kept. No shared published core was found, so UL8 was not Kabsch-overlaid onto BBLF2. `fit` remains null and `hasCore` remains false. The KSHV ORF40 chain stays unfitted. UL23 was not touched. The BDLF1 clamp-plus-trunk refit, ORF74 and BKRF2 literature, BDLF2 segments, BBRF1, UL15, UL46, UL17, UL6, UL26, UL12, UL32, UL25, US8, UL13, UL54, UL44, UL48, UL47, UL41, US3, ligand PDBs, and the UL42 overlay-failure note were kept. BMRF1 HSV pdb path stays empty. **Superseded.** Current BMRF1 HSV pdb path is in **Current status**. `public/structures/BBLF2/homolog_hsv.pdb` was written with all 750 Cα.
 
 | Gene | UniProt | Trio | Mean pLDDT | Fit n / RMSD |
 | --- | --- | --- | ---: | --- |
@@ -434,7 +434,7 @@ Mean pLDDT is the mean of Cα B-factors. Locked BXLF1 remains KSHV 263 / 0.93 an
 
 ## HSV-1 ColabFold ingest — 2026-12-31 (UL28)
 
-HSV-1 strain-17 ColabFold model P10212 was ingested onto BALF3. The sequence matched the catalog strain-17 FASTA (785 aa, mean Cα pLDDT 76.4). Homolog edges were not changed. BXLF1 was not rebuilt. BALF3 literature, citations, segments, function text, pLDDT-island core 543–636, KSHV overlay 90 / 0.52, and the literature annotation badge were kept. HSV-1 Yang et al. 2020 UL28 domains were not copied onto BALF3. UL23 was not touched. UL8, BDLF1, ORF74, BKRF2, BDLF2, BBRF1, UL15, UL46, UL17, UL6, UL26, UL12, UL32, UL25, US8, UL13, UL54, UL44, UL48, UL47, UL41, US3, ligand PDBs, and the UL42 overlay-failure note were kept. BMRF1 HSV pdb path stays empty.
+HSV-1 strain-17 ColabFold model P10212 was ingested onto BALF3. The sequence matched the catalog strain-17 FASTA (785 aa, mean Cα pLDDT 76.4). Homolog edges were not changed. BXLF1 was not rebuilt. BALF3 literature, citations, segments, function text, pLDDT-island core 543–636, KSHV overlay 90 / 0.52, and the literature annotation badge were kept. HSV-1 Yang et al. 2020 UL28 domains were not copied onto BALF3. UL23 was not touched. UL8, BDLF1, ORF74, BKRF2, BDLF2, BBRF1, UL15, UL46, UL17, UL6, UL26, UL12, UL32, UL25, US8, UL13, UL54, UL44, UL48, UL47, UL41, US3, ligand PDBs, and the UL42 overlay-failure note were kept. BMRF1 HSV pdb path stays empty. **Superseded.** Current BMRF1 HSV pdb path is in **Current status**.
 
 The existing BALF3 MSA plus iterative 3.5 Å Cα Kabsch on pLDDT island 543–636 produced a usable UL28 overlay: 88 Cα / 1.24 Å, with 88 pairs under 3.5 Å. The island was not replaced. `public/structures/BALF3/homolog_hsv.pdb` was written.
 
@@ -581,7 +581,7 @@ Remaining overlay windows whose `fit.note` still keeps a pLDDT island were reche
 | BLLF1 | CR2 | 8SM0 chain C | EBV crystal Cα onto priority chain; n=138, RMSD 2.11 Å |
 | BMLF1 | ORF57 zinc | 5ZB1 | labeled KSHV homolog; Cα onto overlay KSHV chain; n=233, RMSD 0.40 Å |
 
-These poses are experimental complexes, not docked poses. Rejected complexes include AG876 BORF2 10VX/10KX, BCRF1 1Y6M because the AlphaFold chain did not superpose on the crystal, BKRF4 7VCL because only eight BKRF4 residues are modeled, vCCL2 4RWS because crystal W28 is C, BILF1 7JHJ because the map is P0DXP0 rather than catalog P0DXO9, antibody and glycan poses, and HSV ligands whose HSV chains are still missing. Locked BXLF1 coordinates and ligands were not changed. EBNA1 was not overlaid on ORF73.
+These poses are experimental complexes, not docked poses. Rejected complexes include AG876 BORF2 10VX/10KX, BCRF1 1Y6M because the AlphaFold chain did not superpose on the crystal, BKRF4 7VCL because only eight BKRF4 residues are modeled, vCCL2 4RWS because crystal W28 is C, BILF1 7JHJ because the map is P0DXP0 rather than catalog P0DXO9, antibody and glycan poses, and HSV ligands whose HSV chains are still missing. **Superseded.** Current HSV paths are in **Current status**. Locked BXLF1 coordinates and ligands were not changed. EBNA1 was not overlaid on ORF73.
 
 ## Next
 
@@ -611,7 +611,7 @@ The BFLF1 overlay core was moved from the Didychuk et al. 2021 DBREF chain 42–
 
 ## HSV-1 ColabFold ingest — 2026-12-31 (UL22)
 
-HSV-1 strain-17 ColabFold model P06477 was ingested onto BXLF2. The sequence matched the catalog strain-17 FASTA (838 aa, mean Cα pLDDT 77.18). Homolog edges were not changed. BXLF1 was not rebuilt. BXLF2 literature, citations, segments, function text, Matsuura et al. 2010 3PHF modeled ectodomain core 20–672, KSHV overlay 447 / 1.86, and the literature annotation badge were kept. HSV-1 UL22 residue numbers and domain cuts were not copied onto EBV BXLF2. Residues 1–19 and 673–706 stayed outside the fit. 3PHF still has no deposited ligand. UL23 was not touched. BFLF1, UL28, BDLF1, BBRF1, UL8, ligand PDBs, and the UL42 overlay-failure note were kept. BMRF1 HSV pdb path stays empty.
+HSV-1 strain-17 ColabFold model P06477 was ingested onto BXLF2. The sequence matched the catalog strain-17 FASTA (838 aa, mean Cα pLDDT 77.18). Homolog edges were not changed. BXLF1 was not rebuilt. BXLF2 literature, citations, segments, function text, Matsuura et al. 2010 3PHF modeled ectodomain core 20–672, KSHV overlay 447 / 1.86, and the literature annotation badge were kept. HSV-1 UL22 residue numbers and domain cuts were not copied onto EBV BXLF2. Residues 1–19 and 673–706 stayed outside the fit. 3PHF still has no deposited ligand. UL23 was not touched. BFLF1, UL28, BDLF1, BBRF1, UL8, ligand PDBs, and the UL42 overlay-failure note were kept. BMRF1 HSV pdb path stays empty. **Superseded.** Current BMRF1 HSV pdb path is in **Current status**.
 
 The existing BXLF2 MSA plus iterative 3.5 Å Cα Kabsch on literature core 20–672 produced a usable UL22 overlay: 172 Cα / 1.69 Å, with 172 pairs under 3.5 Å. The core span was not replaced. `public/structures/BXLF2/homolog_hsv.pdb` was written.
 
@@ -645,7 +645,7 @@ The BBRF2 overlay core was moved from the He et al. 2020 crystallized construct 
 
 ## HSV-1 ColabFold ingest — 2026-12-31 (UL5)
 
-HSV-1 strain-17 ColabFold model P10189 was ingested onto BBLF4. The sequence matched the catalog strain-17 FASTA (882 aa, mean Cα pLDDT 77.47). Homolog edges were not changed. BXLF1 was not rebuilt. BBLF4 literature, citations, segments, function text, homolog-map core 13–809, KSHV overlay 705 / 1.15, and the literature annotation badge were kept. The core remains the MSA map of HSV-1 UL5 33–882 onto EBV BBLF4 13–809, not an EBV crystal. HSV-1 UL5 residue numbers and domain cuts were not copied onto EBV BBLF4. UL23 was not touched. BBRF2 remains 6LQN envelope 17–277. UL9 remains an unfitted unique chain. BMRF1 HSV pdb path stays empty.
+HSV-1 strain-17 ColabFold model P10189 was ingested onto BBLF4. The sequence matched the catalog strain-17 FASTA (882 aa, mean Cα pLDDT 77.47). Homolog edges were not changed. BXLF1 was not rebuilt. BBLF4 literature, citations, segments, function text, homolog-map core 13–809, KSHV overlay 705 / 1.15, and the literature annotation badge were kept. The core remains the MSA map of HSV-1 UL5 33–882 onto EBV BBLF4 13–809, not an EBV crystal. HSV-1 UL5 residue numbers and domain cuts were not copied onto EBV BBLF4. UL23 was not touched. BBRF2 remains 6LQN envelope 17–277. UL9 remains an unfitted unique chain. BMRF1 HSV pdb path stays empty. **Superseded.** Current BMRF1 HSV pdb path is in **Current status**.
 
 The existing BBLF4 MSA plus iterative 3.5 Å Cα Kabsch on core 13–809 produced a usable UL5 overlay: 604 Cα / 1.42 Å, with 604 pairs under 3.5 Å. The core span was not replaced. `public/structures/BBLF4/homolog_hsv.pdb` was written.
 
@@ -661,7 +661,7 @@ The BOLF1 overlay core was moved from the honest pLDDT island 836–936 to a lab
 
 ## HSV-1 ColabFold ingest — 2026-12-31 (UL27)
 
-HSV-1 strain-17 ColabFold model P10211 was ingested onto BALF4. The sequence matched the catalog strain-17 FASTA (904 aa, mean Cα pLDDT 66.94). Homolog edges were not changed. BXLF1 was not rebuilt. BALF4 literature, citations, segments, function text, Backovic et al. 2009 modeled ectodomain core 42–679, KSHV overlay 344 / 1.35, and the literature annotation badge were kept. HSV-1 UL27 residue numbers and domain cuts were not copied onto EBV BALF4. Unresolved 391–447 still contribute only residues present in both models. UL23 was not touched. BOLF1 remains homolog-map envelope 18–544. BBLF4 remains HSV 604 / 1.42. BARF1, BMLF1, ORF57, and UL54 literature were kept. BMRF1 HSV pdb path stays empty.
+HSV-1 strain-17 ColabFold model P10211 was ingested onto BALF4. The sequence matched the catalog strain-17 FASTA (904 aa, mean Cα pLDDT 66.94). Homolog edges were not changed. BXLF1 was not rebuilt. BALF4 literature, citations, segments, function text, Backovic et al. 2009 modeled ectodomain core 42–679, KSHV overlay 344 / 1.35, and the literature annotation badge were kept. HSV-1 UL27 residue numbers and domain cuts were not copied onto EBV BALF4. Unresolved 391–447 still contribute only residues present in both models. UL23 was not touched. BOLF1 remains homolog-map envelope 18–544. BBLF4 remains HSV 604 / 1.42. BARF1, BMLF1, ORF57, and UL54 literature were kept. BMRF1 HSV pdb path stays empty. **Superseded.** Current BMRF1 HSV pdb path is in **Current status**.
 
 The existing BALF4 MSA plus iterative 3.5 Å Cα Kabsch on literature core 42–679 produced a usable UL27 overlay: 317 Cα / 1.59 Å, with 317 pairs under 3.5 Å. The core span was not replaced. `public/structures/BALF4/homolog_hsv.pdb` was written.
 
@@ -689,7 +689,7 @@ PDB 9VJH is a verified strain-17 UL9–DNA complex (Huang et al. 2026, 3.70 Å, 
 
 ## HSV-1 ColabFold ingest — 2026-12-31 (UL52)
 
-HSV-1 strain-17 ColabFold model P10236 was ingested onto BSLF1. The sequence matched the catalog strain-17 FASTA (1058 aa, mean Cα pLDDT 76.06). Homolog edges were not changed. BXLF1 was not rebuilt. BSLF1 literature, citations, segments, function text, homolog-map core 2–835, KSHV overlay 500 / 2.01, and the literature annotation badge were kept. The core remains the MSA map of HSV-1 UL52 15–1045 modeled in PDB 9NQP onto EBV BSLF1 2–835, not an EBV crystal. HSV-1 UL52 residue numbers and domain cuts were not copied onto EBV BSLF1. Residues 1 and 836–874 stayed outside the fit. 9NQP, 9UT5, 9VLQ, and UL52/UL5 ligands were not seated. UL23 was not touched. BALF4 remains 3FVC envelope 42–679. BBLF4 remains HSV 604 / 1.42. UL9 remains an unfitted unique chain with empty ligands after the 9VJH DNA rejection. BMRF1 HSV pdb path stays empty.
+HSV-1 strain-17 ColabFold model P10236 was ingested onto BSLF1. The sequence matched the catalog strain-17 FASTA (1058 aa, mean Cα pLDDT 76.06). Homolog edges were not changed. BXLF1 was not rebuilt. BSLF1 literature, citations, segments, function text, homolog-map core 2–835, KSHV overlay 500 / 2.01, and the literature annotation badge were kept. The core remains the MSA map of HSV-1 UL52 15–1045 modeled in PDB 9NQP onto EBV BSLF1 2–835, not an EBV crystal. HSV-1 UL52 residue numbers and domain cuts were not copied onto EBV BSLF1. Residues 1 and 836–874 stayed outside the fit. 9NQP, 9UT5, 9VLQ, and UL52/UL5 ligands were not seated. UL23 was not touched. BALF4 remains 3FVC envelope 42–679. BBLF4 remains HSV 604 / 1.42. UL9 remains an unfitted unique chain with empty ligands after the 9VJH DNA rejection. BMRF1 HSV pdb path stays empty. **Superseded.** Current BMRF1 HSV pdb path is in **Current status**.
 
 The existing BSLF1 MSA plus iterative 3.5 Å Cα Kabsch on core 2–835 produced a usable UL52 overlay: 203 Cα / 2.14 Å, with 203 pairs under 3.5 Å. KSHV on the same core reproduced 500 Cα / 2.01 Å. The core span was not replaced. `public/structures/BSLF1/homolog_hsv.pdb` was written.
 
@@ -713,7 +713,7 @@ The seated BZLF2 ribbon `public/structures/BZLF2/priority.pdb` was not rewritten
 
 ## HSV-1 ColabFold ingest — 2026-12-31 (UL37)
 
-HSV-1 strain-17 ColabFold model P10221 was ingested onto BOLF1. The sequence matched the catalog strain-17 FASTA (1123 aa, mean Cα pLDDT 72.00). Homolog edges were not changed. BXLF1 was not rebuilt. BOLF1 literature, citations, segments, function text, homolog-map envelope 18–544, KSHV overlay 236 / 2.00, and the literature annotation badge were kept. The core remains the MSA map of HSV-1 UL37N modeled Cα from PDB 5VYL onto EBV BOLF1 18–544, not an EBV crystal. The Kabsch set remains that mapped set; contiguous 18–544 was not substituted. HSV-1 UL37 residue numbers and domain cuts were not copied onto EBV BOLF1. The C-terminus stayed outside the fit. 5VYL and UL37 ligands were not seated. UL23 was not touched. BSLF1 remains homolog-map core 2–835. BBLF4 remains HSV 604 / 1.42. UL9 remains an unfitted unique chain with empty ligands after the 9VJH DNA rejection. BMRF1 HSV pdb path stays empty.
+HSV-1 strain-17 ColabFold model P10221 was ingested onto BOLF1. The sequence matched the catalog strain-17 FASTA (1123 aa, mean Cα pLDDT 72.00). Homolog edges were not changed. BXLF1 was not rebuilt. BOLF1 literature, citations, segments, function text, homolog-map envelope 18–544, KSHV overlay 236 / 2.00, and the literature annotation badge were kept. The core remains the MSA map of HSV-1 UL37N modeled Cα from PDB 5VYL onto EBV BOLF1 18–544, not an EBV crystal. The Kabsch set remains that mapped set; contiguous 18–544 was not substituted. HSV-1 UL37 residue numbers and domain cuts were not copied onto EBV BOLF1. The C-terminus stayed outside the fit. 5VYL and UL37 ligands were not seated. UL23 was not touched. BSLF1 remains homolog-map core 2–835. BBLF4 remains HSV 604 / 1.42. UL9 remains an unfitted unique chain with empty ligands after the 9VJH DNA rejection. BMRF1 HSV pdb path stays empty. **Superseded.** Current BMRF1 HSV pdb path is in **Current status**.
 
 The existing BOLF1 MSA plus iterative 3.5 Å Cα Kabsch on the mapped 5VYL set produced a usable UL37 overlay: 44 Cα / 2.07 Å, with 44 pairs under 3.5 Å. Paired Cα on that mapped set: 418. KSHV on the same mapped set reproduced 236 Cα / 2.00 Å. A diagnostic contiguous 18–544 fit was 43 Cα / 2.02 Å for HSV and 294 Cα / 2.02 Å for KSHV; that contiguous window was not used, because it would change the live KSHV overlay. The core span was not replaced. `public/structures/BOLF1/homolog_hsv.pdb` was written.
 
@@ -725,7 +725,7 @@ Mean pLDDT is the mean of Cα B-factors. Locked BXLF1 remains KSHV 263 / 0.93 an
 
 ## HSV-1 ColabFold ingest — 2026-12-31 (UL29)
 
-HSV-1 strain-17 ColabFold model P04296 was ingested onto BALF2. The sequence matched the catalog strain-17 FASTA (1196 aa, mean Cα pLDDT 72.80). Homolog edges were not changed. BXLF1 was not rebuilt. BALF2 literature, citations, segments, function text, Tolun/Nicholls NTD core 9–981, KSHV overlay 876 / 1.10, zinc and ssDNA from 9BYP, and the literature annotation badge were kept. CTD 988–1090 and tail 1091–1128 stayed outside the fit. The previous 9–351 window was a pLDDT island and was not used. HSV-1 UL29 residue numbers and domain cuts were not copied onto EBV BALF2. UL29 ligands were not seated. UL23 was not touched. BOLF1 remains homolog-map envelope 18–544. BALF3 and BBRF3 literature segments were kept. BMRF1 HSV pdb path stays empty.
+HSV-1 strain-17 ColabFold model P04296 was ingested onto BALF2. The sequence matched the catalog strain-17 FASTA (1196 aa, mean Cα pLDDT 72.80). Homolog edges were not changed. BXLF1 was not rebuilt. BALF2 literature, citations, segments, function text, Tolun/Nicholls NTD core 9–981, KSHV overlay 876 / 1.10, zinc and ssDNA from 9BYP, and the literature annotation badge were kept. CTD 988–1090 and tail 1091–1128 stayed outside the fit. The previous 9–351 window was a pLDDT island and was not used. HSV-1 UL29 residue numbers and domain cuts were not copied onto EBV BALF2. UL29 ligands were not seated. UL23 was not touched. BOLF1 remains homolog-map envelope 18–544. BALF3 and BBRF3 literature segments were kept. BMRF1 HSV pdb path stays empty. **Superseded.** Current BMRF1 HSV pdb path is in **Current status**.
 
 The existing BALF2 MSA plus iterative 3.5 Å Cα Kabsch on live core 9–981 produced a usable UL29 overlay: 612 Cα / 1.74 Å, with 612 pairs under 3.5 Å. Paired Cα on that core: 926. KSHV on the same core reproduced 876 Cα / 1.10 Å. A diagnostic old-island 9–351 fit was HSV 225 Cα / 1.31 Å and KSHV 309 Cα / 0.87 Å; that island was not used. A diagnostic CTD 988–1090 fit was HSV 67 Cα / 1.35 Å; the CTD stayed outside the live NTD core. The core span was not replaced. `public/structures/BALF2/homolog_hsv.pdb` was written.
 
@@ -749,7 +749,7 @@ These poses are experimental, not docked, and are labeled as HSV crystal poses i
 
 ## HSV-1 ColabFold ingest — 2026-12-31 (UL30)
 
-HSV-1 strain-17 ColabFold model P04293 was ingested onto BALF5. The sequence matched the catalog strain-17 FASTA (1235 aa, mean Cα pLDDT 80.22). Homolog edges were not changed. BXLF1 was not rebuilt. BALF5 literature, citations, segments, function text, literature core 88–1013, KSHV overlay 870 / 1.12, and the literature annotation badge were kept. The core remains the MSA map of HSV-1 UL30 NH2-terminal domain through the thumb. The previous 179–417 window was a pLDDT island and was not used. HSV-1 UL30 residue numbers and domain cuts were not copied onto EBV BALF5. Pre-NH2 residues 1–87 stayed outside the fit. UL30 crystal ligands were not seated. Candidate complexes noticed and left unseated: 7LUF PNU-183792; 8OJ* / 9EN* KOS; 9JA3 strain 17 DNA + acyclovir triphosphate. UL23 was not touched. BALF2 HSV ligands, BBLF2 literature, UL23/ORF21 catalog badges, BALF3 island 543–636, and BGRF1 map 24–685 were kept. BMRF1 HSV pdb path stays empty.
+HSV-1 strain-17 ColabFold model P04293 was ingested onto BALF5. The sequence matched the catalog strain-17 FASTA (1235 aa, mean Cα pLDDT 80.22). Homolog edges were not changed. BXLF1 was not rebuilt. BALF5 literature, citations, segments, function text, literature core 88–1013, KSHV overlay 870 / 1.12, and the literature annotation badge were kept. The core remains the MSA map of HSV-1 UL30 NH2-terminal domain through the thumb. The previous 179–417 window was a pLDDT island and was not used. HSV-1 UL30 residue numbers and domain cuts were not copied onto EBV BALF5. Pre-NH2 residues 1–87 stayed outside the fit. UL30 crystal ligands were not seated. Candidate complexes noticed and left unseated: 7LUF PNU-183792; 8OJ* / 9EN* KOS; 9JA3 strain 17 DNA + acyclovir triphosphate. UL23 was not touched. BALF2 HSV ligands, BBLF2 literature, UL23/ORF21 catalog badges, BALF3 island 543–636, and BGRF1 map 24–685 were kept. BMRF1 HSV pdb path stays empty. **Superseded.** Current BMRF1 HSV pdb path is in **Current status**.
 
 The existing BALF5 MSA plus iterative 3.5 Å Cα Kabsch on live literature core 88–1013 produced a usable UL30 overlay: 710 Cα / 1.54 Å, with 710 pairs under 3.5 Å. Paired Cα on that core: 912. KSHV on the same core reproduced 870 Cα / 1.12 Å. A diagnostic old-island 179–417 fit was HSV 212 Cα / 1.33 Å; that island was not used. The core span was not replaced. `public/structures/BALF5/homolog_hsv.pdb` was written.
 
