@@ -45,9 +45,9 @@ Published experimental cuts on BORF2:
 Computational / database cuts:
 
 - UniProt P03190: active sites 387, 389, 391; disulfide 187–403; electron-transfer sites 725–726; thioredoxin/glutaredoxin sites 822 and 825; disordered 747–769. Binding-site lists are UniProt/HAMAP features, not a 7RW6 nucleotide pose. 7RW6 has no nucleotide.
-- AlphaFold model of P03190 in this repo: longest pLDDT ≥ 70 island 62–422. Pipeline `fit.json` currently uses core 62–422 from that island (`coreSource: plddt_island`). Spec prefers an experimental cut when one exists.
+- Pipeline `fit.json` currently uses core 6–730, the Shaban et al. 2022 / 7RW6 modeled span. The previous 62–422 window was a pLDDT island.
 
-Recommended overlay core for a later rebuild (annotation only; this job does not rewrite PDBs): EBV 6–730, the 7RW6 modeled span, with 1–5 and 731–826 omitted. If the pipeline keeps 62–422, the fit note must say pLDDT island, not paper cut.
+Live overlay core is EBV 6–730, the 7RW6 modeled span, with 1–5 and 731–826 omitted. The previous 62–422 window was a pLDDT island.
 
 ## Ligands
 
@@ -158,7 +158,7 @@ BORF2 is the EBV ribonucleotide-reductase large subunit (Gibson et al. 1984; Uni
 - LLI residue bounds were not extracted from the Shaban figures.
 - Shaban et al. 2022 write both C403 and C483 for redox cysteines; residue 483 is Ser.
 - Cheng 2019 deletion bounds 26–50 and 688–739 are from the PMC figure legend.
-- Pipeline core 62–422 is a pLDDT island, not a paper cut.
+- Pipeline core 6–730 is the 7RW6 modeled span. HSV overlay n = 0.
 - HSV-1 strain 17 AlphaFold PDB is missing from UniProt P08543 and from this repo.
 - No experimental structure of ORF61 or UL39.
 

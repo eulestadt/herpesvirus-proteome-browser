@@ -28,7 +28,7 @@ MSA on `pipeline/work/BOLF1/msa.afa`:
 | BOLF1 vs UL37 | 23.6% | 36.4% | 955 |
 | ORF63 vs UL37 | 16.0% | 30.5% | 817 |
 
-Catalog `hasCore` is true. Current pipeline core is EBV BOLF1 **836–936**, `coreSource: plddt_island`. HSV fit n = 0. This pass does not rewrite that fit.
+Catalog `hasCore` is true. Current pipeline core is EBV BOLF1 homolog-map envelope **18–544**. HSV fit n = 44, RMSD 2.07 Å. This pass does not rewrite that fit.
 
 ## Published domain / core cut
 
@@ -38,7 +38,7 @@ Masud et al. 2019: BOLF1 knockout leaves protein expression, DNA synthesis, and 
 
 UniProt: disordered 1–20, 672–708, 1090–1239.
 
-**Recommended overlay core:** none published. HSV-1 UL37N crystal domains (Koenigsberg & Heldwein 2017) are HSV-1 cuts and are not transferred onto BOLF1. Pipeline island 836–936 is not a published BOLF1 domain.
+**Recommended overlay core:** none published. HSV-1 UL37N crystal domains (Koenigsberg & Heldwein 2017) are HSV-1 cuts and are not transferred onto BOLF1. Live overlay core is homolog-map envelope 18–544. The previous 836–936 window was a pLDDT island, not a published BOLF1 domain.
 
 ## Sections (EBV BOLF1 numbering)
 
@@ -62,7 +62,7 @@ None. No PDB.
 
 - Thin EBV residue-level literature. No BOLF1 crystal, no published BOLF1 domain deletion series.
 - UniProt 618–1239 LTP contact was not re-derived from an EBV truncation table in this pass.
-- Pipeline core 836–936 and HSV fit n = 0.
+- Pipeline core is homolog-map envelope 18–544. HSV fit n = 44, RMSD 2.07 Å.
 
 ## Citations (DOI or PubMed verified)
 

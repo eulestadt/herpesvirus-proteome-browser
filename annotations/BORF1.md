@@ -64,9 +64,9 @@ Published experimental cuts other than the structure papers:
 
 Computational / pipeline cut, not a paper domain boundary:
 
-- Pipeline `fit.json` uses core 163–238 from a pLDDT island (`coreSource: plddt_island`). That window sits inside the published trunk and is not a Liu 2020 or Li 2020 domain bound.
+- Pipeline `fit.json` uses core 89–228, the Liu et al. 2020 trunk. The previous 163–238 window was a pLDDT island.
 
-Recommended overlay core for a later rebuild (annotation only; this job does not rewrite PDBs): EBV 89–228, labeled Liu et al. 2020 trunk. If the pipeline keeps 163–238, the fit note must say pLDDT island, not paper cut.
+Live overlay core is EBV 89–228, labeled Liu et al. 2020 trunk. The previous 163–238 window was a pLDDT island.
 
 ## Ligands
 
@@ -104,7 +104,7 @@ homologNote: MSA pairs EBV 1–88 with KSHV 1–68 (n=68) and HSV 1–108 (n=71)
 
 ### trunk 89–228 — Trunk
 
-function: Liu et al. 2020 trunk is 89–228. Li et al. 2020 use 88–228. Liu et al. 2020: portal tentacle helices appear to contact Tri1 trunk fragment 197–200 of periportal Ta through Tyr199. Pipeline pLDDT core 163–238 overlaps this domain and the start of the third-wheel. No EBV trunk point mutant was read.
+function: Liu et al. 2020 trunk is 89–228. Li et al. 2020 use 88–228. Liu et al. 2020: portal tentacle helices appear to contact Tri1 trunk fragment 197–200 of periportal Ta through Tyr199. Live overlay core 89–228 is this trunk. No EBV trunk point mutant was read.
 
 homologNote: MSA pairs EBV 89–228 with KSHV 69–202 and HSV 109–290. Dai & Zhou 2018 HSV-1 third-wheel starts at 103, so the HSV trunk window is not the same cut as EBV 89–228.
 
@@ -123,7 +123,7 @@ Liu et al. 2020 and Li et al. 2020: each of 320 EBV triplexes is a heterotrimer 
 - Liu et al. 2020 and Li et al. 2020 N-anchor / trunk bounds differ by 1 residue. Section table follows Liu 2020.
 - UniProt P03187 has no domain or mutagenesis features.
 - No published EBV BORF1 point-mutant or N-anchor truncation virus was read.
-- Pipeline core 163–238 is a pLDDT island, not a paper cut.
+- Pipeline core 89–228 is the Liu et al. 2020 trunk. HSV overlay n = 55, RMSD 1.21 Å.
 - HSV-1 strain 17 AlphaFold coverage on UniProt P32888 has no PDB cross-reference. Full HSV-1 capsid PDB 6CGR maps Tri1 to UniProt F8REX2, not P32888.
 - KSHV capsid PDB 6B43 maps Tri1 to UniProt Q76RF6, not catalog F5H8Y5. Catalog F5H8Y5 PDBs are 6PPB, 6PPD, and 6PPH.
 - No small-molecule ligand on any P03187 PDB.
