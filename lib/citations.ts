@@ -7,5082 +7,6755 @@ export type Citation = {
 };
 
 export const CITATIONS: Citation[] = [
-  {
+    {
     id: "gong-1987",
-    patterns: ["Gong et al. 1987", "Gong 1987"],
+    patterns: ["Gong, Ooka, Matsuo & Kieff 1987", "Gong et al. 1987", "Gong 1987"],
     full: "Gong M, Ooka T, Matsuo T, Kieff E. Epstein-Barr virus glycoprotein homologous to herpes simplex virus gB. J Virol. 1987;61:499–508.",
     doi: "10.1128/jvi.61.2.499-508.1987",
   },
-  {
+    {
     id: "mou-2026",
     patterns: ["Mou et al. 2026", "Mou 2026"],
     full: "Mou Z, Wang S, Swanback L, Pan Y, Tsai T, Ji P, Su J, Sahoo B, Dai X. The native conformational landscape and priming mechanism of herpes simplex virus glycoprotein B. Sci Adv. 2026;12:eaed8023.",
     doi: "10.1126/sciadv.aed8023",
   },
-  {
+    {
     id: "stampfer-2010",
     patterns: ["Stampfer, Lou, Cohen, Eisenberg & Heldwein 2010", "Stampfer, Lou, Cohen, Eisenberg and Heldwein 2010", "Stampfer et al. 2010", "Stampfer 2010"],
     full: "Stampfer SD, Lou H, Cohen GH, Eisenberg RJ, Heldwein EE. Structural basis of local, pH-dependent conformational changes in glycoprotein B from herpes simplex virus type 1. J Virol. 2010;84:12924–12933.",
     doi: "10.1128/JVI.01750-10",
   },
-  {
+    {
     id: "vitu-2013",
     patterns: ["Vitu, Sharma, Stampfer & Heldwein 2013", "Vitu, Sharma, Stampfer and Heldwein 2013", "Vitu et al. 2013", "Vitu 2013"],
     full: "Vitu E, Sharma S, Stampfer SD, Heldwein EE. Extensive mutagenesis of the HSV-1 gB ectodomain reveals remarkable stability of its postfusion form. J Mol Biol. 2013;425:2056–2071.",
     doi: "10.1016/j.jmb.2013.03.001",
   },
-  {
+    {
     id: "muylaert-2012",
     patterns: ["Muylaert et al. 2012", "Muylaert 2012"],
     full: "Muylaert I, Zhao Z, Andersson T, Elias P. Identification of conserved amino acids in the herpes simplex virus type 1 UL8 protein required for DNA synthesis and UL52 primase interaction in the virus replisome. J Biol Chem. 2012;287:33142–33152.",
     doi: "10.1074/jbc.M112.356782",
   },
-  {
+    {
     id: "barnard-1997",
     patterns: ["Barnard, Brown & Stow 1997", "Barnard, Brown and Stow 1997", "Barnard et al. 1997", "Barnard 1997"],
     full: "Barnard EC, Brown G, Stow ND. Deletion mutants of the herpes simplex virus type 1 UL8 protein: effect on DNA synthesis and ability to interact with and influence the intracellular localization of the UL5 and UL52 proteins. Virology. 1997;237:97–106.",
     doi: "10.1006/viro.1997.8763",
   },
-  {
+    {
     id: "bai-2019",
     patterns: ["Bai et al. 2019", "Bai 2019"],
     full: "Bai L, Dong J, Liu Z, Rao Y, Feng P, Lan K. Viperin catalyzes methionine oxidation to promote protein expression and function of helicases. Sci Adv. 2019;5:eaax1031.",
     doi: "10.1126/sciadv.aax1031",
   },
-  {
+    {
     id: "graves-woodward-1997",
     patterns: ["Graves-Woodward et al. 1997", "Graves-Woodward 1997"],
     full: "Graves-Woodward KL, Gottlieb J, Challberg MD, Weller SK. Biochemical analyses of mutations in the HSV-1 helicase-primase that alter ATP hydrolysis, DNA unwinding, and coupling between hydrolysis and unwinding. J Biol Chem. 1997;272:4623–4630.",
     doi: "10.1074/jbc.272.7.4623",
   },
-  {
+    {
     id: "sjoberg-1985",
     patterns: ["Sjöberg et al. 1985", "Sjoberg et al. 1985", "Sjöberg 1985", "Sjoberg 1985"],
     full: "Sjöberg BM, Eklund H, Fuchs JA, Carlson J, Standart NM, Ruderman JV, Bray SJ, Hunt T. Identification of the stable free radical tyrosine residue in ribonucleotide reductase. FEBS Lett. 1985;183:99–102.",
     doi: "10.1016/0014-5793(85)80962-5",
   },
-  {
+    {
     id: "munoz-fontela-2003",
     patterns: ["Muñoz-Fontela et al. 2003", "Munoz-Fontela et al. 2003", "Muñoz-Fontela 2003", "Munoz-Fontela 2003"],
     full: "Muñoz-Fontela C, Rodríguez E, Nombela C, Arroyo J, Rivas C. Characterization of the bipartite nuclear localization signal of protein LANA2 from Kaposi's sarcoma-associated herpesvirus. Biochem J. 2003;374:545–550.",
     doi: "10.1042/bj20021890",
   },
-  {
+    {
     id: "foster-cuevas-2004",
     patterns: ["Foster-Cuevas et al. 2004", "Foster-Cuevas 2004"],
     full: "Foster-Cuevas M, Wright GJ, Puklavec MJ, Brown MH, Barclay AN. Human herpesvirus 8 K14 protein mimics CD200 in down-regulating macrophage activation through CD200 receptor. J Virol. 2004;78:7667–7676.",
     doi: "10.1128/JVI.78.14.7667-7676.2004",
   },
-  {
+    {
     id: "basu-1997-gi",
     patterns: ["Basu et al. 1997", "Basu 1997"],
     full: "Basu S, Dubin G, Nagashunmugam T, Basu M, Goldstein LT, Wang L, Weeks B, Friedman HM. Mapping regions of herpes simplex virus type 1 glycoprotein I required for formation of the viral Fc receptor for monomeric IgG. J Immunol. 1997;158:209–215.",
     doi: "10.4049/jimmunol.158.1.209",
   },
-  {
+    {
     id: "joo-2007",
     patterns: ["Joo et al. 2007", "Joo 2007"],
     full: "Joo CH, Shin YC, Gack M, Wu L, Levy D, Jung JU. Inhibition of interferon regulatory factor 7 (IRF7)-mediated interferon signal transduction by the Kaposi's sarcoma-associated herpesvirus viral IRF homolog vIRF3. J Virol. 2007;81:8282–8292.",
     doi: "10.1128/jvi.00235-07",
   },
-  {
+    {
     id: "wu-hsu-chen-2005",
     patterns: ["Wu, Hsu & Chen 2005", "Wu, Hsu and Chen 2005", "Wu 2005"],
     full: "Wu CC, Hsu TY, Chen JY. Characterization of three essential residues in the conserved ATP-binding region of Epstein-Barr virus thymidine kinase. Biochemistry. 2005;44:4785–4793.",
     doi: "10.1021/bi0484872",
   },
-  {
+    {
     id: "wu-2004",
-    patterns: ["Wu 2004", "Hsu/Wu"],
+    patterns: ["Wu 2004/2005", "Wu 2004", "Hsu/Wu"],
     full: "Wu CC, Chen MC, Chang YR, Hsu TY, Chen JY. Identification and characterization of the conserved nucleoside-binding sites in the Epstein-Barr virus thymidine kinase. Biochem J. 2004;379:795–803.",
     doi: "10.1042/bj20031832",
   },
-  {
+    {
     id: "gustafson-1998",
     patterns: ["Gustafson 1998/2000", "Gustafson 1998"],
     full: "Gustafson EA, Chillemi AC, Sage DR, Fingeroth JD. The Epstein-Barr virus thymidine kinase does not phosphorylate ganciclovir or acyclovir and demonstrates a narrow substrate specificity compared to the herpes simplex virus type 1 thymidine kinase. Antimicrob Agents Chemother. 1998;42:2923–2931.",
     doi: "10.1128/AAC.42.11.2923",
   },
-  {
+    {
     id: "gustafson-2000",
     patterns: ["Gustafson et al. 2000", "Gustafson 2000"],
     full: "Gustafson EA, Schinazi RF, Fingeroth JD. Human herpesvirus 8 open reading frame 21 is a thymidine and thymidylate kinase of narrow substrate specificity that efficiently phosphorylates zidovudine but not ganciclovir. J Virol. 2000;74:684–692.",
     doi: "10.1128/jvi.74.2.684-692.2000",
   },
-  {
+    {
     id: "gill-2007",
     patterns: ["Gill 2007"],
     full: "Gill MB, Kutok JL, Fingeroth JD. Epstein-Barr virus thymidine kinase is a centrosomal resident precisely localized to the periphery of centrioles. J Virol. 2007;81:6523–6535.",
     doi: "10.1128/JVI.00147-07",
   },
-  {
+    {
     id: "gill-2005",
-    patterns: ["Gill 2005"],
+    patterns: ["Gill 2005/2007/2015", "Gill 2005"],
     full: "Gill MB, Murphy JE, Fingeroth JD. Functional divergence of Kaposi’s sarcoma-associated herpesvirus and related gamma-2 herpesvirus thymidine kinases: novel cytoplasmic phosphoproteins that alter cellular morphology and disrupt adhesion. J Virol. 2005;79:14647–14659.",
     doi: "10.1128/JVI.79.23.14647-14659.2005",
   },
-  {
+    {
     id: "gill-2015",
     patterns: ["Gill 2015"],
     full: "Gill MB, Turner R, Stevenson PG, Way M. KSHV-TK is a tyrosine kinase that disrupts focal adhesions and induces Rho-mediated cell contraction. EMBO J. 2015;34:448–465.",
     doi: "10.15252/embj.201490358",
   },
-  {
+    {
     id: "wild-1997",
-    patterns: [
-      "Wild et al. 1997",
-      "Wild 1997",
-      "Wild/Schulz",
-      "the 1997 paper",
-      "1VTK",
-    ],
+    patterns: ["Wild et al. 1997", "Wild 1997", "Wild/Schulz", "the 1997 paper", "1VTK"],
     full: "Wild K, Bohner T, Folkers G, Schulz GE. The structures of thymidine kinase from herpes simplex virus type 1 in complex with substrates and a substrate analogue. Protein Sci. 1997;6:2097–2106.",
     doi: "10.1002/pro.5560061005",
   },
-  {
+    {
     id: "wild-1995",
     patterns: ["Wild et al. 1995", "Wild et al 1995", "Wild 1995"],
     full: "Wild K, Bohner T, Aubry A, Folkers G, Schulz GE. The three-dimensional structure of thymidine kinase from herpes simplex virus type 1. FEBS Lett. 1995;368:289–292.",
     doi: "10.1016/0014-5793(95)00680-8",
   },
-  {
+    {
     id: "champness-1998",
-    patterns: ["Champness/Sanderson", "Champness et al.", "1KIM"],
+    patterns: ["Champness et al. 1998", "Champness/Sanderson", "Champness et al.", "1KIM"],
     full: "Champness JN, Bennett MS, Wien F, Visse R, Summers WC, Herdewijn P, de Clercq E, Ostrowski T, Jarvest RL, Sanderson MR. Exploring the active site of herpes simplex virus type-1 thymidine kinase by X-ray crystallography of complexes with aciclovir and other ligands. Proteins. 1998;32:350–361.",
     doi: "10.1002/(SICI)1097-0134(19980815)32:3<350::AID-PROT10>3.0.CO;2-8",
   },
-  {
+    {
     id: "balasubramaniam-1990",
     patterns: ["Balasubramaniam 1990"],
     full: "Balasubramaniam NK, Veerisetty V, Gentry GA. Herpesviral deoxythymidine kinases contain a site analogous to the phosphoryl-binding arginine-rich region of porcine adenylate kinase; comparison of secondary structure predictions and conservation. J Gen Virol. 1990;71:2979–2987.",
     doi: "10.1099/0022-1317-71-12-2979",
   },
-  {
+    {
     id: "degreve-1998",
     patterns: ["Degreve 1998", "Degrève 1998"],
     full: "Degrève B, Johansson M, De Clercq E, Karlsson A, Balzarini J. Differential intracellular compartmentalization of herpetic thymidine kinases (TKs) in TK gene-transfected tumor cells: molecular characterization of the nuclear localization signal of herpes simplex virus type 1 TK. J Virol. 1998;72:9535–9543.",
     doi: "10.1128/JVI.72.12.9535-9543.1998",
   },
-  {
+    {
     id: "gershburg-2010",
     patterns: ["Gershburg, Murphy, Marschall & Gershburg 2010", "Gershburg et al. 2010", "Gershburg 2010"],
     full: "Gershburg S, Murphy L, Marschall M, Gershburg E. Key motifs in EBV (Epstein-Barr virus)-encoded protein kinase for phosphorylation activity and nuclear localization. Biochem J. 2010;431:227–235.",
     doi: "10.1042/BJ20100558",
   },
-  {
+    {
     id: "chang-2012",
     patterns: ["Chang, Lee, Huang, Yang, Wang & Chen 2012", "Chang et al. 2012", "Chang 2012"],
     full: "Chang CW, Lee CP, Huang YH, Yang PW, Wang JT, Chen MR. Epstein-Barr virus protein kinase BGLF4 targets the nucleus through interaction with nucleoporins. J Virol. 2012;86:8072–8085.",
     doi: "10.1128/JVI.01058-12",
   },
-  {
+    {
     id: "wang-2005-bglf4",
     patterns: ["Wang, Yang, Lee, Han, Tsai & Chen 2005", "Wang et al. 2005", "Wang 2005"],
     full: "Wang JT, Yang PW, Lee CP, Han CH, Tsai CH, Chen MR. Detection of Epstein-Barr virus BGLF4 protein kinase in virus replication compartments and virus particles. J Gen Virol. 2005;86:3215–3225.",
     doi: "10.1099/vir.0.81313-0",
   },
-  {
+    {
     id: "li-2012",
     patterns: ["Li, Wang, Liao, Guzzo, Matunis, Zhu & Hayward 2012", "Li et al. 2012", "Li 2012"],
     full: "Li R, Wang L, Liao G, Guzzo CM, Matunis MJ, Zhu H, Hayward SD. SUMO binding by the Epstein-Barr virus protein kinase BGLF4 is crucial for BGLF4 function. J Virol. 2012;86:5412–5421.",
     doi: "10.1128/JVI.00314-12",
   },
-  {
+    {
     id: "gershburg-2004",
-    patterns: ["Gershburg, Marschall, Hong & Pagano 2004", "Gershburg et al. 2004", "Gershburg 2004"],
+    patterns: ["Gershburg 2004/2010", "Gershburg, Marschall, Hong & Pagano 2004", "Gershburg et al. 2004", "Gershburg 2004"],
     full: "Gershburg E, Marschall M, Hong K, Pagano JS. Expression and localization of the Epstein-Barr virus-encoded protein kinase. J Virol. 2004;78:12140–12146.",
     doi: "10.1128/jvi.78.22.12140-12146.2004",
   },
-  {
+    {
     id: "kuny-2010",
     patterns: ["Kuny, Chinchilla, Culbertson & Kalejta 2010", "Kuny et al. 2010", "Kuny 2010"],
     full: "Kuny CV, Chinchilla K, Culbertson MR, Kalejta RF. Cyclin-dependent kinase-like function is shared by the beta- and gamma-subset of the conserved herpesvirus protein kinases. PLoS Pathog. 2010;6:e1001092.",
     doi: "10.1371/journal.ppat.1001092",
   },
-  {
+    {
     id: "funk-2019",
-    patterns: ["Funk et al. 2019", "Funk 2019"],
+    patterns: ["Funk, Raschbichler, Lieber, Wetschky, Arnold, Leimser, Biggel, Friedel, Ruzsics & Bailer 2019", "Funk et al. 2019", "Funk 2019"],
     full: "Funk C, Raschbichler V, Lieber D, Wetschky J, Arnold EK, Leimser J, Biggel M, Friedel CC, Ruzsics Z, Bailer SM. Comprehensive analysis of nuclear export of herpes simplex virus type 1 tegument proteins and their Epstein-Barr virus orthologs. Traffic. 2019;20:152–167.",
     doi: "10.1111/tra.12627",
   },
-  {
+    {
     id: "bochkarev-1995",
-    patterns: ["Bochkarev et al. 1995", "Bochkarev 1995"],
+    patterns: ["Bochkarev, Barwell, Pfuetzner, Furey, Edwards & Frappier 1995", "Bochkarev et al. 1995", "Bochkarev 1995"],
     full: "Bochkarev A, Barwell JA, Pfuetzner RA, Furey W Jr, Edwards AM, Frappier L. Crystal structure of the DNA-binding domain of the Epstein-Barr virus origin-binding protein EBNA1. Cell. 1995;83:39–46.",
     doi: "10.1016/0092-8674(95)90232-5",
   },
-  {
+    {
     id: "bochkarev-1996",
-    patterns: ["Bochkarev et al. 1996", "Bochkarev 1996", "Bochkarev et al. 1995/1996"],
+    patterns: ["Bochkarev, Barwell, Pfuetzner, Bochkareva, Frappier & Edwards 1996", "Bochkarev et al. 1996", "Bochkarev 1996", "Bochkarev et al. 1995/1996"],
     full: "Bochkarev A, Barwell JA, Pfuetzner RA, Bochkareva E, Frappier L, Edwards AM. Crystal structure of the DNA-binding domain of the Epstein-Barr virus origin-binding protein, EBNA1, bound to DNA. Cell. 1996;84:791–800.",
     doi: "10.1016/S0092-8674(00)81056-9",
   },
-  {
+    {
     id: "ceccarelli-2000",
     patterns: ["Ceccarelli & Frappier 2000", "Ceccarelli and Frappier 2000", "Ceccarelli 2000"],
     full: "Ceccarelli DF, Frappier L. Functional analyses of the EBNA1 origin DNA binding protein of Epstein-Barr virus. J Virol. 2000;74:4939–4948.",
     doi: "10.1128/jvi.74.11.4939-4948.2000",
   },
-  {
+    {
     id: "sears-2004",
-    patterns: ["Sears et al. 2004", "Sears 2004"],
+    patterns: ["Sears, Ujihara, Wong, Ott, Middeldorp & Aiyar 2004", "Sears et al. 2004", "Sears 2004"],
     full: "Sears J, Ujihara M, Wong S, Ott C, Middeldorp J, Aiyar A. The amino terminus of Epstein-Barr Virus (EBV) nuclear antigen 1 contains AT hooks that facilitate the replication and partitioning of latent EBV genomes by tethering them to cellular chromosomes. J Virol. 2004;78:11487–11505.",
     doi: "10.1128/jvi.78.21.11487-11505.2004",
   },
-  {
+    {
     id: "mei-2022",
     patterns: ["Mei et al. 2022", "Mei 2022"],
     full: "Mei Y, Messick TE, Dheekollu J, Kim HJ, Molugu S, Muñoz LJC, Moiskeenkova-Bell V, Murakami K, Lieberman PM. Cryo-EM structure and functional studies of EBNA1 binding to the family of repeats and dyad symmetry elements of Epstein-Barr virus oriP. J Virol. 2022;96.",
     doi: "10.1128/jvi.00949-22",
   },
-  {
+    {
     id: "narita-2015",
     patterns: ["Narita et al. 2015", "Narita 2015"],
     full: "Narita Y. et al. A herpesvirus specific motif of Epstein-Barr virus DNA polymerase is required for the efficient lytic genome synthesis. Sci Rep. 2015;5:11767.",
     doi: "10.1038/srep11767",
   },
-  {
+    {
     id: "rosemarie-2023",
     patterns: ["Rosemarie, Kirschstein & Sugden 2023", "Rosemarie et al. 2023", "Rosemarie 2023"],
     full: "Rosemarie Q, Kirschstein E, Sugden B. How Epstein-Barr virus induces the reorganization of cellular chromatin. mBio. 2023;14:e02686-22.",
     doi: "10.1128/mbio.02686-22",
   },
-  {
+    {
     id: "tsurumi-1993-pol",
-    patterns: ["Tsurumi et al. 1993"],
+    patterns: ["Tsurumi 1993", "Tsurumi, Daikoku, Kurachi & Nishiyama 1993", "Tsurumi et al. 1993"],
     full: "Tsurumi T. et al. Functional expression and characterization of the Epstein-Barr virus DNA polymerase catalytic subunit. J Virol. 1993;67:4651–4658.",
     doi: "10.1128/jvi.67.8.4651-4658.1993",
   },
-  {
+    {
     id: "murayama-2009",
     patterns: ["Murayama et al. 2009", "Murayama 2009"],
     full: "Murayama K. et al. Crystal structure of Epstein-Barr virus DNA polymerase processivity factor BMRF1. J Biol Chem. 2009;284:35896–35905.",
     doi: "10.1074/jbc.M109.051581",
   },
-  {
+    {
     id: "kiehl-1995",
     patterns: ["Kiehl & Dorsky 1995", "Kiehl and Dorsky 1995", "Kiehl 1995"],
     full: "Kiehl A, Dorsky DI. Bipartite DNA-binding region of the Epstein-Barr virus BMRF1 product essential for DNA polymerase accessory function. J Virol. 1995;69:1669–1677.",
     doi: "10.1128/jvi.69.3.1669-1677.1995",
   },
-  {
+    {
     id: "hellert-2015",
     patterns: ["Hellert et al. 2015", "Hellert 2015"],
     full: "Hellert J. et al. The 3D structure of Kaposi sarcoma herpesvirus LANA C-terminal domain bound to DNA. Proc Natl Acad Sci U S A. 2015;112:6694–6699.",
     doi: "10.1073/pnas.1421804112",
   },
-  {
+    {
     id: "domsic-2013",
-    patterns: ["Domsic et al. 2013", "Domsic 2013"],
+    patterns: ["Domsic, Chen, Lu, Marmorstein & Lieberman 2013", "Domsic et al. 2013", "Domsic 2013"],
     full: "Domsic JF. et al. Molecular basis for oligomeric-DNA binding and episome maintenance by KSHV LANA. PLoS Pathog. 2013;9:e1003672.",
     doi: "10.1371/journal.ppat.1003672",
   },
-  {
+    {
     id: "tarbouriech-2005",
-    patterns: ["Tarbouriech et al. 2005", "Tarbouriech 2005"],
+    patterns: ["Tarbouriech, Buisson, Seigneurin, Cusack & Burmeister 2005", "Tarbouriech et al. 2005", "Tarbouriech 2005"],
     full: "Tarbouriech N, Buisson M, Seigneurin JM, Cusack S, Burmeister WP. The monomeric dUTPase from Epstein-Barr virus mimics trimeric dUTPases. Structure. 2005;13:1299–1310.",
     doi: "10.1016/j.str.2005.06.009",
   },
-  {
+    {
     id: "freeman-2009",
-    patterns: ["Freeman et al. 2009", "Freeman 2009"],
+    patterns: ["Freeman, Buisson, Tarbouriech, Van der Heyden, Labbé & Burmeister 2009", "Burmeister 2009", "Freeman et al. 2009", "Freeman 2009"],
     full: "Freeman L, Buisson M, Tarbouriech N, Van der Heyden A, Labbé P, Burmeister WP. The flexible motif V of Epstein-Barr virus dUTPase is essential for catalysis. J Biol Chem. 2009;284:25280–25289.",
     doi: "10.1074/jbc.M109.019315",
   },
-  {
+    {
     id: "madrid-ganem-2012",
-    patterns: ["Madrid & Ganem 2012", "Madrid and Ganem 2012"],
+    patterns: ["Madrid 2012", "Madrid & Ganem 2012", "Madrid and Ganem 2012"],
     full: "Madrid AS, Ganem D. Kaposi’s sarcoma-associated herpesvirus ORF54/dUTPase downregulates a ligand for the NK activating receptor NKp44. J Virol. 2012;86:8693–8704.",
     doi: "10.1128/JVI.00252-12",
   },
-  {
+    {
     id: "geoui-2007",
-    patterns: ["Géoui et al. 2007", "Geoui et al. 2007", "Géoui 2007"],
+    patterns: ["Géoui, Buisson, Tarbouriech & Burmeister 2007", "Buisson, Tarbouriech & Burmeister 2007", "Géoui et al. 2007", "Geoui et al. 2007", "Géoui 2007"],
     full: "Géoui T, Buisson M, Tarbouriech N, Burmeister WP. New insights on the role of the gamma-herpesvirus uracil-DNA glycosylase leucine loop revealed by the structure of the Epstein-Barr virus enzyme in complex with an inhibitor protein. J Mol Biol. 2007;366:117–131.",
     doi: "10.1016/j.jmb.2006.11.007",
   },
-  {
+    {
     id: "su-2014",
     patterns: ["Su et al. 2014", "Su 2014"],
     full: "Su MT, Liu IH, Wu CW, Chang SM, Tsai CH, Yang PW, Chuang YC, Lee CP, Chen MR. Uracil DNA glycosylase BKRF3 contributes to Epstein-Barr virus DNA replication through physical interactions with proteins in viral DNA replication complex. J Virol. 2014;88:8883–8899.",
     doi: "10.1128/JVI.00950-14",
   },
-  {
+    {
     id: "lu-2007",
     patterns: ["Lu et al. 2007", "Lu 2007"],
     full: "Lu CC, Huang HT, Wang JT, Slupphaug G, Li TK, Wu MC, Chen YC, Lee CP, Chen MR. Characterization of the uracil-DNA glycosylase activity of Epstein-Barr virus BKRF3 and its role in lytic viral DNA replication. J Virol. 2007;81:1195–1208.",
     doi: "10.1128/JVI.01518-06",
   },
-  {
+    {
     id: "earl-2018",
-    patterns: ["Earl et al. 2018", "Earl 2018"],
+    patterns: ["Earl, Bagnéris, Zeman, Cole, Barrett & Savva 2018", "Zeman, Cole, Barrett & Savva 2018", "Earl et al. 2018", "Earl 2018"],
     full: "Earl C, Bagneris C, Zeman K, Cole A, Barrett T, Savva R. A structurally conserved motif in gamma-herpesvirus uracil-DNA glycosylases elicits duplex nucleotide-flipping. Nucleic Acids Res. 2018;46:4286–4300.",
     doi: "10.1093/nar/gky217",
   },
-  {
+    {
     id: "liao-2020",
     patterns: ["Liao et al. 2020", "Liao 2020"],
     full: "Liao YT, Lin SJ, Ko TP, Liu CY, Hsu KC, Wang HC. Structural insight into the differential interactions between the DNA mimic protein SAUGI and two gamma herpesvirus uracil-DNA glycosylases. Int J Biol Macromol. 2020;160:903–914.",
     doi: "10.1016/j.ijbiomac.2020.05.267",
   },
-  {
+    {
     id: "liu-2020",
-    patterns: ["Liu et al. 2020", "Liu 2020"],
+    patterns: ["Liu, Cui, Wang, Li, Gong, Dai, Bi, Sun & Zhou 2020", "Liu et al. 2020", "Liu 2020"],
     full: "Liu YT, Cui Z, Wang Z, Li X, Gong D, Dai X, Bi G, Sun R, Zhou ZH. Structures of capsid and capsid-associated tegument complex inside the Epstein-Barr virus. Nat Microbiol. 2020;5:1285–1298.",
     doi: "10.1038/s41564-020-0758-1",
   },
-  {
+    {
     id: "li-2020",
-    patterns: ["Li et al. 2020", "Li 2020"],
+    patterns: ["Li, Zhang, Dong, Pang, Xu, Zhong, Zeng & Yu 2020", "Li et al. 2020", "Li 2020"],
     full: "Li Z, Zhang X, Dong L, Pang J, Xu M, Zhong Q, Zeng MS, Yu X. CryoEM structure of the tegumented capsid of Epstein-Barr virus. Cell Res. 2020;30:873–884.",
     doi: "10.1038/s41422-020-0363-0",
   },
-  {
+    {
     id: "bowman-2003",
-    patterns: ["Bowman et al. 2003", "Bowman 2003"],
+    patterns: ["Bowman, Baker, Rixon, Chiu & Quiocho 2003", "Bowman et al. 2003", "Bowman 2003"],
     full: "Bowman BR, Baker ML, Rixon FJ, Chiu W, Quiocho FA. Structure of the herpesvirus major capsid protein. EMBO J. 2003;22:757–765.",
     doi: "10.1093/emboj/cdg086",
   },
-  {
+    {
     id: "dai-zhou-2018",
     patterns: ["Dai & Zhou 2018", "Dai and Zhou 2018"],
     full: "Dai X, Zhou ZH. Structure of the herpes simplex virus 1 capsid with associated tegument protein complexes. Science. 2018;360:eaao7298.",
     doi: "10.1126/science.aao7298",
   },
-  {
+    {
     id: "dai-2018",
-    patterns: ["Dai et al. 2018", "Dai 2018"],
+    patterns: ["Dai, Gong, Lim, Jih, Wu, Sun & Zhou 2018", "Dai et al. 2018", "Dai 2018"],
     full: "Dai X, Gong D, Lim H, Jih J, Wu TT, Sun R, Zhou ZH. Structure and mutagenesis reveal essential capsid protein interactions for KSHV replication. Nature. 2018;553:521–525.",
     doi: "10.1038/nature25438",
   },
-  {
+    {
     id: "backovic-jvi-2007",
-    patterns: ["Backovic et al. 2007", "Backovic 2007"],
+    patterns: ["Backovic, Jardetzky & Longnecker 2007", "Backovic et al. 2007", "Backovic 2007"],
     full: "Backovic M, Jardetzky TS, Longnecker R. Hydrophobic residues that form putative fusion loops of Epstein-Barr virus glycoprotein B are critical for fusion activity. J Virol. 2007;81:9596–9600.",
     doi: "10.1128/JVI.00758-07",
   },
-  {
+    {
     id: "backovic-virology-2007",
-    patterns: ["Backovic et al. 2007 Virology"],
+    patterns: ["Backovic, Leser, Lamb, Longnecker & Jardetzky 2007", "Backovic et al. 2007 Virology"],
     full: "Backovic M, Leser GP, Lamb RA, Longnecker R, Jardetzky TS. Characterization of EBV gB indicates properties of both class I and class II viral fusion proteins. Virology. 2007;368:102–113.",
     doi: "10.1016/j.virol.2007.06.031",
   },
-  {
+    {
     id: "backovic-2009",
-    patterns: ["Backovic et al. 2009", "Backovic 2009"],
+    patterns: ["Backovic, Longnecker & Jardetzky 2009", "Backovic et al. 2009", "Backovic 2009"],
     full: "Backovic M, Longnecker R, Jardetzky TS. Structure of a trimeric variant of the Epstein-Barr virus glycoprotein B. Proc Natl Acad Sci U S A. 2009;106:2880–2885.",
     doi: "10.1073/pnas.0810530106",
   },
-  {
+    {
     id: "sorem-2009",
     patterns: ["Sorem & Longnecker 2009", "Sorem and Longnecker 2009"],
     full: "Sorem J, Longnecker R. Cleavage of Epstein-Barr virus glycoprotein B is required for full function in cell-cell fusion with both epithelial and B cells. J Gen Virol. 2009;90:591–595.",
     doi: "10.1099/vir.0.007237-0",
   },
-  {
+    {
     id: "reimer-2009",
-    patterns: ["Reimer et al. 2009", "Reimer 2009"],
+    patterns: ["Reimer, Backovic, Deshpande, Jardetzky & Longnecker 2009", "Reimer et al. 2009", "Reimer 2009"],
     full: "Reimer JJ, Backovic M, Deshpande CG, Jardetzky T, Longnecker R. Analysis of Epstein-Barr virus glycoprotein B functional domains via linker insertion mutagenesis. J Virol. 2009;83:734–747.",
     doi: "10.1128/JVI.01817-08",
   },
-  {
+    {
     id: "haan-2001",
-    patterns: ["Haan et al. 2001", "Haan 2001"],
+    patterns: ["Haan, Lee & Longnecker 2001", "Haan et al. 2001", "Haan 2001"],
     full: "Haan KM, Lee SK, Longnecker R. Different functional domains in the cytoplasmic tail of glycoprotein B are involved in Epstein-Barr virus-induced membrane fusion. Virology. 2001;290:106–114.",
     doi: "10.1006/viro.2001.1141",
   },
-  {
+    {
     id: "zhang-2022",
     patterns: ["Zhang et al. 2022", "Zhang 2022"],
     full: "Zhang X, Hong J, Zhong L, Wu Q, Zhang S, Zhu Q, Chen H, Wei D, Li R, Zhang W, Zhang X, Wang G, Zhou X, Chen J, Kang Y, Zha Z, Duan X, Huang Y, Sun C, Kong X, Zhou Y, Chen Y, Ye X, Feng Q, Li S, Xiang T, Gao S, Zeng MS, Zheng Q, Chen Y, Zeng YX, Xia N, Xu M. Protective anti-gB neutralizing antibodies targeting two vulnerable sites for EBV-cell membrane fusion. Proc Natl Acad Sci U S A. 2022;119:e2202371119.",
     doi: "10.1073/pnas.2202371119",
   },
-  {
+    {
     id: "hannah-2007",
-    patterns: ["Hannah et al. 2007", "Hannah 2007"],
+    patterns: ["Hannah, Heldwein, Bender, Cohen & Eisenberg 2007", "Hannah et al. 2007", "Hannah 2007"],
     full: "Hannah BP, Heldwein EE, Bender FC, Cohen GH, Eisenberg RJ. Mutational evidence of internal fusion loops in herpes simplex virus glycoprotein B. J Virol. 2007;81:4858–4865.",
     doi: "10.1128/JVI.02755-06",
   },
-  {
+    {
     id: "heldwein-2006",
     patterns: ["Heldwein et al. 2006", "Heldwein 2006"],
     full: "Heldwein EE, Lou H, Bender FC, Cohen GH, Eisenberg RJ, Harrison SC. Crystal structure of glycoprotein B from herpes simplex virus 1. Science. 2006;313:217–220.",
     doi: "10.1126/science.1126548",
   },
-  {
+    {
     id: "fang-2025",
     patterns: ["Fang et al. 2025", "Fang 2025"],
     full: "Fang XY, Sun C, Xie C, Cheng BZ, Lu ZZ, Zhao GX, Sui SF, Zeng MS, Liu Z. Structure and antigenicity of Kaposi’s sarcoma-associated herpesvirus glycoprotein B. Adv Sci. 2025;12:2502231.",
     doi: "10.1002/advs.202502231",
   },
-  {
+    {
     id: "ito-2025",
-    patterns: ["Ito et al. 2025", "Ito 2025"],
+    patterns: ["Ito, Zhen, Xie, Huang, Silva, Wu & Zhou 2025", "Ito et al. 2025", "Ito 2025"],
     full: "Ito F, Zhen J, Xie G, Huang H, Silva JC, Wu TT, Zhou ZH. Structure of the Kaposi’s sarcoma-associated herpesvirus gB in post-fusion conformation. J Virol. 2025;99:e01533-24.",
     doi: "10.1128/jvi.01533-24",
   },
-  {
+    {
     id: "cooper-2018",
-    patterns: ["Cooper et al. 2018", "Cooper 2018"],
+    patterns: ["Cooper, Georgieva, Borbat, Freed & Heldwein 2018", "Cooper et al. 2018", "Cooper 2018"],
     full: "Cooper RS, Georgieva ER, Borbat PP, Freed JH, Heldwein EE. Structural basis for membrane anchoring and fusion regulation of the herpes simplex virus fusogen gB. Nat Struct Mol Biol. 2018;25:416–424.",
     doi: "10.1038/s41594-018-0060-6",
   },
-  {
+    {
     id: "morgens-2022",
-    patterns: ["Morgens et al. 2022", "Morgens 2022"],
+    patterns: ["Morgens, Nandakumar, Didychuk, Yang & Glaunsinger 2022", "Morgens et al. 2022", "Morgens 2022"],
     full: "Morgens DW, Nandakumar D, Didychuk AL, Yang KJ, Glaunsinger BA. A two-tiered functional screen identifies herpesviral transcriptional modifiers and their essential domains. PLoS Pathog. 2022;18:e1010236.",
     doi: "10.1371/journal.ppat.1010236",
   },
-  {
+    {
     id: "kato-2025",
     patterns: ["Kato et al. 2025", "Kato 2025"],
     full: "Kato A, Harima H, Tsunekawa Y, Igarashi M, Kitamura K, Wakae K, Nishiyama T, Morimoto S, Suzuki T, Kozuka-Hata H, Oyama M, Motooka D, Watanabe M, Takeshima K, Maruzuru Y, Koyanagi N, Okano H, Inada T, Okada T, Muramatsu M, Kawaguchi Y. Herpes simplex virus 1 evades APOBEC1-mediated immunity via its uracil-DNA glycosylase in mice. Nat Microbiol. 2025;10:1758–1774.",
     doi: "10.1038/s41564-025-02026-3",
   },
-  {
+    {
     id: "shaban-2022",
-    patterns: ["Shaban et al. 2022", "Shaban 2022"],
+    patterns: ["Shaban, Yan, Shi, Moraes, Cheng, Carpenter, McLellan, Yu & Harris 2022", "Shaban et al. 2022", "Shaban 2022"],
     full: "Shaban NM, Yan R, Shi K, Moraes SN, Cheng AZ, Carpenter MA, McLellan JS, Yu Z, Harris RS. Cryo-EM structure of the EBV ribonucleotide reductase BORF2 and mechanism of APOBEC3B inhibition. Sci Adv. 2022;8:eabm2827.",
     doi: "10.1126/sciadv.abm2827",
   },
-  {
+    {
     id: "cheng-2019-natmicro",
-    patterns: ["Cheng et al. 2019", "Cheng 2019"],
+    patterns: ["Cheng, Moraes, Attarian, Yockteng-Melgar, Jarvis, Biolatti, Galitska, Dell’Oste, Frappier, Bierle, Rice & Harris 2019", "Cheng, Yockteng-Melgar, Jarvis, Malik-Soni, Borozan, Carpenter, McCann, Ebrahimi, Shaban, Marcon, Greenblatt, Brown, Frappier & Harris 2019", "Cheng et al. 2019", "Cheng 2019"],
     full: "Cheng AZ, Yockteng-Melgar J, Jarvis MC, Malik-Soni N, Borozan I, Carpenter MA, McCann JL, Ebrahimi D, Shaban NM, Marcon E, Greenblatt J, Brown WL, Frappier L, Harris RS. Epstein–Barr virus BORF2 inhibits cellular APOBEC3B to preserve viral genome integrity. Nat Microbiol. 2019;4:78–88.",
     doi: "10.1038/s41564-018-0284-6",
   },
-  {
+    {
     id: "tomter-2011",
     patterns: ["Tomter et al. 2011", "Tomter 2011"],
     full: "Tomter AB, Zoppellaro G, Schmitzberger F, Andersen NH, Barra AL, Engman H, Nordlund P, Andersson KK. HF-EPR, Raman, UV/VIS light spectroscopic, and DFT studies of the ribonucleotide reductase R2 tyrosyl radical from Epstein-Barr virus. PLoS One. 2011;6:e25022.",
     doi: "10.1371/journal.pone.0025022",
   },
-  {
+    {
     id: "filatov-1992",
     patterns: ["Filatov, Ingemarson, Gräslund & Thelander 1992", "Filatov, Ingemarson, Graslund & Thelander 1992", "Filatov et al. 1992", "Filatov 1992"],
     full: "Filatov D, Ingemarson R, Gräslund A, Thelander L. The role of herpes simplex virus ribonucleotide reductase small subunit carboxyl terminus in subunit interaction and formation of iron-tyrosyl center structure. J Biol Chem. 1992;267:15816–15822.",
     doi: "10.1016/S0021-9258(19)49608-7",
   },
-  {
+    {
     id: "thierry-2015",
     patterns: ["Thierry et al. 2015", "Thierry 2015"],
     full: "Thierry E, Brennich M, Round A, Buisson M, Burmeister WP, Hutin S. Production and characterisation of Epstein–Barr virus helicase–primase complex and its accessory protein BBLF2/3. Virus Genes. 2015;51:171–181.",
     doi: "10.1007/s11262-015-1233-6",
   },
-  {
+    {
     id: "zhu-weller-1992",
     patterns: ["Zhu & Weller 1992", "Zhu and Weller 1992", "Zhu 1992"],
     full: "Zhu LA, Weller SK. The six conserved helicase motifs of the UL5 gene product, a component of the herpes simplex virus type 1 helicase-primase, are essential for its function. J Virol. 1992;66:469–479.",
     doi: "10.1128/jvi.66.1.469-479.1992",
   },
-  {
+    {
     id: "bermek-williams-2021",
     patterns: ["Bermek & Williams 2021", "Bermek and Williams 2021", "Bermek 2021"],
     full: "Bermek O, Williams RS. The three-component helicase/primase complex of herpes simplex virus-1. Open Biol. 2021;11:210011.",
     doi: "10.1098/rsob.210011",
   },
-  {
+    {
     id: "klinedinst-challberg-1994",
     patterns: ["Klinedinst & Challberg 1994", "Klinedinst and Challberg 1994", "Klinedinst 1994"],
     full: "Klinedinst DK, Challberg MD. Helicase-primase complex of herpes simplex virus type 1: a mutation in the UL52 subunit abolishes primase activity. J Virol. 1994;68:3693–3701.",
     doi: "10.1128/jvi.68.6.3693-3701.1994",
   },
-  {
+    {
     id: "dracheva-1995",
-    patterns: ["Dracheva et al. 1995", "Dracheva 1995"],
+    patterns: ["Dracheva, Koonin & Crute 1995", "Dracheva et al. 1995", "Dracheva 1995"],
     full: "Dracheva S, Koonin EV, Crute JJ. Identification of the primase active site of the herpes simplex virus type 1 helicase-primase. J Biol Chem. 1995;270:14148–14153.",
     doi: "10.1074/jbc.270.23.14148",
   },
-  {
+    {
     id: "baranovskiy-2025",
     patterns: ["Baranovskiy et al. 2025", "Baranovskiy 2025"],
     full: "Baranovskiy AG, He Q, Suwa Y, Morstadt LM, Babayeva ND, Lim CJ, Tahirov TH. Structural basis of herpesvirus helicase-primase inhibition by pritelivir and amenamevir. Sci Adv. 2025;11:eadz1989.",
     doi: "10.1126/sciadv.adz1989",
   },
-  {
+    {
     id: "heineman-kieff-1988",
-    patterns: [
-      "Heineman, Gong, Sample & Kieff 1988",
-      "Heineman, Gong, Sample and Kieff 1988",
-      "Heineman et al. 1988",
-      "Heineman 1988",
-    ],
+    patterns: ["Heineman, Gong, Sample & Kieff 1988", "Heineman, Gong, Sample and Kieff 1988", "Heineman et al. 1988", "Heineman 1988"],
     full: "Heineman T, Gong M, Sample J, Kieff E. Identification of the Epstein-Barr virus gp85 gene. J Virol. 1988;62:1101–1107.",
     doi: "10.1128/JVI.62.4.1101-1107.1988",
   },
-  {
+    {
     id: "gross-harley-wilson-2003",
-    patterns: [
-      "Gross, Harley & Wilson 2003",
-      "Gross, Harley and Wilson 2003",
-      "Gross et al. 2003",
-      "Gross 2003",
-    ],
+    patterns: ["Gross, Harley & Wilson 2003", "Gross, Harley and Wilson 2003", "Gross et al. 2003", "Gross 2003"],
     full: "Gross ST, Harley CA, Wilson DW. The cytoplasmic tail of herpes simplex virus glycoprotein H binds to the tegument protein VP16 in vitro and in vivo. Virology. 2003;317:1–12.",
     doi: "10.1016/j.virol.2003.08.023",
   },
-  {
+    {
     id: "fixman-hayward-1992",
-    patterns: [
-      "Fixman, Hayward & Hayward 1992",
-      "Fixman, Hayward and Hayward 1992",
-      "Fixman et al. 1992",
-      "Fixman 1992",
-    ],
+    patterns: ["Fixman, Hayward & Hayward 1992", "Fixman, Hayward and Hayward 1992", "Fixman et al. 1992", "Fixman 1992"],
     full: "Fixman ED, Hayward GS, Hayward SD. trans-acting requirements for replication of Epstein-Barr virus ori-Lyt. J Virol. 1992;66:5030–5039.",
     doi: "10.1128/JVI.66.8.5030-5039.1992",
   },
-  {
+    {
     id: "liao-hayward-2005",
-    patterns: [
-      "Liao, Huang, Fixman & Hayward 2005",
-      "Liao, Huang, Fixman and Hayward 2005",
-      "Liao et al. 2005",
-      "Liao 2005",
-    ],
+    patterns: ["Liao, Huang, Fixman & Hayward 2005", "Liao, Huang, Fixman and Hayward 2005", "Liao et al. 2005", "Liao 2005"],
     full: "Liao G, Huang J, Fixman ED, Hayward SD. The Epstein-Barr Virus Replication Protein BBLF2/3 Provides an Origin-Tethering Function through Interaction with the Zinc Finger DNA Binding Protein ZBRK1 and the KAP-1 Corepressor. J Virol. 2005;79:245–256.",
     doi: "10.1128/JVI.79.1.245-256.2005",
   },
-  {
+    {
     id: "matsuura-jardetzky-2010",
-    patterns: [
-      "Matsuura, Kirschner, Longnecker & Jardetzky 2010",
-      "Matsuura et al. 2010",
-      "Matsuura 2010",
-    ],
+    patterns: ["Matsuura, Kirschner, Longnecker & Jardetzky 2010", "Matsuura et al. 2010", "Matsuura 2010"],
     full: "Matsuura H, Kirschner AN, Longnecker R, Jardetzky TS. Crystal structure of the Epstein-Barr virus (EBV) glycoprotein H/glycoprotein L (gH/gL) complex. Proc Natl Acad Sci U S A. 2010;107:22641–22646.",
     doi: "10.1073/pnas.1011806108",
   },
-  {
+    {
     id: "mcgeoch-davison-1986",
-    patterns: ["McGeoch & Davison 1986", "McGeoch and Davison 1986", "McGeoch 1986"],
+    patterns: ["McGeoch et al. 1986", "McGeoch, Dolan & Frame 1986", "McGeoch & Davison 1986", "McGeoch and Davison 1986", "McGeoch 1986"],
     full: "McGeoch DJ, Davison AJ. DNA sequence of the herpes simplex virus type 1 gene encoding glycoprotein gH, and identification of homologues in the genomes of varicella-zoster virus and Epstein-Barr virus. Nucleic Acids Res. 1986;14:4281–4292.",
     doi: "10.1093/nar/14.10.4281",
   },
-  {
+    {
     id: "aucoin-pari-2002",
     patterns: ["AuCoin & Pari 2002", "AuCoin and Pari 2002", "AuCoin 2002"],
     full: "AuCoin DP, Pari GS. The human herpesvirus-8 (Kaposi’s sarcoma-associated herpesvirus) ORF 40/41 region encodes two distinct transcripts. J Gen Virol. 2002;83:189–193.",
     doi: "10.1099/0022-1317-83-1-189",
   },
-  {
+    {
     id: "zmasek-2019",
-    patterns: ["Zmasek et al. 2019", "Zmasek 2019"],
+    patterns: ["Zmasek, Knipe, Pellett & Scheuermann 2019", "Zmasek et al. 2019", "Zmasek 2019"],
     full: "Zmasek CM, Knipe DM, Pellett PE, Scheuermann RH. Classification of human Herpesviridae proteins using Domain-architecture Aware Inference of Orthologs (DAIO). Virology. 2019;529:29–42.",
     doi: "10.1016/j.virol.2019.01.005",
   },
-  {
+    {
     id: "oda-takada-2000",
     patterns: ["Oda, Imai, Chiba & Takada 2000", "Oda et al. 2000", "Oda 2000"],
     full: "Oda T, Imai S, Chiba S, Takada K. Epstein-Barr virus lacking glycoprotein gp85 cannot infect B cells and epithelial cells. Virology. 2000;276:52–58.",
     doi: "10.1006/viro.2000.0531",
   },
-  {
+    {
     id: "wang-1998-gh",
     patterns: ["Wang et al. 1998", "Wang 1998"],
     full: "Wang X, Kenyon WJ, Li Q, Müllberg J, Hutt-Fletcher LM. Epstein-Barr virus uses different complexes of glycoproteins gH and gL to infect B lymphocytes and epithelial cells. J Virol. 1998;72:5552–5558.",
     doi: "10.1128/JVI.72.7.5552-5558.1998",
   },
-  {
+    {
     id: "chen-2018-epha2",
     patterns: ["Chen et al. 2018", "Chen 2018"],
     full: "Chen J, Sathiyamoorthy K, Zhang X, Schaller S, Perez White BE, Jardetzky TS, Longnecker R. Ephrin receptor A2 is a functional entry receptor for Epstein-Barr virus. Nat Microbiol. 2018;3:172–180.",
     doi: "10.1038/s41564-017-0081-7",
   },
-  {
+    {
     id: "zhang-2018-epha2",
     patterns: ["Zhang et al. 2018", "Zhang 2018"],
     full: "Zhang H, Li Y, Wang HB, Zhang A, Chen ML, Fang ZX, Dong XD, Li SB, Du Y, Xiong D, He JY, Li MZ, Liu YM, Zhou AJ, Zhong Q, Zeng YX, Kieff E, Zhang Z, Gewurz BE, Zhao B, Zeng MS. Ephrin receptor A2 is an epithelial cell receptor for Epstein-Barr virus entry. Nat Microbiol. 2018;3:1–8.",
     doi: "10.1038/s41564-017-0080-8",
   },
-  {
+    {
     id: "johannsen-2004",
     patterns: ["Johannsen et al. 2004", "Johannsen 2004"],
     full: "Johannsen E, Luftig M, Chase MR, Weicksel S, Cahir-McFarland E, Illanes D, Sarracino D, Kieff E. Proteins of purified Epstein-Barr virus. Proc Natl Acad Sci U S A. 2004;101:16286–16291.",
     doi: "10.1073/pnas.0407320101",
   },
-  {
+    {
     id: "chowdary-2010",
     patterns: ["Chowdary et al. 2010", "Chowdary 2010"],
     full: "Chowdary TK, Cairns TM, Atanasiu D, Cohen GH, Eisenberg RJ, Heldwein EE. Crystal structure of the conserved herpesvirus fusion regulator complex gH-gL. Nat Struct Mol Biol. 2010;17:882–888.",
     doi: "10.1038/nsmb.1837",
   },
-  {
+    {
     id: "su-2020-gh",
     patterns: ["Su et al. 2020", "Su 2020"],
     full: "Su C, Wu L, Chai Y, Qi J, Tan S, Gao GF, Song H, Yan J. Molecular basis of EphA2 recognition by gHgL from gammaherpesviruses. Nat Commun. 2020;11:5964.",
     doi: "10.1038/s41467-020-19617-9",
   },
-  {
+    {
     id: "hahn-2012",
     patterns: ["Hahn et al. 2012", "Hahn 2012"],
     full: "Hahn AS, Kaufmann JK, Wies E, Naschberger E, Panteleev-Ivlev J, Schmidt K, Holzer A, Schmidt M, Chen J, König S, Ensser A, Myoung J, Brockmeyer NH, Stürzl M, Fleckenstein B, Neipel F. The ephrin receptor tyrosine kinase A2 is a cellular receptor for Kaposi’s sarcoma-associated herpesvirus. Nat Med. 2012;18:961–966.",
     doi: "10.1038/nm.2805",
   },
-  {
+    {
     id: "pertel-2002",
     patterns: ["Pertel 2002"],
     full: "Pertel PE. Human herpesvirus 8 glycoprotein B (gB), gH, and gL can mediate cell fusion. J Virol. 2002;76:4390–4400.",
     doi: "10.1128/jvi.76.9.4390-4400.2002",
   },
-  {
+    {
     id: "wan-2026",
     patterns: ["Wan et al. 2026", "Wan 2026"],
     full: "Wan YH, Pernikoff S, Aldridge NT, Lang K, Dudley HM, Scharffenberger SC, Kher G, Phipps W, Pancera M, Boonyaratanakornkit J, McGuire AT. Monoclonal neutralizing antibodies elicited by infection with Kaposi sarcoma-associated herpesvirus reveal critical sites of vulnerability on gH/gL. PLoS Pathog. 2026;22:e1013772.",
     doi: "10.1371/journal.ppat.1013772",
   },
-  {
+    {
     id: "light-2021",
     patterns: ["Light et al. 2021", "Light 2021"],
     full: "Light TP, Brun D, Guardado-Calvo P, Pederzoli R, Haouz A, Neipel F, Rey FA, Hristova K, Backovic M. Human herpesvirus 8 molecular mimicry of ephrin ligands facilitates cell entry and triggers EphA2 signaling. PLoS Biol. 2021;19:e3001392.",
     doi: "10.1371/journal.pbio.3001392",
   },
-  {
+    {
     id: "galdiero-2012",
     patterns: ["Galdiero et al. 2012", "Galdiero 2012"],
     full: "Galdiero S, Russo L, Falanga A, Cantisani M, Vitiello M, Fattorusso R, Malgieri G, Galdiero M, Isernia C. Structure and Orientation of the gH625–644 Membrane Interacting Region of Herpes Simplex Virus Type 1 in a Membrane Mimetic System. Biochemistry. 2012;51:3121–3128.",
     doi: "10.1021/bi201589m",
   },
-  {
+    {
     id: "peng-1998",
     patterns: ["Peng et al. 1998", "Peng 1998"],
     full: "Peng T, Ponce de Leon M, Novotny MJ, Jiang H, Lambris JD, Dubin G, Spear PG, Cohen GH, Eisenberg RJ. Structural and antigenic analysis of a truncated form of the herpes simplex virus glycoprotein gH-gL complex. J Virol. 1998;72:6092–6103.",
     doi: "10.1128/JVI.72.7.6092-6103.1998",
   },
-  {
+    {
     id: "cairns-2003",
     patterns: ["Cairns et al. 2003", "Cairns 2003"],
     full: "Cairns TM, Milne RSB, Ponce-de-Leon M, Tobin DK, Cohen GH, Eisenberg RJ. Structure-function analysis of herpes simplex virus type 1 gD and gH-gL: clues from gDgH chimeras. J Virol. 2003;77:6731–6742.",
     doi: "10.1128/jvi.77.12.6731-6742.2003",
   },
-  {
+    {
     id: "farnsworth-2007",
     patterns: ["Farnsworth et al. 2007", "Farnsworth 2007"],
     full: "Farnsworth A, Wisner TW, Webb M, Roller R, Cohen G, Eisenberg R, Johnson DC. Herpes simplex virus glycoproteins gB and gH function in fusion between the virion envelope and the outer nuclear membrane. Proc Natl Acad Sci U S A. 2007;104:10187–10192.",
     doi: "10.1073/pnas.0703790104",
   },
-  {
+    {
     id: "atanasiu-2007",
     patterns: ["Atanasiu et al. 2007", "Atanasiu 2007"],
     full: "Atanasiu D, Whitbeck JC, Cairns TM, Reilly B, Cohen GH, Eisenberg RJ. Bimolecular complementation reveals that glycoproteins gB and gH/gL of herpes simplex virus interact with each other during cell fusion. Proc Natl Acad Sci U S A. 2007;104:18718–18723.",
     doi: "10.1073/pnas.0707452104",
   },
-  {
+    {
     id: "mcgeoch-1988",
     patterns: ["McGeoch et al. 1988"],
     full: "McGeoch DJ, Dalrymple MA, Davison AJ, Dolan A, Frame MC, McNab D, Perry LJ, Scott JE, Taylor P. The complete DNA sequence of the long unique region in the genome of herpes simplex virus type 1. J Gen Virol. 1988;69:1531–1574.",
     doi: "10.1099/0022-1317-69-7-1531",
   },
-  {
+    {
     id: "yokoyama-1999",
     patterns: ["Yokoyama et al. 1999", "Yokoyama 1999"],
     full: "Yokoyama N, Fujii K, Hirata M, Tamai K, Kiyono T, Kuzushima K, Nishiyama Y, Fujita M, Tsurumi T. Assembly of the Epstein-Barr virus BBLF4, BSLF1 and BBLF2/3 proteins and their interactive properties. J Gen Virol. 1999;80:2879–2887.",
     doi: "10.1099/0022-1317-80-11-2879",
   },
-  {
+    {
     id: "wu-2001-paf",
     patterns: ["Wu et al. 2001", "Wu 2001"],
     full: "Wu FY, Ahn JH, Alcendor DJ, Jang WJ, Xiao J, Hayward SD, Hayward GS. Origin-Independent Assembly of Kaposi's Sarcoma-Associated Herpesvirus DNA Replication Compartments in Transient Cotransfection Assays and Association with the ORF-K8 Protein and Cellular PML. J Virol. 2001;75:1487–1506.",
     doi: "10.1128/JVI.75.3.1487-1506.2001",
   },
-  {
+    {
     id: "yao-2025",
     patterns: ["Yao et al. 2025", "Yao 2025"],
     full: "Yao Q, Mercier A, Nayak A, May L, Ho PY, Lewis-Ballester A, Nair V, Sapre A, Aeschbacher T, Mukherjee J, Richards C, Mateo R, Cho A, Lansdon E, Yu X. Structural and mechanistic insights into herpesvirus helicase-primase and its therapeutic inhibitors. Nat Microbiol. 2025;10:3191–3201.",
     doi: "10.1038/s41564-025-02168-4",
   },
-  {
+    {
     id: "chen-2023-kshv",
     patterns: ["Chen et al. 2023", "Chen 2023"],
     full: "Chen LW, Wang SS, Chen LY, Huang HY, He Sm, Hung CH, Lin CL, Chang PJ. Interaction and assembly of the DNA replication core proteins of Kaposi’s sarcoma-associated herpesvirus. Microbiol Spectr. 2023;11:e0225423.",
     doi: "10.1128/spectrum.02254-23",
   },
-  {
+    {
     id: "aucoin-2004",
     patterns: ["AuCoin et al. 2004", "AuCoin 2004"],
     full: "AuCoin DP, Colletti KS, Cei SA, Papousková I, Tarrant M, Pari GS. Amplification of the Kaposi's sarcoma-associated herpesvirus/human herpesvirus 8 lytic origin of DNA replication is dependent upon a cis-acting AT-rich region and an ORF50 response element and the trans-acting factors ORF50 (K-Rta) and K8 (K-bZIP). Virology. 2004;318:542–555.",
     doi: "10.1016/j.virol.2003.10.016",
   },
-  {
+    {
     id: "crute-1989",
-    patterns: ["Crute et al. 1989", "Crute 1989"],
+    patterns: ["Crute & Lehman 1989", "Crute et al. 1989", "Crute 1989"],
     full: "Crute JJ, Tsurumi T, Zhu LA, Weller SK, Olivo PD, Challberg MD, Mocarski ES, Lehman IR. Herpes simplex virus 1 helicase-primase: a complex of three herpes-encoded gene products. Proc Natl Acad Sci U S A. 1989;86:2186–2189.",
     doi: "10.1073/pnas.86.7.2186",
   },
-  {
+    {
     id: "sato-2026",
     patterns: ["Sato et al. 2026", "Sato 2026"],
     full: "Sato K, Ishida H, Miyagishi T, Kobayashi S, Kise Y, Hamada K, Okada C, Oguni A, Nureki O, Kono H, Fukuzawa K, Sengoku T. Structural insights into inhibition mechanism of the helicase-primase complex from human herpesvirus 1. Cell Chem Biol. 2026;33:720–731.e4.",
     doi: "10.1016/j.chembiol.2026.03.006",
   },
-  {
+    {
     id: "mclean-1994",
     patterns: ["McLean et al. 1994", "McLean 1994"],
     full: "McLean GW, Abbotts AP, Parry ME, Marsden HS, Stow ND. The herpes simplex virus type 1 origin-binding protein interacts specifically with the viral UL8 protein. J Gen Virol. 1994;75:2699–2706.",
     doi: "10.1099/0022-1317-75-10-2699",
   },
-  {
+    {
     id: "marsden-1997",
     patterns: ["Marsden et al. 1997", "Marsden 1997"],
     full: "Marsden HS, McLean GW, Barnard EC, Francis GJ, MacEachran K, Murphy M, McVey G, Cross A, Abbotts AP, Stow ND. The catalytic subunit of the DNA polymerase of herpes simplex virus type 1 interacts specifically with the C terminus of the UL8 component of the viral helicase-primase complex. J Virol. 1997;71:6390–6397.",
     doi: "10.1128/JVI.71.9.6390-6397.1997",
   },
-  {
+    {
     id: "yu-2026",
     patterns: ["Yu et al. 2026", "Yu 2026"],
     full: "Yu Z, Sathyanarayana P, Liu C, Tan JM, Yang P, Das B, Hu S, Fan X, Ji C, Weller SK, Shekhar M, Coen DM, Kranzusch PJ, Loparo JJ, Abraham J. Mechanisms of HSV-1 helicase-primase inhibition and replication fork complex assembly. Cell. 2026;189:478–494.e18.",
     doi: "10.1016/j.cell.2025.11.041",
   },
-  {
+    {
     id: "aviel-2000",
-    patterns: ["Aviel et al. 2000", "Aviel 2000"],
+    patterns: ["Aviel, Winberg, Massucci & Ciechanover 2000", "Aviel et al. 2000", "Aviel 2000"],
     full: "Aviel S, Winberg G, Massucci M, Ciechanover A. Degradation of the Epstein-Barr Virus Latent Membrane Protein 1 (LMP1) by the Ubiquitin-Proteasome Pathway. J Biol Chem. 2000;275:23491-23499.",
     doi: "10.1074/jbc.m002052200",
   },
-  {
+    {
     id: "yasui-2004",
     patterns: ["Yasui et al. 2004", "Yasui 2004"],
     full: "Yasui T, Luftig M, Soni V, Kieff E. Latent infection membrane protein transmembrane FWLY is critical for intermolecular interaction, raft localization, and signaling. Proc Natl Acad Sci U S A. 2004;101:278-283.",
     doi: "10.1073/pnas.2237224100",
   },
-  {
+    {
     id: "huang-2024-lmp1",
     patterns: ["Huang et al. 2024", "Huang 2024"],
     full: "Huang J, Zhang X, Nie X, Zhang X, Wang Y, Huang L. Assembly and activation of EBV latent membrane protein 1. Cell. 2024;187:4996-5009.e14.",
     doi: "10.1016/j.cell.2024.06.021",
   },
-  {
+    {
     id: "soni-2006",
     patterns: ["Soni et al. 2006", "Soni 2006"],
     full: "Soni V, Yasui T, Cahir-McFarland E, Kieff E. LMP1 Transmembrane Domain 1 and 2 (TM1-2) FWLY Mediates Intermolecular Interactions with TM3-6 To Activate NF-κB. J Virol. 2006;80:10787-10793.",
     doi: "10.1128/jvi.01214-06",
   },
-  {
+    {
     id: "izumi-kieff-1997",
     patterns: ["Izumi and Kieff 1997", "Izumi & Kieff 1997", "Izumi 1997"],
     full: "Izumi KM, Kieff ED. The Epstein–Barr virus oncogene product latent membrane protein 1 engages the tumor necrosis factor receptor-associated death domain protein to mediate B lymphocyte growth transformation and activate NF-κB. Proc Natl Acad Sci U S A. 1997;94:12592-12597.",
     doi: "10.1073/pnas.94.23.12592",
   },
-  {
+    {
     id: "wan-2006",
     patterns: ["Wan et al. 2006", "Wan 2006"],
     full: "Wan J, Zhang W, Wu L, Bai T, Zhang M, Lo Kw. BS69, a Specific Adaptor in the Latent Membrane Protein 1-Mediated c-Jun N-Terminal Kinase Pathway. Mol Cell Biol. 2006;26:448-456.",
     doi: "10.1128/mcb.26.2.448-456.2006",
   },
-  {
+    {
     id: "ye-1999",
     patterns: ["Ye et al. 1999", "Ye 1999"],
     full: "Ye H, Park YC, Kreishman M, Kieff E, Wu H. The Structural Basis for the Recognition of Diverse Receptor Sequences by TRAF2. Mol Cell. 1999;4:321-330.",
     doi: "10.1016/S1097-2765(00)80334-2",
   },
-  {
+    {
     id: "wu-2005-lmp1",
     patterns: ["Wu et al. 2005"],
     full: "Wu S, Xie P, Welsh K, Li C, Ni CZ, Zhu X. LMP1 Protein from the Epstein-Barr Virus Is a Structural CD40 Decoy in B Lymphocytes for Binding to TRAF3. J Biol Chem. 2005;280:33620-33626.",
     doi: "10.1074/jbc.M502511200",
   },
-  {
+    {
     id: "greenfeld-2015",
     patterns: ["Greenfeld et al. 2015", "Greenfeld 2015"],
     full: "Greenfeld H, Takasaki K, Walsh MJ, Ersing I, Bernhardt K, Ma Y. TRAF1 Coordinates Polyubiquitin Signaling to Enhance Epstein-Barr Virus LMP1-Mediated Growth and Survival Pathway Activation. PLoS Pathog. 2015;11:e1004890.",
     doi: "10.1371/journal.ppat.1004890",
   },
-  {
+    {
     id: "moorthy-1990",
     patterns: ["Moorthy and Thorley-Lawson 1990", "Moorthy & Thorley-Lawson 1990", "Moorthy 1990"],
     full: "Moorthy R, Thorley-Lawson DA. Processing of the Epstein-Barr virus-encoded latent membrane protein p63/LMP. J Virol. 1990;64:829-837.",
     doi: "10.1128/jvi.64.2.829-837.1990",
   },
-  {
+    {
     id: "bentz-2011",
     patterns: ["Bentz, Whitehurst and Pagano 2011", "Bentz, Whitehurst & Pagano 2011", "Bentz et al. 2011", "Bentz 2011"],
     full: "Bentz GL, Whitehurst CB, Pagano JS. Epstein-Barr Virus Latent Membrane Protein 1 (LMP1) C-Terminal-Activating Region 3 Contributes to LMP1-Mediated Cellular Migration via Its Interaction with Ubc9. J Virol. 2011;85:10144-10153.",
     doi: "10.1128/jvi.05035-11",
   },
-  {
+    {
     id: "packham-1990",
     patterns: ["Packham et al. 1990", "Packham 1990"],
     full: "Packham G, Economou A, Rooney CM, Rowe DT, Farrell PJ. Structure and function of the Epstein-Barr virus BZLF1 protein. J Virol. 1990;64:2110-2116.",
     doi: "10.1128/jvi.64.5.2110-2116.1990",
   },
-  {
+    {
     id: "mikaelian-1993",
     patterns: ["Mikaelian et al. 1993", "Mikaelian 1993"],
     full: "Mikaélian I, Drouet E, Marechal V, Denoyel G, Nicolas JC, Sergeant A. The DNA-binding domain of two bZIP transcription factors, the Epstein-Barr virus switch gene product EB1 and Jun, is a bipartite nuclear targeting sequence. J Virol. 1993;67:734-742.",
     doi: "10.1128/jvi.67.2.734-742.1993",
   },
-  {
+    {
     id: "taylor-1991",
-    patterns: ["Taylor et al. 1991", "Taylor 1991"],
+    patterns: ["Taylor, Flemington, Kolman & Speck 1991", "Taylor et al. 1991", "Taylor 1991"],
     full: "Taylor N, Flemington E, Kolman JL, Baumann RP, Speck SH, Miller G. ZEBRA and a Fos-GCN4 chimeric protein differ in their DNA-binding specificities for sites in the Epstein-Barr virus BZLF1 promoter. J Virol. 1991;65:4033-4041.",
     doi: "10.1128/jvi.65.8.4033-4041.1991",
   },
-  {
+    {
     id: "el-guindy-2006",
-    patterns: ["El-Guindy et al. 2006", "El-Guindy 2006"],
+    patterns: ["El-Guindy, Paek & Countryman 2006", "El-Guindy et al. 2006", "El-Guindy 2006"],
     full: "El-Guindy AS, Paek SY, Countryman J, Miller G. Identification of Constitutive Phosphorylation Sites on the Epstein-Barr Virus ZEBRA Protein. J Biol Chem. 2006;281:3085-3095.",
     doi: "10.1074/jbc.m506076200",
   },
-  {
+    {
     id: "francis-1997",
-    patterns: ["Francis et al. 1997", "Francis 1997"],
+    patterns: ["Francis et al. 1997/1999", "Francis et al. 1997", "Francis 1997"],
     full: "Francis AL, Gradoville L, Miller G. Alteration of a single serine in the basic domain of the Epstein-Barr virus ZEBRA protein separates its functions of transcriptional activation and disruption of latency. J Virol. 1997;71:3054-3061.",
     doi: "10.1128/jvi.71.4.3054-3061.1997",
   },
-  {
+    {
     id: "francis-1999",
     patterns: ["Francis et al. 1999", "Francis 1999"],
     full: "Francis A, Ragoczy T, Gradoville L, Heston L, El-Guindy A, Endo Y. Amino Acid Substitutions Reveal Distinct Functions of Serine 186 of the ZEBRA Protein in Activation of Early Lytic Cycle Genes and Synergy with the Epstein-Barr Virus R Transactivator. J Virol. 1999;73:4543-4551.",
     doi: "10.1128/jvi.73.6.4543-4551.1999",
   },
-  {
+    {
     id: "bhende-2004",
     patterns: ["Bhende et al. 2004", "Bhende 2004"],
     full: "Bhende PM, Seaman WT, Delecluse HJ, Kenney SC. The EBV lytic switch protein, Z, preferentially binds to and activates the methylated viral genome. Nat Genet. 2004;36:1099-1104.",
     doi: "10.1038/ng1424",
   },
-  {
+    {
     id: "bernaudat-2022",
     patterns: ["Bernaudat et al. 2022", "Bernaudat 2022"],
     full: "Bernaudat F, Gustems M, Günther J, Oliva MF, Buschle A, Göbel C, Pagniez P, Lupo J. Structural basis of DNA methylation-dependent site selectivity of the Epstein–Barr virus lytic switch protein ZEBRA/Zta/BZLF1. Nucleic Acids Res. 2022;50:490-511.",
     doi: "10.1093/nar/gkab1183",
   },
-  {
+    {
     id: "hong-2017",
     patterns: ["Hong et al. 2017", "Hong 2017"],
     full: "Hong S, Wang D, Horton JR, Zhang X, Speck SH, Blumenthal RM, Cheng X. Methyl-dependent and spatial-specific DNA recognition by the orthologous transcription factors human AP-1 and Epstein-Barr virus Zta. Nucleic Acids Res. 2017;45:2503-2515.",
     doi: "10.1093/nar/gkx057",
   },
-  {
+    {
     id: "petosa-2006",
     patterns: ["Petosa et al. 2006", "Petosa 2006"],
     full: "Petosa C, Morand P, Baudin F, Moulin M, Artero JB, Müller CW. Structural Basis of Lytic Cycle Activation by the Epstein-Barr Virus ZEBRA Protein. Mol Cell. 2006;21:565-572.",
     doi: "10.1016/j.molcel.2006.01.006",
   },
-  {
+    {
     id: "hicks-2001",
     patterns: ["Hicks et al. 2001", "Hicks 2001"],
     full: "Hicks MR, Balesaria S, Medina-Palazon C, Pandya MJ, Woolfson DN, Sinclair AJ. Biophysical Analysis of Natural Variants of the Multimerization Region of Epstein-Barr Virus Lytic-Switch Protein BZLF1. J Virol. 2001;75:5381-5384.",
     doi: "10.1128/jvi.75.11.5381-5384.2001",
   },
-  {
+    {
     id: "wu-2004-bzlf1",
     patterns: ["Wu et al. 2004"],
     full: "Wu FY, Wang SE, Chen H, Wang L, Hayward SD, Hayward GS. CCAAT/Enhancer Binding Protein α Binds to the Epstein-Barr Virus (EBV) ZTA Protein through Oligomeric Interactions and Contributes to Cooperative Transcriptional Activation of the ZTA Promoter through Direct Binding to the ZII and ZIIIB Motifs during Induction of the EBV Lytic Cycle. J Virol. 2004;78:4847-4865.",
     doi: "10.1128/jvi.78.9.4847-4865.2004",
   },
-  {
+    {
     id: "mcdonald-2009",
-    patterns: ["McDonald et al. 2009", "McDonald 2009"],
+    patterns: ["McDonald, Petosa & Farrell 2009", "McDonald et al. 2009", "McDonald 2009"],
     full: "McDonald CM, Petosa C, Farrell PJ. Interaction of Epstein-Barr Virus BZLF1 C-Terminal Tail Structure and Core Zipper Is Required for DNA Replication but Not for Promoter Transactivation. J Virol. 2009;83:3397-3401.",
     doi: "10.1128/jvi.02500-08",
   },
-  {
+    {
     id: "szakonyi-2006",
     patterns: ["Szakonyi et al. 2006", "Szakonyi 2006"],
     full: "Szakonyi G, Klein MG, Hannan JP, Young KA, Ma RZ, Asokan R. Structure of the Epstein-Barr virus major envelope glycoprotein. Nat Struct Mol Biol. 2006;13:996-1001.",
     doi: "10.1038/nsmb1161",
   },
-  {
+    {
     id: "young-2008",
     patterns: ["Young et al. 2008", "Young 2008"],
     full: "Young KA, Herbert AP, Barlow PN, Holers VM, Hannan JP. Molecular Basis of the Interaction between Complement Receptor Type 2 (CR2/CD21) and Epstein-Barr Virus Glycoprotein gp350. J Virol. 2008;82:11217-11227.",
     doi: "10.1128/jvi.01673-08",
   },
-  {
+    {
     id: "joyce-2025",
     patterns: ["Joyce et al. 2025", "Joyce 2025"],
     full: "Joyce MG, Bu W, Chen WH, Gillespie RA, Andrews SF, Wheatley AK, Tsybovsky Y, Jensen JL. Structural basis for complement receptor engagement and virus neutralization through Epstein-Barr virus gp350. Immunity. 2025;58:295-308.e5.",
     doi: "10.1016/j.immuni.2025.01.010",
   },
-  {
+    {
     id: "beisel-1985",
-    patterns: ["Beisel et al. 1985", "Beisel 1985"],
+    patterns: ["Beisel, Tanner, Matsuo et al. 1985", "Beisel et al. 1985", "Beisel 1985"],
     full: "Beisel C, Tanner J, Matsuo T, Thorley-Lawson D, Kezdy F, Kieff E. Two major outer envelope glycoproteins of Epstein-Barr virus are encoded by the same gene. J Virol. 1985;54:665-674.",
     doi: "10.1128/jvi.54.3.665-674.1985",
   },
-  {
+    {
     id: "lagunoff-1999",
-    patterns: ["Lagunoff et al. 1999", "Lagunoff 1999"],
+    patterns: ["Lagunoff, Majeti, Weiss & Ganem 1999", "Lagunoff et al. 1999", "Lagunoff 1999"],
     full: "Lagunoff M, Majeti R, Weiss A, Ganem D. Deregulated signal transduction by the K1 gene product of Kaposi’s sarcoma-associated herpesvirus. Proc Natl Acad Sci U S A. 1999;96:5704-5709.",
     doi: "10.1073/pnas.96.10.5704",
   },
-  {
+    {
     id: "lee-1998",
     patterns: ["Lee et al. 1998", "Lee 1998"],
     full: "Lee H, Guo J, Li M, Choi JK, DeMaria M, Rosenzweig M, Jung JU. Identification of an Immunoreceptor Tyrosine-Based Activation Motif of K1 Transforming Protein of Kaposi’s Sarcoma-Associated Herpesvirus. Mol Cell Biol. 1998;18:5219-5228.",
     doi: "10.1128/mcb.18.9.5219",
   },
-  {
+    {
     id: "brinkmann-2003",
     patterns: ["Brinkmann et al. 2003", "Brinkmann 2003"],
     full: "Brinkmann MM, Glenn M, Rainbow L, Kieser A, Henke-Gendo C, Schulz TF. Activation of Mitogen-Activated Protein Kinase and NF-κB Pathways by a Kaposi's Sarcoma-Associated Herpesvirus K15 Membrane Protein. J Virol. 2003;77:9346-9358.",
     doi: "10.1128/jvi.77.17.9346-9358.2003",
   },
-  {
+    {
     id: "pietrek-2010",
     patterns: ["Pietrek et al. 2010", "Pietrek 2010"],
     full: "Pietrek M, Brinkmann MM, Glowacka I, Enlund A, Hävemeier A, Dittrich-Breiholz O. Role of the Kaposi's Sarcoma-Associated Herpesvirus K15 SH3 Binding Site in Inflammatory Signaling and B-Cell Activation. J Virol. 2010;84:8231-8240.",
     doi: "10.1128/jvi.01696-09",
   },
-  {
+    {
     id: "smith-2017",
-    patterns: ["Smith et al. 2017", "Smith 2017"],
+    patterns: ["Smith, Kharkwal & Wilson 2017", "Smith et al. 2017", "Smith 2017"],
     full: "Smith CG, Kharkwal H, Wilson DW. Expression and Subcellular Localization of the Kaposi's Sarcoma-Associated Herpesvirus K15P Protein during Latency and Lytic Reactivation in Primary Effusion Lymphoma Cells. J Virol. 2017;91.",
     doi: "10.1128/jvi.01370-17",
   },
-  {
+    {
     id: "cho-2008",
-    patterns: ["Cho et al. 2008", "Cho 2008"],
+    patterns: ["Cho, Choi & Choi 2008", "Cho, Choi and Choi 2008", "Cho et al. 2008", "Cho 2008"],
     full: "Cho NH, Choi YK, Choi JK. Multi-transmembrane protein K15 of Kaposi's sarcoma-associated herpesvirus targets Lyn kinase in the membrane raft and induces NFAT/AP1 activities. Exp Mol Med. 2008;40:565.",
     doi: "10.3858/emm.2008.40.5.565",
   },
-  {
+    {
     id: "lim-2007",
     patterns: ["Lim et al. 2007", "Lim 2007"],
     full: "Lim CS, Seet BT, Ingham RJ, Gish G, Matskova L, Winberg G. The K15 Protein of Kaposi's Sarcoma-Associated Herpesvirus Recruits the Endocytic Regulator Intersectin 2 through a Selective SH3 Domain Interaction. Biochemistry. 2007;46:9874-9885.",
     doi: "10.1021/bi700357s",
   },
-  {
+    {
     id: "bala-2012",
     patterns: ["Bala et al. 2012", "Bala 2012"],
     full: "Bala K, Bosco R, Gramolelli S, Haas DA, Kati S, Pietrek M. Kaposi's Sarcoma Herpesvirus K15 Protein Contributes to Virus-Induced Angiogenesis by Recruiting PLCγ1 and Activating NFAT1-dependent RCAN1 Expression. PLoS Pathog. 2012;8:e1002927.",
     doi: "10.1371/journal.ppat.1002927",
   },
-  {
+    {
     id: "samarina-2021",
     patterns: ["Samarina et al. 2021", "Samarina 2021"],
     full: "Samarina N, Ssebyatika G, Tikla T, Waldmann JY, Abere B, Nanna V. Recruitment of phospholipase Cγ1 to the non-structural membrane protein pK15 of Kaposi Sarcoma-associated herpesvirus promotes its Src-dependent phosphorylation. PLoS Pathog. 2021;17:e1009635.",
     doi: "10.1371/journal.ppat.1009635",
   },
-  {
+    {
     id: "bagneris-2008",
     patterns: ["Bagneris et al. 2008", "Bagneris 2008"],
     full: "Bagnéris C, Ageichik AV, Cronin N, Wallace B, Collins M, Boshoff C, Waksman G, Barrett T. Crystal Structure of a vFlip-IKKγ Complex: Insights into Viral Activation of the IKK Signalosome. Mol Cell. 2008;30:620-631.",
     doi: "10.1016/j.molcel.2008.04.029",
   },
-  {
+    {
     id: "chaudhary-1999",
     patterns: ["Chaudhary et al. 1999", "Chaudhary 1999"],
     full: "Chaudhary PM, Jasmin A, Eby MT, Hood L. Modulation of the NF-κB pathway by virally encoded Death Effector Domains-containing proteins. Oncogene. 1999;18:5738-5746.",
     doi: "10.1038/sj.onc.1202976",
   },
-  {
+    {
     id: "bagneris-2022",
     patterns: ["Bagneris et al. 2022", "Bagneris 2022"],
     full: "Bagnéris C, Senthil Kumar SL, Baratchian M, Britt HM, Assafa TE, Thalassinos K. Mechanistic insights into the activation of the IKK kinase complex by the Kaposi’s sarcoma herpes virus oncoprotein vFLIP. J Biol Chem. 2022;298:102012.",
     doi: "10.1016/j.jbc.2022.102012",
   },
-  {
+    {
     id: "briggs-2017",
     patterns: ["Briggs et al. 2017", "Briggs 2017"],
     full: "Briggs LC, Chan AWE, Davis CA, Whitelock N, Hotiana HA, Baratchian M, Bagnéris C, Selwood DL, Collins MK, Barrett TE. IKKγ-Mimetic Peptides Block the Resistance to Apoptosis Associated with Kaposi's Sarcoma-Associated Herpesvirus Infection. J Virol. 2017;91:e01170-17.",
     doi: "10.1128/JVI.01170-17",
   },
-  {
+    {
     id: "guasparri-2006",
-    patterns: ["Guasparri et al. 2006", "Guasparri 2006"],
+    patterns: ["Guasparri, Wu & Cesarman 2006", "Guasparri et al. 2006", "Guasparri 2006"],
     full: "Guasparri I, Wu H, Cesarman E. The KSHV oncoprotein vFLIP contains a TRAF‐interacting motif and requires TRAF2 and TRAF3 for signalling. The EMBO Reports. 2006;7:114-119.",
     doi: "10.1038/sj.embor.7400580",
   },
-  {
+    {
     id: "jeffrey-2000",
-    patterns: ["Jeffrey et al. 2000", "Jeffrey 2000"],
+    patterns: ["Jeffrey, Tong & Pavletich 2000", "Jeffrey et al. 2000", "Jeffrey 2000"],
     full: "Jeffrey PD, Tong L, Pavletich NP. Structural basis of inhibition of CDK–cyclin complexes by INK4 inhibitors. Genes Dev. 2000;14:3115-3125.",
     doi: "10.1101/gad.851100",
   },
-  {
+    {
     id: "li-1997-vcyclin",
     patterns: ["Li et al. 1997", "Li 1997"],
     full: "Li M, Lee H, Yoon DW, Albrecht JC, Fleckenstein B, Neipel F. Kaposi's sarcoma-associated herpesvirus encodes a functional cyclin. J Virol. 1997;71:1984-1991.",
     doi: "10.1128/jvi.71.3.1984-1991.1997",
   },
-  {
+    {
     id: "swanton-1997",
     patterns: ["Swanton et al. 1997", "Swanton 1997"],
     full: "Swanton C, Mann DJ, Fleckenstein B, Neipel F, Peters G, Jones N. Herpes viral cyclin/Cdk6 complexes evade inhibition by CDK inhibitor proteins. Nature. 1997;390:184-187.",
     doi: "10.1038/36606",
   },
-  {
+    {
     id: "godden-kent-1997",
     patterns: ["Godden-Kent et al. 1997", "Godden-Kent 1997"],
     full: "Godden-Kent D, Talbot SJ, Boshoff C, Chang Y, Moore P, Weiss RA, Mittnacht S. The cyclin encoded by Kaposi's sarcoma-associated herpesvirus stimulates cdk6 to phosphorylate the retinoblastoma protein and histone H1. J Virol. 1997;71:4193-4198.",
     doi: "10.1128/jvi.71.6.4193-4198.1997",
   },
-  {
+    {
     id: "chow-2001",
     patterns: ["Chow et al. 2001", "Chow 2001"],
     full: "Chow Dc, He Xl, Snow AL, Rose-John S, Garcia KC. Structure of an Extracellular gp130 Cytokine Receptor Signaling Complex. Science. 2001;291:2150-2155.",
     doi: "10.1126/science.1058308",
   },
-  {
+    {
     id: "li-2001-vil6",
-    patterns: ["Li et al. 2001", "Li 2001"],
+    patterns: ["Li, Wang & Nicholas 2001", "Li et al. 2001", "Li 2001"],
     full: "Li H, Wang H, Nicholas J. Detection of Direct Binding of Human Herpesvirus 8-Encoded Interleukin-6 (vIL-6) to both gp130 and IL-6 Receptor (IL-6R) and Identification of Amino Acid Residues of vIL-6 Important for IL-6R-Dependent and -Independent Signaling. J Virol. 2001;75:3325-3334.",
     doi: "10.1128/jvi.75.7.3325-3334.2001",
   },
-  {
+    {
     id: "manet-1991",
     patterns: ["Manet et al. 1991", "Manet 1991"],
     full: "Manet E, Rigolet A, Gruffat H, Giot JF, Sergeant A. Domains of the Epstein-Barr virus (EBV) transcription factor R required for dimerization, DNA binding and activation. Nucleic Acids Res. 1991;19:2661-2667.",
     doi: "10.1093/nar/19.10.2661",
   },
-  {
+    {
     id: "bu-2007",
-    patterns: ["Bu et al. 2007", "Bu 2007"],
+    patterns: ["Bu, Carroll, Palmeri & Lukac 2007", "Bu et al. 2007", "Bu 2007"],
     full: "Bu W, Carroll KD, Palmeri D, Lukac DM. Kaposi's Sarcoma-Associated Herpesvirus/Human Herpesvirus 8 ORF50/Rta Lytic Switch Protein Functions as a Tetramer. J Virol. 2007;81:5788-5806.",
     doi: "10.1128/jvi.00140-07",
   },
-  {
+    {
     id: "lukac-2001",
     patterns: ["Lukac et al. 2001", "Lukac 2001"],
     full: "Lukac DM, Garibyan L, Kirshner JR, Palmeri D, Ganem D. DNA Binding by Kaposi's Sarcoma-Associated Herpesvirus Lytic Switch Protein Is Necessary for Transcriptional Activation of Two Viral Delayed Early Promoters. J Virol. 2001;75:6786-6799.",
     doi: "10.1128/jvi.75.15.6786-6799.2001",
   },
-  {
+    {
     id: "chen-2009-rta",
-    patterns: ["Chen et al. 2009", "Chen 2009"],
+    patterns: ["Chen, Chen, Tsai et al. 2009", "Chen et al. 2009", "Chen 2009"],
     full: "Chen LW, Raghavan V, Chang PJ, Shedd D, Heston L, Delecluse HJ, Miller G. Two phenylalanines in the C-terminus of Epstein–Barr virus Rta protein reciprocally modulate its DNA binding and transactivation function. Virology. 2009;386:448-461.",
     doi: "10.1016/j.virol.2009.01.022",
   },
-  {
+    {
     id: "hsu-2005",
     patterns: ["Hsu et al. 2005", "Hsu 2005"],
     full: "Hsu TY, Chang Y, Wang PW, Liu MY, Chen MR, Chen JY. Reactivation of Epstein–Barr virus can be triggered by an Rta protein mutated at the nuclear localization signal. J Gen Virol. 2005;86:317-322.",
     doi: "10.1099/vir.0.80556-0",
   },
-  {
+    {
     id: "bu-2008",
     patterns: ["Bu et al. 2008", "Bu 2008"],
     full: "Bu W, Palmeri D, Krishnan R, Marin R, Aris VM, Soteropoulos P. Identification of Direct Transcriptional Targets of the Kaposi's Sarcoma-Associated Herpesvirus Rta Lytic Switch Protein by Conditional Nuclear Localization. J Virol. 2008;82:10709-10723.",
     doi: "10.1128/jvi.01012-08",
   },
-  {
+    {
     id: "chen-2005-rta",
     patterns: ["Chen et al. 2005", "Chen 2005"],
     full: "Chen LW, Chang PJ, Delecluse HJ, Miller G. Marked Variation in Response of Consensus Binding Elements for the Rta Protein of Epstein-Barr Virus. J Virol. 2005;79:9635-9650.",
     doi: "10.1128/jvi.79.15.9635-9650.2005",
   },
-  {
+    {
     id: "lukac-1999",
     patterns: ["Lukac, Kirshner and Ganem 1999", "Lukac, Kirshner & Ganem 1999", "Lukac et al. 1999", "Lukac 1999"],
     full: "Lukac DM, Kirshner JR, Ganem D. Transcriptional Activation by the Product of Open Reading Frame 50 of Kaposi’s Sarcoma-Associated Herpesvirus Is Required for Lytic Viral Reactivation in B Cells. J Virol. 1999;73:9348-9361.",
     doi: "10.1128/jvi.73.11.9348-9361.1999",
   },
-  {
+    {
     id: "chang-2002",
     patterns: ["Chang et al. 2002", "Chang 2002"],
     full: "Chang PJ, Shedd D, Gradoville L, Cho MS, Chen LW, Chang J, Miller G. Open Reading Frame 50 Protein of Kaposi's Sarcoma-Associated Herpesvirus Directly Activates the Viral PAN and K12 Genes by Binding to Related Response Elements. J Virol. 2002;76:3168-3178.",
     doi: "10.1128/jvi.76.7.3168-3178.2002",
   },
-  {
+    {
     id: "sun-1998",
     patterns: ["Sun et al. 1998", "Sun 1998"],
     full: "Sun R, Lin SF, Gradoville L, Yuan Y, Zhu F, Miller G. A viral gene that activates lytic cycle expression of Kaposi’s sarcoma-associated herpesvirus. Proc Natl Acad Sci U S A. 1998;95:10866-10871.",
     doi: "10.1073/pnas.95.18.10866",
   },
-  {
+    {
     id: "chen-2000-kshv",
     patterns: ["Chen et al. 2000", "Chen 2000"],
     full: "Chen J, Ueda K, Sakakibara S, Okuno T, Yamanishi K. Transcriptional Regulation of the Kaposi's Sarcoma-Associated Herpesvirus Viral Interferon Regulatory Factor Gene. J Virol. 2000;74:8623-8634.",
     doi: "10.1128/jvi.74.18.8623-8634.2000",
   },
-  {
+    {
     id: "tolun-nicholls-brewster-2025",
     patterns: ["Tolun, Nicholls & Brewster 2025", "Tolun, Nicholls and Brewster 2025"],
     full: "Tolun, Nicholls & Brewster 2025. EBV BALF2 DNA annealing intermediate structure reveals the mechanism of annealing during recombination. Research Square preprint.",
     doi: "10.21203/rs.3.rs-6794668/v1",
   },
-  {
+    {
     id: "apte-figiel-nowotny-2025",
     patterns: ["Apte, Figiel & Nowotny 2025", "Apte, Figiel and Nowotny 2025", "Apte et al. 2025", "Apte 2025"],
     full: "Apte, Figiel & Nowotny 2025. Structural insights into DNA annealing and recombination by herpesviral DNA-binding proteins ICP8 and BALF2. bioRxiv. Preprint.",
     doi: "10.1101/2025.06.25.661518",
   },
-  {
+    {
     id: "chao-2023",
     patterns: ["Chao et al. 2023", "Chao 2023"],
     full: "Chao et al. 2023. Subcellular Distribution of BALF2 and the Role of Rab1 in the Formation of Epstein-Barr Virus Cytoplasmic Assembly Compartment and Virion Release. Microbiol Spectr 11:e04369-22.",
     doi: "10.1128/spectrum.04369-22",
   },
-  {
+    {
     id: "mumtsidu-2008",
     patterns: ["Mumtsidu et al. 2008", "Mumtsidu 2008"],
     full: "Mumtsidu et al. 2008. Structural features of the single-stranded DNA-binding protein of Epstein–Barr virus. J Struct Biol 161:172–187.",
     doi: "10.1016/j.jsb.2007.10.014",
   },
-  {
+    {
     id: "tsurumi-1996",
     patterns: ["Tsurumi et al. 1996", "Tsurumi 1996"],
     full: "Tsurumi et al. 1996. Epstein–Barr Virus Single-Stranded DNA-Binding Protein: Purification, Characterization, and Action on DNA Synthesis by the Viral DNA Polymerase. Virology 222:352–364.",
     doi: "10.1006/viro.1996.0432",
   },
-  {
+    {
     id: "ozgur-griffith-2014",
     patterns: ["Ozgur & Griffith 2014", "Ozgur and Griffith 2014", "Ozgur et al. 2014"],
     full: "Ozgur & Griffith 2014. Interaction of Kaposi’s Sarcoma-Associated Herpesvirus ORF6 Protein with Single-Stranded DNA. J Virol 88:8687–8696.",
     doi: "10.1128/jvi.03652-13",
   },
-  {
+    {
     id: "mapelli-2005",
     patterns: ["Mapelli, Panjikar & Tucker 2005", "Mapelli et al. 2005", "Mapelli 2005"],
     full: "Mapelli, Panjikar & Tucker 2005. The crystal structure of the herpes simplex virus 1 ssDNA-binding protein suggests the structural basis for flexible, cooperative single-stranded DNA binding. J Biol Chem.",
     doi: "10.1074/jbc.M406780200",
   },
-  {
+    {
     id: "buisson-2009",
     patterns: ["Buisson et al. 2009", "Buisson 2009"],
     full: "Buisson et al. 2009. A Bridge Crosses the Active-Site Canyon of the Epstein–Barr Virus Nuclease with DNase and RNase Activities. J Mol Biol 391:717.",
     doi: "10.1016/j.jmb.2009.06.034",
   },
-  {
+    {
     id: "liu-hu-hsu-chen-2003",
     patterns: ["Liu, Hu, Hsu & Chen 2003", "Liu et al. 2003", "Liu 2003"],
     full: "Liu, Hu, Hsu & Chen 2003. Site-directed mutagenesis in a conserved motif of Epstein–Barr virus DNase. J Gen Virol 84:677.",
     doi: "10.1099/vir.0.18739-0",
   },
-  {
+    {
     id: "horst-2012",
     patterns: ["Horst et al. 2012", "Horst 2012"],
     full: "Horst et al. 2012. The “Bridge” in the Epstein-Barr Virus Alkaline Exonuclease Protein BGLF5 Contributes to Shutoff Activity during Productive Infection. J Virol.",
     doi: "10.1128/jvi.00309-12",
   },
-  {
+    {
     id: "tsai-2014",
     patterns: ["Tsai et al. 2014", "Tsai 2014"],
     full: "Tsai et al. 2014. Viral Reprogramming of the Daxx Histone H3.3 Chaperone during Early Epstein-Barr Virus Infection. J Virol.",
     doi: "10.1128/jvi.01895-14",
   },
-  {
+    {
     id: "tsai-2011",
     patterns: ["Tsai et al. 2011", "Tsai 2011"],
     full: "Tsai et al. 2011. EBV Tegument Protein BNRF1 Disrupts DAXX-ATRX to Activate Viral Early Gene Transcription. PLoS Pathog 7:e1002376.",
     doi: "10.1371/journal.ppat.1002376",
   },
-  {
+    {
     id: "huang-2016",
     patterns: ["Huang et al. 2016", "Huang 2016"],
     full: "Huang et al. 2016. Structural basis underlying viral hijacking of a histone chaperone complex. Nat Commun 7:12707.",
     doi: "10.1038/ncomms12707",
   },
-  {
+    {
     id: "feederle-2006",
     patterns: ["Feederle et al. 2006", "Feederle 2006"],
     full: "Feederle et al. 2006. Epstein-Barr Virus BNRF1 Protein Allows Efficient Transfer from the Endosomal Compartment to the Nucleus of Primary B Lymphocytes. J Virol.",
     doi: "10.1128/jvi.00473-06",
   },
-  {
+    {
     id: "full-2014",
     patterns: ["Full et al. 2014", "Full 2014"],
     full: "Full et al. 2014. KSHV ORF75 is essential for viral lytic replication. PLoS Pathog 10:e1003863.",
     doi: "10.1371/journal.ppat.1003863",
   },
-  {
+    {
     id: "yiu-2022",
     patterns: ["Yiu et al. 2022", "Yiu 2022"],
     full: "Yiu et al. 2022. Epstein-Barr virus BNRF1 destabilizes SMC5/6 cohesin complexes to evade its restriction of replication compartments. Cell Rep 38:110411.",
     doi: "10.1016/j.celrep.2022.110411",
   },
-  {
+    {
     id: "whitehurst-2009",
     patterns: ["Whitehurst et al. 2009", "Whitehurst 2009"],
     full: "Whitehurst et al. 2009. The Epstein-Barr Virus (EBV) Deubiquitinating Enzyme BPLF1 Reduces EBV Ribonucleotide Reductase Activity. J Virol.",
     doi: "10.1128/jvi.02195-08",
   },
-  {
+    {
     id: "gastaldello-2012",
     patterns: ["Gastaldello et al. 2012", "Gastaldello 2012"],
     full: "Gastaldello et al. 2012. Herpes virus deneddylases interrupt the cullin-RING ligase neddylation cycle by inhibiting the binding of CAND1. J Mol Cell Biol 4:242–251.",
     doi: "10.1093/jmcb/mjs012",
   },
-  {
+    {
     id: "gastaldello-2010",
     patterns: ["Gastaldello et al. 2010", "Gastaldello 2010"],
     full: "Gastaldello et al. 2010. A deneddylase encoded by Epstein–Barr virus promotes viral DNA replication by regulating the activity of cullin-RING ligases. Nat Cell Biol.",
     doi: "10.1038/ncb2035",
   },
-  {
+    {
     id: "gong-2019",
-    patterns: ["Gong et al. 2019", "Gong 2019"],
+    patterns: ["Gong, Dai, Jih, Liu, Bi, Sun & Zhou 2019", "Gong et al. 2019", "Gong 2019"],
     full: "Gong et al. 2019. DNA-Packing Portal and Capsid-Associated Tegument Complexes in the Tumor Herpesvirus KSHV. Cell.",
     doi: "10.1016/j.cell.2019.07.035",
   },
-  {
+    {
     id: "scrima-2015",
     patterns: ["Scrima et al. 2015", "Scrima 2015"],
     full: "Scrima et al. 2015. Insights into Herpesvirus Tegument Organization from Structural Analyses of the 970 Central Residues of HSV-1 UL36 Protein. J Biol Chem.",
     doi: "10.1074/jbc.M114.612838",
   },
-  {
+    {
     id: "cohen-wang-kieff-1991",
     patterns: ["Cohen, Wang & Kieff 1991", "Cohen, Wang and Kieff 1991", "Cohen et al. 1991", "Cohen 1991"],
     full: "Cohen, Wang & Kieff 1991. Epstein-Barr virus nuclear protein 2 mutations define essential domains for transformation and transactivation. J Virol 65:2545–2554.",
     doi: "10.1128/jvi.65.5.2545-2554.1991",
   },
-  {
+    {
     id: "cohen-kieff-1991",
     patterns: ["Cohen & Kieff 1991", "Cohen and Kieff 1991"],
     full: "Cohen & Kieff 1991. An Epstein-Barr virus nuclear protein 2 domain essential for transformation is a direct transcriptional activator. J Virol.",
     doi: "10.1128/jvi.65.11.5880-5885.1991",
   },
-  {
+    {
     id: "ling-hayward-1995",
     patterns: ["Ling & Hayward 1995", "Ling and Hayward 1995", "Ling 1995"],
     full: "Ling & Hayward 1995. Contribution of conserved amino acids in mediating the interaction between EBNA2 and CBF1/RBPJk. J Virol 69:1944–1950.",
     doi: "10.1128/jvi.69.3.1944-1950.1995",
   },
-  {
+    {
     id: "ling-rawlins-hayward-1993",
     patterns: ["Ling, Rawlins & Hayward 1993", "Ling et al. 1993", "Ling 1993"],
     full: "Ling, Rawlins & Hayward 1993. The Epstein-Barr virus immortalizing protein EBNA-2 is targeted to DNA by a cellular enhancer-binding protein. Proc Natl Acad Sci USA 90:9237–9241.",
     doi: "10.1073/pnas.90.20.9237",
   },
-  {
+    {
     id: "friberg-2015",
     patterns: ["Friberg et al. 2015", "Friberg 2015"],
     full: "Friberg et al. 2015. The EBNA-2 N-Terminal Transactivation Domain Folds into a Dimeric Structure Required for Target Gene Activation. PLoS Pathog.",
     doi: "10.1371/journal.ppat.1004910",
   },
-  {
+    {
     id: "chabot-2014",
     patterns: ["Chabot et al. 2014", "Chabot 2014"],
     full: "Chabot et al. 2014. Structural and Functional Characterization of a Complex between the Acidic Transactivation Domain of EBNA2 and the Tfb1/p62 Subunit of TFIIH. PLoS Pathog.",
     doi: "10.1371/journal.ppat.1004042",
   },
-  {
+    {
     id: "harter-2016",
     patterns: ["Harter et al. 2016", "Harter 2016"],
     full: "Harter et al. 2016. BS69/ZMYND11 C-Terminal Domains Bind and Inhibit EBNA2. PLoS Pathog.",
     doi: "10.1371/journal.ppat.1005414",
   },
-  {
+    {
     id: "fruehling-longnecker-1997",
     patterns: ["Fruehling & Longnecker 1997", "Fruehling and Longnecker 1997", "Fruehling 1997"],
     full: "Fruehling & Longnecker 1997. The Immunoreceptor Tyrosine-Based Activation Motif of Epstein–Barr Virus LMP2A Is Essential for Blocking BCR-Mediated Signal Transduction. Virology.",
     doi: "10.1006/viro.1997.8690",
   },
-  {
+    {
     id: "fruehling-1996",
-    patterns: ["Fruehling et al. 1996", "Fruehling 1996"],
+    patterns: ["Fruehling & Longnecker 1996, 1997", "Fruehling et al. 1996", "Fruehling 1996"],
     full: "Fruehling et al. 1996. Identification of latent membrane protein 2A (LMP2A) domains essential for the LMP2A dominant-negative effect on B-lymphocyte surface immunoglobulin signal transduction. J Virol 70:6216–6226.",
     doi: "10.1128/jvi.70.9.6216-6226.1996",
   },
-  {
+    {
     id: "ikeda-2001",
     patterns: ["Ikeda, Ikeda & Longnecker 2001", "Ikeda et al. 2001", "Ikeda 2001"],
     full: "Ikeda, Ikeda & Longnecker 2001. PY Motifs of Epstein-Barr Virus LMP2A Regulate Protein Stability and Phosphorylation of LMP2A-Associated Proteins. J Virol 75:5711–5718.",
     doi: "10.1128/jvi.75.12.5711-5718.2001",
   },
-  {
+    {
     id: "ikeda-2000",
-    patterns: ["Ikeda et al. 2000", "Ikeda 2000"],
+    patterns: ["Ikeda 2000, 2001", "Ikeda et al. 2000", "Ikeda 2000"],
     full: "Ikeda et al. 2000. The Epstein–Barr Virus Latent Membrane Protein 2A PY Motif Recruits WW Domain-Containing Ubiquitin-Protein Ligases. Virology.",
     doi: "10.1006/viro.1999.0166",
   },
-  {
+    {
     id: "li-turk-hutt-fletcher-1995",
     patterns: ["Li, Turk & Hutt-Fletcher 1995", "Li et al. 1995", "Li 1995"],
     full: "Li, Turk & Hutt-Fletcher 1995. The Epstein-Barr virus (EBV) BZLF2 gene product associates with the gH and gL homologs of EBV. J Virol 69:3987–3994.",
     doi: "10.1128/jvi.69.7.3987-3994.1995",
   },
-  {
+    {
     id: "spriggs-1996",
     patterns: ["Spriggs et al. 1996", "Spriggs 1996"],
     full: "Spriggs et al. 1996. The extracellular domain of the Epstein-Barr virus BZLF2 protein binds the HLA-DR beta chain and inhibits antigen presentation. J Virol 70:5557–5563.",
     doi: "10.1128/jvi.70.8.5557-5563.1996",
   },
-  {
+    {
     id: "kirschner-2009",
     patterns: ["Kirschner et al. 2009", "Kirschner 2009"],
     full: "Kirschner et al. 2009. Structure of Epstein-Barr virus glycoprotein 42 suggests a mechanism for triggering receptor-activated virus entry. Structure 17:223–233.",
     doi: "10.1016/j.str.2008.12.010",
   },
-  {
+    {
     id: "kirschner-2007",
     patterns: ["Kirschner et al. 2007", "Kirschner 2007"],
     full: "Kirschner et al. 2007. Binding-Site Interactions between Epstein-Barr Virus Fusion Proteins gp42 and gH/gL. J Virol.",
     doi: "10.1128/jvi.00575-07",
   },
-  {
+    {
     id: "silva-2004",
     patterns: ["Silva et al. 2004", "Silva 2004"],
     full: "Silva et al. 2004. Mutational Analyses of Epstein-Barr Virus Glycoprotein 42 Reveal Functional Domains Not Involved in Receptor Binding but Required for Membrane Fusion. J Virol 78:5946–5956.",
     doi: "10.1128/jvi.78.11.5946-5956.2004",
   },
-  {
+    {
     id: "mullen-2002",
     patterns: ["Mullen et al. 2002", "Mullen 2002"],
     full: "Mullen et al. 2002. Structure of the Epstein-Barr virus gp42 protein bound to the MHC class II receptor HLA-DR1. Mol Cell 9:375–385.",
     doi: "10.1016/s1097-2765(02)00465-3",
   },
-  {
+    {
     id: "buisson-2002",
-    patterns: ["Buisson et al. 2002", "Buisson 2002"],
+    patterns: ["Buisson, Hernandez, Lascoux, Schoehn, Forest, Arlaud, Seigneurin, Ruigrok & Burmeister 2002", "Buisson et al. 2002", "Buisson 2002"],
     full: "Buisson M, Hernandez JF, Lascoux D, Schoehn G, Forest E, Arlaud G, Seigneurin JM, Ruigrok RW, Burmeister WP. The crystal structure of the Epstein-Barr virus protease shows rearrangement of the processed C terminus. J Mol Biol. 2002;324:89–103.",
     doi: "10.1016/s0022-2836(02)01040-9",
   },
-  {
+    {
     id: "donaghy-jupp-1995",
     patterns: ["Donaghy & Jupp 1995", "Donaghy and Jupp 1995", "Donaghy 1995"],
     full: "Donaghy G, Jupp R. Characterization of the Epstein-Barr virus proteinase and comparison with the human cytomegalovirus proteinase. J Virol. 1995;69:1265–1270.",
     doi: "10.1128/jvi.69.2.1265-1270.1995",
   },
-  {
+    {
     id: "liu-roizman-1992",
-    patterns: ["Liu & Roizman 1992", "Liu and Roizman 1992"],
+    patterns: ["Liu & Roizman 1992/1993", "Liu & Roizman 1992", "Liu and Roizman 1992"],
     full: "Liu F, Roizman B. Differentiation of multiple domains in the herpes simplex virus 1 protease encoded by the UL26 gene. Proc Natl Acad Sci U S A. 1992;89:2076–2080.",
     doi: "10.1073/pnas.89.6.2076",
   },
-  {
+    {
     id: "van-grunsven-1993",
-    patterns: ["van Grunsven et al. 1993", "van Grunsven 1993"],
+    patterns: ["de Haard, Spaan & Middeldorp 1993", "Haard, Spaan & Middeldorp 1993", "van Grunsven et al. 1993", "van Grunsven 1993"],
     full: "van Grunsven WM, van Heerde EC, de Haard HJ, Spaan WJ, Middeldorp JM. Gene mapping and expression of two immunodominant Epstein-Barr virus capsid proteins. J Virol. 1993;67:3908–3916.",
     doi: "10.1128/jvi.67.7.3908-3916.1993",
   },
-  {
+    {
     id: "al-kobaisi-1991",
-    patterns: ["Al-Kobaisi et al. 1991", "al-Kobaisi et al. 1991", "Al-Kobaisi 1991"],
+    patterns: ["Al-Kobaisi, Rixon, McDougall & Preston 1991", "Al-Kobaisi et al. 1991", "al-Kobaisi et al. 1991", "Al-Kobaisi 1991"],
     full: "al-Kobaisi MF, Rixon FJ, McDougall I, Preston VG. The herpes simplex virus UL33 gene product is required for the assembly of full capsids. Virology. 1991;180:380–388.",
     doi: "10.1016/0042-6822(91)90043-b",
   },
-  {
+    {
     id: "diianni-1993",
-    patterns: ["DiIanni et al. 1993", "DiIanni 1993"],
+    patterns: ["DiIanni, Drier, Deckman, McCann, Liu, Roizman, Colonno & Cordingley 1993", "DiIanni et al. 1993", "DiIanni 1993"],
     full: "DiIanni CL, Drier DA, Deckman IC, McCann PJ, Liu F, Roizman B, Colonno RJ, Cordingley MG. Identification of the herpes simplex virus-1 protease cleavage sites by direct sequence analysis of autoproteolytic cleavage products. J Biol Chem. 1993;268:2048–2051.",
     doi: "10.1016/s0021-9258(18)53960-0",
   },
-  {
+    {
     id: "henson-2009",
-    patterns: ["Henson et al. 2009", "Henson 2009"],
+    patterns: ["Henson, Perkins, Cothran & Desai 2009", "Henson et al. 2009", "Henson 2009"],
     full: "Henson BW, Perkins EM, Cothran JE, Desai P. Self-assembly of Epstein-Barr virus capsids. J Virol. 2009;83:3877–3890.",
     doi: "10.1128/jvi.01733-08",
   },
-  {
+    {
     id: "pavlova-2013",
-    patterns: ["Pavlova et al. 2013", "Pavlova 2013"],
+    patterns: ["Pavlova, Feederle, Gärtner, Fuchs, Granzow & Delecluse 2013", "Fuchs, Granzow & Delecluse 2013", "Pavlova et al. 2013", "Pavlova 2013"],
     full: "Pavlova S, Feederle R, Gärtner K, Fuchs W, Granzow H, Delecluse HJ. An Epstein-Barr virus mutant produces immunogenic defective particles devoid of viral DNA. J Virol. 2013;87:2011–2022.",
     doi: "10.1128/jvi.02533-12",
   },
-  {
+    {
     id: "selvarajan-sigamani-2013",
     patterns: ["Selvarajan Sigamani et al. 2013", "Selvarajan Sigamani 2013"],
     full: "Selvarajan Sigamani S, Zhao H, Kamau YN, Baines JD, Tang L. The structure of the herpes simplex virus DNA-packaging terminase pUL15 nuclease domain suggests an evolutionary lineage among eukaryotic and prokaryotic viruses. J Virol. 2013;87:7140–7148.",
     doi: "10.1128/jvi.00311-13",
   },
-  {
+    {
     id: "unal-1997",
     patterns: ["Unal et al. 1997", "Unal 1997"],
     full: "Unal A, Pray TR, Lagunoff M, Pennington MW, Ganem D, Craik CS. The protease and the assembly protein of Kaposi's sarcoma-associated herpesvirus (human herpesvirus 8). J Virol. 1997;71:7030–7038.",
     doi: "10.1128/jvi.71.9.7030-7038.1997",
   },
-  {
+    {
     id: "yang-2020",
     patterns: ["Yang et al. 2020", "Yang 2020"],
     full: "Yang Y, Yang P, Wang N, Chen Z, Su D, Zhou ZH, Rao Z, Wang X. Architecture of the herpesvirus genome-packaging complex and implications for DNA translocation. Protein Cell. 2020;11:339–351.",
     doi: "10.1007/s13238-020-00710-0",
   },
-  {
+    {
     id: "wang-2015-capsid",
-    patterns: ["Wang et al. 2015", "Wang 2015"],
+    patterns: ["Wang, Kuo, Chang, Hung, Chang & Liu 2015", "Wang et al. 2015", "Wang 2015"],
     full: "Wang WH, Kuo CW, Chang LK, Hung CC, Chang TH, Liu ST. Assembly of Epstein-Barr Virus Capsid in Promyelocytic Leukemia Nuclear Bodies. J Virol. 2015;89:8922–8931.",
     doi: "10.1128/jvi.01114-15",
   },
-  {
+    {
     id: "adamson-2006",
     patterns: ["Adamson et al. 2006", "Adamson 2006"],
     full: "Adamson WE, McNab D, Preston VG, Rixon FJ. Mutational analysis of the herpes simplex virus triplex protein VP19C. J Virol. 2006;80:1537–1548.",
     doi: "10.1128/jvi.80.3.1537-1548.2006",
   },
-  {
+    {
     id: "albright-2011",
     patterns: ["Albright et al. 2011", "Albright 2011"],
     full: "Albright BS, Nellissery J, Szczepaniak R, Weller SK. Disulfide bond formation in the herpes simplex virus 1 UL6 protein is required for portal ring formation and genome encapsidation. J Virol. 2011;85:8616–8624.",
     doi: "10.1128/jvi.00123-11",
   },
-  {
+    {
     id: "machon-2019",
-    patterns: ["Machón et al. 2019", "Machon et al. 2019", "Machón 2019", "Machon 2019"],
+    patterns: ["Machón, Fàbrega-Ferrer, Zhou, Cuervo, Carrascosa, Stuart & Coll 2019", "Ferrer, Zhou, Cuervo, Carrascosa, Stuart & Coll 2019", "Machón et al. 2019", "Machon et al. 2019", "Machón 2019", "Machon 2019"],
     full: "Machón C, Fàbrega-Ferrer M, Zhou D, Cuervo A, Carrascosa JL, Stuart DI, Coll M. Atomic structure of the Epstein-Barr virus portal. Nat Commun. 2019;10:3891.",
     doi: "10.1038/s41467-019-11706-8",
   },
-  {
+    {
     id: "baines-roizman-1991",
     patterns: ["Baines & Roizman 1991", "Baines and Roizman 1991"],
     full: "Baines JD, Roizman B. The open reading frames UL3, UL4, UL10, and UL16 are dispensable for the replication of herpes simplex virus 1 in cell culture. J Virol. 1991;65:938–944.",
     doi: "10.1128/jvi.65.2.938-944.1991",
   },
-  {
+    {
     id: "ghiasi-1996",
     patterns: ["Ghiasi, Perng, Cai, Nesburn & Wechsler 1996", "Ghiasi et al. 1996", "Ghiasi 1996"],
     full: "Ghiasi H, Perng GC, Cai S, Nesburn AB, Wechsler SL. The UL3 open reading frame of herpes simplex virus type 1 codes for a phosphoprotein. Virus Res. 1996;44:137–142.",
     doi: "10.1016/0168-1702(96)01330-5",
   },
-  {
+    {
     id: "markovitz-1999",
     patterns: ["Markovitz, Filatov & Roizman 1999", "Markovitz, Filatov and Roizman 1999", "Markovitz et al. 1999"],
     full: "Markovitz NS, Filatov F, Roizman B. The UL3 protein of herpes simplex virus 1 is translated predominantly from the second in-frame methionine codon and is subject to at least two posttranslational modifications. J Virol. 1999;73:8010–8018.",
     doi: "10.1128/jvi.73.10.8010-8018.1999",
   },
-  {
+    {
     id: "markovitz-roizman-2000",
     patterns: ["Markovitz & Roizman 2000", "Markovitz and Roizman 2000"],
     full: "Markovitz NS, Roizman B. Small dense nuclear bodies are the site of localization of herpes simplex virus 1 UL3 and UL4 proteins and of ICP22 only when the latter protein is present. J Virol. 2000;74:523–528.",
     doi: "10.1128/jvi.74.1.523-528.2000",
   },
-  {
+    {
     id: "dambach-2006",
     patterns: ["Dambach, Trecki, Martin & Markovitz 2006", "Dambach et al. 2006", "Dambach 2006"],
     full: "Dambach MJ, Trecki J, Martin N, Markovitz NS. Oncolytic viruses derived from the γ34.5-deleted herpes simplex virus recombinant R3616 encode a truncated UL3 protein. Mol Ther. 2006;13:891–898.",
     doi: "10.1016/j.ymthe.2006.02.006",
   },
-  {
+    {
     id: "markovitz-2007",
     patterns: ["Markovitz 2007"],
     full: "Markovitz NS. The herpes simplex virus type 1 UL3 transcript starts within the UL3 open reading frame and encodes a 224-amino-acid protein. J Virol. 2007;81:10524–10531.",
     doi: "10.1128/jvi.00123-07",
   },
-  {
+    {
     id: "xing-2011",
     patterns: ["Xing et al. 2011", "Xing 2011"],
     full: "Xing J, Wang S, Lin F, Pan W, Hu CD, Zheng C. Comprehensive characterization of interaction complexes of herpes simplex virus type 1 ICP22, UL3, UL4, and UL20.5. J Virol. 2011;85:1881–1886.",
     doi: "10.1128/jvi.01730-10",
   },
-  {
+    {
     id: "zheng-2011",
     patterns: ["Zheng, Lin, Wang & Xing 2011", "Zheng et al. 2011", "Zheng 2011"],
     full: "Zheng C, Lin F, Wang S, Xing J. A novel virus-encoded nucleocytoplasmic shuttling protein: the UL3 protein of herpes simplex virus type 1. J Virol Methods. 2011;177:206–210.",
     doi: "10.1016/j.jviromet.2011.08.004",
   },
-  {
+    {
     id: "yamada-1999",
     patterns: ["Yamada, Jiang, Zhu, Inagaki-Ohara & Nishiyama 1999", "Yamada et al. 1999", "Yamada 1999"],
     full: "Yamada H, Jiang YM, Zhu HY, Inagaki-Ohara K, Nishiyama Y. Nucleolar localization of the UL3 protein of herpes simplex virus type 2. J Gen Virol. 1999;80:2157–2164.",
     doi: "10.1099/0022-1317-80-8-2157",
   },
-  {
+    {
     id: "eide-1998",
     patterns: ["Eide et al. 1998", "Eide 1998"],
     full: "Eide T, Cunningham C, Davison AJ, Langeland N, Haarr L, Marsden HS, Leib DA. Identification of the UL4 protein of herpes simplex virus type 1. J Gen Virol. 1998;79:3033–3038.",
     doi: "10.1099/0022-1317-79-12-3033",
   },
-  {
+    {
     id: "jahedi-1999",
     patterns: ["Jahedi, Markovitz, Filatov & Roizman 1999", "Jahedi et al. 1999", "Jahedi 1999"],
     full: "Jahedi S, Markovitz NS, Filatov F, Roizman B. Colocalization of the herpes simplex virus 1 UL4 protein with infected cell protein 22 in small, dense nuclear structures formed prior to onset of DNA synthesis. J Virol. 1999;73:5132–5136.",
     doi: "10.1128/jvi.73.6.5132-5136.1999",
   },
-  {
+    {
     id: "pan-2011",
     patterns: ["Pan, Long, Xing & Zheng 2011", "Pan et al. 2011", "Pan 2011"],
     full: "Pan WW, Long J, Xing JJ, Zheng CF. Molecular determinants responsible for the subcellular localization of HSV-1 UL4 protein. Virol Sin. 2011;26:347–356.",
     doi: "10.1007/s12250-011-3217-6",
   },
-  {
+    {
     id: "baines-1991-ul20",
     patterns: ["Baines, Ward, Campadelli-Fiume & Roizman 1991", "Baines et al. 1991"],
     full: "Baines JD, Ward PL, Campadelli-Fiume G, Roizman B. The UL20 gene of herpes simplex virus 1 encodes a function necessary for viral egress. J Virol. 1991;65:6414–6424.",
     doi: "10.1128/jvi.65.12.6414-6424.1991",
   },
-  {
+    {
     id: "ward-1994",
     patterns: ["Ward, Campadelli-Fiume, Avitabile & Roizman 1994", "Ward et al. 1994", "Ward 1994"],
     full: "Ward PL, Campadelli-Fiume G, Avitabile E, Roizman B. Localization and putative function of the UL20 membrane protein in cells infected with herpes simplex virus 1. J Virol. 1994;68:7406–7417.",
     doi: "10.1128/jvi.68.11.7406-7417.1994",
   },
-  {
+    {
     id: "foster-2003",
     patterns: ["Foster, Alvarez & Kousoulas 2003", "Foster et al. 2003", "Foster 2003"],
     full: "Foster TP, Alvarez X, Kousoulas KG. Plasma membrane topology of syncytial domains of herpes simplex virus type 1 glycoprotein K (gK): the UL20 protein enables cell surface localization of gK but not gK-mediated cell-to-cell fusion. J Virol. 2003;77:499–510.",
     doi: "10.1128/jvi.77.1.499-510.2003",
   },
-  {
+    {
     id: "foster-baines-2004",
     patterns: ["Foster, Melancon, Baines & Kousoulas 2004"],
     full: "Foster TP, Melancon JM, Baines JD, Kousoulas KG. The herpes simplex virus type 1 UL20 protein modulates membrane fusion events during cytoplasmic virion morphogenesis and virus-induced cell fusion. J Virol. 2004;78:5347–5357.",
     doi: "10.1128/jvi.78.10.5347-5357.2004",
   },
-  {
+    {
     id: "melancon-2004",
     patterns: ["Melancon, Foster & Kousoulas 2004", "Melancon et al. 2004", "Melancon 2004"],
     full: "Melancon JM, Foster TP, Kousoulas KG. Genetic analysis of the herpes simplex virus type 1 UL20 protein domains involved in cytoplasmic virion envelopment and virus-induced cell fusion. J Virol. 2004;78:7329–7343.",
     doi: "10.1128/jvi.78.14.7329-7343.2004",
   },
-  {
+    {
     id: "avitabile-2004",
     patterns: ["Avitabile et al. 2004", "Avitabile 2004"],
     full: "Avitabile E, Lombardi G, Gianni T, Capri M, Campadelli-Fiume G. Coexpression of UL20p and gK inhibits cell-cell fusion mediated by herpes simplex virus glycoproteins gD, gH-gL, and wild-type gB or an endocytosis-defective gB mutant and downmodulates their cell surface expression. J Virol. 2004;78:8015–8025.",
     doi: "10.1128/jvi.78.15.8015-8025.2004",
   },
-  {
+    {
     id: "foster-olivier-2004",
-    patterns: ["Foster, Melancon, Olivier & Kousoulas 2004"],
+    patterns: ["Foster, Melancon, Olivier & Kousoulas 2004", "Foster, Melancon & Kousoulas 2004"],
     full: "Foster TP, Melancon JM, Olivier TL, Kousoulas KG. Herpes simplex virus type 1 glycoprotein K and the UL20 protein are interdependent for intracellular trafficking and trans-Golgi network localization. J Virol. 2004;78:13262–13277.",
     doi: "10.1128/jvi.78.23.13262-13277.2004",
   },
-  {
+    {
     id: "melancon-2007",
     patterns: ["Melancon, Fulmer & Kousoulas 2007", "Melancon et al. 2007", "Melancon 2007"],
     full: "Melancon JM, Fulmer PA, Kousoulas KG. The herpes simplex virus UL20 protein functions in glycoprotein K (gK) intracellular transport and virus-induced cell fusion are independent of UL20 functions in cytoplasmic virion envelopment. Virol J. 2007;4:120.",
     doi: "10.1186/1743-422x-4-120",
   },
-  {
+    {
     id: "foster-2008",
     patterns: ["Foster, Chouljenko & Kousoulas 2008", "Foster et al. 2008", "Foster 2008"],
     full: "Foster TP, Chouljenko VN, Kousoulas KG. Functional and physical interactions of the herpes simplex virus type 1 UL20 membrane protein with glycoprotein K. J Virol. 2008;82:6310–6323.",
     doi: "10.1128/jvi.00147-08",
   },
-  {
+    {
     id: "loret-2008",
     patterns: ["Loret, Guay & Lippé 2008", "Loret, Guay & Lippe 2008", "Loret et al. 2008", "Loret 2008"],
     full: "Loret S, Guay G, Lippé R. Comprehensive characterization of extracellular herpes simplex virus type 1 virions. J Virol. 2008;82:8605–8618.",
     doi: "10.1128/jvi.00904-08",
   },
-  {
+    {
     id: "chouljenko-2010",
     patterns: ["Chouljenko et al. 2010", "Chouljenko 2010"],
     full: "Chouljenko VN, Iyer AV, Chowdhury S, Kim J, Kousoulas KG. The herpes simplex virus type 1 UL20 protein and the amino terminus of glycoprotein K (gK) physically interact with glycoprotein B. J Virol. 2010;84:8596–8606.",
     doi: "10.1128/jvi.00298-10",
   },
-  {
+    {
     id: "maclean-1991",
     patterns: ["MacLean, Efstathiou, Elliott, Jamieson & McGeoch 1991", "MacLean et al. 1991", "MacLean 1991"],
     full: "MacLean CA, Efstathiou S, Elliott ML, Jamieson FE, McGeoch DJ. Investigation of herpes simplex virus type 1 genes encoding multiply inserted membrane proteins. J Gen Virol. 1991;72:897–906.",
     doi: "10.1099/0022-1317-72-4-897",
   },
-  {
+    {
     id: "davis-poynter-1994",
     patterns: ["Davis-Poynter, Bell, Minson & Browne 1994", "Davis-Poynter et al. 1994", "Davis-Poynter 1994"],
     full: "Davis-Poynter N, Bell S, Minson T, Browne H. Analysis of the contributions of herpes simplex virus type 1 membrane proteins to the induction of cell-cell fusion. J Virol. 1994;68:7586–7590.",
     doi: "10.1128/jvi.68.11.7586-7590.1994",
   },
-  {
+    {
     id: "carter-1996",
     patterns: ["Carter, Ward & Roizman 1996", "Carter et al. 1996", "Carter 1996"],
     full: "Carter KL, Ward PL, Roizman B. Characterization of the products of the UL43 gene of herpes simplex virus 1: potential implications for regulation of gene expression by antisense transcription. J Virol. 1996;70:7663–7668.",
     doi: "10.1128/jvi.70.11.7663-7668.1996",
   },
-  {
+    {
     id: "deng-2022",
     patterns: ["Deng et al. 2022", "Deng 2022"],
     full: "Deng J, Zhong Z, Geng C, Dai Z, Zheng W, Li Z, Yan Z, Yang J, Deng W, Tan W, Sun H, Li S. Herpes simplex type 1 UL43 multiple membrane-spanning protein increases energy metabolism in host cells through interacting with ARL2. Cells. 2022;11:3594.",
     doi: "10.3390/cells11223594",
   },
-  {
+    {
     id: "visalli-brandt-1991",
     patterns: ["Visalli & Brandt 1991", "Visalli and Brandt 1991"],
     full: "Visalli RJ, Brandt CR. The HSV-1 UL45 gene product is not required for growth in Vero cells. Virology. 1991;185:419–423.",
     doi: "10.1016/0042-6822(91)90790-i",
   },
-  {
+    {
     id: "visalli-brandt-1993",
     patterns: ["Visalli & Brandt 1993", "Visalli and Brandt 1993"],
     full: "Visalli RJ, Brandt CR. The HSV-1 UL45 18 kDa gene product is a true late protein and a component of the virion. Virus Res. 1993;29:167–178.",
     doi: "10.1016/0168-1702(93)90057-t",
   },
-  {
+    {
     id: "haanes-1994",
     patterns: ["Haanes, Nelson, Soule & Goodman 1994", "Haanes et al. 1994", "Haanes 1994"],
     full: "Haanes EJ, Nelson CM, Soule CL, Goodman JL. The UL45 gene product is required for herpes simplex virus type 1 glycoprotein B-induced fusion. J Virol. 1994;68:5825–5834.",
     doi: "10.1128/jvi.68.9.5825-5834.1994",
   },
-  {
+    {
     id: "cockrell-1998",
     patterns: ["Cockrell & Muggeridge 1998", "Cockrell and Muggeridge 1998", "Cockrell 1998"],
     full: "Cockrell AS, Muggeridge MI. Herpes simplex virus 2 UL45 is a type II membrane protein. J Virol. 1998;72:4430–4433.",
     doi: "10.1128/jvi.72.5.4430-4433.1998",
   },
-  {
+    {
     id: "visalli-brandt-2002",
     patterns: ["Visalli & Brandt 2002", "Visalli and Brandt 2002"],
     full: "Visalli RJ, Brandt CR. Mutation of the herpes simplex virus 1 KOS UL45 gene reveals dose dependent effects on central nervous system growth. Arch Virol. 2002;147:519–532.",
     doi: "10.1007/s007050200004",
   },
-  {
+    {
     id: "wyrwicz-2008",
     patterns: ["Wyrwicz, Ginalski & Rychlewski 2008", "Wyrwicz et al. 2008", "Wyrwicz 2008"],
     full: "Wyrwicz LS, Ginalski K, Rychlewski L. HSV-1 UL45 encodes a carbohydrate binding C-type lectin protein. Cell Cycle. 2008;7:269–271.",
     doi: "10.4161/cc.7.2.5324",
   },
-  {
+    {
     id: "visalli-visalli-2026",
     patterns: ["Visalli & Visalli 2026", "Visalli and Visalli 2026", "Visalli & Visalli 2027", "Visalli 2026"],
     full: "Visalli RJ, Visalli MA. Revisiting the function of the HSV-1 UL45 protein. Virology. 2027;625:111079.",
     doi: "10.1016/j.virol.2026.111079",
   },
-  {
+    {
     id: "rosen-wolff-1991",
     patterns: ["Rösen-Wolff et al. 1991", "Rosen-Wolff et al. 1991", "Rösen-Wolff 1991"],
     full: "Rösen-Wolff A, Lamadé W, Berkowitz C, Becker Y, Darai G. Elimination of UL56 gene by insertion of LacZ cassette between nucleotide position 116030 to 121753 of the herpes simplex virus type 1 genome abrogates intraperitoneal pathogenicity in tree shrews and mice. Virus Res. 1991;20:205–221.",
     doi: "10.1016/0168-1702(91)90076-8",
   },
-  {
+    {
     id: "berkowitz-1994",
     patterns: ["Berkowitz et al. 1994", "Berkowitz 1994"],
     full: "Berkowitz C, Moyal M, Rösen-Wolff A, Darai G, Becker Y. Herpes simplex virus type 1 (HSV-1) UL56 gene is involved in viral intraperitoneal pathogenicity to immunocompetent mice. Arch Virol. 1994;134:73–83.",
     doi: "10.1007/bf01379108",
   },
-  {
+    {
     id: "nash-spivack-1994",
     patterns: ["Nash & Spivack 1994", "Nash and Spivack 1994", "Nash 1994"],
     full: "Nash TC, Spivack JG. The UL55 and UL56 genes of herpes simplex virus type 1 are not required for viral replication, intraperitoneal virulence, or establishment of latency in mice. Virology. 1994;204:794–798.",
     doi: "10.1006/viro.1994.1595",
   },
-  {
+    {
     id: "kehm-1994",
-    patterns: ["Kehm, Lorentzen, Rösen-Wolff & Darai 1994", "Kehm et al. 1994"],
+    patterns: ["Kehm et al. 1994/1998", "Kehm, Lorentzen, Rösen-Wolff & Darai 1994", "Kehm et al. 1994"],
     full: "Kehm R, Lorentzen E, Rösen-Wolff A, Darai G. In vitro expression of UL56 gene of herpes simplex virus type 1; detection of UL56 gene product in infected cells and in virions. Virus Res. 1994;33:55–66.",
     doi: "10.1016/0168-1702(94)90017-5",
   },
-  {
+    {
     id: "kehm-1996",
-    patterns: ["Kehm, Rösen-Wolff & Darai 1996", "Kehm et al. 1996"],
+    patterns: ["Kehm 1996", "Kehm, Rösen-Wolff & Darai 1996", "Kehm et al. 1996"],
     full: "Kehm R, Rösen-Wolff A, Darai G. Restitution of the UL56 gene expression of HSV-1 HFEM led to restoration of virulent phenotype; deletion of the amino acids 217 to 234 of the UL56 protein abrogates the virulent phenotype. Virus Res. 1996;40:17–31.",
     doi: "10.1016/0168-1702(96)80248-6",
   },
-  {
+    {
     id: "kehm-1998",
     patterns: ["Kehm, Gelderblom & Darai 1998", "Kehm et al. 1998"],
     full: "Kehm R, Gelderblom HR, Darai G. Identification of the UL56 protein of herpes simplex virus type 1 within the virion by immuno electron microscopy. Virus Genes. 1998;17:49–53.",
     doi: "10.1023/a:1008053017716",
   },
-  {
+    {
     id: "koshizuka-2002",
     patterns: ["Koshizuka et al. 2002", "Koshizuka 2002"],
     full: "Koshizuka T, Goshima F, Takakuwa H, Nozawa N, Daikoku T, Koiwai O, Nishiyama Y. Identification and characterization of the UL56 gene product of herpes simplex virus type 2. J Virol. 2002;76:6718–6728.",
     doi: "10.1128/JVI.76.13.6718-6728.2002",
   },
-  {
+    {
     id: "ushijima-2008",
     patterns: ["Ushijima et al. 2008", "Ushijima 2008"],
     full: "Ushijima Y, Koshizuka T, Goshima F, Kimura H, Nishiyama Y. Herpes simplex virus type 2 UL56 interacts with the ubiquitin ligase Nedd4 and increases its ubiquitination. J Virol. 2008;82:5220–5233.",
     doi: "10.1128/jvi.02515-07",
   },
-  {
+    {
     id: "ushijima-2010",
     patterns: ["Ushijima et al. 2010", "Ushijima 2010"],
     full: "Ushijima Y, Luo C, Kamakura M, Goshima F, Kimura H, Nishiyama Y. Herpes simplex virus UL56 interacts with and regulates the Nedd4-family ubiquitin ligase Itch. Virol J. 2010;7:179.",
     doi: "10.1186/1743-422X-7-179",
   },
-  {
+    {
     id: "koshizuka-2018",
     patterns: ["Koshizuka, Kobayashi, Ishioka & Suzutani 2018", "Koshizuka et al. 2018", "Koshizuka 2018"],
     full: "Koshizuka T, Kobayashi T, Ishioka K, Suzutani T. Herpesviruses possess conserved proteins for interaction with Nedd4 family ubiquitin E3 ligases. Sci Rep. 2018;8:4447.",
     doi: "10.1038/s41598-018-22682-2",
   },
-  {
+    {
     id: "soh-2020",
     patterns: ["Soh et al. 2020", "Soh 2020"],
     full: "Soh TK, Davies CT, Muenzner J, Hunter LM, Barrow HG, Connor V, Bouton CR, Smith C, Emmott E, Antrobus R, Graham SC, Weekes MP, Crump CM. Temporal proteomic analysis of herpes simplex virus 1 infection reveals cell-surface remodeling via pUL56-mediated GOPC degradation. Cell Rep. 2020;33:108235.",
     doi: "10.1016/j.celrep.2020.108235",
   },
-  {
+    {
     id: "georgopoulou-1993",
-    patterns: ["Georgopoulou, Michaelidou, Roizman & Mavromara-Nazos 1993", "Georgopoulou et al. 1993"],
+    patterns: ["Georgopoulou 1993/1995", "Georgopoulou 1993", "Georgopoulou, Michaelidou, Roizman & Mavromara-Nazos 1993", "Georgopoulou et al. 1993"],
     full: "Georgopoulou U, Michaelidou A, Roizman B, Mavromara-Nazos P. Identification of a new transcriptional unit that yields a gene product within the unique sequences of the short component of the herpes simplex virus 1 genome. J Virol. 1993;67:3961–3968.",
     doi: "10.1128/jvi.67.7.3961-3968.1993",
   },
-  {
+    {
     id: "georgopoulou-1995",
     patterns: ["Georgopoulou et al. 1995", "Georgopoulou 1995"],
     full: "Georgopoulou U, Kakkanas A, Miriagou V, Michaelidou A, Mavromara P. Characterization of the US8.5 protein of herpes simplex virus. Arch Virol. 1995;140:2227–2241.",
     doi: "10.1007/bf01323242",
   },
-  {
+    {
     id: "sciortino-2001",
-    patterns: ["Sciortino, Suzuki, Taddeo & Roizman 2001", "Sciortino et al. 2001"],
+    patterns: ["Sciortino et al. 2001/2002", "Sciortino, Suzuki, Taddeo & Roizman 2001", "Sciortino et al. 2001"],
     full: "Sciortino MT, Suzuki M, Taddeo B, Roizman B. RNAs extracted from herpes simplex virus 1 virions: apparent selectivity of viral but not cellular RNAs packaged in virions. J Virol. 2001;75:8105–8116.",
     doi: "10.1128/jvi.75.17.8105-8116.2001",
   },
-  {
+    {
     id: "sciortino-2002",
     patterns: ["Sciortino et al. 2002"],
     full: "Sciortino MT, Taddeo B, Poon APW, Mastino A, Roizman B. Of the three tegument proteins that package mRNA in herpes simplex virions, one (VP22) transports the mRNA to uninfected cells for expression prior to viral infection. Proc Natl Acad Sci U S A. 2002;99:8318–8323.",
     doi: "10.1073/pnas.122231699",
   },
-  {
+    {
     id: "davison-2010",
     patterns: ["Davison 2010"],
     full: "Davison AJ. Herpesvirus systematics. Vet Microbiol. 2010;143:52–69.",
     doi: "10.1016/j.vetmic.2010.02.014",
   },
-  {
+    {
     id: "polcicova-2005",
     patterns: ["Polcicova et al. 2005", "Polcicova 2005", "Polcicova/Snyder"],
     full: "Polcicova K, Biswas PS, Banerjee K, Wisner TW, Rouse BT, Johnson DC. Herpes keratitis in the absence of anterograde transport of virus from sensory ganglia to the cornea. Proc Natl Acad Sci U S A. 2005;102:11462–11467.",
     doi: "10.1073/pnas.0503230102",
   },
-  {
+    {
     id: "lavail-2007",
     patterns: ["LaVail et al. 2007", "LaVail 2007"],
     full: "LaVail J, Tauscher A, Sucher A, Harrabi O, Brandimarti R. Viral regulation of the long distance axonal transport of herpes simplex virus nucleocapsid. Neuroscience. 2007;146:974–985.",
     doi: "10.1016/j.neuroscience.2007.02.010",
   },
-  {
+    {
     id: "snyder-2008",
     patterns: ["Snyder, Polcicova & Johnson 2008", "Snyder et al. 2008", "Snyder 2008"],
     full: "Snyder A, Polcicova K, Johnson DC. Herpes simplex virus gE/gI and US9 proteins promote transport of both capsids and virion glycoproteins in neuronal axons. J Virol. 2008;82:10613–10624.",
     doi: "10.1128/jvi.01241-08",
   },
-  {
+    {
     id: "lyman-2009",
     patterns: ["Lyman, Kemp, Taylor & Enquist 2009", "Lyman et al. 2009", "Lyman 2009"],
     full: "Lyman MG, Kemp CD, Taylor MP, Enquist LW. Comparison of the pseudorabies virus Us9 protein with homologs from other veterinary and human alphaherpesviruses. J Virol. 2009;83:6978–6986.",
     doi: "10.1128/jvi.00598-09",
   },
-  {
+    {
     id: "mcgraw-2009",
     patterns: ["McGraw, Awasthi, Wojcechowskyj & Friedman 2009", "McGraw et al. 2009", "McGraw 2009"],
     full: "McGraw HM, Awasthi S, Wojcechowskyj JA, Friedman HM. Anterograde spread of herpes simplex virus type 1 requires glycoprotein E and glycoprotein I but not Us9. J Virol. 2009;83:8315–8326.",
     doi: "10.1128/jvi.00633-09",
   },
-  {
+    {
     id: "pedrazzi-2014",
     patterns: ["Pedrazzi, Nash, Meucci & Brandimarti 2014", "Pedrazzi et al. 2014", "Pedrazzi 2014"],
     full: "Pedrazzi M, Nash B, Meucci O, Brandimarti R. Molecular features contributing to virus-independent intracellular localization and dynamic behavior of the herpesvirus transport protein US9. PLoS One. 2014;9:e104634.",
     doi: "10.1371/journal.pone.0104634",
   },
-  {
+    {
     id: "brideau-2000",
     patterns: ["Brideau, Eldridge & Enquist 2000", "Brideau et al. 2000", "Brideau 2000"],
     full: "Brideau AD, Eldridge MG, Enquist LW. Directional transneuronal infection by pseudorabies virus is dependent on an acidic internalization motif in the Us9 cytoplasmic tail. J Virol. 2000;74:4549–4561.",
     doi: "10.1128/jvi.74.10.4549-4561.2000",
   },
-  {
+    {
     id: "alexa-et-al-2022",
     patterns: ["Alexa et al. 2022", "Alexa 2022"],
     full: "Alexa et al. 2022. A non-catalytic herpesviral protein reconfigures ERK-RSK signaling by targeting kinase docking systems in the host. Nat Commun 13:472.",
     doi: "10.1038/s41467-022-28109-x",
   },
-  {
+    {
     id: "alzhanova-et-al-2021",
     patterns: ["Alzhanova et al. 2021", "Alzhanova 2021"],
     full: "Alzhanova et al. 2021. The ORF45 protein of Kaposi sarcoma-associated herpesvirus is an inhibitor of p53 signaling during viral reactivation. J Virol 95:e01459-21.",
     doi: "10.1128/jvi.01459-21",
   },
-  {
+    {
     id: "baresova-et-al-2012",
     patterns: ["Baresova et al. 2012", "Baresova 2012"],
     full: "Baresova et al. 2012. Kaposi sarcoma-associated herpesvirus vIRF-3 protein binds to F-box of Skp2 protein and acts as a regulator of c-Myc protein function and stability. J Biol Chem 287:16199–16208.",
     doi: "10.1074/jbc.m111.335216",
   },
-  {
+    {
     id: "cheng-et-al-2001",
     patterns: ["Cheng et al. 2001", "Cheng 2001"],
     full: "Cheng et al. 2001. AlaArg motif in the carboxyl terminus of the γ134.5 protein of herpes simplex virus type 1 is required for the formation of a high-molecular-weight complex that dephosphorylates eIF-2α. J Virol 75:3666–3674.",
     doi: "10.1128/jvi.75.8.3666-3674.2001",
   },
-  {
+    {
     id: "frueh-et-al-1995",
     patterns: ["Frueh et al. 1995", "Frueh 1995"],
     full: "Frueh et al. 1995. A viral inhibitor of peptide transporters for antigen presentation. Nature 375:415–418.",
     doi: "10.1038/375415a0",
   },
-  {
+    {
     id: "he-gross-roizman-1998",
     patterns: ["He, Gross & Roizman 1998", "He et al. 1998", "He 1998"],
     full: "He, Gross & Roizman 1998. The γ134.5 protein of herpes simplex virus 1 has the structural and functional attributes of a protein phosphatase 1 regulatory subunit and is present in a high molecular weight complex with the enzyme in infected cells. J Biol Chem 273:20737–20743.",
     doi: "10.1074/jbc.273.33.20737",
   },
-  {
+    {
     id: "horst-et-al-2009",
     patterns: ["Horst et al. 2009", "Horst 2009"],
     full: "Horst et al. 2009. Specific targeting of the EBV lytic phase protein BNLF2a to the transporter associated with antigen processing results in impairment of HLA class I-restricted antigen presentation. J Immunol 182:2313–2324.",
     doi: "10.4049/jimmunol.0803218",
   },
-  {
+    {
     id: "horst-et-al-2011",
     patterns: ["Horst et al. 2011", "Horst 2011"],
     full: "Horst et al. 2011. EBV protein BNLF2a exploits host tail-anchored protein integration machinery to inhibit TAP. J Immunol 186:3594–3605.",
     doi: "10.4049/jimmunol.1002656",
   },
-  {
+    {
     id: "kliche-et-al-2001",
     patterns: ["Kliche et al. 2001", "Kliche 2001"],
     full: "Kliche et al. 2001. Signaling by human herpesvirus 8 kaposin A through direct membrane recruitment of cytohesin-1. Mol Cell 7:833–843.",
     doi: "10.1016/s1097-2765(01)00227-1",
   },
-  {
+    {
     id: "li-et-al-2011",
     patterns: ["Li et al. 2011", "Li 2011"],
     full: "Li et al. 2011. ICP34.5 protein of herpes simplex virus facilitates the initiation of protein translation by bridging eukaryotic initiation factor 2α (eIF2α) and protein phosphatase 1. J Biol Chem 286:24785–24792.",
     doi: "10.1074/jbc.m111.232439",
   },
-  {
+    {
     id: "liang-et-al-2012",
     patterns: ["Liang et al. 2012", "Liang 2012"],
     full: "Liang et al. 2012. ORF45 of Kaposi's sarcoma-associated herpesvirus inhibits phosphorylation of interferon regulatory factor 7 by IKKε and TBK1 as an alternative substrate. J Virol 86:10162–10172.",
     doi: "10.1128/jvi.05224-11",
   },
-  {
+    {
     id: "neumann-et-al-1997",
     patterns: ["Neumann et al. 1997", "Neumann 1997"],
     full: "Neumann et al. 1997. The active domain of the herpes simplex virus protein ICP47: a potent inhibitor of the transporter associated with antigen processing. J Mol Biol 272:484–492.",
     doi: "10.1006/jmbi.1997.1282",
   },
-  {
+    {
     id: "page-et-al-2010",
     patterns: ["Page et al. 2010", "Page 2010"],
     full: "Page et al. 2010. The virion host shutoff endonuclease (UL41) of herpes simplex virus interacts with the cellular cap-binding complex eIF4F. J Virol 84:6886–6890.",
     doi: "10.1128/jvi.00166-10",
   },
-  {
+    {
     id: "roller-roizman-1996",
     patterns: ["Roller & Roizman 1996", "Roller et al. 1996", "Roller 1996"],
     full: "Roller & Roizman 1996. Structure and function in the herpes simplex virus 1 RNA-binding protein US11: mapping of the domain required for ribosomal and nucleolar association and RNA binding. J Virol 70:2842–2851.",
     doi: "10.1128/jvi.70.5.2842-2851.1996",
   },
-  {
+    {
     id: "sanchez-et-al-2002",
-    patterns: ["Sanchez et al. 2002", "Sanchez 2002"],
+    patterns: ["Sanchez, Coscoy & Ganem 2002", "Sanchez et al. 2002", "Sanchez 2002"],
     full: "Sanchez et al. 2002. Functional organization of MIR2, a novel viral regulator of selective endocytosis. J Biol Chem 277:6124–6130.",
     doi: "10.1074/jbc.m110265200",
   },
-  {
+    {
     id: "sozzani-et-al-1998",
     patterns: ["Sozzani et al. 1998", "Sozzani 1998"],
     full: "Sozzani et al. 1998. The viral chemokine macrophage inflammatory protein-II is a selective Th2 chemoattractant. Blood 92:4036–4039.",
     doi: "10.1182/blood.v92.11.4036",
   },
-  {
+    {
     id: "spiller-et-al-2006",
     patterns: ["Spiller et al. 2006", "Spiller 2006"],
     full: "Spiller et al. 2006. Dissecting the regions of virion-associated Kaposi's sarcoma-associated herpesvirus complement control protein required for complement regulation and cell binding. J Virol 80:4068–4078.",
     doi: "10.1128/jvi.80.8.4068-4078.2006",
   },
-  {
+    {
     id: "zeidler-et-al-1997",
     patterns: ["Zeidler et al. 1997", "Zeidler 1997"],
     full: "Zeidler et al. 1997. Downregulation of TAP1 in B lymphocytes by cellular and Epstein-Barr virus-encoded interleukin-10. Blood 90:2390–2397.",
     doi: "10.1182/blood.v90.6.2390",
   },
-  {
+    {
     id: "bellows-et-al-2002",
     patterns: ["Bellows et al. 2002", "Bellows 2002"],
     full: "Bellows et al. 2002. Epstein-Barr virus BALF1 is a BCL-2-like antagonist of the herpesvirus antiapoptotic BCL-2 proteins. J Virol 76:2469–2479.",
     doi: "10.1128/jvi.76.5.2469-2479.2002",
   },
-  {
+    {
     id: "burysek-pitha-2001",
     patterns: ["Burysek & Pitha 2001", "Burysek et al. 2001", "Burysek 2001"],
     full: "Burysek & Pitha 2001. Latently expressed human herpesvirus 8-encoded interferon regulatory factor 2 inhibits double-stranded RNA-activated protein kinase. J Virol 75:2345–2352.",
     doi: "10.1128/jvi.75.5.2345-2352.2001",
   },
-  {
+    {
     id: "cassady-gross-2002",
     patterns: ["Cassady & Gross 2002", "Cassady et al. 2002", "Cassady 2002"],
     full: "Cassady & Gross 2002. The herpes simplex virus type 1 US11 protein interacts with protein kinase R in infected cells and requires a 30-amino-acid sequence adjacent to a kinase substrate domain. J Virol 76:2029–2035.",
     doi: "10.1128/jvi.76.5.2029-2035.2002",
   },
-  {
+    {
     id: "chavoshi-et-al-2016",
     patterns: ["Chavoshi et al. 2016", "Chavoshi 2016"],
     full: "Chavoshi et al. 2016. Identification of Kaposi sarcoma herpesvirus (KSHV) vIRF1 protein as a novel interaction partner of human deubiquitinase USP7. J Biol Chem 291:6281–6291.",
     doi: "10.1074/jbc.m115.710632",
   },
-  {
+    {
     id: "choi-et-al-2008",
     patterns: ["Choi et al. 2008", "Choi 2008"],
     full: "Choi et al. 2008. Autocrine and paracrine promotion of cell survival and virus replication by human herpesvirus 8 chemokines. J Virol 82:6501–6513.",
     doi: "10.1128/jvi.02396-07",
   },
-  {
+    {
     id: "chung-et-al-2002",
     patterns: ["Chung et al. 2002", "Chung 2002"],
     full: "Chung et al. 2002. Kaposi's sarcoma-associated herpesvirus OX2 glycoprotein activates myeloid-lineage cells to induce inflammatory cytokine production. J Virol 76:4688–4698.",
     doi: "10.1128/jvi.76.10.4688-4698.2002",
   },
-  {
+    {
     id: "coscoy-ganem-2000",
     patterns: ["Coscoy & Ganem 2000", "Coscoy et al. 2000", "Coscoy 2000"],
     full: "Coscoy & Ganem 2000. Kaposi's sarcoma-associated herpesvirus encodes two proteins that block cell surface display of MHC class I chains by enhancing their endocytosis. Proc Natl Acad Sci USA 97:8051–8056.",
     doi: "10.1073/pnas.140129797",
   },
-  {
+    {
     id: "coscoy-sanchez-ganem-2001",
-    patterns: ["Coscoy, Sanchez & Ganem 2001", "Coscoy et al. 2001", "Coscoy 2001"],
+    patterns: ["Coscoy & Ganem 2001", "Coscoy, Sanchez & Ganem 2001", "Coscoy et al. 2001", "Coscoy 2001"],
     full: "Coscoy, Sanchez & Ganem 2001. A novel class of herpesvirus-encoded membrane-bound E3 ubiquitin ligases regulates endocytosis of proteins involved in immune recognition. J Cell Biol 155:1265–1274.",
     doi: "10.1083/jcb.200111010",
   },
-  {
+    {
     id: "desbien-et-al-2009",
     patterns: ["Desbien et al. 2009", "Desbien 2009"],
     full: "Desbien et al. 2009. The Epstein-Barr virus Bcl-2 homolog, BHRF1, blocks apoptosis by binding to a limited amount of Bim. Proc Natl Acad Sci USA 106:5663–5668.",
     doi: "10.1073/pnas.0901036106",
   },
-  {
+    {
     id: "dodd-et-al-2004",
     patterns: ["Dodd et al. 2004", "Dodd 2004"],
     full: "Dodd et al. 2004. Solution structure of the Kaposi's sarcoma-associated herpesvirus K3 N-terminal domain. J Biol Chem 279:53840–53847.",
     doi: "10.1074/jbc.m409662200",
   },
-  {
+    {
     id: "elegheert-et-al-2012",
     patterns: ["Elegheert et al. 2012", "Elegheert 2012"],
     full: "Elegheert et al. 2012. Allosteric competitive inactivation of hematopoietic CSF-1 signaling by the viral decoy receptor BARF1. Nat Struct Mol Biol 19:938–947.",
     doi: "10.1038/nsmb.2367",
   },
-  {
+    {
     id: "endres-et-al-1999",
     patterns: ["Endres et al. 1999", "Endres 1999"],
     full: "Endres et al. 1999. The Kaposi's sarcoma-related herpesvirus (KSHV)-encoded chemokine vMIP-I is a specific agonist for the CC chemokine receptor CCR8. J Exp Med 189:1993–1998.",
     doi: "10.1084/jem.189.12.1993",
   },
-  {
+    {
     id: "everly-feng-mian-read-2002",
     patterns: ["Everly, Feng, Mian & Read 2002", "Everly et al. 2002", "Everly 2002"],
     full: "Everly, Feng, Mian & Read 2002. mRNA degradation by the virion host shutoff (Vhs) protein of herpes simplex virus: genetic and biochemical evidence that Vhs is a nuclease. J Virol 76:8560–8571.",
     doi: "10.1128/jvi.76.17.8560-8571.2002",
   },
-  {
+    {
     id: "fares-et-al-2019",
     patterns: ["Fares et al. 2019", "Fares 2019"],
     full: "Fares et al. 2019. Distinct roles of extracellular domains in the Epstein-Barr virus-encoded BILF1 receptor for signaling and major histocompatibility complex class I downregulation. mBio 10:e01707-18.",
     doi: "10.1128/mbio.01707-18",
   },
-  {
+    {
     id: "feng-et-al-2002",
     patterns: ["Feng et al. 2002", "Feng 2002"],
     full: "Feng et al. 2002. Kaposi's sarcoma-associated herpesvirus mitochondrial K7 protein targets a cellular calcium-modulating cyclophilin ligand to modulate intracellular calcium concentration and inhibit apoptosis. J Virol 76:11491–11504.",
     doi: "10.1128/jvi.76.22.11491-11504.2002",
   },
-  {
+    {
     id: "feng-et-al-2008",
     patterns: ["Feng et al. 2008", "Feng 2008"],
     full: "Feng et al. 2008. Kaposi's sarcoma-associated herpesvirus K7 induces viral G protein-coupled receptor degradation and reduces its tumorigenicity. PLoS Pathog 4:e1000157.",
     doi: "10.1371/journal.ppat.1000157",
   },
-  {
+    {
     id: "fernandez-et-al-2000",
     patterns: ["Fernandez et al. 2000", "Fernandez 2000"],
     full: "Fernandez et al. 2000. Comparison of the structure of vMIP-II with eotaxin-1, RANTES, and MCP-3 suggests a unique mechanism for CCR3 activation. Biochemistry 39:12837–12844.",
     doi: "10.1021/bi001166f",
   },
-  {
+    {
     id: "forte-et-al-2015",
     patterns: ["Forte et al. 2015", "Forte 2015"],
     full: "Forte et al. 2015. MicroRNA-mediated transformation by the Kaposi's sarcoma-associated herpesvirus kaposin locus. J Virol 89:2333–2341.",
     doi: "10.1128/jvi.03317-14",
   },
-  {
+    {
     id: "goshima-et-al-2001",
     patterns: ["Goshima et al. 2001", "Goshima 2001"],
     full: "Goshima et al. 2001. The US2 gene product of herpes simplex virus type 2 interacts with cytokeratin 18. Arch Virol 146:2201–2209.",
     doi: "10.1007/s007050170030",
   },
-  {
+    {
     id: "griffin-et-al-2013",
     patterns: ["Griffin et al. 2013", "Griffin 2013"],
     full: "Griffin et al. 2013. EBV BILF1 evolved to downregulate cell surface display of a wide range of HLA class I molecules through their cytoplasmic tail. J Immunol 190:1672–1684.",
     doi: "10.4049/jimmunol.1102462",
   },
-  {
+    {
     id: "hew-et-al-2013",
     patterns: ["Hew et al. 2013", "Hew 2013"],
     full: "Hew et al. 2013. The crystal structure of the DNA-binding domain of vIRF-1 from the oncogenic KSHV reveals a conserved fold for DNA binding and reinforces its role as a transcription factor. Nucleic Acids Res 41:4295–4306.",
     doi: "10.1093/nar/gkt082",
   },
-  {
+    {
     id: "hill-et-al-1995",
     patterns: ["Hill et al. 1995", "Hill 1995"],
     full: "Hill et al. 1995. Herpes simplex virus turns off the TAP to evade host immunity. Nature 375:411–415.",
     doi: "10.1038/375411a0",
   },
-  {
+    {
     id: "hislop-et-al-2007",
     patterns: ["Hislop et al. 2007", "Hislop 2007"],
     full: "Hislop et al. 2007. A CD8+ T cell immune evasion protein specific to Epstein-Barr virus and its close relatives in Old World primates. J Exp Med 204:1863–1873.",
     doi: "10.1084/jem.20070256",
   },
-  {
+    {
     id: "hu-et-al-2016",
     patterns: ["Hu et al. 2016", "Hu 2016"],
     full: "Hu et al. 2016. Genome-wide mapping of the binding sites and structural analysis of Kaposi's sarcoma-associated herpesvirus viral interferon regulatory factor 2 reveal that it is a DNA-binding transcription factor. J Virol 90:1158–1168.",
     doi: "10.1128/jvi.01392-15",
   },
-  {
+    {
     id: "huang-et-al-2003",
     patterns: ["Huang et al. 2003", "Huang 2003"],
     full: "Huang et al. 2003. Solution structure of the BHRF1 protein from Epstein-Barr virus, a homolog of human Bcl-2. J Mol Biol 332:1123–1130.",
     doi: "10.1016/j.jmb.2003.08.007",
   },
-  {
+    {
     id: "hwang-et-al-2017",
     patterns: ["Hwang et al. 2017", "Hwang 2017"],
     full: "Hwang et al. 2017. KSHV-encoded viral interferon regulatory factor 4 (vIRF4) interacts with IRF7 and inhibits interferon alpha production. Biochem Biophys Res Commun 486:700–705.",
     doi: "10.1016/j.bbrc.2017.03.101",
   },
-  {
+    {
     id: "kato-et-al-2005",
     patterns: ["Kato et al. 2005", "Kato 2005"],
     full: "Kato et al. 2005. Identification of proteins phosphorylated directly by the Us3 protein kinase encoded by herpes simplex virus 1. J Virol 79:9325–9331.",
     doi: "10.1128/jvi.79.14.9325-9331.2005",
   },
-  {
+    {
     id: "kvansakul-et-al-2010",
     patterns: ["Kvansakul et al. 2010", "Kvansakul 2010"],
     full: "Kvansakul et al. 2010. Structural basis for apoptosis inhibition by Epstein-Barr virus BHRF1. PLoS Pathog 6:e1001236.",
     doi: "10.1371/journal.ppat.1001236",
   },
-  {
+    {
     id: "lee-et-al-2009",
     patterns: ["Lee et al. 2009", "Lee 2009"],
     full: "Lee et al. 2009. Kaposi's sarcoma-associated herpesvirus viral interferon regulatory factor 4 targets MDM2 to deregulate the p53 tumor suppressor pathway. J Virol 83:6739–6747.",
     doi: "10.1128/jvi.02353-08",
   },
-  {
+    {
     id: "lee-et-al-2011",
     patterns: ["Lee et al. 2011", "Lee 2011"],
     full: "Lee et al. 2011. Bilateral inhibition of HAUSP deubiquitinase by a viral interferon regulatory factor protein. Nat Struct Mol Biol 18:1336–1344.",
     doi: "10.1038/nsmb.2142",
   },
-  {
+    {
     id: "leopardi-van-sant-roizman-1997",
     patterns: ["Leopardi, Van Sant & Roizman 1997", "Leopardi et al. 1997", "Leopardi 1997"],
     full: "Leopardi, Van Sant & Roizman 1997. The herpes simplex virus 1 protein kinase US3 is required for protection from apoptosis induced by the virus. Proc Natl Acad Sci USA 94:7891–7896.",
     doi: "10.1073/pnas.94.15.7891",
   },
-  {
+    {
     id: "li-et-al-2006",
     patterns: ["Li et al. 2006", "Li 2006"],
     full: "Li et al. 2006. Human cellular protein VRK2 interacts specifically with Epstein-Barr virus BHRF1, a homologue of Bcl-2, and enhances cell survival. J Gen Virol 87:2869–2878.",
     doi: "10.1099/vir.0.81953-0",
   },
-  {
+    {
     id: "li-et-al-2009",
     patterns: ["Li et al. 2009", "Li 2009"],
     full: "Li et al. 2009. Identification of the nuclear export and adjacent nuclear localization signals for ORF45 of Kaposi's sarcoma-associated herpesvirus. J Virol 83:2531–2539.",
     doi: "10.1128/jvi.02209-08",
   },
-  {
+    {
     id: "li-et-al-2019",
     patterns: ["Li et al. 2019", "Li 2019"],
     full: "Li et al. 2019. Development of an ORF45-derived peptide to inhibit the sustained RSK activation and lytic replication of Kaposi's sarcoma-associated herpesvirus. J Virol 93:e02154-18.",
     doi: "10.1128/jvi.02154-18",
   },
-  {
+    {
     id: "li-et-al-2023",
     patterns: ["Li et al. 2023", "Li 2023"],
     full: "Li et al. 2023. Anti-Epstein-Barr virus BNLF2b for mass screening for nasopharyngeal cancer. N Engl J Med 389:808–819.",
     doi: "10.1056/NEJMoa2301496",
   },
-  {
+    {
     id: "lin-et-al-2001",
     patterns: ["Lin et al. 2001", "Lin 2001"],
     full: "Lin et al. 2001. HHV-8 encoded vIRF-1 represses the interferon antiviral response by blocking IRF-3 recruitment of the CBP/p300 coactivators. Oncogene 20:800–811.",
     doi: "10.1038/sj.onc.1204163",
   },
-  {
+    {
     id: "liu-et-al-2024",
     patterns: ["Liu et al. 2024", "Liu 2024"],
     full: "Liu et al. 2024. Structural insights into KSHV-GPCR constitutive activation and CXCL1 chemokine recognition. Proc Natl Acad Sci USA 121:e2403217121.",
     doi: "10.1073/pnas.2403217121",
   },
-  {
+    {
     id: "lubyova-pitha-2000",
     patterns: ["Lubyova & Pitha 2000", "Lubyova et al. 2000", "Lubyova 2000"],
     full: "Lubyova & Pitha 2000. Characterization of a novel human herpesvirus 8-encoded protein, vIRF-3, that shows homology to viral and cellular interferon regulatory factors. J Virol 74:8194–8201.",
     doi: "10.1128/jvi.74.17.8194-8201.2000",
   },
-  {
+    {
     id: "l-ttichau-et-al-2007",
     patterns: ["Lüttichau et al. 2007", "Lüttichau 2007"],
     full: "Lüttichau et al. 2007. Kaposi sarcoma-associated herpes virus targets the lymphotactin receptor with both a broad spectrum antagonist vCCL2 and a highly selective and potent agonist vCCL3. J Biol Chem 282:17794–17805.",
     doi: "10.1074/jbc.m702001200",
   },
-  {
+    {
     id: "marshall-et-al-1999",
     patterns: ["Marshall et al. 1999", "Marshall 1999"],
     full: "Marshall et al. 1999. Epstein-Barr virus encodes a novel homolog of the bcl-2 oncogene that inhibits apoptosis and associates with Bax and Bak. J Virol 73:5181–5185.",
     doi: "10.1128/jvi.73.6.5181-5185.1999",
   },
-  {
+    {
     id: "muralidhar-et-al-1998",
     patterns: ["Muralidhar et al. 1998", "Muralidhar 1998"],
     full: "Muralidhar et al. 1998. Identification of kaposin (open reading frame K12) as a human herpesvirus 8 (Kaposi's sarcoma-associated herpesvirus) transforming gene. J Virol 72:4980–4988.",
     doi: "10.1128/jvi.72.6.4980-4988.1998",
   },
-  {
+    {
     id: "mutocheluh-et-al-2011",
     patterns: ["Mutocheluh et al. 2011", "Mutocheluh 2011"],
     full: "Mutocheluh et al. 2011. Kaposi's sarcoma-associated herpesvirus viral interferon regulatory factor-2 inhibits type 1 interferon signalling by targeting interferon regulatory factor 3. J Gen Virol 92:2394–2398.",
     doi: "10.1099/vir.0.034322-0",
   },
-  {
+    {
     id: "orvedahl-et-al-2007",
     patterns: ["Orvedahl et al. 2007", "Orvedahl 2007"],
     full: "Orvedahl et al. 2007. HSV-1 ICP34.5 confers neurovirulence by targeting the Beclin 1 autophagy protein. Cell Host Microbe 1:23–35.",
     doi: "10.1016/j.chom.2006.12.001",
   },
-  {
+    {
     id: "park-et-al-2025",
     patterns: ["Park et al. 2025", "Park 2025"],
     full: "Park et al. 2025. Structural basis for ligand promiscuity and high signaling activity of Kaposi's sarcoma-associated herpesvirus-encoded GPCR. Nat Commun 16:8403.",
     doi: "10.1038/s41467-025-63457-4",
   },
-  {
+    {
     id: "pf-nder-et-al-1999",
     patterns: ["Pfänder et al. 1999", "Pfänder 1999"],
     full: "Pfänder et al. 1999. Structure of the active domain of the herpes simplex virus protein ICP47 in water/sodium dodecyl sulfate solution determined by nuclear magnetic resonance spectroscopy. Biochemistry 38:13692–13698.",
     doi: "10.1021/bi9909647",
   },
-  {
+    {
     id: "qin-et-al-2015",
     patterns: ["Qin et al. 2015", "Qin 2015"],
     full: "Qin et al. 2015. Crystal structure of the chemokine receptor CXCR4 in complex with a viral chemokine. Science 347:1117–1122.",
     doi: "10.1126/science.1261064",
   },
-  {
+    {
     id: "sagou-imai-kawaguchi-2009",
     patterns: ["Sagou, Imai & Kawaguchi 2009", "Sagou et al. 2009", "Sagou 2009"],
     full: "Sagou, Imai & Kawaguchi 2009. Regulation of the catalytic activity of herpes simplex virus 1 protein kinase Us3 by autophosphorylation and its role in pathogenesis. J Virol 83:5773–5783.",
     doi: "10.1128/jvi.00103-09",
   },
-  {
+    {
     id: "shi-et-al-2023",
     patterns: ["Shi et al. 2023", "Shi 2023"],
     full: "Shi et al. 2023. Immune evasion strategy involving propionylation by the KSHV interferon regulatory factor 1 (vIRF1). PLoS Pathog 19:e1011324.",
     doi: "10.1371/journal.ppat.1011324",
   },
-  {
+    {
     id: "spiller-et-al-2003",
-    patterns: ["Spiller et al. 2003", "Spiller 2003"],
+    patterns: ["Spiller et al. 2003/2006", "Spiller et al. 2003", "Spiller 2003"],
     full: "Spiller et al. 2003. Complement regulation by Kaposi's sarcoma-associated herpesvirus ORF4 protein. J Virol 77:592–599.",
     doi: "10.1128/jvi.77.1.592-599.2003",
   },
-  {
+    {
     id: "strockbine-et-al-1998",
     patterns: ["Strockbine et al. 1998", "Strockbine 1998"],
     full: "Strockbine et al. 1998. The Epstein-Barr virus BARF1 gene encodes a novel, soluble colony-stimulating factor-1 receptor. J Virol 72:4015–4021.",
     doi: "10.1128/jvi.72.5.4015-4021.1998",
   },
-  {
+    {
     id: "taddeo-roizman-2006",
-    patterns: ["Taddeo & Roizman 2006", "Taddeo et al. 2006", "Taddeo 2006"],
+    patterns: ["Taddeo, Zhang & Roizman 2006", "Taddeo & Roizman 2006", "Taddeo et al. 2006", "Taddeo 2006"],
     full: "Taddeo & Roizman 2006. The virion host shutoff protein (UL41) of herpes simplex virus 1 is an endoribonuclease with a substrate specificity similar to that of RNase A. J Virol 80:9341–9345.",
     doi: "10.1128/jvi.01008-06",
   },
-  {
+    {
     id: "tarbouriech-et-al-2006",
     patterns: ["Tarbouriech et al. 2006", "Tarbouriech 2006"],
     full: "Tarbouriech et al. 2006. Structure of the Epstein-Barr virus oncogene BARF1. J Mol Biol 359:667–678.",
     doi: "10.1016/j.jmb.2006.03.056",
   },
-  {
+    {
     id: "tsutsumi-et-al-2021",
     patterns: ["Tsutsumi et al. 2021", "Tsutsumi 2021"],
     full: "Tsutsumi et al. 2021. Structural basis for the constitutive activity and immunomodulatory properties of the Epstein-Barr virus-encoded G protein-coupled receptor BILF1. Immunity 54:1405–1416.",
     doi: "10.1016/j.immuni.2021.06.001",
   },
-  {
+    {
     id: "wang-et-al-2013",
-    patterns: ["Wang et al. 2013", "Wang 2013"],
+    patterns: ["Wang et al. 2013/2014", "Wang et al. 2013", "Wang 2013"],
     full: "Wang et al. 2013. Herpes simplex virus 1 serine/threonine kinase US3 hyperphosphorylates IRF3 and inhibits beta interferon production. J Virol 87:12814–12827.",
     doi: "10.1128/jvi.02355-13",
   },
-  {
+    {
     id: "wang-et-al-2014",
     patterns: ["Wang et al. 2014", "Wang 2014"],
     full: "Wang et al. 2014. Herpes simplex virus 1 protein kinase US3 hyperphosphorylates p65/RelA and dampens NF-κB activation. J Virol 88:7941–7951.",
     doi: "10.1128/jvi.03394-13",
   },
-  {
+    {
     id: "wiertz-et-al-1996",
     patterns: ["Wiertz et al. 1996", "Wiertz 1996"],
     full: "Wiertz EJ, Jones TR, Sun L, Bogyo M, Geuze HJ, Ploegh HL. The human cytomegalovirus US11 gene product dislocates MHC class I heavy chains from the endoplasmic reticulum to the cytosol. Cell. 1996;84:769-779.",
     doi: "10.1016/s0092-8674(00)81054-5",
   },
-  {
+    {
     id: "xiang-et-al-2018",
     patterns: ["Xiang et al. 2018", "Xiang 2018"],
     full: "Xiang et al. 2018. Human herpesvirus 8 interferon regulatory factors 1 and 3 mediate replication and latency activities via interactions with USP7 deubiquitinase. J Virol 92:e02003-17.",
     doi: "10.1128/jvi.02003-17",
   },
-  {
+    {
     id: "yamada-et-al-1997",
     patterns: ["Yamada et al. 1997", "Yamada 1997"],
     full: "Yamada et al. 1997. The product of the US10 gene of herpes simplex virus type 1 is a capsid/tegument-associated phosphoprotein which copurifies with the nuclear matrix. J Gen Virol 78:2923–2931.",
     doi: "10.1099/0022-1317-78-11-2923",
   },
-  {
+    {
     id: "yoon-et-al-2005",
     patterns: ["Yoon et al. 2005", "Yoon 2005"],
     full: "Yoon et al. 2005. Same structure, different function: crystal structure of the Epstein-Barr virus IL-10 bound to the soluble IL-10R1 chain. Structure 13:551–564.",
     doi: "10.1016/j.str.2005.01.016",
   },
-  {
+    {
     id: "york-et-al-1994",
     patterns: ["York et al. 1994", "York 1994"],
     full: "York et al. 1994. A cytosolic herpes simplex virus protein inhibits antigen presentation to CD8+ T lymphocytes. Cell 77:525–535.",
     doi: "10.1016/0092-8674(94)90215-1",
   },
-  {
+    {
     id: "zdanov-et-al-1997",
     patterns: ["Zdanov et al. 1997", "Zdanov 1997"],
     full: "Zdanov et al. 1997. Crystal structure of Epstein-Barr virus protein BCRF1, a homolog of cellular interleukin-10. J Mol Biol 268:460–467.",
     doi: "10.1006/jmbi.1997.0990",
   },
-  {
+    {
     id: "zuo-et-al-2013",
     patterns: ["Zuo et al. 2013", "Zuo 2013"],
     full: "Zuo et al. 2013. Kaposi's sarcoma-associated herpesvirus-encoded viral IRF3 modulates major histocompatibility complex class II (MHC-II) antigen presentation through MHC-II transactivator-dependent and -independent mechanisms. J Virol 87:5340–5350.",
     doi: "10.1128/jvi.00250-13",
   },
-  {
+    {
     id: "lake-1998-gn",
     patterns: ["Lake, Molesworth & Hutt-Fletcher 1998", "Lake et al. 1998", "Lake 1998"],
     full: "Lake CM, Molesworth SJ, Hutt-Fletcher LM. The Epstein-Barr virus (EBV) gN homolog BLRF1 encodes a 15-kilodalton glycoprotein that cannot be authentically processed unless it is coexpressed with the EBV gM homolog BBRF3. J Virol. 1998;72:5559–5564.",
     doi: "10.1128/jvi.72.7.5559-5564.1998",
   },
-  {
+    {
     id: "lake-hutt-fletcher-2000",
     patterns: ["Lake & Hutt-Fletcher 2000", "Lake and Hutt-Fletcher 2000", "Lake 2000"],
     full: "Lake CM, Hutt-Fletcher LM. Epstein-Barr virus that lacks glycoprotein gN is impaired in assembly and infection. J Virol. 2000;74:11162–11172.",
     doi: "10.1128/jvi.74.23.11162-11172.2000",
   },
-  {
+    {
     id: "koyano-2003",
-    patterns: ["Koyano et al. 2003", "Koyano 2003"],
+    patterns: ["Koyano, Mar, Stamey & Inoue 2003", "Koyano et al. 2003", "Koyano 2003"],
     full: "Koyano S, Mar EC, Stamey FR, Inoue N. Glycoproteins M and N of human herpesvirus 8 form a complex and inhibit cell fusion. J Gen Virol. 2003;84:1485–1491.",
     doi: "10.1099/vir.0.18941-0",
   },
-  {
+    {
     id: "zhu-yuan-2005",
-    patterns: ["Zhu et al. 2005", "Zhu 2005"],
+    patterns: ["Akewushola 2005", "Akewushola & Chandran 2005", "Zhu, Chong, Wu & Yuan 2005", "Zhu et al. 2005", "Zhu 2005"],
     full: "Zhu FX, Chong JM, Wu L, Yuan Y. Virion proteins of Kaposi's sarcoma-associated herpesvirus. J Virol. 2005;79:800–811.",
     doi: "10.1128/jvi.79.2.800-811.2005",
   },
-  {
+    {
     id: "baines-2007-gm",
-    patterns: ["Baines et al. 2007", "Baines 2007"],
+    patterns: ["Baines, Wills, Jacob, Pennington & Roizman 2007", "Baines et al. 2007", "Baines 2007"],
     full: "Baines JD, Wills E, Jacob RJ, Pennington J, Roizman B. Glycoprotein M of herpes simplex virus 1 is incorporated into virions during budding at the inner nuclear membrane. J Virol. 2007;81:800–812.",
     doi: "10.1128/jvi.01756-06",
   },
-  {
+    {
     id: "striebinger-2015",
     patterns: ["Striebinger et al. 2015", "Striebinger 2015"],
     full: "Striebinger H, Zhang J, Ott M, Funk C, Radtke K, Duron J, Ruzsics Z, Haas J, Lippé R, Bailer SM. Subcellular trafficking and functional importance of herpes simplex virus type 1 glycoprotein M domains. J Gen Virol. 2015;96:3313–3325.",
     doi: "10.1099/jgv.0.000262",
   },
-  {
+    {
     id: "striebinger-2016",
-    patterns: ["Striebinger et al. 2016", "Striebinger 2016"],
+    patterns: ["Striebinger, Funk, Raschbichler & Bailer 2016", "Striebinger et al. 2016", "Striebinger 2016"],
     full: "Striebinger H, Funk C, Raschbichler V, Bailer SM. Subcellular Trafficking and Functional Relationship of the HSV-1 Glycoproteins N and M. Viruses. 2016;8:83.",
     doi: "10.3390/v8030083",
   },
-  {
+    {
     id: "el-kasmi-lippe-2015",
     patterns: ["El Kasmi & Lippé 2015", "El Kasmi and Lippé 2015", "El Kasmi 2015"],
     full: "El Kasmi I, Lippé R. Herpes simplex virus 1 gN partners with gM to modulate the viral fusion machinery. J Virol. 2015;89:2313–2323.",
     doi: "10.1128/jvi.03041-14",
   },
-  {
+    {
     id: "karska-2023",
-    patterns: ["Karska et al. 2023", "Karska 2023"],
+    patterns: ["Karska, Zhukov, Lipinska, Rodziewicz-Motowidlo & Krupa 2023", "Karska et al. 2023", "Karska 2023"],
     full: "Karska N, Zhukov I, Lipińska AD, Rodziewicz-Motowidło S, Krupa P. Why does the herpes simplex 1 virus-encoded UL49.5 protein fail to inhibit the TAP-dependent antigen presentation? Biochim Biophys Acta Biomembr. 2023;1865:184200.",
     doi: "10.1016/j.bbamem.2023.184200",
   },
-  {
+    {
     id: "kurilla-1995",
-    patterns: ["Kurilla et al. 1995", "Kurilla 1995"],
+    patterns: ["Kurilla, Heineman, Davenport, Kieff & Hutt-Fletcher 1995", "Kurilla et al. 1995", "Kurilla 1995"],
     full: "Kurilla MG, Heineman T, Davenport LC, Kieff E, Hutt-Fletcher LM. A novel Epstein-Barr virus glycoprotein gp150 expressed from the BDLF3 open reading frame. Virology. 1995;209:108–121.",
     doi: "10.1006/viro.1995.1235",
   },
-  {
+    {
     id: "nolan-morgan-1995",
     patterns: ["Nolan & Morgan 1995", "Nolan and Morgan 1995", "Nolan 1995"],
     full: "Nolan LA, Morgan AJ. The Epstein-Barr virus open reading frame BDLF3 codes for a 100-150 kDa glycoprotein. J Gen Virol. 1995;76:1381–1392.",
     doi: "10.1099/0022-1317-76-6-1381",
   },
-  {
+    {
     id: "gram-2016",
     patterns: ["Gram et al. 2016", "Gram 2016"],
     full: "Gram AM, Oosenbrug T, Lindenbergh MF, Büll C, Comvalius A, Dickson KJ, Wiegant J, Vrolijk H, Lebbink RJ, Wolterbeek R, Adema GJ, Griffioen M, Heemskerk MH, Tscharke DC, Hutt-Fletcher LM, Wiertz EJ, Hoeben RC, Ressing ME. The Epstein-Barr Virus Glycoprotein gp150 Forms an Immune-Evasive Glycan Shield at the Surface of Infected Cells. PLoS Pathog. 2016;12:e1005550.",
     doi: "10.1371/journal.ppat.1005550",
   },
-  {
+    {
     id: "chesnokova-2016",
-    patterns: ["Chesnokova et al. 2016", "Chesnokova 2016"],
+    patterns: ["Chesnokova, Valencia & Hutt-Fletcher 2016", "Chesnokova et al. 2016", "Chesnokova 2016"],
     full: "Chesnokova LS, Valencia SM, Hutt-Fletcher LM. The BDLF3 gene product of Epstein-Barr virus, gp150, mediates non-productive binding to heparan sulfate on epithelial cells and only the binding domain of CD21 is required for infection. Virology. 2016;494:23–28.",
     doi: "10.1016/j.virol.2016.04.002",
   },
-  {
+    {
     id: "mackett-1990",
-    patterns: ["Mackett et al. 1990", "Mackett 1990"],
+    patterns: ["Mackett, Conway, Arrand, Haddad & Hutt-Fletcher 1990", "Mackett et al. 1990", "Mackett 1990"],
     full: "Mackett M, Conway MJ, Arrand JR, Haddad RS, Hutt-Fletcher LM. Characterization and expression of a glycoprotein encoded by the Epstein-Barr virus BamHI I fragment. J Virol. 1990;64:2545–2552.",
     doi: "10.1128/jvi.64.6.2545-2552.1990",
   },
-  {
+    {
     id: "hutt-fletcher-2015",
     patterns: ["Hutt-Fletcher 2015"],
     full: "Hutt-Fletcher LM. EBV glycoproteins: where are we now? Future Virol. 2015;10:1155–1162.",
     doi: "10.2217/fvl.15.80",
   },
-  {
+    {
     id: "tal-singer-1995",
     patterns: ["Tal-Singer et al. 1995", "Tal-Singer 1995"],
     full: "Tal-Singer R, Peng C, Ponce De Leon M, Abrams WR, Banfield BW, Tufaro F, Cohen GH, Eisenberg RJ. Interaction of herpes simplex virus glycoprotein gC with mammalian cell surface molecules. J Virol. 1995;69:4471–4483.",
     doi: "10.1128/jvi.69.7.4471-4483.1995",
   },
-  {
+    {
     id: "rux-1996",
     patterns: ["Rux et al. 1996", "Rux 1996"],
     full: "Rux AH, Moore WT, Lambris JD, Abrams WR, Peng C, Friedman HM, Cohen GH, Eisenberg RJ. Disulfide bond structure determination and biochemical analysis of glycoprotein C from herpes simplex virus. J Virol. 1996;70:5455–5465.",
     doi: "10.1128/jvi.70.8.5455-5465.1996",
   },
-  {
+    {
     id: "hung-1992",
     patterns: ["Hung et al. 1992", "Hung 1992"],
     full: "Hung SL, Srinivasan S, Friedman HM, Eisenberg RJ, Cohen GH. Structural basis of C3b binding by glycoprotein C of herpes simplex virus. J Virol. 1992;66:4013–4027.",
     doi: "10.1128/jvi.66.7.4013-4027.1992",
   },
-  {
+    {
     id: "mardberg-2001",
     patterns: ["Mårdberg et al. 2001", "Mardberg et al. 2001", "Mårdberg 2001"],
     full: "Mårdberg K, Trybala E, Glorioso JC, Bergström T. Mutational analysis of the major heparan sulfate-binding domain of herpes simplex virus type 1 glycoprotein C. J Gen Virol. 2001;82:1941–1950.",
     doi: "10.1099/0022-1317-82-8-1941",
   },
-  {
+    {
     id: "mo-holland-1997",
     patterns: ["Mo & Holland 1997", "Mo and Holland 1997", "Mo 1997"],
     full: "Mo C, Holland TC. Determination of the transmembrane topology of herpes simplex virus type 1 glycoprotein K. J Biol Chem. 1997;272:33305–33311.",
     doi: "10.1074/jbc.272.52.33305",
   },
-  {
+    {
     id: "chouljenko-2009-gk",
     patterns: ["Chouljenko et al. 2009", "Chouljenko 2009"],
     full: "Chouljenko VN, Iyer AV, Chowdhury S, Chouljenko DV, Kousoulas KG. The amino terminus of herpes simplex virus type 1 glycoprotein K (gK) modulates gB-mediated virus-induced cell fusion and virion egress. J Virol. 2009;83:12301–12313.",
     doi: "10.1128/jvi.01329-09",
   },
-  {
+    {
     id: "dolter-1994",
-    patterns: ["Dolter et al. 1994", "Dolter 1994"],
+    patterns: ["Dolter, Ramaswamy & Holland 1994", "Dolter et al. 1994", "Dolter 1994"],
     full: "Dolter KE, Ramaswamy R, Holland TC. Syncytial mutations in the herpes simplex virus type 1 gK (UL53) gene occur in two distinct domains. J Virol. 1994;68:8277–8281.",
     doi: "10.1128/jvi.68.12.8277-8281.1994",
   },
-  {
+    {
     id: "rider-2017",
     patterns: ["Rider et al. 2017", "Rider 2017"],
     full: "Rider PJF, Naderi M, Bergeron S, Chouljenko VN, Brylinski M, Kousoulas KG. Cysteines and N-Glycosylation Sites Conserved among All Alphaherpesviruses Regulate Membrane Fusion in Herpes Simplex Virus 1 Infection. J Virol. 2017;91:e00873-17.",
     doi: "10.1128/jvi.00873-17",
   },
-  {
+    {
     id: "kim-kousoulas-2013",
-    patterns: ["Kim et al. 2013", "Kim 2013"],
+    patterns: ["Kim, Cha, Jang, Kim & Seo 2013", "Kim et al. 2013", "Kim 2013"],
     full: "Kim IJ, Chouljenko VN, Walker JD, Kousoulas KG. Herpes simplex virus 1 glycoprotein M and the membrane-associated protein UL11 are required for virus-induced cell fusion and efficient virus entry. J Virol. 2013;87:8029–8037.",
     doi: "10.1128/jvi.01181-13",
   },
-  {
+    {
     id: "viejo-borbolla-2012",
     patterns: ["Viejo-Borbolla et al. 2012", "Viejo-Borbolla 2012"],
     full: "Viejo-Borbolla A, Martinez-Martín N, Nel HJ, Rueda P, Martín R, Blanco S, Arenzana-Seisdedos F, Thelen M, Fallon PG, Alcamí A. Enhancement of chemokine function as an immunomodulatory strategy employed by human herpesviruses. PLoS Pathog. 2012;8:e1002497.",
     doi: "10.1371/journal.ppat.1002497",
   },
-  {
+    {
     id: "mcgeoch-1985",
     patterns: ["McGeoch et al. 1985", "McGeoch 1985"],
     full: "McGeoch DJ, Dolan A, Donald S, Rixon FJ. Sequence determination and genetic content of the short unique region in the genome of herpes simplex virus type 1. J Mol Biol. 1985;181:1–13.",
     doi: "10.1016/0022-2836(85)90320-1",
   },
-  {
+    {
     id: "jerome-2001",
     patterns: ["Jerome et al. 2001", "Jerome 2001"],
     full: "Jerome KR, Chen Z, Lang R, Torres MR, Hofmeister J, Smith S, Fox R, Froelich CJ, Corey L. HSV and glycoprotein J inhibit caspase activation and apoptosis induced by granzyme B or Fas. J Immunol. 2001;167:3928–3935.",
     doi: "10.4049/jimmunol.167.7.3928",
   },
-  {
+    {
     id: "aubert-2008",
     patterns: ["Aubert et al. 2008", "Aubert 2008"],
     full: "Aubert M, Chen Z, Lang R, Dang CH, Fowler C, Sloan DD, Jerome KR. The antiapoptotic herpes simplex virus glycoprotein J localizes to multiple cellular organelles and induces reactive oxygen species formation. J Virol. 2008;82:617–629.",
     doi: "10.1128/jvi.01341-07",
   },
-  {
+    {
     id: "carfi-2001",
     patterns: ["Carfi et al. 2001", "Carfí et al. 2001", "Carfi 2001"],
     full: "Carfí A, Willis SH, Whitbeck JC, Krummenacher C, Cohen GH, Eisenberg RJ, Wiley DC. Herpes simplex virus glycoprotein D bound to the human receptor HveA. Mol Cell. 2001;8:169–179.",
     doi: "10.1016/s1097-2765(01)00298-2",
   },
-  {
+    {
     id: "zhang-2011-gd",
     patterns: ["Zhang et al. 2011", "Zhang 2011"],
     full: "Zhang N, Yan J, Lu G, Guo Z, Fan Z, Wang J, Shi Y, Qi J, Gao GF. Binding of herpes simplex virus glycoprotein D to nectin-1 exploits host cell adhesion. Nat Commun. 2011;2:577.",
     doi: "10.1038/ncomms1571",
   },
-  {
+    {
     id: "connolly-2005",
     patterns: ["Connolly et al. 2005", "Connolly 2005"],
     full: "Connolly SA, Landsburg DJ, Carfi A, Whitbeck JC, Zuo Y, Wiley DC, Cohen GH, Eisenberg RJ. Potential nectin-1 binding site on herpes simplex virus glycoprotein d. J Virol. 2005;79:1282–1295.",
     doi: "10.1128/jvi.79.2.1282-1295.2005",
   },
-  {
+    {
     id: "long-1992-gd",
     patterns: ["Long et al. 1992", "Long 1992"],
     full: "Long D, Wilcox WC, Abrams WR, Cohen GH, Eisenberg RJ. Disulfide bond structure of glycoprotein D of herpes simplex virus types 1 and 2. J Virol. 1992;66:6668–6685.",
     doi: "10.1128/jvi.66.11.6668-6685.1992",
   },
-  {
+    {
     id: "cocchi-2004",
     patterns: ["Cocchi et al. 2004", "Cocchi 2004"],
     full: "Cocchi F, Fusco D, Menotti L, Gianni T, Eisenberg RJ, Cohen GH, Campadelli-Fiume G. The soluble ectodomain of herpes simplex virus gD contains a membrane-proximal pro-fusion domain and suffices to mediate virus entry. Proc Natl Acad Sci U S A. 2004;101:7445–7450.",
     doi: "10.1073/pnas.0401883101",
   },
-  {
+    {
     id: "fusco-2005",
-    patterns: ["Fusco et al. 2005", "Fusco 2005"],
+    patterns: ["Fusco, Forghieri & Campadelli-Fiume 2005", "Fusco et al. 2005", "Fusco 2005"],
     full: "Fusco D, Forghieri C, Campadelli-Fiume G. The pro-fusion domain of herpes simplex virus glycoprotein D (gD) interacts with the gD N terminus and is displaced by soluble forms of viral receptors. Proc Natl Acad Sci U S A. 2005;102:9323–9328.",
     doi: "10.1073/pnas.0503907102",
   },
-  {
+    {
     id: "johnson-1988-fc",
-    patterns: ["Johnson et al. 1988", "Johnson 1988"],
+    patterns: ["Johnson 1988, 2001", "Johnson et al. 1988", "Johnson 1988"],
     full: "Johnson DC, Frame MC, Ligas MW, Cross AM, Stow ND. Herpes simplex virus immunoglobulin G Fc receptor activity depends on a complex of two viral glycoproteins, gE and gI. J Virol. 1988;62:1347–1354.",
     doi: "10.1128/jvi.62.4.1347-1354.1988",
   },
-  {
+    {
     id: "johnson-2001-spread",
     patterns: ["Johnson et al. 2001", "Johnson 2001"],
     full: "Johnson DC, Webb M, Wisner TW, Brunetti C. Herpes simplex virus gE/gI sorts nascent virions to epithelial cell junctions, promoting virus spread. J Virol. 2001;75:821–833.",
     doi: "10.1128/jvi.75.2.821-833.2001",
   },
-  {
+    {
     id: "sprague-2004",
-    patterns: ["Sprague et al. 2004", "Sprague 2004"],
+    patterns: ["Sprague, Martin & Bjorkman 2004", "Sprague et al. 2004", "Sprague 2004"],
     full: "Sprague ER, Martin WL, Bjorkman PJ. pH dependence and stoichiometry of binding to the Fc region of IgG by the herpes simplex virus Fc receptor gE-gI. J Biol Chem. 2004;279:14184–14193.",
     doi: "10.1074/jbc.m313281200",
   },
-  {
+    {
     id: "sprague-2006",
-    patterns: ["Sprague et al. 2006", "Sprague 2006"],
+    patterns: ["Sprague, Wang, Baker & Bjorkman 2006", "Sprague et al. 2006", "Sprague 2006"],
     full: "Sprague ER, Wang C, Baker D, Bjorkman PJ. Crystal structure of the HSV-1 Fc receptor bound to Fc reveals a mechanism for antibody bipolar bridging. PLoS Biol. 2006;4:e148.",
     doi: "10.1371/journal.pbio.0040148",
   },
-  {
+    {
     id: "rizvi-raghavan-2001",
     patterns: ["Rizvi & Raghavan 2001", "Rizvi and Raghavan 2001", "Rizvi 2001"],
     full: "Rizvi SM, Raghavan M. An N-terminal domain of herpes simplex virus type Ig E is capable of forming stable complexes with gI. J Virol. 2001;75:11897–11901.",
     doi: "10.1128/jvi.75.23.11897-11901.2001",
   },
-  {
+    {
     id: "basu-1995",
     patterns: ["Basu et al. 1995", "Basu 1995"],
     full: "Basu S, Dubin G, Basu M, Nguyen V, Friedman HM. Characterization of regions of herpes simplex virus type 1 glycoprotein E involved in binding the Fc domain of monomeric IgG and in forming a complex with glycoprotein I. J Immunol. 1995;154:260–267.",
     doi: "10.4049/jimmunol.154.1.260",
   },
-  {
+    {
     id: "farnsworth-wisner-johnson-2007",
     patterns: ["Farnsworth et al. 2007 JVI", "Farnsworth, Wisner & Johnson 2007", "Farnsworth, Wisner and Johnson 2007"],
     full: "Farnsworth A, Wisner TW, Johnson DC. Cytoplasmic residues of herpes simplex virus glycoprotein gE required for secondary envelopment and binding of tegument proteins VP22 and UL11 to gE and gD. J Virol. 2007;81:319–331.",
     doi: "10.1128/jvi.01842-06",
   },
-  {
+    {
     id: "miriagou-2000",
     patterns: ["Miriagou et al. 2000", "Miriagou 2000"],
     full: "Miriagou V, Stevanato L, Manservigi R, Mavromara P. The C-terminal cytoplasmic tail of herpes simplex virus type 1 gE protein is phosphorylated in vivo and in vitro by cellular enzymes in the absence of other viral proteins. J Gen Virol. 2000;81:1027–1031.",
     doi: "10.1099/0022-1317-81-4-1027",
   },
-  {
+    {
     id: "hope-marsden-1983",
     patterns: ["Hope & Marsden 1983", "Hope and Marsden 1983", "Hope 1983"],
     full: "Hope RG, Marsden HS. Processing of glycoproteins induced by herpes simplex virus type 1: sulphation and nature of the oligosaccharide linkages. J Gen Virol. 1983;64:1943–1953.",
     doi: "10.1099/0022-1317-64-9-1943",
   },
-  {
+    {
     id: "oregan-2007",
     patterns: ["O'Regan et al. 2007", "O'Regan 2007"],
     full: "O'Regan KJ, Bucks MA, Murphy MA, Wills JW, Courtney RJ. A conserved region of the herpes simplex virus type 1 tegument protein VP22 facilitates interaction with the cytoplasmic tail of glycoprotein E (gE). Virology. 2007;358:192–200.",
     doi: "10.1016/j.virol.2006.08.024",
   },
-  {
+    {
     id: "stylianou-2009",
     patterns: ["Stylianou et al. 2009", "Stylianou 2009"],
     full: "Stylianou J, Maringer K, Cook R, Bernard E, Elliott G. Virion incorporation of the herpes simplex virus type 1 tegument protein VP22 occurs via glycoprotein E-specific recruitment to the late secretory pathway. J Virol. 2009;83:5204–5218.",
     doi: "10.1128/jvi.00069-09",
   },
 
-  {
+    {
     id: "cinquina-2000",
-    patterns: ["Cinquina et al. 2000", "Cinquina 2000"],
+    patterns: ["Cinquina, Grogan, Sun, Lin, Beardsley & Miller 2000", "Cinquina et al. 2000", "Cinquina 2000"],
     full: "Cinquina CC, Grogan E, Sun R, Lin SF, Beardsley GP, Miller G. Dihydrofolate reductase from Kaposi's sarcoma-associated herpesvirus. Virology. 2000;268:201–217.",
     doi: "10.1006/viro.1999.0165",
   },
-  {
+    {
     id: "russo-1996",
     patterns: ["Russo et al. 1996", "Russo 1996"],
     full: "Russo JJ, Bohenzky RA, Chien MC, Chen J, Yan M, Maddalena D, Parry JP, Peruzzi D, Edelman IS, Chang Y, Moore PS. Nucleotide sequence of the Kaposi sarcoma-associated herpesvirus (HHV8). Proc Natl Acad Sci U S A. 1996;93:14862–14867.",
     doi: "10.1073/pnas.93.25.14862",
   },
-  {
+    {
     id: "curreli-2002",
     patterns: ["Curreli et al. 2002", "Curreli 2002"],
     full: "Curreli F, Cerimele F, Muralidhar S, Rosenthal LJ, Cesarman E, Friedman-Kien AE, Flore O. Transcriptional downregulation of ORF50/Rta by methotrexate inhibits the switch of Kaposi's sarcoma-associated herpesvirus/human herpesvirus 8 from latency to lytic replication. J Virol. 2002;76:5208–5219.",
     doi: "10.1128/jvi.76.10.5208-5219.2002",
   },
-  {
+    {
     id: "gong-2016",
     patterns: ["Gong et al. 2016", "Gong 2016"],
     full: "Gong D, Kim YH, Xiao Y, Du Y, Xie Y, Lee KK, Feng J, Farhat N, Zhao D, Shu S, Dai X, Chanda SK, Rana TM, Krogan NJ, Sun R, Wu TT. A herpesvirus protein selectively inhibits cellular mRNA nuclear export. Cell Host Microbe. 2016;20:642–653.",
     doi: "10.1016/j.chom.2016.10.004",
   },
-  {
+    {
     id: "feng-2020",
     patterns: ["Feng et al. 2020", "Feng 2020"],
     full: "Feng H, Tian H, Wang Y, Zhang Q, Lin N, Liu S, Yu Y, Deng H, Gao P. Molecular mechanism underlying selective inhibition of mRNA nuclear export by herpesvirus protein ORF10. Proc Natl Acad Sci U S A. 2020;117:26719–26727.",
     doi: "10.1073/pnas.2007774117",
   },
-  {
+    {
     id: "murphy-2023",
     patterns: ["Murphy et al. 2023", "Murphy 2023"],
     full: "Murphy JC, Harrington EM, Schumann S, Vasconcelos EJ, Mottram TJ, Harper KL, Aspden JL, Whitehouse A. Kaposi's sarcoma-associated herpesvirus induces specialised ribosomes to efficiently translate viral lytic mRNAs. Nat Commun. 2023;14:300.",
     doi: "10.1038/s41467-023-35914-5",
   },
-  {
+    {
     id: "cheng-1997",
     patterns: ["Cheng et al. 1997", "Cheng 1997"],
     full: "Cheng EH, Nicholas J, Bellows DS, Hayward GS, Guo HG, Reitz MS, Hardwick JM. A Bcl-2 homolog encoded by Kaposi sarcoma-associated virus, human herpesvirus 8, inhibits apoptosis but does not heterodimerize with Bax or Bak. Proc Natl Acad Sci U S A. 1997;94:690–694.",
     doi: "10.1073/pnas.94.2.690",
   },
-  {
+    {
     id: "huang-2002",
     patterns: ["Huang et al. 2002", "Huang 2002"],
     full: "Huang Q, Petros AM, Virgin HW, Fesik SW, Olejniczak ET. Solution structure of a Bcl-2 homolog from Kaposi sarcoma virus. Proc Natl Acad Sci U S A. 2002;99:3428–3433.",
     doi: "10.1073/pnas.062525799",
   },
-  {
+    {
     id: "suraweera-2022",
     patterns: ["Suraweera et al. 2022", "Suraweera, Hinds & Kvansakul 2022", "Suraweera 2022"],
     full: "Suraweera CD, Hinds MG, Kvansakul M. Structural insight into KsBcl-2 mediated apoptosis inhibition by Kaposi sarcoma associated herpes virus. Viruses. 2022;14:738.",
     doi: "10.3390/v14040738",
   },
-  {
+    {
     id: "kalt-2010",
     patterns: ["Kalt et al. 2010", "Kalt 2010"],
     full: "Kalt I, Borodianskiy-Shteinberg T, Schachor A, Sarid R. GLTSCR2/PICT-1, a putative tumor suppressor gene product, induces the nucleolar targeting of the Kaposi's sarcoma-associated herpesvirus KS-Bcl-2 protein. J Virol. 2010;84:2935–2945.",
     doi: "10.1128/jvi.00757-09",
   },
-  {
+    {
     id: "liang-2015",
     patterns: ["Liang et al. 2015", "Liang 2015"],
     full: "Liang Q, Chang B, Lee P, Brulois KF, Ge J, Shi M, Rodgers MA, Feng P, Oh BH, Liang C, Jung JU. Identification of the essential role of viral Bcl-2 for Kaposi's sarcoma-associated herpesvirus lytic replication. J Virol. 2015;89:5308–5317.",
     doi: "10.1128/jvi.00102-15",
   },
-  {
+    {
     id: "gelgor-2015",
     patterns: ["Gelgor et al. 2015", "Gelgor 2015"],
     full: "Gelgor A, Kalt I, Bergson S, Brulois KF, Jung JU, Sarid R. Viral Bcl-2 encoded by the Kaposi's sarcoma-associated herpesvirus is vital for virus reactivation. J Virol. 2015;89:5298–5307.",
     doi: "10.1128/jvi.00098-15",
   },
-  {
+    {
     id: "gallo-2017",
     patterns: ["Gallo et al. 2017", "Gallo 2017"],
     full: "Gallo A, Lampe M, Günther T, Brune W. The viral Bcl-2 homologs of Kaposi's sarcoma-associated herpesvirus and rhesus rhadinovirus share an essential role for viral replication. J Virol. 2017;91:e01875-16.",
     doi: "10.1128/jvi.01875-16",
   },
-  {
+    {
     id: "liang-2018",
     patterns: ["Liang et al. 2018", "Liang 2018"],
     full: "Liang Q, Wei D, Chung B, Brulois KF, Guo C, Dong S, Gao SJ, Feng P, Liang C, Jung JU. Novel role of vBcl2 in the virion assembly of Kaposi's sarcoma-associated herpesvirus. J Virol. 2018;92:e00914-17.",
     doi: "10.1128/jvi.00914-17",
   },
-  {
+    {
     id: "liang-2008",
     patterns: ["Liang, Eckenrode & Jung 2008", "Liang, Eckenrode and Jung 2008", "Liang 2008"],
     full: "Liang C, Eckenrode JM, Jung JU. Downregulation of autophagy by herpesvirus Bcl-2 homologs. Autophagy. 2008;4:268–272.",
     doi: "10.4161/auto.5210",
   },
-  {
+    {
     id: "gong-2014",
     patterns: ["Gong et al. 2014", "Gong 2014"],
     full: "Gong D, Wu NC, Xie Y, Feng J, Tong L, Brulois KF, Luan H, Du Y, Jung JU, Wang CY, Kang MK, Park NH, Sun R, Wu TT. Kaposi's sarcoma-associated herpesvirus ORF18 and ORF30 are essential for late gene expression during lytic replication. J Virol. 2014;88:11369–11382.",
     doi: "10.1128/jvi.00793-14",
   },
-  {
+    {
     id: "castaneda-2019",
     patterns: ["Castañeda & Glaunsinger 2019", "Castañeda and Glaunsinger 2019", "Castaneda & Glaunsinger 2019", "Castaneda and Glaunsinger 2019", "Castañeda 2019", "Castaneda 2019"],
     full: "Castañeda AF, Glaunsinger BA. The interaction between ORF18 and ORF30 is required for late gene expression in Kaposi's sarcoma-associated herpesvirus. J Virol. 2019;93:e01488-18.",
     doi: "10.1128/jvi.01488-18",
   },
-  {
+    {
     id: "nishimura-2017",
     patterns: ["Nishimura et al. 2017", "Nishimura 2017"],
     full: "Nishimura M, Watanabe T, Yagi S, Yamanaka T, Fujimuro M. Kaposi's sarcoma-associated herpesvirus ORF34 is essential for late gene expression and virus production. Sci Rep. 2017;7:329.",
     doi: "10.1038/s41598-017-00401-7",
   },
-  {
+    {
     id: "davis-2015",
     patterns: ["Davis et al. 2015", "Davis 2015"],
     full: "Davis ZH, Verschueren E, Jang GM, Kleffman K, Johnson JR, Park J, Von Dollen J, Maher MC, Johnson T, Newton W, Jäger S, Shales M, Horner J, Hernandez RD, Krogan NJ, Glaunsinger BA. Global mapping of herpesvirus-host protein complexes reveals a transcription strategy for late genes. Mol Cell. 2015;57:349–360.",
     doi: "10.1016/j.molcel.2014.11.026",
   },
-  {
+    {
     id: "davis-2016",
     patterns: ["Davis et al. 2016", "Davis 2016"],
     full: "Davis ZH, Hesser CR, Park J, Glaunsinger BA. Interaction between ORF24 and ORF34 in the Kaposi's sarcoma-associated herpesvirus late gene transcription factor complex is essential for viral late gene expression. J Virol. 2016;90:599–604.",
     doi: "10.1128/jvi.02157-15",
   },
-  {
+    {
     id: "castaneda-2020",
     patterns: ["Castañeda et al. 2020", "Castaneda et al. 2020", "Castañeda 2020", "Castaneda 2020"],
     full: "Castañeda AF, Didychuk AL, Louder RK, McCollum CO, Davis ZH, Nogales E, Glaunsinger BA. The gammaherpesviral TATA-box-binding protein directly interacts with the CTD of host RNA Pol II to direct late gene transcription. PLoS Pathog. 2020;16:e1008843.",
     doi: "10.1371/journal.ppat.1008843",
   },
-  {
+    {
     id: "brulois-2015",
     patterns: ["Brulois et al. 2015", "Brulois 2015"],
     full: "Brulois K, Wong LY, Lee HR, Sivadas P, Ensser A, Feng P, Gao SJ, Toth Z, Jung JU. Association of Kaposi's sarcoma-associated herpesvirus ORF31 with ORF34 and ORF24 is critical for late gene expression. J Virol. 2015;89:6148–6154.",
     doi: "10.1128/jvi.00272-15",
   },
-  {
+    {
     id: "didychuk-2020",
     patterns: ["Didychuk et al. 2020", "Didychuk 2020"],
     full: "Didychuk AL, Castañeda AF, Kushnir LO, Huang CJ, Glaunsinger BA. Conserved CxnC motifs in Kaposi's sarcoma-associated herpesvirus ORF66 are required for viral late gene expression and are essential for its interaction with ORF34. J Virol. 2020;94:e01299-19.",
     doi: "10.1128/jvi.01299-19",
   },
-  {
+    {
     id: "watanabe-2020",
     patterns: ["Watanabe et al. 2020", "Watanabe 2020"],
     full: "Watanabe T, Nishimura M, Izumi T, Kuriyama K, Iwaisako Y, Hosokawa K, Takaori-Kondo A, Fujimuro M. Kaposi's sarcoma-associated herpesvirus ORF66 is essential for late gene expression and virus production via interaction with ORF34. J Virol. 2020;94:e01300-19.",
     doi: "10.1128/jvi.01300-19",
   },
-  {
+    {
     id: "haque-2019",
     patterns: ["Haque & Kousoulas 2019", "Haque and Kousoulas 2019", "Haque 2019"],
     full: "Haque M, Kousoulas KG. The Kaposi's sarcoma-associated herpesvirus ORF34 protein interacts and stabilizes HIF-2α via binding to the HIF-2α bHLH and PAS domains. J Virol. 2019;93:e00764-19.",
     doi: "10.1128/jvi.00764-19",
   },
-  {
+    {
     id: "gonzalez-2006",
     patterns: ["González et al. 2006", "Gonzalez et al. 2006", "González 2006", "Gonzalez 2006"],
     full: "González CM, Wong EL, Bowser BS, Hong GK, Kenney S, Damania B. Identification and characterization of the Orf49 protein of Kaposi's sarcoma-associated herpesvirus. J Virol. 2006;80:3062–3070.",
     doi: "10.1128/jvi.80.6.3062-3070.2006",
   },
-  {
+    {
     id: "may-2005",
     patterns: ["May et al. 2005", "May 2005"],
     full: "May JS, Walker J, Colaco S, Stevenson PG. The murine gammaherpesvirus 68 ORF27 gene product contributes to intercellular viral spread. J Virol. 2005;79:5059–5068.",
     doi: "10.1128/jvi.79.8.5059-5068.2005",
   },
-  {
+    {
     id: "gill-2008",
     patterns: ["Gill et al. 2008", "Gill 2008"],
     full: "Gill MB, Edgar R, May JS, Stevenson PG. A gamma-herpesvirus glycoprotein complex manipulates actin to promote viral spread. PLoS One. 2008;3:e1808.",
     doi: "10.1371/journal.pone.0001808",
   },
-  {
+    {
     id: "majerciak-2006",
     patterns: ["Majerciak et al. 2006", "Majerciak 2006"],
     full: "Majerciak V, Yamanegi K, Zheng ZM. Gene structure and expression of Kaposi's sarcoma-associated herpesvirus ORF56, ORF57, ORF58, and ORF59. J Virol. 2006;80:11968–11981.",
     doi: "10.1128/jvi.01394-06",
   },
-  {
+    {
     id: "nabiee-2020",
     patterns: ["Nabiee et al. 2020", "Nabiee 2020"],
     full: "Nabiee R, Syed B, Ramirez Castano J, Lalani R, Totonchy JE. An update of the virion proteome of Kaposi sarcoma-associated herpesvirus. Viruses. 2020;12:1382.",
     doi: "10.3390/v12121382",
   },
-  {
+    {
     id: "bergson-2016",
     patterns: ["Bergson et al. 2016", "Bergson 2016"],
     full: "Bergson S, Itzhak I, Wasserman T, Gelgor A, Kalt I, Sarid R. The Kaposi's sarcoma-associated herpesvirus orf35 gene product is required for efficient lytic virus reactivation. Virology. 2016;499:91–98.",
     doi: "10.1016/j.virol.2016.09.008",
   },
-  {
+    {
     id: "masa-2008",
     patterns: ["Masa, Lando & Sarid 2008", "Masa, Lando and Sarid 2008", "Masa 2008"],
     full: "Masa SR, Lando R, Sarid R. Transcriptional regulation of the open reading frame 35 encoded by Kaposi's sarcoma-associated herpesvirus. Virology. 2008;371:14–31.",
     doi: "10.1016/j.virol.2007.08.023",
   },
-  {
+    {
     id: "bai-2012",
     patterns: ["Bai et al. 2012", "Bai 2012"],
     full: "Bai Z, Zhou F, Lei X, Ma X, Lu C, Gao SJ. A cluster of transcripts encoded by KSHV ORF30-33 gene locus. Virus Genes. 2012;44:225–236.",
     doi: "10.1007/s11262-011-0698-1",
   },
-  {
+    {
     id: "jia-2004",
     patterns: ["Jia et al. 2004", "Jia 2004"],
     full: "Jia Q, Wu TT, Liao HI, Chernishof V, Sun R. Murine gammaherpesvirus 68 open reading frame 31 is required for viral replication. J Virol. 2004;78:6610–6620.",
     doi: "10.1128/jvi.78.12.6610-6620.2004",
   },
-  {
+    {
     id: "he-2015",
     patterns: ["He et al. 2015", "He 2015"],
     full: "He S, Zhao J, Song S, He X, Minassian A, Zhou Y, Zhang J, Brulois K, Wang Y, Cabo J, Zandi E, Liang C, Jung JU, Zhang X, Feng P. Viral pseudo-enzymes activate RIG-I via deamidation to evade cytokine production. Mol Cell. 2015;58:134–146.",
     doi: "10.1016/j.molcel.2015.01.036",
   },
-  {
+    {
     id: "tsai-2015",
-    patterns: ["Tsai, Messick & Lieberman 2015", "Tsai, Messick and Lieberman 2015", "Tsai 2015"],
+    patterns: ["Tsai et al. 2015", "Tsai, Messick & Lieberman 2015", "Tsai, Messick and Lieberman 2015", "Tsai 2015"],
     full: "Tsai K, Messick TE, Lieberman PM. Disruption of host antiviral resistances by gammaherpesvirus tegument proteins with homology to the FGARAT purine biosynthesis enzyme. Curr Opin Virol. 2015;14:30–40.",
     doi: "10.1016/j.coviro.2015.07.008",
   },
-  {
+    {
     id: "nair-2025",
     patterns: ["Nair et al. 2025", "Nair 2025"],
     full: "Nair A, Davis DA, Warner A, Karim B, Ramaswami R, Yarchoan R. The elevated expression of ORF75, a KSHV lytic gene, in Kaposi sarcoma lesions is driven by a GC-rich DNA cis element in its promoter region. PLoS Pathog. 2025;21:e1012984.",
     doi: "10.1371/journal.ppat.1012984",
   },
-  {
+    {
     id: "wong-2013",
     patterns: ["Wong et al. 2013", "Wong 2013"],
     full: "Wong LY, Brulois K, Toth Z, Inn KS, Lee SH, O'Brien K, Lee H, Gao SJ, Cesarman E, Ensser A, Jung JU. The product of Kaposi's sarcoma-associated herpesvirus immediate early gene K4.2 regulates immunoglobulin secretion and calcium homeostasis by interacting with and inhibiting pERP1. J Virol. 2013;87:12069–12079.",
     doi: "10.1128/jvi.01900-13",
   },
-  {
+    {
     id: "zhu-1999",
     patterns: ["Zhu et al. 1999", "Zhu 1999"],
     full: "Zhu FX, Cusano T, Yuan Y. Identification of the immediate-early transcripts of Kaposi's sarcoma-associated herpesvirus. J Virol. 1999;73:5556–5567.",
     doi: "10.1128/jvi.73.7.5556-5567.1999",
   },
-  {
+    {
     id: "chiu-2012",
     patterns: ["Chiu et al. 2012", "Chiu 2012"],
     full: "Chiu YF, Sugden B, Chang PJ, Chen LW, Lin YJ, Lan YC, Lai CH, Liou JY, Liu ST, and Hung CH. Characterization and Intracellular Trafficking of Epstein-Barr Virus BBLF1, a Protein Involved in Virion Maturation. Journal of Virology. 2012;86:9647-9655.",
     doi: "10.1128/JVI.01126-12",
   },
-  {
+    {
     id: "hung-2020",
     patterns: ["Hung et al. 2020", "Hung 2020"],
     full: "Hung CH, Chiu YF, Wang WH, Chen LW, Chang PJ, Huang TY, Lin YJ, Tsai WJ, and Yang CC. Interaction Between BGLF2 and BBLF1 Is Required for the Efficient Production of Infectious Epstein–Barr Virus Particles. Frontiers in Microbiology. 2020;10:3021.",
     doi: "10.3389/fmicb.2019.03021",
   },
-  {
+    {
     id: "loomis-2001",
     patterns: ["Loomis et al. 2001", "Loomis 2001"],
     full: "Loomis JS, Bowzard JB, Courtney RJ, and Wills JW. Intracellular Trafficking of the UL11 Tegument Protein of Herpes Simplex Virus Type 1. Journal of Virology. 2001;75:12209-12219.",
     doi: "10.1128/JVI.75.24.12209-12219.2001",
   },
-  {
+    {
     id: "loomis-2003",
     patterns: ["Loomis et al. 2003", "Loomis 2003"],
     full: "Loomis JS, Courtney RJ, and Wills JW. Binding Partners for the UL11 Tegument Protein of Herpes Simplex Virus Type 1. Journal of Virology. 2003;77:11417-11424.",
     doi: "10.1128/jvi.77.21.11417-11424.2003",
   },
-  {
+    {
     id: "loomis-2006",
     patterns: ["Loomis et al. 2006", "Loomis 2006"],
     full: "Loomis JS, Courtney RJ, and Wills JW. Packaging Determinants in the UL11 Tegument Protein of Herpes Simplex Virus Type 1. Journal of Virology. 2006;80:10534-10541.",
     doi: "10.1128/JVI.01172-06",
   },
-  {
+    {
     id: "yeh-2008",
     patterns: ["Yeh et al. 2008", "Yeh 2008"],
     full: "Yeh PC, Meckes DG, and Wills JW. Analysis of the Interaction between the UL11 and UL16 Tegument Proteins of Herpes Simplex Virus. Journal of Virology. 2008;82:10693-10700.",
     doi: "10.1128/JVI.01230-08",
   },
-  {
+    {
     id: "wu-2016-orf33",
     patterns: ["Wu et al. 2016", "Wu 2016"],
     full: "Wu Jj, Avey D, Li W, Gillen J, Fu B, Miley W, Whitby D, and Zhu F. ORF33 and ORF38 of Kaposi's Sarcoma-Associated Herpesvirus Interact and Are Required for Optimal Production of Infectious Progeny Viruses. Journal of Virology. 2016;90:1741-1756.",
     doi: "10.1128/JVI.02738-15",
   },
-  {
+    {
     id: "baines-roizman-1992",
     patterns: ["Baines & Roizman 1992", "Baines and Roizman 1992", "Baines 1992"],
     full: "Baines JD and Roizman B. The UL11 gene of herpes simplex virus 1 encodes a function that facilitates nucleocapsid envelopment and egress from cells. Journal of Virology. 1992;66:5168-5174.",
     doi: "10.1128/JVI.66.8.5168-5174.1992",
   },
-  {
+    {
     id: "he-2020-bbrf2",
     patterns: ["He et al. 2020", "He 2020"],
     full: "He HP, Luo M, Cao YL, Lin YX, Zhang H, Zhang X, Ou JY, Yu B, Chen X, Xu M, Feng L, Zeng MS, Zeng YX, and Gao S. Structure of Epstein-Barr virus tegument protein complex BBRF2-BSRF1 reveals its potential role in viral envelopment. Nature Communications. 2020;11:5405.",
     doi: "10.1038/s41467-020-19259-x",
   },
-  {
+    {
     id: "masud-2019-microorganisms",
     patterns: ["Masud et al. 2019 Microorganisms"],
     full: "Masud HMAA, Yanagi Y, Watanabe T, Sato Y, Kimura H, and Murata T. Epstein-Barr Virus BBRF2 Is Required for Maximum Infectivity. Microorganisms. 2019;7:705.",
     doi: "10.3390/microorganisms7120705",
   },
-  {
+    {
     id: "butt-2020",
     patterns: ["Butt et al. 2020", "Butt 2020"],
     full: "Butt BG, Owen DJ, Jeffries CM, Ivanova L, Hill CH, Houghton JW, Ahmed MF, Antrobus R, Svergun DI, Welch JJ, Crump CM, and Graham SC. Insights into herpesvirus assembly from the structure of the pUL7:pUL51 complex. eLife. 2020;9:e53789.",
     doi: "10.7554/eLife.53789",
   },
-  {
+    {
     id: "butnaru-gaglia-2019",
     patterns: ["Butnaru & Gaglia 2019", "Butnaru and Gaglia 2019", "Butnaru 2019"],
     full: "Butnaru M and Gaglia MM. The Kaposi’s Sarcoma-Associated Herpesvirus Protein ORF42 Is Required for Efficient Virion Production and Expression of Viral Proteins. Viruses. 2019;11:711.",
     doi: "10.3390/v11080711",
   },
-  {
+    {
     id: "yanagi-2019",
     patterns: ["Yanagi et al. 2019", "Yanagi 2019"],
     full: "Yanagi Y, Masud HMAA, Watanabe T, Sato Y, Goshima F, Kimura H, and Murata T. Initial Characterization of the Epstein–Barr Virus BSRF1 Gene Product. Viruses. 2019;11:285.",
     doi: "10.3390/v11030285",
   },
-  {
+    {
     id: "zhou-2024-orf55",
     patterns: ["Zhou et al. 2024", "Zhou 2024"],
     full: "Zhou Y, Tian X, Wang S, Gao M, Zhang C, Ma J, Cheng X, Bai L, Qin HB, Luo MH, Qin Q, Jiang B, Lan K, and Zhang J. Palmitoylation of KSHV pORF55 is required for Golgi localization and efficient progeny virion production. PLOS Pathogens. 2024;20:e1012141.",
     doi: "10.1371/journal.ppat.1012141",
   },
-  {
+    {
     id: "albecka-2017",
     patterns: ["Albecka et al. 2017", "Albecka 2017"],
     full: "Albecka A, Owen DJ, Ivanova L, Brun J, Liman R, Davies L, Ahmed MF, Colaco S, Hollinshead M, Graham SC, and Crump CM. Dual Function of the pUL7-pUL51 Tegument Protein Complex in Herpes Simplex Virus 1 Infection. Journal of Virology. 2017;91:e02196-16.",
     doi: "10.1128/JVI.02196-16",
   },
-  {
+    {
     id: "roller-fetters-2015",
     patterns: ["Roller & Fetters 2015", "Roller and Fetters 2015", "Roller 2015"],
     full: "Roller RJ and Fetters R. The Herpes Simplex Virus 1 UL51 Protein Interacts with the UL7 Protein and Plays a Role in Its Recruitment into the Virion. Journal of Virology. 2015;89:3112-3122.",
     doi: "10.1128/JVI.02799-14",
   },
-  {
+    {
     id: "liu-cohen-2016",
     patterns: ["Liu & Cohen 2016", "Liu and Cohen 2016"],
     full: "Liu X and Cohen JI. Epstein-Barr Virus (EBV) Tegument Protein BGLF2 Promotes EBV Reactivation through Activation of the p38 Mitogen-Activated Protein Kinase. Journal of Virology. 2016;90:1129-1138.",
     doi: "10.1128/JVI.01410-15",
   },
-  {
+    {
     id: "konishi-2018",
     patterns: ["Konishi et al. 2018", "Konishi 2018"],
     full: "Konishi N, Narita Y, Hijioka F, Masud HMAA, Sato Y, Kimura H, and Murata T. BGLF2 Increases Infectivity of Epstein-Barr Virus by Activating AP-1 upon De Novo Infection. mSphere. 2018;3:e00138-18.",
     doi: "10.1128/mSphere.00138-18",
   },
-  {
+    {
     id: "masud-2017",
     patterns: ["Masud et al. 2017", "Masud 2017"],
     full: "Masud HMAA, Watanabe T, Yoshida M, Sato Y, Goshima F, Kimura H, and Murata T. Epstein-Barr Virus BKRF4 Gene Product Is Required for Efficient Progeny Production. Journal of Virology. 2017;91:e00975-17.",
     doi: "10.1128/JVI.00975-17",
   },
-  {
+    {
     id: "liu-2020-jvi-bglf2",
     patterns: ["Liu et al. 2020 JVI"],
     full: "Liu X, Sadaoka T, Krogmann T, and Cohen JI. Epstein-Barr Virus (EBV) Tegument Protein BGLF2 Suppresses Type I Interferon Signaling To Promote EBV Reactivation. Journal of Virology. 2020;94:e00258-20.",
     doi: "10.1128/JVI.00258-20",
   },
-  {
+    {
     id: "jangra-2021",
     patterns: ["Jangra et al. 2021", "Jangra 2021"],
     full: "Jangra S, Bharti A, Lui WY, Chaudhary V, Botelho MG, Yuen KS, and Jin DY. Suppression of JAK-STAT Signaling by Epstein-Barr Virus Tegument Protein BGLF2 through Recruitment of SHP1 Phosphatase and Promotion of STAT2 Degradation. Journal of Virology. 2021;95:e01027-21.",
     doi: "10.1128/JVI.01027-21",
   },
-  {
+    {
     id: "campbell-2022",
     patterns: ["Campbell et al. 2022", "Campbell 2022"],
     full: "Campbell AM, De La Cruz-Herrera CF, Marcon E, Greenblatt J, and Frappier L. Epstein-Barr Virus BGLF2 commandeers RISC to interfere with cellular miRNA function. PLOS Pathogens. 2022;18:e1010235.",
     doi: "10.1371/journal.ppat.1010235",
   },
-  {
+    {
     id: "chadha-2017",
     patterns: ["Chadha et al. 2017", "Chadha 2017"],
     full: "Chadha P, Sarfo A, Zhang D, Abraham T, Carmichael J, Han J, and Wills JW. Domain Interaction Studies of Herpes Simplex Virus 1 Tegument Protein UL16 Reveal Its Interaction with Mitochondria. Journal of Virology. 2017;91:e01995-16.",
     doi: "10.1128/JVI.01995-16",
   },
-  {
+    {
     id: "wang-2026-ul16",
     patterns: ["Wang et al. 2026", "Wang 2026"],
     full: "Wang J, Zhu R, Yi P, Gan M, and Long F. Tegument protein UL16 of herpes simplex virus 1 suppresses the innate immune response by downregulating MAVS abundance via mitophagy. Autophagy. 2026;22:3516-3536.",
     doi: "10.1080/15548627.2026.2698747",
   },
-  {
+    {
     id: "gillen-2015",
     patterns: ["Gillen et al. 2015", "Gillen 2015"],
     full: "Gillen J, Li W, Liang Q, Avey D, Wu J, Wu F, Myoung J, and Zhu F. A Survey of the Interactome of Kaposi's Sarcoma-Associated Herpesvirus ORF45 Revealed Its Binding to Viral ORF33 and Cellular USP7, Resulting in Stabilization of ORF33 That Is Required for Production of Progeny Viruses. Journal of Virology. 2015;89:4918-4931.",
     doi: "10.1128/JVI.02925-14",
   },
-  {
+    {
     id: "harper-2010",
     patterns: ["Harper et al. 2010", "Harper 2010"],
     full: "Harper AL, Meckes DG, Marsh JA, Ward MD, Yeh PC, Baird NL, Wilson CB, Semmes OJ, and Wills JW. Interaction Domains of the UL16 and UL21 Tegument Proteins of Herpes Simplex Virus. Journal of Virology. 2010;84:2963-2971.",
     doi: "10.1128/JVI.02015-09",
   },
-  {
+    {
     id: "meckes-wills-2007",
     patterns: ["Meckes & Wills 2007", "Meckes and Wills 2007", "Meckes 2007"],
     full: "Meckes DG and Wills JW. Dynamic Interactions of the UL16 Tegument Protein with the Capsid of Herpes Simplex Virus. Journal of Virology. 2007;81:13028-13036.",
     doi: "10.1128/JVI.01306-07",
   },
-  {
+    {
     id: "masud-2019-virology",
     patterns: ["Masud et al. 2019 Virology"],
     full: "Masud HMAA, Watanabe T, Sato Y, Goshima F, Kimura H, and Murata T. The BOLF1 gene is necessary for effective Epstein–Barr viral infectivity. Virology. 2019;531:114-125.",
     doi: "10.1016/j.virol.2019.02.015",
   },
-  {
+    {
     id: "koenigsberg-heldwein-2017",
     patterns: ["Koenigsberg & Heldwein 2017", "Koenigsberg and Heldwein 2017", "Koenigsberg 2017"],
     full: "Koenigsberg AL and Heldwein EE. Crystal Structure of the N-Terminal Half of the Traffic Controller UL37 from Herpes Simplex Virus 1. Journal of Virology. 2017;91:e01244-17.",
     doi: "10.1128/JVI.01244-17",
   },
-  {
+    {
     id: "gregory-2011",
     patterns: ["Gregory et al. 2011", "Gregory 2011"],
     full: "Gregory SM, Davis BK, West JA, Taxman DJ, Matsuzawa Si, Reed JC, Ting JPY, and Damania B. Discovery of a Viral NLR Homolog that Inhibits the Inflammasome. Science. 2011;331:330-334.",
     doi: "10.1126/science.1199478",
   },
-  {
+    {
     id: "kelly-2014",
     patterns: ["Kelly et al. 2014", "Kelly 2014"],
     full: "Kelly BJ, Bauerfeind R, Binz A, Sodeik B, Laimbacher AS, Fraefel C, and Diefenbach RJ. The interaction of the HSV-1 tegument proteins pUL36 and pUL37 is essential for secondary envelopment during viral egress. Virology. 2014;454-455:67-77.",
     doi: "10.1016/j.virol.2014.02.003",
   },
-  {
+    {
     id: "desai-2008",
     patterns: ["Desai et al. 2008", "Desai 2008"],
     full: "Desai P, Sexton GL, Huang E, and Person S. Localization of Herpes Simplex Virus Type 1 UL37 in the Golgi Complex Requires UL36 but Not Capsid Structures. Journal of Virology. 2008;82:11354-11361.",
     doi: "10.1128/JVI.00956-08",
   },
-  {
+    {
     id: "zhao-2016",
     patterns: ["Zhao et al. 2016", "Zhao 2016"],
     full: "Zhao J, Zeng Y, Xu S, Chen J, Shen G, Yu C, Knipe D, Yuan W, Peng J, Xu W, Zhang C, Xia Z, and Feng P. A Viral Deamidase Targets the Helicase Domain of RIG-I to Block RNA-Induced Activation. Cell Host &amp; Microbe. 2016;20:770-784.",
     doi: "10.1016/j.chom.2016.10.011",
   },
-  {
+    {
     id: "zhang-2018-chom",
     patterns: ["Zhang et al. 2018 CHOM"],
     full: "Zhang J, Zhao J, Xu S, Li J, He S, Zeng Y, Xie L, Xie N, Liu T, Lee K, Seo GJ, Chen L, Stabell AC, Xia Z, Sawyer SL, Jung J, Huang C, and Feng P. Species-Specific Deamidation of cGAS by Herpes Simplex Virus UL37 Protein Facilitates Viral Replication. Cell Host &amp; Microbe. 2018;24:234-248.e5.",
     doi: "10.1016/j.chom.2018.07.004",
   },
-  {
+    {
     id: "pasdeloup-2013",
     patterns: ["Pasdeloup et al. 2013", "Pasdeloup 2013"],
     full: "Pasdeloup D, McElwee M, Beilstein F, Labetoulle M, and Rixon FJ. Herpesvirus Tegument Protein pUL37 Interacts with Dystonin/BPAG1 To Promote Capsid Transport on Microtubules during Egress. Journal of Virology. 2013;87:2857-2867.",
     doi: "10.1128/JVI.02676-12",
   },
-  {
+    {
     id: "chen-2022-bkrf4",
     patterns: ["Chen et al. 2022", "Chen 2022"],
     full: "Chen J, Lu Z, Gong W, Xiao X, Feng X, Li W, Shan S, Xu D, and Zhou Z. Epstein-Barr virus protein BKRF4 restricts nucleosome assembly to suppress host antiviral responses. Proceedings of the National Academy of Sciences. 2022;119:e2203782119.",
     doi: "10.1073/pnas.2203782119",
   },
-  {
+    {
     id: "liu-2022-jmb",
-    patterns: ["Liu et al. 2022 JMB"],
+    patterns: ["Liu et al. 2022", "Liu et al. 2022 JMB"],
     full: "Liu Y, Li Y, Bao H, Liu Y, Chen L, and Huang H. Epstein-Barr Virus Tegument Protein BKRF4 is a Histone Chaperone. Journal of Molecular Biology. 2022;434:167756.",
     doi: "10.1016/j.jmb.2022.167756",
   },
-  {
+    {
     id: "ho-2018",
     patterns: ["Ho et al. 2018", "Ho 2018"],
     full: "Ho TH, Sitz J, Shen Q, Leblanc-Lacroix A, Campos EI, Borozan I, Marcon E, Greenblatt J, Fradet-Turcotte A, Jin DY, and Frappier L. A Screen for Epstein-Barr Virus Proteins That Inhibit the DNA Damage Response Reveals a Novel Histone Binding Protein. Journal of Virology. 2018;92:e00262-18.",
     doi: "10.1128/JVI.00262-18",
   },
-  {
+    {
     id: "duarte-2013",
     patterns: ["Duarte et al. 2013", "Duarte 2013"],
     full: "Duarte M, Wang L, Calderwood MA, Adelmant G, Ohashi M, Roecklein-Canfield J, Marto JA, Hill DE, Deng H, and Johannsen E. An RS Motif within the Epstein-Barr Virus BLRF2 Tegument Protein Is Phosphorylated by SRPK2 and Is Important for Viral Replication. PLoS ONE. 2013;8:e53512.",
     doi: "10.1371/journal.pone.0053512",
   },
-  {
+    {
     id: "hara-2022",
     patterns: ["Hara et al. 2022", "Hara 2022"],
     full: "Hara Y, Watanabe T, Yoshida M, Masud HMAA, Kato H, Kondo T, Suzuki R, Kurose S, Uddin MK, Arata M, Miyagi S, Yanagi Y, Sato Y, Kimura H, and Murata T. Comprehensive Analyses of Intraviral Epstein-Barr Virus Protein–Protein Interactions Hint Central Role of BLRF2 in the Tegument Network. Journal of Virology. 2022;96:e00518-22.",
     doi: "10.1128/jvi.00518-22",
   },
-  {
+    {
     id: "watanabe-2015",
     patterns: ["Watanabe et al. 2015", "Watanabe 2015"],
     full: "Watanabe T, Tsuruoka M, Narita Y, Katsuya R, Goshima F, Kimura H, and Murata T. The Epstein–Barr virus BRRF2 gene product is involved in viral progeny production. Virology. 2015;484:33-40.",
     doi: "10.1016/j.virol.2015.05.010",
   },
-  {
+    {
     id: "watanabe-2017",
     patterns: ["Watanabe et al. 2017", "Watanabe 2017"],
     full: "Watanabe T, Sakaida K, Yoshida M, Masud HMAA, Sato Y, Goshima F, Kimura H, and Murata T. The C-Terminus of Epstein-Barr Virus BRRF2 Is Required for its Proper Localization and Efficient Virus Production. Frontiers in Microbiology. 2017;8.",
     doi: "10.3389/fmicb.2017.00125",
   },
-  {
+    {
     id: "hu-2025",
     patterns: ["Hu et al. 2025", "Hu 2025"],
     full: "Hu ZL, Li ZQ, Wang Y, Luo YL, Guo WP, Meng N, Bu GL, Zhang LL, Li SX, Kong XW, Fang XY, Wang QL, Han RK, Zhao Z, Zhao GX, Jiang ZY, Jin RX, Zeng MS, and Zhong Q. Extracellular vesicles derived EBV tegument protein BRRF2 suppresses cGAS phase separation to promote anti-viral innate immune evasion. Nature Communications. 2025;16:9015.",
     doi: "10.1038/s41467-025-64037-2",
   },
-  {
+    {
     id: "veronese-2024",
     patterns: ["Veronese et al. 2024", "Veronese 2024"],
     full: "Veronese BHS, Nguyen A, Patel K, Paulsen K, and Ma Z. ORF48 is required for optimal lytic replication of Kaposi’s sarcoma-associated herpesvirus. PLOS Pathogens. 2024;20:e1012081.",
     doi: "10.1371/journal.ppat.1012081",
   },
-  {
+    {
     id: "nozawa-2003",
-    patterns: ["Nozawa et al. 2003", "Nozawa 2003"],
+    patterns: ["Nozawa 2003/2005", "Nozawa et al. 2003", "Nozawa 2003"],
     full: "Nozawa N, Daikoku T, Koshizuka T, Yamauchi Y, Yoshikawa T, and Nishiyama Y. Subcellular Localization of Herpes Simplex Virus Type 1 UL51 Protein and Role of Palmitoylation in Golgi Apparatus Targeting. Journal of Virology. 2003;77:3204-3216.",
     doi: "10.1128/jvi.77.5.3204-3216.2003",
   },
-  {
+    {
     id: "nozawa-2005",
     patterns: ["Nozawa et al. 2005", "Nozawa 2005"],
     full: "Nozawa N, Kawaguchi Y, Tanaka M, Kato A, Kato A, Kimura H, and Nishiyama Y. Herpes Simplex Virus Type 1 UL51 Protein Is Involved in Maturation and Egress of Virus Particles. Journal of Virology. 2005;79:6947-6956.",
     doi: "10.1128/JVI.79.11.6947-6956.2005",
   },
-  {
+    {
     id: "wu-2015-orf52",
     patterns: ["Wu et al. 2015", "Wu 2015"],
     full: "Wu Jj, Li W, Shao Y, Avey D, Fu B, Gillen J, Hand T, Ma S, Liu X, Miley W, Konrad A, Neipel F, Stürzl M, Whitby D, Li H, and Zhu F. Inhibition of cGAS DNA Sensing by a Herpesvirus Virion Protein. Cell Host &amp; Microbe. 2015;18:333-344.",
     doi: "10.1016/j.chom.2015.07.015",
   },
-  {
+    {
     id: "li-2016-jvi-orf52",
-    patterns: ["Li et al. 2016 JVI"],
+    patterns: ["Li et al. 2016 JVI", "Li et al. 2016", "Li 2016"],
     full: "Li W, Avey D, Fu B, Wu Jj, Ma S, Liu X, and Zhu F. Kaposi's Sarcoma-Associated Herpesvirus Inhibitor of cGAS (KicGAS), Encoded by ORF52, Is an Abundant Tegument Protein and Is Required for Production of Infectious Progeny Viruses. Journal of Virology. 2016;90:5329-5342.",
     doi: "10.1128/JVI.02675-15",
   },
-  {
+    {
     id: "xu-2021",
     patterns: ["Xu et al. 2021", "Xu 2021"],
     full: "Xu G, Liu C, Zhou S, Li Q, Feng Y, Sun P, Feng H, Gao Y, Zhu J, Luo X, Zhan Q, Liu S, Zhu S, Deng H, Li D, and Gao P. Viral tegument proteins restrict cGAS-DNA phase separation to mediate immune evasion. Molecular Cell. 2021;81:2823-2837.e9.",
     doi: "10.1016/j.molcel.2021.05.002",
   },
-  {
+    {
     id: "bhowmik-2021",
-    patterns: ["Bhowmik et al. 2021", "Bhowmik 2021"],
+    patterns: ["Bhowmik et al. 2021/2022", "Bhowmik 2021/2022", "Bhowmik et al. 2021", "Bhowmik 2021"],
     full: "Bhowmik D, Du M, Tian Y, Ma S, Wu J, Chen Z, Yin Q, and Zhu F. Cooperative DNA binding mediated by KicGAS/ORF52 oligomerization allows inhibition of DNA-induced phase separation and activation of cGAS. Nucleic Acids Research. 2021;49:9389-9403.",
     doi: "10.1093/nar/gkab689",
   },
-  {
+    {
     id: "bhowmik-2022",
     patterns: ["Bhowmik et al. 2022", "Bhowmik 2022"],
     full: "Bhowmik D, Tian Y, Wang B, Zhu F, and Yin Q. Structural basis of higher order oligomerization of KSHV inhibitor of cGAS. Proceedings of the National Academy of Sciences. 2022;119:e2200285119.",
     doi: "10.1073/pnas.2200285119",
   },
-  {
+    {
     id: "hew-2015",
     patterns: ["Hew et al. 2015", "Hew 2015"],
     full: "Hew K, Dahlroth SL, Pan LX, Cornvik T, and Nordlund P. VP22 core domain from Herpes simplex virus 1 reveals a surprising structural conservation in both the Alpha- and Gammaherpesvirinae subfamilies. Journal of General Virology. 2015;96:1436-1445.",
     doi: "10.1099/vir.0.000078",
   },
-  {
+    {
     id: "cunningham-2000",
     patterns: ["Cunningham et al. 2000", "Cunningham 2000"],
     full: "Cunningham C, Davison AJ, MacLean AR, Taus NS, and Baines JD. Herpes Simplex Virus Type 1 Gene UL14: Phenotype of a Null Mutant and Identification of the Encoded Protein. Journal of Virology. 2000;74:33-41.",
     doi: "10.1128/jvi.74.1.33-41.2000",
   },
-  {
+    {
     id: "yamauchi-2008",
     patterns: ["Yamauchi et al. 2008", "Yamauchi 2008"],
     full: "Yamauchi Y, Kiriyama K, Kubota N, Kimura H, Usukura J, and Nishiyama Y. The UL14 Tegument Protein of Herpes Simplex Virus Type 1 Is Required for Efficient Nuclear Transport of the Alpha Transinducing Factor VP16 and Viral Capsids. Journal of Virology. 2008;82:1094-1106.",
     doi: "10.1128/JVI.01226-07",
   },
-  {
+    {
     id: "oda-2016-ul14",
-    patterns: ["Oda et al. 2016 UL14"],
+    patterns: ["Oda et al. 2016", "Oda 2016", "Oda et al. 2016 UL14"],
     full: "Oda S, Arii J, Koyanagi N, Kato A, and Kawaguchi Y. The Interaction between Herpes Simplex Virus 1 Tegument Proteins UL51 and UL14 and Its Role in Virion Morphogenesis. Journal of Virology. 2016;90:8754-8767.",
     doi: "10.1128/JVI.01258-16",
   },
-  {
+    {
     id: "metrick-2015",
     patterns: ["Metrick et al. 2015", "Metrick 2015"],
     full: "Metrick CM, Chadha P, and Heldwein EE. The Unusual Fold of Herpes Simplex Virus 1 UL21, a Multifunctional Tegument Protein. Journal of Virology. 2015;89:2979-2984.",
     doi: "10.1128/JVI.03516-14",
   },
-  {
+    {
     id: "metrick-heldwein-2016",
     patterns: ["Metrick & Heldwein 2016", "Metrick and Heldwein 2016"],
     full: "Metrick CM and Heldwein EE. Novel Structure and Unexpected RNA-Binding Ability of the C-Terminal Domain of Herpes Simplex Virus 1 Tegument Protein UL21. Journal of Virology. 2016;90:5759-5769.",
     doi: "10.1128/JVI.00475-16",
   },
-  {
+    {
     id: "takakuwa-2001",
     patterns: ["Takakuwa et al. 2001", "Takakuwa 2001"],
     full: "Takakuwa H, Goshima F, Koshizuka T, Murata T, Daikoku T, and Nishiyama Y. Herpes simplex virus encodes a virion‐associated protein which promotes long cellular processes in over‐expressing cells. Genes to Cells. 2001;6:955-966.",
     doi: "10.1046/j.1365-2443.2001.00475.x",
   },
-  {
+    {
     id: "wagner-smiley-2011",
-    patterns: ["Wagner & Smiley 2011", "Wagner and Smiley 2011"],
+    patterns: ["Wagner 2011", "Wagner & Smiley 2011", "Wagner and Smiley 2011"],
     full: "Wagner MJ and Smiley JR. Herpes Simplex Virus Requires VP11/12 To Activate Src Family Kinase-Phosphoinositide 3-Kinase-Akt Signaling. Journal of Virology. 2011;85:2803-2812.",
     doi: "10.1128/JVI.01877-10",
   },
-  {
+    {
     id: "strunk-2013",
     patterns: ["Strunk et al. 2013", "Strunk 2013"],
     full: "Strunk U, Saffran HA, Wu FW, and Smiley JR. Role of Herpes Simplex Virus VP11/12 Tyrosine-Based Motifs in Binding and Activation of the Src Family Kinase Lck and Recruitment of p85, Grb2, and Shc. Journal of Virology. 2013;87:11276-11286.",
     doi: "10.1128/JVI.01702-13",
   },
-  {
+    {
     id: "deschamps-kalamvoki-2017",
-    patterns: ["Deschamps & Kalamvoki 2017", "Deschamps and Kalamvoki 2017"],
+    patterns: ["Deschamps 2017", "Deschamps & Kalamvoki 2017", "Deschamps and Kalamvoki 2017"],
     full: "Deschamps T and Kalamvoki M. Evasion of the STING DNA-Sensing Pathway by VP11/12 of Herpes Simplex Virus 1. Journal of Virology. 2017;91:e00535-17.",
     doi: "10.1128/JVI.00535-17",
   },
-  {
+    {
     id: "lahmidi-2017",
     patterns: ["Lahmidi et al. 2017", "Lahmidi 2017"],
     full: "Lahmidi S, Strunk U, Smiley JR, Pearson A, and Duplay P. Herpes simplex virus 1 infection of T cells causes VP11/12-dependent phosphorylation and degradation of the cellular protein Dok-2. Virology. 2017;511:66-73.",
     doi: "10.1016/j.virol.2017.08.018",
   },
-  {
+    {
     id: "zahariadis-2008",
     patterns: ["Zahariadis et al. 2008", "Zahariadis 2008"],
     full: "Zahariadis G, Wagner MJ, Doepker RC, Maciejko JM, Crider CM, Jerome KR, and Smiley JR. Cell-Type-Specific Tyrosine Phosphorylation of the Herpes Simplex Virus Tegument Protein VP11/12 Encoded by Gene UL46. Journal of Virology. 2008;82:6098-6108.",
     doi: "10.1128/JVI.02121-07",
   },
-  {
+    {
     id: "donnelly-elliott-2001",
-    patterns: ["Donnelly & Elliott 2001", "Donnelly and Elliott 2001"],
+    patterns: ["Donnelly 2001/2007", "Donnelly & Elliott 2001", "Donnelly and Elliott 2001"],
     full: "Donnelly M and Elliott G. Nuclear Localization and Shuttling of Herpes Simplex Virus Tegument Protein VP13/14. Journal of Virology. 2001;75:2566-2574.",
     doi: "10.1128/JVI.75.6.2566-2574.2001",
   },
-  {
+    {
     id: "donnelly-2007",
     patterns: ["Donnelly et al. 2007", "Donnelly 2007"],
     full: "Donnelly M, Verhagen J, and Elliott G. RNA Binding by the Herpes Simplex Virus Type 1 Nucleocytoplasmic Shuttling Protein UL47 Is Mediated by an N-Terminal Arginine-Rich Domain That Also Functions as Its Nuclear Localization Signal. Journal of Virology. 2007;81:2283-2296.",
     doi: "10.1128/JVI.01677-06",
   },
-  {
+    {
     id: "williams-2008",
     patterns: ["Williams et al. 2008", "Williams 2008"],
     full: "Williams P, Verhagen J, and Elliott G. Characterization of a CRM1-Dependent Nuclear Export Signal in the C Terminus of Herpes Simplex Virus Type 1 Tegument Protein UL47. Journal of Virology. 2008;82:10946-10952.",
     doi: "10.1128/JVI.01403-08",
   },
-  {
+    {
     id: "shu-2013",
     patterns: ["Shu et al. 2013", "Shu 2013"],
     full: "Shu M, Taddeo B, Zhang W, and Roizman B. Selective degradation of mRNAs by the HSV host shutoff RNase is regulated by the UL47 tegument protein. Proceedings of the National Academy of Sciences. 2013;110.",
     doi: "10.1073/pnas.1305475110",
   },
-  {
+    {
     id: "liu-2014-jvi-ul47",
-    patterns: ["Liu et al. 2014 JVI"],
+    patterns: ["Liu et al. 2014", "Liu 2014", "Liu et al. 2014 JVI"],
     full: "Liu Z, Kato A, Shindo K, Noda T, Sagara H, Kawaoka Y, Arii J, and Kawaguchi Y. Herpes Simplex Virus 1 UL47 Interacts with Viral Nuclear Egress Factors UL31, UL34, and Us3 and Regulates Viral Nuclear Egress. Journal of Virology. 2014;88:4657-4667.",
     doi: "10.1128/JVI.00137-14",
   },
-  {
+    {
     id: "kato-2011-jvi",
-    patterns: ["Kato et al. 2011 JVI"],
+    patterns: ["Kato et al. 2011", "Kato 2011", "Kato et al. 2011 JVI"],
     full: "Kato A, Liu Z, Minowa A, Imai T, Tanaka M, Sugimoto K, Nishiyama Y, Arii J, and Kawaguchi Y. Herpes Simplex Virus 1 Protein Kinase Us3 and Major Tegument Protein UL47 Reciprocally Regulate Their Subcellular Localization in Infected Cells. Journal of Virology. 2011;85:9599-9613.",
     doi: "10.1128/JVI.00845-11",
   },
-  {
+    {
     id: "liu-1999-vp16",
     patterns: ["Liu et al. 1999", "Liu 1999"],
     full: "Liu Y, Gong W, Huang CC, Herr W, and Cheng X. Crystal structure of the conserved core of the herpes simplex virus transcriptional regulatory protein VP16. Genes &amp; Development. 1999;13:1692-1703.",
     doi: "10.1101/gad.13.13.1692",
   },
-  {
+    {
     id: "cousens-1989",
     patterns: ["Cousens et al. 1989", "Cousens 1989"],
     full: "Cousens D, Greaves R, Goding C, and O'Hare P. The C‐terminal 79 amino acids of the herpes simplex virus regulatory protein, Vmw65, efficiently activate transcription in yeast and mammalian cells in chimeric DNA‐binding proteins. The EMBO Journal. 1989;8:2337-2342.",
     doi: "10.1002/j.1460-2075.1989.tb08361.x",
   },
-  {
+    {
     id: "smibert-1994",
     patterns: ["Smibert et al. 1994", "Smibert 1994"],
     full: "Smibert CA, Popova B, Xiao P, Capone JP, and Smiley JR. Herpes simplex virus VP16 forms a complex with the virion host shutoff protein vhs. Journal of Virology. 1994;68:2339-2346.",
     doi: "10.1128/jvi.68.4.2339-2346.1994",
   },
-  {
+    {
     id: "wysocka-herr-2003",
     patterns: ["Wysocka & Herr 2003", "Wysocka and Herr 2003", "Wysocka 2003"],
     full: "Wysocka J and Herr W. The herpes simplex virus VP16-induced complex: the makings of a regulatory switch. Trends in Biochemical Sciences. 2003;28:294-304.",
     doi: "10.1016/s0968-0004(03)00088-4",
   },
-  {
+    {
     id: "jonker-2005",
     patterns: ["Jonker et al. 2005", "Jonker 2005"],
     full: "Jonker HRA, Wechselberger RW, Boelens R, Folkers GE, and Kaptein R. Structural Properties of the Promiscuous VP16 Activation Domain. Biochemistry. 2005;44:827-839.",
     doi: "10.1021/bi0482912",
   },
-  {
+    {
     id: "ottosen-2006",
     patterns: ["Ottosen et al. 2006", "Ottosen 2006"],
     full: "Ottosen S, Herrera FJ, Doroghazi JR, Hull A, Mittal S, Lane WS, and Triezenberg SJ. Phosphorylation of the VP16 transcriptional activator protein during herpes simplex virus infection and mutational analysis of putative phosphorylation sites. Virology. 2006;345:468-481.",
     doi: "10.1016/j.virol.2005.10.011",
   },
-  {
+    {
     id: "elliott-1998",
     patterns: ["Elliott et al. 1998", "Elliott 1998"],
     full: "Elliott G and O’Hare P. Herpes Simplex Virus Type 1 Tegument Protein VP22 Induces the Stabilization and Hyperacetylation of Microtubules. Journal of Virology. 1998;72:6448-6455.",
     doi: "10.1128/JVI.72.8.6448-6455.1998",
   },
-  {
+    {
     id: "martin-2002",
     patterns: ["Martin et al. 2002", "Martin 2002"],
     full: "Martin A, O'Hare P, McLauchlan J, and Elliott G. Herpes Simplex Virus Tegument Protein VP22 Contains Overlapping Domains for Cytoplasmic Localization, Microtubule Interaction, and Chromatin Binding. Journal of Virology. 2002;76:4961-4970.",
     doi: "10.1128/jvi.76.10.4961-4970.2002",
   },
-  {
+    {
     id: "mbong-2012",
     patterns: ["Mbong et al. 2012", "Mbong 2012"],
     full: "Mbong EF, Woodley L, Dunkerley E, Schrimpf JE, Morrison LA, and Duffy C. Deletion of the Herpes Simplex Virus 1 UL49 Gene Results in mRNA and Protein Translation Defects That Are Complemented by Secondary Mutations in UL41. Journal of Virology. 2012;86:12351-12361.",
     doi: "10.1128/JVI.01975-12",
   },
-  {
+    {
     id: "huang-2018-vp22",
     patterns: ["Huang et al. 2018", "Huang 2018"],
     full: "Huang J, You H, Su C, Li Y, Chen S, and Zheng C. Herpes Simplex Virus 1 Tegument Protein VP22 Abrogates cGAS/STING-Mediated Antiviral Innate Immunity. Journal of Virology. 2018;92:e00841-18.",
     doi: "10.1128/JVI.00841-18",
   },
-  {
+    {
     id: "white-2020",
     patterns: ["White et al. 2020", "White 2020"],
     full: "White S, Kawano H, Harata NC, and Roller RJ. Herpes Simplex Virus Organizes Cytoplasmic Membranes To Form a Viral Assembly Center in Neuronal Cells. Journal of Virology. 2020;94:e00900-20.",
     doi: "10.1128/JVI.00900-20",
   },
-  {
+    {
     id: "wu-2026-ul55",
-    patterns: ["Wu et al. 2026 UL55"],
+    patterns: ["Wu et al. 2026", "Wu 2026", "Wu et al. 2026 UL55"],
     full: "Wu Y, Zhang M, Sun A, Yang Q, An R, Wang M, Chen S, Jia R, Liu M, Yang Q, Tian B, Ou X, Huang J, Sun D, Zhu D, Zhao X, Zhang S, He Y, Wu Z, and Cheng A. Alpha-herpesvirus UL55 synergizes with ICP27 to suppress type I interferon production through conserved and host-adapted mechanisms. Journal of Virology. 2026;100:e00653-26.",
     doi: "10.1128/jvi.00653-26",
   },
-  {
+    {
     id: "baer-1984",
     patterns: ["Baer et al. 1984", "Baer 1984"],
     full: "Baer R, Bankier AT, Biggin MD, Deininger PL, Farrell PJ, Gibson TJ, Hatfull G, Hudson GS, Satchwell SC, Séguin C, Tuffnell PS, Barrell BG. DNA sequence and expression of the B95-8 Epstein-Barr virus genome. Nature. 1984;310:207–211.",
     doi: "10.1038/310207a0",
   },
-  {
+    {
     id: "smith-2000",
-    patterns: ["Smith et al. 2000", "Smith 2000"],
+    patterns: ["Smith, de Jesus, Turner, Hollyoake, Karstegl, Griffin, Karran, Wang, Hayward & Farrell 2000", "Jesus, Turner, Hollyoake, Karstegl, Griffin, Karran, Wang, Hayward & Farrell 2000", "Smith et al. 2000", "Smith 2000"],
     full: "Smith PR, de Jesus O, Turner D, Hollyoake M, Karstegl CE, Griffin BE, Karran L, Wang Y, Hayward SD, Farrell PJ. Structure and coding content of CST (BART) family RNAs of Epstein-Barr virus. J Virol. 2000;74:3082–3092.",
     doi: "10.1128/jvi.74.7.3082-3092.2000",
   },
-  {
+    {
     id: "al-mozaini-2009",
-    patterns: ["Al-Mozaini et al. 2009", "Al-Mozaini 2009"],
+    patterns: ["Al-Mozaini, Bodelon, Karstegl, Jin, Al-Ahdal & Farrell 2009", "Al-Mozaini et al. 2009", "Al-Mozaini 2009"],
     full: "Al-Mozaini M, Bodelon G, Karstegl CE, Jin B, Al-Ahdal M, Farrell PJ. Epstein-Barr virus BART gene expression. J Gen Virol. 2009;90:307–316.",
     doi: "10.1099/vir.0.006551-0",
   },
-  {
+    {
     id: "robertson-1994",
-    patterns: ["Robertson et al. 1994", "Robertson 1994"],
+    patterns: ["Robertson, Tomkinson & Kieff 1994", "Robertson et al. 1994", "Robertson 1994"],
     full: "Robertson ES, Tomkinson B, Kieff E. An Epstein-Barr virus with a 58-kilobase-pair deletion that includes BARF0 transforms B lymphocytes in vitro. J Virol. 1994;68:1449–1458.",
     doi: "10.1128/JVI.68.3.1449-1458.1994",
   },
-  {
+    {
     id: "fries-1997",
-    patterns: ["Fries et al. 1997", "Fries 1997"],
+    patterns: ["Fries, Sculley, Webster-Cyriaque, Rajadurai, Sadler & Raab-Traub 1997", "Fries et al. 1997", "Fries 1997"],
     full: "Fries KL, Sculley TB, Webster-Cyriaque J, Rajadurai P, Sadler RH, Raab-Traub N. Identification of a novel protein encoded by the BamHI A region of the Epstein-Barr virus. J Virol. 1997;71:2765–2771.",
     doi: "10.1128/JVI.71.4.2765-2771.1997",
   },
-  {
+    {
     id: "kienzle-1998",
-    patterns: ["Kienzle et al. 1998", "Kienzle 1998"],
+    patterns: ["Kienzle, Sculley, Poulsen, Buck, Cross, Raab-Traub & Khanna 1998", "Kienzle et al. 1998", "Kienzle 1998"],
     full: "Kienzle N, Sculley TB, Poulsen L, Buck M, Cross S, Raab-Traub N, Khanna R. Identification of a cytotoxic T-lymphocyte response to the novel BARF0 protein of Epstein-Barr virus. J Virol. 1998;72:6614–6620.",
     doi: "10.1128/JVI.72.8.6614-6620.1998",
   },
-  {
+    {
     id: "kienzle-1999",
-    patterns: ["Kienzle et al. 1999", "Kienzle 1999"],
+    patterns: ["Kienzle, Buck, Greco, Krauer & Sculley 1999", "Kienzle et al. 1999", "Kienzle 1999"],
     full: "Kienzle N, Buck M, Greco S, Krauer K, Sculley TB. Epstein-Barr virus-encoded RK-BARF0 protein expression. J Virol. 1999;73:8902–8906.",
     doi: "10.1128/JVI.73.10.8902-8906.1999",
   },
-  {
+    {
     id: "kusano-raab-traub-2001",
     patterns: ["Kusano & Raab-Traub 2001", "Kusano and Raab-Traub 2001", "Kusano et al. 2001"],
     full: "Kusano S, Raab-Traub N. An Epstein-Barr virus protein interacts with Notch. J Virol. 2001;75:384–395.",
     doi: "10.1128/JVI.75.1.384-395.2001",
   },
-  {
+    {
     id: "schroder-2002",
-    patterns: ["Schroder et al. 2002", "Schroder 2002"],
+    patterns: ["Schroder, Kienzle, Bushell & Sculley 2002", "Schroder et al. 2002", "Schroder 2002"],
     full: "Schroder W, Kienzle N, Bushell G, Sculley T. Antiserum raised against the Epstein-Barr virus BARF0 protein reacts to HLA-DR beta chain. Arch Virol. 2002;147:723–729.",
     doi: "10.1007/s007050200021",
   },
-  {
+    {
     id: "de-jesus-2003",
-    patterns: ["de Jesus et al. 2003", "de Jesus 2003"],
+    patterns: ["Jesus 2003", "Jesus et al. 2003", "Jesus, Smith, Spender et al. 2003", "de Jesus et al. 2003", "de Jesus 2003"],
     full: "de Jesus O, Smith PR, Spender LC, Elgueta Karstegl C, Niller HH, Huang D, Farrell PJ. Updated Epstein-Barr virus (EBV) DNA sequence and analysis of a promoter for the BART (CST, BARF0) RNAs of EBV. J Gen Virol. 2003;84:1443–1450.",
     doi: "10.1099/vir.0.19054-0",
   },
-  {
+    {
     id: "van-beek-2003",
     patterns: ["van Beek et al. 2003", "van Beek 2003"],
     full: "van Beek J, Brink AATP, Vervoort MBHJ, van Zijp MJM, Meijer CJLM, van den Brule AJC, Middeldorp JM. In vivo transcription of the Epstein-Barr virus (EBV) BamHI-A region without associated in vivo BARF0 protein expression in multiple EBV-associated disorders. J Gen Virol. 2003;84:2647–2659.",
     doi: "10.1099/vir.0.19196-0",
   },
-  {
+    {
     id: "thornburg-2004",
-    patterns: ["Thornburg et al. 2004", "Thornburg 2004"],
+    patterns: ["Thornburg, Kusano & Raab-Traub 2004", "Thornburg et al. 2004", "Thornburg 2004"],
     full: "Thornburg NJ, Kusano S, Raab-Traub N. Identification of Epstein-Barr virus RK-BARF0-interacting proteins and characterization of expression pattern. J Virol. 2004;78:12848–12856.",
     doi: "10.1128/JVI.78.23.12848-12856.2004",
   },
-  {
+    {
     id: "gore-hutt-fletcher-2009",
     patterns: ["Gore & Hutt-Fletcher 2009", "Gore and Hutt-Fletcher 2009", "Gore et al. 2009", "Gore 2009"],
     full: "Gore M, Hutt-Fletcher LM. The BDLF2 protein of Epstein-Barr virus is a type II glycosylated envelope protein whose processing is dependent on coexpression with the BMRF2 protein. Virology. 2009;383:162–167.",
     doi: "10.1016/j.virol.2008.10.010",
   },
-  {
+    {
     id: "loesing-2009",
     patterns: ["Loesing et al. 2009", "Loesing 2009"],
     full: "Loesing JB, Di Fiore S, Ritter K, Fischer R, Kleines M. Epstein-Barr virus BDLF2-BMRF2 complex affects cellular morphology. J Gen Virol. 2009;90:1440–1449.",
     doi: "10.1099/vir.0.009571-0",
   },
-  {
+    {
     id: "djavadian-2018",
-    patterns: ["Djavadian et al. 2018", "Djavadian 2018"],
+    patterns: ["Djavadian, Hayes & Johannsen 2018", "Djavadian et al. 2018", "Djavadian 2018"],
     full: "Djavadian R, Hayes M, Johannsen E. CAGE-seq analysis of Epstein-Barr virus lytic gene transcription. PLoS Pathog. 2018;14:e1007114.",
     doi: "10.1371/journal.ppat.1007114",
   },
-  {
+    {
     id: "walston-2023",
     patterns: ["Walston et al. 2023", "Walston 2023"],
     full: "Walston JJ, Hayman IR, Gore M, Ferguson M, Temple RM, Liao J, Alam S, Meyers C, Tugizov SM, Hutt-Fletcher L, Sample CE. The Epstein-Barr virus glycoprotein BDLF2 is essential for efficient viral spread in stratified epithelium. J Virol. 2023;97:e01528-22.",
     doi: "10.1128/jvi.01528-22",
   },
-  {
+    {
     id: "aubry-2014",
     patterns: ["Aubry et al. 2014", "Aubry 2014"],
     full: "Aubry V, Mure F, Mariamé B, Deschamps T, Wyrwicz LS, Manet E, Gruffat H. Epstein-Barr virus late gene transcription depends on the assembly of a virus-specific preinitiation complex. J Virol. 2014;88:12825–12838.",
     doi: "10.1128/JVI.02139-14",
   },
-  {
+    {
     id: "djavadian-2016",
-    patterns: ["Djavadian et al. 2016", "Djavadian 2016"],
+    patterns: ["Djavadian, Chiu & Johannsen 2016", "Djavadian et al. 2016", "Djavadian 2016"],
     full: "Djavadian R, Chiu YF, Johannsen E. An Epstein-Barr virus-encoded protein complex requires an origin of lytic replication in cis to mediate late gene transcription. PLoS Pathog. 2016;12:e1005718.",
     doi: "10.1371/journal.ppat.1005718",
   },
-  {
+    {
     id: "sato-2019",
     patterns: ["Sato et al. 2019", "Sato 2019"],
     full: "Sato Y, Watanabe T, Suzuki C, Abe Y, Masud HMAA, Inagaki T, Yoshida M, Suzuki T, Goshima F, Adachi J, Tomonaga T, Murata T, Kimura H. S-like-phase cyclin-dependent kinases stabilize the Epstein-Barr virus BDLF4 protein to temporally control late gene transcription. J Virol. 2019;93:e01707-18.",
     doi: "10.1128/JVI.01707-18",
   },
-  {
+    {
     id: "watanabe-narita-2015",
-    patterns: ["Watanabe, Narita et al. 2015", "Watanabe, Narita 2015"],
+    patterns: ["Watanabe, Narita, Yoshida, Sato, Goshima, Kimura & Murata 2015", "Watanabe, Narita et al. 2015", "Watanabe, Narita 2015"],
     full: "Watanabe T, Narita Y, Yoshida M, Sato Y, Goshima F, Kimura H, Murata T. The Epstein-Barr virus BDLF4 gene is required for efficient expression of viral late lytic genes. J Virol. 2015;89:10120–10124.",
     doi: "10.1128/JVI.01604-15",
   },
-  {
+    {
     id: "watanabe-fuse-2015",
-    patterns: ["Watanabe, Fuse et al. 2015", "Watanabe, Fuse 2015"],
+    patterns: ["Watanabe, Fuse, Takano, Narita, Goshima, Kimura & Murata 2015", "Watanabe, Fuse et al. 2015", "Watanabe, Fuse 2015"],
     full: "Watanabe T, Fuse K, Takano T, Narita Y, Goshima F, Kimura H, Murata T. Roles of Epstein-Barr virus BGLF3.5 gene and two upstream open reading frames in lytic viral replication in HEK293 cells. Virology. 2015;483:44–53.",
     doi: "10.1016/j.virol.2015.04.007",
   },
-  {
+    {
     id: "li-walsh-2019",
-    patterns: ["Li, Walsh et al. 2019", "Li, Walsh 2019"],
+    patterns: ["Li, Walsh, Lam, Delecluse & El-Guindy 2019", "Li, Walsh et al. 2019", "Li, Walsh 2019"],
     full: "Li J, Walsh A, Lam TT, Delecluse HJ, El-Guindy A. A single phosphoacceptor residue in BGLF3 is essential for transcription of Epstein-Barr virus late genes. PLoS Pathog. 2019;15:e1007980.",
     doi: "10.1371/journal.ppat.1007980",
   },
-  {
+    {
     id: "el-guindy-2014",
     patterns: ["El-Guindy et al. 2014", "El-Guindy 2014"],
     full: "El-Guindy A, Lopez-Giraldez F, Delecluse HJ, McKenzie J, Miller G. A locus encompassing the Epstein-Barr virus bglf4 kinase regulates expression of genes encoding viral structural proteins. PLoS Pathog. 2014;10:e1004307.",
     doi: "10.1371/journal.ppat.1004307",
   },
-  {
+    {
     id: "jenson-1987",
-    patterns: ["Jenson et al. 1987", "Jenson 1987"],
+    patterns: ["Jenson, Farrell & Miller 1987", "Jenson et al. 1987", "Jenson 1987"],
     full: "Jenson HB, Farrell PJ, Miller G. Sequences of the Epstein-Barr virus (EBV) large internal repeat form the center of a 16-kilobase-pair palindrome of heterogeneous DNA in the circular EBV genome of P3HR-1 cells. J Virol. 1987;61:1495–1506.",
     doi: "10.1128/JVI.61.5.1495-1506.1987",
   },
-  {
+    {
     id: "ba-abdullah-2017",
     patterns: ["Ba Abdullah et al. 2017", "Ba Abdullah 2017"],
     full: "Ba Abdullah MM, Palermo RD, Palser AL, Grayson NE, Kellam P, Correia S, Szymula A, White RE. Heterogeneity of the Epstein-Barr virus (EBV) major internal repeat reveals evolutionary mechanisms of EBV and a functional defect in the prototype EBV strain B95-8. J Virol. 2017;91:e00920-17.",
     doi: "10.1128/JVI.00920-17",
   },
-  {
+    {
     id: "hardwick-1988",
-    patterns: ["Hardwick et al. 1988", "Hardwick 1988"],
+    patterns: ["Hardwick, Lieberman & Hayward 1988", "Hardwick et al. 1988", "Hardwick 1988"],
     full: "Hardwick JM, Lieberman PM, Hayward SD. A new Epstein-Barr virus transactivator, R, induces expression of a cytoplasmic early antigen. J Virol. 1988;62:2274–2284.",
     doi: "10.1128/JVI.62.7.2274-2284.1988",
   },
-  {
+    {
     id: "lieberman-1989",
-    patterns: ["Lieberman et al. 1989", "Lieberman 1989"],
+    patterns: ["Lieberman, Hardwick & Hayward 1989", "Lieberman et al. 1989", "Lieberman 1989"],
     full: "Lieberman PM, Hardwick JM, Hayward SD. Responsiveness of the Epstein-Barr virus NotI repeat promoter to the Z transactivator is mediated in a cell-type-specific manner by two independent signal regions. J Virol. 1989;63:3040–3050.",
     doi: "10.1128/JVI.63.7.3040-3050.1989",
   },
-  {
+    {
     id: "nuebling-1989",
-    patterns: ["Nuebling & Mueller-Lantzsch 1989", "Nuebling and Mueller-Lantzsch 1989", "Nuebling et al. 1989"],
+    patterns: ["Nuebling 1989", "Nuebling & Mueller-Lantzsch 1989", "Nuebling and Mueller-Lantzsch 1989", "Nuebling et al. 1989"],
     full: "Nuebling CM, Mueller-Lantzsch N. Identification and characterization of an Epstein-Barr virus early antigen that is encoded by the NotI repeats. J Virol. 1989;63:4609–4615.",
     doi: "10.1128/JVI.63.11.4609-4615.1989",
   },
-  {
+    {
     id: "rennekamp-2011",
-    patterns: ["Rennekamp & Lieberman 2011", "Rennekamp and Lieberman 2011", "Rennekamp et al. 2011"],
+    patterns: ["Rennekamp 2011", "Rennekamp & Lieberman 2011", "Rennekamp and Lieberman 2011", "Rennekamp et al. 2011"],
     full: "Rennekamp AJ, Lieberman PM. Initiation of Epstein-Barr virus lytic replication requires transcription and the formation of a stable RNA-DNA hybrid molecule at oriLyt. J Virol. 2011;85:2837–2850.",
     doi: "10.1128/JVI.02175-10",
   },
-  {
+    {
     id: "park-miller-2018",
     patterns: ["Park & Miller 2018", "Park and Miller 2018", "Park et al. 2018"],
     full: "Park R, Miller G. Epstein-Barr virus-induced nodules on viral replication compartments contain RNA processing proteins and a viral long noncoding RNA. J Virol. 2018;92:e01254-18.",
     doi: "10.1128/JVI.01254-18",
   },
-  {
+    {
     id: "yetming-2020",
     patterns: ["Yetming et al. 2020", "Yetming 2020"],
     full: "Yetming KD, Lupey-Green LN, Biryukov S, Hughes DJ, Marendy EM, Miranda JL, Sample JT. The BHLF1 locus of Epstein-Barr virus contributes to viral latency and B-cell immortalization. J Virol. 2020;94:e01215-20.",
     doi: "10.1128/JVI.01215-20",
   },
-  {
+    {
     id: "xia-2026",
     patterns: ["Xia et al. 2026", "Xia 2026"],
     full: "Xia TL, Tan LQ, Zhang A, Chen K, Liu YP, You R, Chen MY. NSUN2-mediated m5C modification of BHLF1 RNA facilitates the lytic replication of Epstein-Barr virus. Cell Rep. 2026;45:117562.",
     doi: "10.1016/j.celrep.2026.117562",
   },
-  {
+    {
     id: "li-2021-bllf2",
     patterns: ["Li et al. 2021", "Li 2021"],
     full: "Li J, Guo Y, Deng Y, Hu L, Li B, Deng S, Zhong J, Xie L, Shi S, Hong X, Zheng X, Cai M, Li M. Subcellular localization of Epstein-Barr virus BLLF2 and its underlying mechanisms. Front Microbiol. 2021;12:672192.",
     doi: "10.3389/fmicb.2021.672192",
   },
-  {
+    {
     id: "pfitzner-1987",
     patterns: ["Pfitzner et al. 1987", "Pfitzner 1987"],
     full: "Pfitzner AJ, Strominger JL, Speck SH. Characterization of a cDNA clone corresponding to a transcript from the Epstein-Barr virus BamHI M fragment. J Virol. 1987;61:2943–2946.",
     doi: "10.1128/JVI.61.9.2943-2946.1987",
   },
-  {
+    {
     id: "modrow-1992",
-    patterns: ["Modrow et al. 1992", "Modrow 1992"],
+    patterns: ["Modrow, Höflacher & Wolf 1992", "Wolf 1992", "Modrow et al. 1992", "Modrow 1992"],
     full: "Modrow S, Höflacher B, Wolf H. Identification of a protein encoded in the EB-viral open reading frame BMRF 2. Arch Virol. 1992;127:379–386.",
     doi: "10.1007/BF01309601",
   },
-  {
+    {
     id: "tugizov-2003",
-    patterns: ["Tugizov et al. 2003", "Tugizov 2003"],
+    patterns: ["Tugizov, Berline & Palefsky 2003", "Tugizov et al. 2003", "Tugizov 2003"],
     full: "Tugizov SM, Berline JW, Palefsky JM. Epstein-Barr virus infection of polarized tongue and nasopharyngeal epithelial cells. Nat Med. 2003;9:307–314.",
     doi: "10.1038/nm830",
   },
-  {
+    {
     id: "xiao-2007",
     patterns: ["Xiao et al. 2007", "Xiao 2007"],
     full: "Xiao J, Palefsky JM, Herrera R, Tugizov SM. Characterization of the Epstein-Barr virus glycoprotein BMRF-2. Virology. 2007;359:382–396.",
     doi: "10.1016/j.virol.2006.09.047",
   },
-  {
+    {
     id: "xiao-2008",
     patterns: ["Xiao et al. 2008", "Xiao 2008"],
     full: "Xiao J, Palefsky JM, Herrera R, Berline J, Tugizov SM. The Epstein-Barr virus BMRF-2 protein facilitates virus attachment to oral epithelial cells. Virology. 2008;370:430–442.",
     doi: "10.1016/j.virol.2007.09.012",
   },
-  {
+    {
     id: "xiao-berline-2009",
     patterns: ["Xiao, Berline et al. 2009", "Xiao, Berline 2009"],
     full: "Xiao J, Palefsky JM, Herrera R, Berline J, Tugizov SM. EBV BMRF-2 facilitates cell-to-cell spread of virus within polarized oral epithelial cells. Virology. 2009;388:335–343.",
     doi: "10.1016/j.virol.2009.03.030",
   },
-  {
+    {
     id: "xiao-sunshine-2009",
     patterns: ["Xiao, Sunshine et al. 2009", "Xiao, Sunshine 2009"],
     full: "Xiao J, Palefsky JM, Herrera R, Sunshine C, Tugizov SM. EBV-positive human sera contain antibodies against the EBV BMRF-2 protein. Virology. 2009;393:151–159.",
     doi: "10.1016/j.virol.2009.07.025",
   },
-  {
+    {
     id: "segouffin-cariou-2000",
-    patterns: ["Segouffin-Cariou et al. 2000", "Segouffin-Cariou 2000"],
+    patterns: ["Segouffin-Cariou, Farjot, Sergeant & Gruffat 2000", "Segouffin-Cariou et al. 2000", "Segouffin-Cariou 2000"],
     full: "Segouffin-Cariou C, Farjot G, Sergeant A, Gruffat H. Characterization of the Epstein-Barr virus BRRF1 gene, located between early genes BZLF1 and BRLF1. J Gen Virol. 2000;81:1791–1799.",
     doi: "10.1099/0022-1317-81-7-1791",
   },
-  {
+    {
     id: "hong-2004",
     patterns: ["Hong et al. 2004", "Hong 2004"],
     full: "Hong GK, Delecluse HJ, Gruffat H, Morrison TE, Feng WH, Sergeant A, Kenney SC. The BRRF1 early gene of Epstein-Barr virus encodes a transcription factor that enhances induction of lytic infection by BRLF1. J Virol. 2004;78:4983–4992.",
     doi: "10.1128/jvi.78.10.4983-4992.2004",
   },
-  {
+    {
     id: "hagemeier-2011",
-    patterns: ["Hagemeier et al. 2011", "Hagemeier 2011"],
+    patterns: ["Hagemeier, Barlow, Kleman & Kenney 2011", "Hagemeier et al. 2011", "Hagemeier 2011"],
     full: "Hagemeier SR, Barlow EA, Kleman AA, Kenney SC. The Epstein-Barr virus BRRF1 protein, Na, induces lytic infection in a TRAF2- and p53-dependent manner. J Virol. 2011;85:4318–4329.",
     doi: "10.1128/JVI.01856-10",
   },
-  {
+    {
     id: "yoshida-2017",
     patterns: ["Yoshida et al. 2017", "Yoshida 2017"],
     full: "Yoshida M, Watanabe T, Narita Y, Sato Y, Goshima F, Kimura H, Murata T. The Epstein-Barr virus BRRF1 gene is dispensable for viral replication in HEK293 cells and transformation. Sci Rep. 2017;7:6044.",
     doi: "10.1038/s41598-017-06413-7",
   },
-  {
+    {
     id: "cornaby-2017",
     patterns: ["Cornaby et al. 2017", "Cornaby 2017"],
     full: "Cornaby C, Jafek JL, Birrell C, Mayhew V, Syndergaard L, Mella J, Cheney W, Poole BD. EBI2 expression in B lymphocytes is controlled by the Epstein-Barr virus transcription factor BRRF1 (Na). J Gen Virol. 2017;98:435–446.",
     doi: "10.1099/jgv.0.000660",
   },
-  {
+    {
     id: "campbell-2026",
     patterns: ["Campbell et al. 2026", "Campbell 2026"],
     full: "Campbell AM, Shire K, Ho T, Sinay Z, Marcon E, Greenblatt JF, Frappier L. Novel roles of the Epstein-Barr virus BRRF1 protein in post-transcriptional RNA regulation. J Virol. 2026;100:e01371-26.",
     doi: "10.1128/jvi.01371-26",
   },
-  {
+    {
     id: "wyrwicz-rychlewski-2007",
-    patterns: ["Wyrwicz & Rychlewski 2007", "Wyrwicz and Rychlewski 2007", "Wyrwicz et al. 2007"],
+    patterns: ["Wyrwicz 2007", "Wyrwicz & Rychlewski 2007", "Wyrwicz and Rychlewski 2007", "Wyrwicz et al. 2007"],
     full: "Wyrwicz LS, Rychlewski L. Identification of herpes TATT-binding protein. Antiviral Res. 2007;75:167–172.",
     doi: "10.1016/j.antiviral.2007.03.002",
   },
-  {
+    {
     id: "gruffat-2012",
-    patterns: ["Gruffat et al. 2012", "Gruffat 2012"],
+    patterns: ["Gruffat, Kadjouf, Mariamé & Manet 2012", "Manet 2012", "Gruffat et al. 2012", "Gruffat 2012"],
     full: "Gruffat H, Kadjouf F, Mariamé B, Manet E. The Epstein-Barr virus BcRF1 gene product is a TBP-like protein with an essential role in late gene expression. J Virol. 2012;86:6023–6032.",
     doi: "10.1128/JVI.00159-12",
   },
-  {
+    {
     id: "parker-1990",
     patterns: ["Parker et al. 1990", "Parker 1990"],
     full: "Parker BD, Bankier AT, Satchwell S, Barrell B, Farrell PJ. Sequence and transcription of Raji Epstein-Barr virus DNA spanning the B95-8 deletion region. Virology. 1990;179:339–346.",
     doi: "10.1016/0042-6822(90)90302-8",
   },
-  {
+    {
     id: "davison-stow-2005",
     patterns: ["Davison & Stow 2005", "Davison and Stow 2005"],
     full: "Davison AJ, Stow ND. New genes from old: redeployment of dUTPase by herpesviruses. J Virol. 2005;79:12880–12892.",
     doi: "10.1128/JVI.79.20.12880-12892.2005",
   },
-  {
+    {
     id: "traylen-2015",
     patterns: ["Traylen et al. 2015", "Traylen 2015"],
     full: "Traylen C, Ramasubramanyan S, Zuo J, Rowe M, Almohammad R, Heesom K, Sweet SM, Matthews DA, Sinclair AJ. Identification of Epstein-Barr virus replication proteins in Burkitt's lymphoma cells. Pathogens. 2015;4:739–751.",
     doi: "10.3390/pathogens4040739",
   },
-  {
+    {
     id: "bencun-2018",
     patterns: ["Bencun et al. 2018", "Bencun 2018"],
     full: "Bencun M, Klinke O, Hotz-Wagenblatt A, Klaus S, Tsai MH, Poirey R, Delecluse HJ. Translational profiling of B cells infected with the Epstein-Barr virus reveals 5′ leader ribosome recruitment through upstream open reading frames. Nucleic Acids Res. 2018;46:2802–2819.",
     doi: "10.1093/nar/gky129",
   },
-  {
+    {
     id: "coghill-2021",
     patterns: ["Coghill et al. 2021", "Coghill 2021"],
     full: "Coghill AE, Fang J, Liu Z, Chen CJ, Jarrett RF, Hjalgrim H, Proietti C, Yu KJ, Hsu WL, Lou PJ, Wang CP, Zhao Y, Doolan DL, Hildesheim A. Identifying Epstein-Barr virus peptide sequences associated with differential IgG antibody response. Int J Infect Dis. 2022;114:65–71.",
     doi: "10.1016/j.ijid.2021.10.054",
   },
-  {
+    {
     id: "bridges-2019",
     patterns: ["Bridges et al. 2019", "Bridges 2019"],
     full: "Bridges R, Correia S, Wegner F, Venturini C, Palser A, White RE, Kellam P, Breuer J, Farrell PJ. Essential role of inverted repeat in Epstein-Barr virus IR-1 in B cell transformation; geographical variation of the viral genome. Philos Trans R Soc Lond B Biol Sci. 2019;374:20180299.",
     doi: "10.1098/rstb.2018.0299",
   },
-  {
+    {
     id: "tierney-2015",
     patterns: ["Tierney et al. 2015", "Tierney 2015"],
     full: "Tierney RJ, Shannon-Lowe CD, Fitzsimmons L, Bell AI, Rowe M. Unexpected patterns of Epstein-Barr virus transcription revealed by a high-throughput PCR array for absolute quantification of viral mRNA. Virology. 2015;474:117–130.",
     doi: "10.1016/j.virol.2014.10.030",
   },
-  {
+    {
     id: "calderwood-2007",
     patterns: ["Calderwood et al. 2007", "Calderwood 2007"],
     full: "Calderwood MA, Venkatesan K, Xing L, Chase MR, Vazquez A, Holthaus AM, Ewence AE, Li N, Hirozane-Kishikawa T, Hill DE, Vidal M, Kieff E, Johannsen E. Epstein-Barr virus and virus human protein interaction maps. Proc Natl Acad Sci U S A. 2007;104:7606–7611.",
     doi: "10.1073/pnas.0702332104",
   },
-  {
+    {
     id: "calderwood-2008",
-    patterns: ["Calderwood et al. 2008", "Calderwood 2008"],
+    patterns: ["Calderwood, Holthaus & Johannsen 2008", "Calderwood et al. 2008", "Calderwood 2008"],
     full: "Calderwood MA, Holthaus AM, Johannsen E. The Epstein-Barr virus LF2 protein inhibits viral replication. J Virol. 2008;82:8509–8519.",
     doi: "10.1128/JVI.00315-08",
   },
-  {
+    {
     id: "wu-2009-lf2",
     patterns: ["Wu et al. 2009", "Wu 2009"],
     full: "Wu L, Fossum E, Joo CH, Inn KS, Shin YC, Johannsen E, Hutt-Fletcher LM, Hass J, Jung JU. Epstein-Barr virus LF2: an antagonist to type I interferon. J Virol. 2009;83:1140–1146.",
     doi: "10.1128/JVI.00602-08",
   },
-  {
+    {
     id: "heilmann-2010",
-    patterns: ["Heilmann et al. 2010", "Heilmann 2010"],
+    patterns: ["Heilmann, Calderwood & Johannsen 2010", "Heilmann et al. 2010", "Heilmann 2010"],
     full: "Heilmann AMF, Calderwood MA, Johannsen E. Epstein-Barr virus LF2 protein regulates viral replication by altering Rta subcellular localization. J Virol. 2010;84:9920–9931.",
     doi: "10.1128/JVI.00573-10",
   },
-  {
+    {
     id: "gao-1997",
-    patterns: ["Gao et al. 1997", "Gao 1997"],
+    patterns: ["Gao, Smith, Karran, Lu & Griffin 1997", "Gao et al. 1997", "Gao 1997"],
     full: "Gao Y, Smith PR, Karran L, Lu QL, Griffin BE. Induction of an exceptionally high-level, nontranslated Epstein-Barr virus-encoded polyadenylated transcript in the Burkitt lymphoma line Daudi. J Virol. 1997;71:84–94.",
     doi: "10.1128/JVI.71.1.84-94.1997",
   },
-  {
+    {
     id: "xue-2003",
-    patterns: ["Xue et al. 2003", "Xue 2003"],
+    patterns: ["Xue, Jones, Lu, Middeldorp & Griffin 2003", "Xue et al. 2003", "Xue 2003"],
     full: "Xue SA, Jones MD, Lu QL, Middeldorp JM, Griffin BE. Genetic diversity: frameshift mechanisms alter coding of a gene (Epstein-Barr virus LF3 gene) that contains multiple 102-base-pair direct sequence repeats. Mol Cell Biol. 2003;23:2192–2201.",
     doi: "10.1128/MCB.23.6.2192-2201.2003",
   },
-  {
+    {
     id: "zhang-2001-rpms1",
-    patterns: ["Zhang et al. 2001", "Zhang 2001"],
+    patterns: ["Zhang, Chen, Weinmaster & Hayward 2001", "Zhang et al. 2001", "Zhang 2001"],
     full: "Zhang J, Chen H, Weinmaster G, Hayward SD. Epstein-Barr virus BamHI-A rightward transcript-encoded RPMS protein interacts with the CBF1-associated corepressor CIR to negatively regulate the activity of EBNA2 and NotchIC. J Virol. 2001;75:2946–2956.",
     doi: "10.1128/JVI.75.6.2946-2956.2001",
   },
-  {
+    {
     id: "nakada-hirano-matsuura-2017",
     patterns: ["Nakada, Hirano & Matsuura 2017", "Nakada 2017", "Nakada et al. 2017"],
     full: "Nakada R, Matsuura Y. Crystal structure of importin‐α bound to the nuclear localization signal of Epstein‐Barr virus EBNA‐LP protein. Protein Science. 2017; 26: 1231-1235.",
     doi: "10.1002/pro.3173",
   },
-  {
+    {
     id: "monahan-et-al-1998",
     patterns: ["Monahan et al. 1998", "Monahan 1998"],
     full: "Monahan SJ, Grinstead LA, Olivieri W, Parris DS. Interaction between the Herpes Simplex Virus Type 1 Origin-Binding and DNA Polymerase Accessory Proteins. Virology. 1998; 241: 122-130.",
     doi: "10.1006/viro.1997.8953",
   },
-  {
+    {
     id: "mears-rice-1998",
     patterns: ["Mears & Rice 1998", "Mears 1998"],
     full: "Mears WE, Rice SA. The Herpes Simplex Virus Immediate-Early Protein ICP27 Shuttles between Nucleus and Cytoplasm. Virology. 1998; 242: 128-137.",
     doi: "10.1006/viro.1997.9006",
   },
-  {
+    {
     id: "chandran-bloomer-chan-zhu-goldstein-horvat-1998",
     patterns: ["Chandran, Bloomer, Chan, Zhu, Goldstein & Horvat 1998", "Chandran 1998", "Chandran et al. 1998"],
     full: "Chandran B, Bloomer C, Chan SR, Zhu L, Goldstein E, Horvat R. Human Herpesvirus-8 ORF K8.1 Gene Encodes Immunogenic Glycoproteins Generated by Spliced Transcripts. Virology. 1998; 249: 140-149.",
     doi: "10.1006/viro.1998.9316",
   },
-  {
+    {
     id: "zhu-puri-chandran-1999",
     patterns: ["Zhu, Puri & Chandran 1999", "Zhu, Puri and Chandran 1999"],
     full: "Zhu L, Puri V, Chandran B. Characterization of Human Herpesvirus-8 K8.1A/B Glycoproteins by Monoclonal Antibodies. Virology. 1999; 262: 237-249.",
     doi: "10.1006/viro.1999.9900",
   },
-  {
+    {
     id: "chen-li-sandri-goldin-2001",
     patterns: ["Chen, Li & Sandri-Goldin 2001", "Chen 2001", "Chen et al. 2001"],
     full: "Chen L, Liao G, Fujimuro M, Semmes O, Hayward S. Properties of Two EBV Mta Nuclear Export Signal Sequences. Virology. 2001; 288: 119-128.",
     doi: "10.1006/viro.2001.1057",
   },
-  {
+    {
     id: "o-toole-et-al-2003",
     patterns: ["O'Toole et al. 2003", "O'Toole 2003"],
     full: "O'Toole JM, Aubert M, Kotsakis A, Blaho JA. Mutation of the Protein Tyrosine Kinase Consensus Site in the Herpes Simplex Virus 1 α22 Gene Alters ICP22 Posttranslational Modification. Virology. 2003; 305: 153-167.",
     doi: "10.1006/viro.2002.1746",
   },
-  {
+    {
     id: "goshima-et-al-2000",
     patterns: ["Goshima et al. 2000", "Goshima 2000"],
     full: "Goshima F, Watanabe D, Takakuwa H, Wada K, Daikoku T, Yamada M, Nishiyama Y. Herpes simplex virus UL17 protein is associated with B capsids and colocalizes with ICP35 and VP5 in infected cells. Archives of Virology. 2000; 145: 417-426.",
     doi: "10.1007/s007050050033",
   },
-  {
+    {
     id: "cheng-et-al-2015",
     patterns: ["Cheng et al. 2015", "Cheng 2015"],
     full: "Cheng J, Li Z, Gong R, Fang J, Yang Y, Sun C, Yang H, Xu Y. Molecular mechanism for the substrate recognition of USP7. Protein &amp; Cell. 2015; 6: 849-852.",
     doi: "10.1007/s13238-015-0192-y",
   },
-  {
+    {
     id: "hembram-et-al-2020",
     patterns: ["Hembram et al. 2020", "Hembram 2020"],
     full: "Hembram DSS, Negi H, Biswas P, Tripathi V, Bhushan L, Shet D, Kumar V, Das R. The Viral SUMO–Targeted Ubiquitin Ligase ICP0 is Phosphorylated and Activated by Host Kinase Chk2. Journal of Molecular Biology. 2020; 432: 1952-1977.",
     doi: "10.1016/j.jmb.2020.01.021",
   },
-  {
+    {
     id: "lymberopoulos-et-al-2011",
     patterns: ["Lymberopoulos et al. 2011", "Lymberopoulos 2011"],
     full: "Lymberopoulos MH, Bourget A, Abdeljelil NB, Pearson A. Involvement of the UL24 protein in herpes simplex virus 1-induced dispersal of B23 and in nuclear egress. Virology. 2011; 412: 341-348.",
     doi: "10.1016/j.virol.2011.01.016",
   },
-  {
+    {
     id: "malik-blackbourn-clements-2004",
-    patterns: ["Malik, Blackbourn & Clements 2004", "Malik 2004"],
+    patterns: ["Malik et al. 2004", "Malik, Blackbourn & Clements 2004", "Malik 2004"],
     full: "Malik P, Blackbourn DJ, Clements JB. The Evolutionarily Conserved Kaposi's Sarcoma-associated Herpesvirus ORF57 Protein Interacts with REF Protein and Acts as an RNA Export Factor. Journal of Biological Chemistry. 2004; 279: 33001-33011.",
     doi: "10.1074/jbc.m313008200",
   },
-  {
+    {
     id: "weir-calder-stow-1989",
     patterns: ["Weir, Calder & Stow 1989", "Weir 1989"],
     full: "Weir HM, Calder JM, Stow ND. Binding of the herpes simplex virus type 1 UL9 gene product to an origin of viral DNA replication. Nucleic Acids Research. 1989; 17: 1409-1425.",
     doi: "10.1093/nar/17.4.1409",
   },
-  {
+    {
     id: "wu-wilcox-1990",
     patterns: ["Wu & Wilcox 1990", "Wu 1990"],
     full: "Wu CL, Wilcox KW. Codons 262 to 490 from the herpes simplex virus ICP4 gene are sufficient to encode a sequence-specific DNA binding protein. Nucleic Acids Research. 1990; 18: 531-538.",
     doi: "10.1093/nar/18.3.531",
   },
-  {
+    {
     id: "baranovskiy-et-al-2026",
     patterns: ["Baranovskiy et al. 2026", "Baranovskiy 2026"],
     full: "Baranovskiy AG, Morstadt LM, Romero EE, Babayeva ND, Tahirov TH. Structural insights into HSV-1 origin unwinding by the viral proteins UL9 and ICP8. Nucleic Acids Research. 2026; 54.",
     doi: "10.1093/nar/gkag580",
   },
-  {
+    {
     id: "tunnicliffe-et-al-2017",
     patterns: ["Tunnicliffe et al. 2017", "Tunnicliffe 2017"],
     full: "Tunnicliffe RB, Lockhart-Cairns MP, Levy C, Mould AP, Jowitt TA, Sito H, Baldock C, Sandri-Goldin RM, et al. The herpes viral transcription factor ICP4 forms a novel DNA recognition complex. Nucleic Acids Research. 2017; 45: 8064-8078.",
     doi: "10.1093/nar/gkx419",
   },
-  {
+    {
     id: "sharma-et-al-2019",
     patterns: ["Sharma et al. 2019", "Sharma 2019"],
     full: "Sharma NR, Majerciak V, Kruhlak MJ, Yu L, Kang JG, Yang A, Gu S, Fritzler MJ, et al. KSHV RNA-binding protein ORF57 inhibits P-body formation to promote viral multiplication by interaction with Ago2 and GW182. Nucleic Acids Research. 2019; 47: 9368-9385.",
     doi: "10.1093/nar/gkz683",
   },
-  {
+    {
     id: "weir-stow-1990",
     patterns: ["Weir & Stow 1990", "Weir 1990"],
     full: "Weir HM, Stow ND. Two binding sites for the herpes simplex virus type 1 UL9 protein are required for efficient activity of the oriS replication origin. Journal of General Virology. 1990; 71: 1379-1385.",
     doi: "10.1099/0022-1317-71-6-1379",
   },
-  {
+    {
     id: "arbuckle-stow-1993",
     patterns: ["Arbuckle & Stow 1993", "Arbuckle 1993"],
     full: "Arbuckle MI, Stow ND. A mutational analysis of the DNA-binding domain of the herpes simplex virus type 1 UL9 protein. Journal of General Virology. 1993; 74: 1349-1355.",
     doi: "10.1099/0022-1317-74-7-1349",
   },
-  {
+    {
     id: "bertrand-pearson-2008",
     patterns: ["Bertrand & Pearson 2008", "Bertrand 2008"],
     full: "Bertrand L, Pearson A. The conserved N-terminal domain of herpes simplex virus 1 UL24 protein is sufficient to induce the spatial redistribution of nucleolin. Journal of General Virology. 2008; 89: 1142-1151.",
     doi: "10.1099/vir.0.83573-0",
   },
-  {
+    {
     id: "fraser-rice-2007",
     patterns: ["Fraser & Rice 2007", "Fraser 2007"],
     full: "Fraser KA, Rice SA. Herpes Simplex Virus Immediate-Early Protein ICP22 Triggers Loss of Serine 2-Phosphorylated RNA Polymerase II. Journal of Virology. 2007; 81: 5091-5101.",
     doi: "10.1128/jvi.00184-07",
   },
-  {
+    {
     id: "verma-swaminathan-2008",
     patterns: ["Verma & Swaminathan 2008", "Verma 2008"],
     full: "Verma D, Swaminathan S. Epstein-Barr Virus SM Protein Functions as an Alternative Splicing Factor. Journal of Virology. 2008; 82: 7180-7188.",
     doi: "10.1128/jvi.00344-08",
   },
-  {
+    {
     id: "patel-et-al-2015",
     patterns: ["Patel et al. 2015", "Patel 2015"],
     full: "Patel V, Dahlroth SL, Rajakannan V, Ho HT, Cornvik T, Nordlund P. Structure of the C-Terminal Domain of the Multifunctional ICP27 Protein from Herpes Simplex Virus 1. Journal of Virology. 2015; 89: 8828-8839.",
     doi: "10.1128/jvi.00441-15",
   },
-  {
+    {
     id: "sloan-et-al-2016",
     patterns: ["Sloan et al. 2016", "Sloan 2016"],
     full: "Sloan E, Orr A, Everett RD. MORC3, a Component of PML Nuclear Bodies, Has a Role in Restricting Herpes Simplex Virus 1 and Human Cytomegalovirus. Journal of Virology. 2016; 90: 8621-8633.",
     doi: "10.1128/jvi.00621-16",
   },
-  {
+    {
     id: "souki-sandri-goldin-2009",
     patterns: ["Souki & Sandri-Goldin 2009", "Souki and Sandri-Goldin 2009"],
     full: "Souki SK, Sandri-Goldin RM. Arginine Methylation of the ICP27 RGG Box Regulates the Functional Interactions of ICP27 with SRPK1 and Aly/REF during Herpes Simplex Virus 1 Infection. Journal of Virology. 2009; 83: 8970-8975.",
     doi: "10.1128/jvi.00801-09",
   },
-  {
+    {
     id: "toropova-et-al-2011",
     patterns: ["Toropova et al. 2011", "Toropova 2011"],
     full: "Toropova K, Huffman JB, Homa FL, Conway JF. The Herpes Simplex Virus 1 UL17 Protein Is the Second Constituent of the Capsid Vertex-Specific Component Required for DNA Packaging and Retention. Journal of Virology. 2011; 85: 7513-7522.",
     doi: "10.1128/jvi.00837-11",
   },
-  {
+    {
     id: "gardner-glaunsinger-2018",
     patterns: ["Gardner & Glaunsinger 2018", "Gardner 2018"],
     full: "Gardner MR, Glaunsinger BA. Kaposi's Sarcoma-Associated Herpesvirus ORF68 Is a DNA Binding Protein Required for Viral Genome Cleavage and Packaging. Journal of Virology. 2018; 92.",
     doi: "10.1128/jvi.00840-18",
   },
-  {
+    {
     id: "maruzuru-et-al-2014",
     patterns: ["Maruzuru et al. 2014", "Maruzuru 2014"],
     full: "Maruzuru Y, Shindo K, Liu Z, Oyama M, Kozuka-Hata H, Arii J, Kato A, Kawaguchi Y. Role of Herpes Simplex Virus 1 Immediate Early Protein ICP22 in Viral Nuclear Egress. Journal of Virology. 2014; 88: 7445-7454.",
     doi: "10.1128/jvi.01057-14",
   },
-  {
+    {
     id: "juillard-hiriart-sergeant-vingtdeux-didier-delsert-manet-200",
     patterns: ["Juillard, Hiriart, Sergeant, Vingtdeux-Didier, Delsert & Manet 2009", "Juillard 2009", "Juillard et al. 2009"],
     full: "Juillard F, Hiriart E, Sergeant N, Vingtdeux-Didier V, Drobecq H, Sergeant A, Manet E, Gruffat H. Epstein-Barr Virus Protein EB2 Contains an N-Terminal Transferable Nuclear Export Signal That Promotes Nucleocytoplasmic Export by Directly Binding TAP/NXF1. Journal of Virology. 2009; 83: 12759-12768.",
     doi: "10.1128/jvi.01276-09",
   },
-  {
+    {
     id: "medina-palazon-et-al-2007",
     patterns: ["Medina-Palazon et al. 2007", "Medina-Palazon 2007"],
     full: "Medina-Palazon C, Gruffat H, Mure F, Filhol O, Vingtdeux-Didier V, Drobecq H, Cochet C, Sergeant N, et al. Protein Kinase CK2 Phosphorylation of EB2 Regulates Its Function in the Production of Epstein-Barr Virus Infectious Viral Particles. Journal of Virology. 2007; 81: 11850-11860.",
     doi: "10.1128/jvi.01421-07",
   },
-  {
+    {
     id: "bertrand-et-al-2010",
     patterns: ["Bertrand et al. 2010", "Bertrand 2010"],
     full: "Bertrand L, Leiva-Torres GA, Hyjazie H, Pearson A. Conserved Residues in the UL24 Protein of Herpes Simplex Virus 1 Are Important for Dispersal of the Nucleolar Protein Nucleolin. Journal of Virology. 2010; 84: 109-118.",
     doi: "10.1128/jvi.01428-09",
   },
-  {
+    {
     id: "izumiya-et-al-2007",
-    patterns: ["Izumiya et al. 2007", "Izumiya 2007"],
+    patterns: ["Izumiya, Izumiya, Van Geelen, Wang, Lam, Luciw & Kung 2007", "Geelen, Wang, Lam, Luciw & Kung 2007", "Izumiya et al. 2007", "Izumiya 2007"],
     full: "Izumiya Y, Izumiya C, Van Geelen A, Wang DH, Lam KS, Luciw PA, Kung HJ. Kaposi's Sarcoma-Associated Herpesvirus-Encoded Protein Kinase and Its Interaction with K-bZIP. Journal of Virology. 2007; 81: 1072-1082.",
     doi: "10.1128/jvi.01473-06",
   },
-  {
+    {
     id: "schnee-et-al-2006",
     patterns: ["Schnee et al. 2006", "Schnee 2006"],
     full: "Schnee M, Ruzsics Z, Bubeck A, Koszinowski UH. Common and Specific Properties of Herpesvirus UL34/UL31 Protein Family Members Revealed by Protein ComplementationAssay. Journal of Virology. 2006; 80: 11658-11666.",
     doi: "10.1128/jvi.01662-06",
   },
-  {
+    {
     id: "samrat-et-al-2018",
     patterns: ["Samrat et al. 2018", "Samrat 2018"],
     full: "Samrat SK, Ha BL, Zheng Y, Gu H. Characterization of Elements Regulating the Nuclear-to-Cytoplasmic Translocation of ICP0 in Late Herpes Simplex Virus 1 Infection. Journal of Virology. 2018; 92.",
     doi: "10.1128/jvi.01673-17",
   },
-  {
+    {
     id: "bastian-et-al-2010",
     patterns: ["Bastian et al. 2010", "Bastian 2010"],
     full: "Bastian TW, Livingston CM, Weller SK, Rice SA. Herpes Simplex Virus Type 1 Immediate-Early Protein ICP22 Is Required for VICE Domain Formation during Productive Viral Infection. Journal of Virology. 2010; 84: 2384-2394.",
     doi: "10.1128/jvi.01686-09",
   },
-  {
+    {
     id: "birkenheuer-dunn-dufour-baines-2022",
     patterns: ["Birkenheuer, Dunn, Dufour & Baines 2022", "Birkenheuer 2022", "Birkenheuer et al. 2022"],
     full: "Birkenheuer CH, Dunn L, Dufour R, Baines JD. ICP22 of Herpes Simplex Virus 1 Decreases RNA Polymerase Processivity. Journal of Virology. 2022; 96.",
     doi: "10.1128/jvi.02191-21",
   },
-  {
+    {
     id: "wills-mou-baines-2009",
-    patterns: ["Wills, Mou & Baines 2009", "Wills 2009"],
+    patterns: ["Wills et al. 2009", "Wills, Mou & Baines 2009", "Wills 2009"],
     full: "Wills E, Mou F, Baines JD. The U L 31 and U L 34 Gene Products of Herpes Simplex Virus 1 Are Required for Optimal Localization of Viral Glycoproteins D and M to the Inner Nuclear Membranes of Infected Cells. Journal of Virology. 2009; 83: 4800-4809.",
     doi: "10.1128/jvi.02431-08",
   },
-  {
+    {
     id: "sampath-deluca-2008",
     patterns: ["Sampath & DeLuca 2008", "Sampath 2008"],
     full: "Sampath P, DeLuca NA. Binding of ICP4, TATA-Binding Protein, and RNA Polymerase II to Herpes Simplex Virus Type 1 Immediate-Early, Early, and Late Promoters in Virus-Infected Cells. Journal of Virology. 2008; 82: 2339-2349.",
     doi: "10.1128/jvi.02459-07",
   },
-  {
+    {
     id: "bajaj-et-al-2008",
     patterns: ["Bajaj et al. 2008", "Bajaj 2008"],
     full: "Bajaj BG, Murakami M, Cai Q, Verma SC, Lan K, Robertson ES. Epstein-Barr Virus Nuclear Antigen 3C Interacts with and Enhances the Stability of the c-Myc Oncoprotein. Journal of Virology. 2008; 82: 4082-4090.",
     doi: "10.1128/jvi.02500-07",
   },
-  {
+    {
     id: "everett-et-al-2010",
     patterns: ["Everett et al. 2010", "Everett 2010"],
     full: "Everett RD, Boutell C, McNair C, Grant L, Orr A. Comparison of the Biological and Biochemical Activities of Several Members of the Alphaherpesvirus ICP0 Family of Proteins. Journal of Virology. 2010; 84: 3476-3487.",
     doi: "10.1128/jvi.02544-09",
   },
-  {
+    {
     id: "zabierowski-deluca-2008",
     patterns: ["Zabierowski & DeLuca 2008", "Zabierowski 2008"],
     full: "Zabierowski SE, DeLuca NA. Stabilized Binding of TBP to the TATA Box of Herpes Simplex Virus Type 1 Early (tk) and Late (gC) Promoters by TFIIA and ICP4. Journal of Virology. 2008; 82: 3546-3554.",
     doi: "10.1128/jvi.02560-07",
   },
-  {
+    {
     id: "conwell-et-al-2015",
     patterns: ["Conwell et al. 2015", "Conwell 2015"],
     full: "Conwell SE, White AE, Harper JW, Knipe DM. Identification of TRIM27 as a Novel Degradation Target of Herpes Simplex Virus 1 ICP0. Journal of Virology. 2015; 89: 220-229.",
     doi: "10.1128/jvi.02635-14",
   },
-  {
+    {
     id: "wang-et-al-2016",
     patterns: ["Wang et al. 2016", "Wang 2016"],
     full: "Wang A, Welch R, Zhao B, Ta T, Keleş S, Johannsen E. Epstein-Barr Virus Nuclear Antigen 3 (EBNA3) Proteins Regulate EBNA2 Binding to Distinct RBPJ Genomic Sites. Journal of Virology. 2016; 90: 2906-2919.",
     doi: "10.1128/jvi.02737-15",
   },
-  {
+    {
     id: "yang-et-al-2014",
     patterns: ["Yang et al. 2014", "Yang 2014"],
     full: "Yang K, Wills E, Lim HY, Zhou ZH, Baines JD. Association of Herpes Simplex Virus pU L 31 with Capsid Vertices and Components of the Capsid Vertex-Specific Complex. Journal of Virology. 2014; 88: 3815-3825.",
     doi: "10.1128/jvi.03175-13",
   },
-  {
+    {
     id: "luitweiler-et-al-2013",
     patterns: ["Luitweiler et al. 2013", "Luitweiler 2013"],
     full: "Luitweiler EM, Henson BW, Pryce EN, Patel V, Coombs G, McCaffery JM, Desai PJ. Interactions of the Kaposi's Sarcoma-Associated Herpesvirus Nuclear Egress Complex: ORF69 Is a Potent Factor for Remodeling Cellular Membranes. Journal of Virology. 2013; 87: 3915-3929.",
     doi: "10.1128/jvi.03418-12",
   },
-  {
+    {
     id: "jha-et-al-2014",
     patterns: ["Jha et al. 2014", "Jha 2014"],
     full: "Jha HC, AJ MP, Saha A, Banerjee S, Lu J, Robertson ES. Epstein-Barr Virus Essential Antigen EBNA3C Attenuates H2AX Expression. Journal of Virology. 2014; 88: 3776-3788.",
     doi: "10.1128/jvi.03568-13",
   },
-  {
+    {
     id: "metzler-wilcox-1985",
     patterns: ["Metzler & Wilcox 1985", "Metzler 1985"],
     full: "Metzler DW, Wilcox KW. Isolation of herpes simplex virus regulatory protein ICP4 as a homodimeric complex. Journal of Virology. 1985; 55: 329-337.",
     doi: "10.1128/jvi.55.2.329-337.1985",
   },
-  {
+    {
     id: "mcgeoch-et-al-1988-ul9",
     patterns: ["McGeoch, Dalrymple, Dolan, McNab, Perry, Taylor & Challberg 1988", "McGeoch, Dalrymple, Dolan, McNab, Perry, Taylor and Challberg 1988"],
     full: "McGeoch DJ, Dalrymple MA, Dolan A, McNab D, Perry LJ, Taylor P, Challberg MD. Structures of herpes simplex virus type 1 genes required for replication of virus DNA. Journal of Virology. 1988; 62: 444-453.",
     doi: "10.1128/jvi.62.2.444-453.1988",
   },
-  {
+    {
     id: "tomkinson-kieff-1992",
     patterns: ["Tomkinson & Kieff 1992", "Tomkinson 1992"],
     full: "Tomkinson B, Kieff E. Use of second-site homologous recombination to demonstrate that Epstein-Barr virus nuclear protein 3B is not important for lymphocyte infection or growth transformation in vitro. Journal of Virology. 1992; 66: 2893-2903.",
     doi: "10.1128/jvi.66.5.2893-2903.1992",
   },
-  {
+    {
     id: "tomkinson-robertson-kieff-1993",
-    patterns: ["Tomkinson, Robertson & Kieff 1993", "Tomkinson 1993"],
+    patterns: ["Tomkinson et al. 1993", "Tomkinson, Robertson & Kieff 1993", "Tomkinson 1993"],
     full: "Tomkinson B, Robertson E, Kieff E. Epstein-Barr virus nuclear proteins EBNA-3A and EBNA-3C are essential for B-lymphocyte growth transformation. Journal of Virology. 1993; 67: 2014-2025.",
     doi: "10.1128/jvi.67.4.2014-2025.1993",
   },
-  {
+    {
     id: "smith-et-al-1993",
     patterns: ["Smith et al. 1993", "Smith 1993"],
     full: "Smith CA, Bates P, Rivera-Gonzalez R, Gu B, DeLuca NA. ICP4, the major transcriptional regulatory protein of herpes simplex virus type 1, forms a tripartite complex with TATA-binding protein and TFIIB. Journal of Virology. 1993; 67: 4676-4687.",
     doi: "10.1128/jvi.67.8.4676-4687.1993",
   },
-  {
+    {
     id: "robertson-lin-kieff-1996",
     patterns: ["Robertson, Lin & Kieff 1996", "Robertson 1996", "Robertson et al. 1996"],
     full: "Robertson ES, Lin J, Kieff E. The amino-terminal domains of Epstein-Barr virus nuclear proteins 3A, 3B, and 3C interact with RBPJ(kappa). Journal of Virology. 1996; 70: 3068-3074.",
     doi: "10.1128/jvi.70.5.3068-3074.1996",
   },
-  {
+    {
     id: "chang-poon-roizman-1996",
     patterns: ["Chang, Poon & Roizman 1996", "Chang 1996", "Chang et al. 1996"],
     full: "Chang YE, Poon AP, Roizman B. Properties of the protein encoded by the UL32 open reading frame of herpes simplex virus 1. Journal of Virology. 1996; 70: 3938-3946.",
     doi: "10.1128/jvi.70.6.3938-3946.1996",
   },
-  {
+    {
     id: "panagiotidis-lium-silverstein-1997",
     patterns: ["Panagiotidis, Lium & Silverstein 1997", "Panagiotidis 1997", "Panagiotidis et al. 1997"],
     full: "Panagiotidis CA, Lium EK, Silverstein SJ. Physical and functional interactions between herpes simplex virus immediate-early proteins ICP4 and ICP27. Journal of Virology. 1997; 71: 1547-1557.",
     doi: "10.1128/jvi.71.2.1547-1557.1997",
   },
-  {
+    {
     id: "lamberti-weller-1998",
     patterns: ["Lamberti & Weller 1998", "Lamberti 1998"],
     full: "Lamberti C, Weller SK. The Herpes Simplex Virus Type 1 Cleavage/Packaging Protein, UL32, Is Involved in Efficient Localization of Capsids to Replication Compartments. Journal of Virology. 1998; 72: 2463-2473.",
     doi: "10.1128/jvi.72.3.2463-2473.1998",
   },
-  {
+    {
     id: "zhi-sandri-goldin-1999",
     patterns: ["Zhi & Sandri-Goldin 1999", "Zhi 1999"],
     full: "Zhi Y, Sandri-Goldin RM. Analysis of the Phosphorylation Sites of Herpes Simplex Virus Type 1 Regulatory Protein ICP27. Journal of Virology. 1999; 73: 3246-3257.",
     doi: "10.1128/jvi.73.4.3246-3257.1999",
   },
-  {
+    {
     id: "peng-et-al-2000",
-    patterns: ["Peng et al. 2000", "Peng 2000"],
+    patterns: ["Peng, Tan & Ling 2000", "Peng et al. 2000", "Peng 2000"],
     full: "Peng R, Gordadze AV, Fuentes Pananá EM, Wang F, Zong J, Hayward GS, Tan J, Ling PD. Sequence and Functional Analysis of EBNA-LP and EBNA2 Proteins from Nonhuman Primate Lymphocryptoviruses. Journal of Virology. 2000; 74: 379-389.",
     doi: "10.1128/jvi.74.1.379-389.2000",
   },
-  {
+    {
     id: "farina-et-al-2000",
     patterns: ["Farina et al. 2000", "Farina 2000"],
     full: "Farina A, Santarelli R, Gonnella R, Bei R, Muraro R, Cardinali G, Uccini S, Ragona G, et al. TheBFRF1Gene of Epstein-Barr Virus Encodes a Novel Protein. Journal of Virology. 2000; 74: 3235-3244.",
     doi: "10.1128/jvi.74.7.3235-3244.2000",
   },
-  {
+    {
     id: "ruvolo-gupta-swaminathan-2001",
     patterns: ["Ruvolo, Gupta & Swaminathan 2001", "Ruvolo 2001", "Ruvolo et al. 2001"],
     full: "Ruvolo V, Gupta AK, Swaminathan S. Epstein-Barr Virus SM Protein Interacts with mRNA In Vivo and Mediates a Gene-Specific Increase in Cytoplasmic mRNA. Journal of Virology. 2001; 75: 6033-6041.",
     doi: "10.1128/jvi.75.13.6033-6041.2001",
   },
-  {
+    {
     id: "wang-et-al-2001",
     patterns: ["Wang et al. 2001", "Wang 2001"],
     full: "Wang FZ, Akula SM, Pramod NP, Zeng L, Chandran B. Human Herpesvirus 8 Envelope Glycoprotein K8.1A Interaction with the Target Cells Involves Heparan Sulfate. Journal of Virology. 2001; 75: 7517-7527.",
     doi: "10.1128/jvi.75.16.7517-7527.2001",
   },
-  {
+    {
     id: "touitou-et-al-2001",
     patterns: ["Touitou et al. 2001", "Touitou 2001"],
     full: "Touitou R, Hickabottom M, Parker G, Crook T, Allday MJ. Physical and Functional Interactions between the Corepressor CtBP and the Epstein-Barr Virus Nuclear Antigen EBNA3C. Journal of Virology. 2001; 75: 7749-7755.",
     doi: "10.1128/jvi.75.16.7749-7755.2001",
   },
-  {
+    {
     id: "reynolds-et-al-2001",
     patterns: ["Reynolds 2001, 2002, 2004", "Reynolds et al. 2001", "Reynolds 2001"],
     full: "Reynolds AE, Ryckman BJ, Baines JD, Zhou Y, Liang L, Roller RJ. U L 31 and U L 34 Proteins of Herpes Simplex Virus Type 1 Form a Complex That Accumulates at the Nuclear Rim and Is Required for Envelopment of Nucleocapsids. Journal of Virology. 2001; 75: 8803-8817.",
     doi: "10.1128/jvi.75.18.8803-8817.2001",
   },
-  {
+    {
     id: "han-et-al-2001",
     patterns: ["Han et al. 2001", "Han 2001"],
     full: "Han I, Harada S, Weaver D, Xue Y, Lane W, Orstavik S, Skalhegg B, Kieff E. EBNA-LP Associates with Cellular Proteins Including DNA-PK and HA95. Journal of Virology. 2001; 75: 2475-2481.",
     doi: "10.1128/jvi.75.5.2475-2481.2001",
   },
-  {
+    {
     id: "reynolds-et-al-2002",
     patterns: ["Reynolds et al. 2002", "Reynolds 2002"],
     full: "Reynolds AE, Wills EG, Roller RJ, Ryckman BJ, Baines JD. Ultrastructural Localization of the Herpes Simplex Virus Type 1 U L 31, U L 34, and U S 3 Proteins Suggests Specific Roles in Primary Envelopment and Egress of Nucleocapsids. Journal of Virology. 2002; 76: 8939-8952.",
     doi: "10.1128/jvi.76.17.8939-8952.2002",
   },
-  {
+    {
     id: "reynolds-liang-baines-2004",
     patterns: ["Reynolds, Liang & Baines 2004", "Reynolds et al. 2004", "Reynolds 2004"],
     full: "Reynolds AE, Liang L, Baines JD. Conformational changes in the nuclear lamina induced by herpes simplex virus type 1 require genes UL31 and UL34. J Virol. 2004;78:5564–5575.",
     doi: "10.1128/JVI.78.11.5564-5575.2004",
   },
-  {
+    {
     id: "chen-sciabica-sandri-goldin-2002",
     patterns: ["Chen, Sciabica & Sandri-Goldin 2002", "Chen 2002", "Chen et al. 2002"],
     full: "Chen IHB, Sciabica KS, Sandri-Goldin RM. ICP27 Interacts with the RNA Export Factor Aly/REF To Direct Herpes Simplex Virus Type 1 Intronless mRNAs to the TAP Export Pathway. Journal of Virology. 2002; 76: 12877-12889.",
     doi: "10.1128/jvi.76.24.12877-12889.2002",
   },
-  {
+    {
     id: "izumiya-et-al-2003",
     patterns: ["Izumiya et al. 2003", "Izumiya 2003"],
     full: "Izumiya Y, Lin SF, Ellison T, Chen LY, Izumiya C, Luciw P, Kung HJ. Kaposi's Sarcoma-Associated Herpesvirus K-bZIP Is a Coregulator of K-Rta: Physical Association and Promoter-Dependent Transcriptional Repression. Journal of Virology. 2003; 77: 1441-1451.",
     doi: "10.1128/jvi.77.2.1441-1451.2003",
   },
-  {
+    {
     id: "simpson-holley-et-al-2004",
     patterns: ["Simpson-Holley et al. 2004", "Simpson-Holley 2004"],
     full: "Simpson-Holley M, Baines J, Roller R, Knipe DM. Herpes Simplex Virus 1 U L 31 and U L 34 Gene Products Promote the Late Maturation of Viral Replication Compartments to the Nuclear Periphery. Journal of Virology. 2004; 78: 5591-5600.",
     doi: "10.1128/jvi.78.11.5591-5600.2004",
   },
-  {
+    {
     id: "poon-roizman-2005",
     patterns: ["Poon & Roizman 2005", "Poon 2005"],
     full: "Poon APW, Roizman B. Herpes Simplex Virus 1 ICP22 Regulates the Accumulation of a Shorter mRNA and of a Truncated U S 3 Protein Kinase That Exhibits Altered Functions. Journal of Virology. 2005; 79: 8470-8479.",
     doi: "10.1128/jvi.79.13.8470-8479.2005",
   },
-  {
+    {
     id: "maruo-et-al-2005",
     patterns: ["Maruo et al. 2005", "Maruo 2005"],
     full: "Maruo S, Johannsen E, Illanes D, Cooper A, Zhao B, Kieff E. Epstein-Barr Virus Nuclear Protein 3A Domains Essential for Growth of Lymphoblasts: Transcriptional Regulation through RBP-Jκ/CBF1 Is Critical. Journal of Virology. 2005; 79: 10171-10179.",
     doi: "10.1128/jvi.79.16.10171-10179.2005",
   },
-  {
+    {
     id: "boutell-et-al-2005",
     patterns: ["Boutell et al. 2005", "Boutell 2005"],
     full: "Boutell C, Canning M, Orr A, Everett RD. Reciprocal Activities between Herpes Simplex Virus Type 1 Regulatory Protein ICP0, a Ubiquitin E3 Ligase, and Ubiquitin-Specific Protease USP7. Journal of Virology. 2005; 79: 12342-12354.",
     doi: "10.1128/jvi.79.19.12342-12354.2005",
   },
-  {
+    {
     id: "farina-et-al-2005",
     patterns: ["Farina et al. 2005", "Farina 2005"],
     full: "Farina A, Feederle R, Raffa S, Gonnella R, Santarelli R, Frati L, Angeloni A, Torrisi MR, et al. BFRF1 of Epstein-Barr Virus Is Essential for Efficient Primary Viral Envelopment and Egress. Journal of Virology. 2005; 79: 3703-3712.",
     doi: "10.1128/jvi.79.6.3703-3712.2005",
   },
-  {
+    {
     id: "gonnella-et-al-2005",
     patterns: ["Gonnella et al. 2005", "Gonnella 2005"],
     full: "Gonnella R, Farina A, Santarelli R, Raffa S, Feederle R, Bei R, Granato M, Modesti A, et al. Characterization and Intracellular Localization of the Epstein-Barr Virus Protein BFLF2: Interactions with BFRF1 and with the Nuclear Lamina. Journal of Virology. 2005; 79: 3713-3727.",
     doi: "10.1128/jvi.79.6.3713-3727.2005",
   },
-  {
+    {
     id: "liang-baines-2005",
     patterns: ["Liang & Baines 2005", "Liang 2005"],
     full: "Liang L, Baines JD. Identification of an Essential Domain in the Herpes Simplex Virus 1 U L 34 Protein That Is Necessary and Sufficient To Interact with U L 31 Protein. Journal of Virology. 2005; 79: 3797-3806.",
     doi: "10.1128/jvi.79.6.3797-3806.2005",
   },
-  {
+    {
     id: "bowman-et-al-2006",
     patterns: ["Bowman et al. 2006", "Bowman 2006"],
     full: "Bowman BR, Welschhans RL, Jayaram H, Stow ND, Preston VG, Quiocho FA. Structural Characterization of the UL25 DNA-Packaging Protein from Herpes Simplex Virus Type 1. Journal of Virology. 2006; 80: 2309-2317.",
     doi: "10.1128/jvi.80.5.2309-2317.2006",
   },
-  {
+    {
     id: "fox-dembowski-deluca-2017",
     patterns: ["Fox, Dembowski & DeLuca 2017", "Fox 2017", "Fox et al. 2017"],
     full: "Fox HL, Dembowski JA, DeLuca NA. A Herpesviral Immediate Early Protein Promotes Transcription Elongation of Viral Transcripts. mBio. 2017; 8.",
     doi: "10.1128/mbio.00745-17",
   },
-  {
+    {
     id: "carrozza-deluca-1996",
     patterns: ["Carrozza & DeLuca 1996", "Carrozza 1996"],
     full: "Carrozza MJ, DeLuca NA. Interaction of the Viral Activator Protein ICP4 with TFIID through TAF250. Molecular and Cellular Biology. 1996; 16: 3085-3093.",
     doi: "10.1128/mcb.16.6.3085",
   },
-  {
+    {
     id: "naniima-et-al-2021",
     patterns: ["Naniima et al. 2021", "Naniima 2021"],
     full: "Naniima P, Naimo E, Koch S, Curth U, Alkharsah KR, Ströh LJ, Binz A, Beneke JM, et al. Assembly of infectious Kaposi’s sarcoma-associated herpesvirus progeny requires formation of a pORF19 pentamer. PLOS Biology. 2021; 19: e3001423.",
     doi: "10.1371/journal.pbio.3001423",
   },
-  {
+    {
     id: "wagner-deluca-2013",
     patterns: ["Wagner & DeLuca 2013", "Wagner and DeLuca 2013"],
     full: "Wagner LM, DeLuca NA. Temporal Association of Herpes Simplex Virus ICP4 with Cellular Complexes Functioning at Multiple Steps in PolII Transcription. PLoS ONE. 2013; 8: e78242.",
     doi: "10.1371/journal.pone.0078242",
   },
-  {
+    {
     id: "zaborowska-et-al-2014",
     patterns: ["Zaborowska et al. 2014", "Zaborowska 2014"],
     full: "Zaborowska J, Baumli S, Laitem C, O'Reilly D, Thomas PH, O'Hare P, Murphy S. Herpes Simplex Virus 1 (HSV-1) ICP22 Protein Directly Interacts with Cyclin-Dependent Kinase (CDK)9 to Inhibit RNA Polymerase II Transcription Elongation. PLoS ONE. 2014; 9: e107654.",
     doi: "10.1371/journal.pone.0107654",
   },
-  {
+    {
     id: "choi-yeo-park-lee-2016",
     patterns: ["Choi, Yeo, Park & Lee 2016", "Choi 2016", "Choi et al. 2016"],
     full: "Choi YM, Yeo HK, Park YW, Lee JY. Structural Analysis of Thymidylate Synthase from Kaposi’s Sarcoma-Associated Herpesvirus with the Anticancer Drug Raltitrexed. PLOS ONE. 2016; 11: e0168019.",
     doi: "10.1371/journal.pone.0168019",
   },
-  {
+    {
     id: "banerjee-et-al-2014",
     patterns: ["Banerjee et al. 2014", "Banerjee 2014"],
     full: "Banerjee S, Lu J, Cai Q, Sun Z, Jha HC, Robertson ES. EBNA3C Augments Pim-1 Mediated Phosphorylation and Degradation of p21 to Promote B-Cell Proliferation. PLoS Pathogens. 2014; 10: e1004304.",
     doi: "10.1371/journal.ppat.1004304",
   },
-  {
+    {
     id: "pfoh-et-al-2015",
     patterns: ["Pfoh et al. 2015", "Pfoh 2015"],
     full: "Pfoh R, Lacdao IK, Georges AA, Capar A, Zheng H, Frappier L, Saridakis V. Crystal Structure of USP7 Ubiquitin-like Domains with an ICP0 Peptide Reveals a Novel Mechanism Used by Viral and Cellular Proteins to Target USP7. PLOS Pathogens. 2015; 11: e1004950.",
     doi: "10.1371/journal.ppat.1004950",
   },
-  {
+    {
     id: "yang-et-al-2015",
     patterns: ["Yang et al. 2015", "Yang 2015"],
     full: "Yang WS, Hsu HW, Campbell M, Cheng CY, Chang PC. K-bZIP Mediated SUMO-2/3 Specific Modification on the KSHV Genome Negatively Regulates Lytic Gene Expression and Viral Reactivation. PLOS Pathogens. 2015; 11: e1005051.",
     doi: "10.1371/journal.ppat.1005051",
   },
-  {
+    {
     id: "yuan-et-al-2018",
     patterns: ["Yuan et al. 2018", "Yuan 2018"],
     full: "Yuan F, Gao ZQ, Majerciak V, Bai L, Hu ML, Lin XX, Zheng ZM, Dong YH, et al. The crystal structure of KSHV ORF57 reveals dimeric active sites important for protein stability and function. PLOS Pathogens. 2018; 14: e1007232.",
     doi: "10.1371/journal.ppat.1007232",
   },
-  {
+    {
     id: "ohashi-et-al-2021",
     patterns: ["Ohashi et al. 2021", "Ohashi 2021"],
     full: "Ohashi M, Hayes M, McChesney K, Johannsen E. Epstein-Barr virus nuclear antigen 3C (EBNA3C) interacts with the metabolism sensing C-terminal binding protein (CtBP) repressor to upregulate host genes. PLOS Pathogens. 2021; 17: e1009419.",
     doi: "10.1371/journal.ppat.1009419",
   },
-  {
+    {
     id: "thorsen-draganova-heldwein-2022",
     patterns: ["Thorsen, Draganova & Heldwein 2022", "Thorsen 2022", "Thorsen et al. 2022"],
     full: "Thorsen MK, Draganova EB, Heldwein EE. The nuclear egress complex of Epstein-Barr virus buds membranes through an oligomerization-driven mechanism. PLOS Pathogens. 2022; 18: e1010623.",
     doi: "10.1371/journal.ppat.1010623",
   },
-  {
+    {
     id: "draganova-et-al-2024",
     patterns: ["Draganova et al. 2024", "Draganova 2024"],
     full: "Draganova EB, Wang H, Wu M, Liao S, Vu A, Gonzalez-Del Pino GL, Zhou ZH, Roller RJ, et al. The universal suppressor mutation restores membrane budding defects in the HSV-1 nuclear egress complex by stabilizing the oligomeric lattice. PLOS Pathogens. 2024; 20: e1011936.",
     doi: "10.1371/journal.ppat.1011936",
   },
-  {
+    {
     id: "bailey-et-al-2026",
     patterns: ["Bailey et al. 2026", "Bailey 2026"],
     full: "Bailey EJ, Devarkar SC, Szczepaniak R, Meißner LM, Chen X, Wu C, Weller SK, Xiong Y, et al. Conserved assembly architecture of the essential herpesvirus packaging accessory factor. PLOS Pathogens. 2026; 22: e1014540.",
     doi: "10.1371/journal.ppat.1014540",
   },
-  {
+    {
     id: "bigalke-heldwein-2015",
     patterns: ["Bigalke & Heldwein 2015", "Bigalke 2015"],
     full: "Bigalke JM, Heldwein EE. Structural basis of membrane budding by the nuclear egress complex of herpesviruses. The EMBO Journal. 2015; 34: 2921-2936.",
     doi: "10.15252/embj.201592359",
   },
-  {
+    {
     id: "cai-et-al-2017",
     patterns: ["Cai et al. 2017", "Cai 2017"],
     full: "Cai M, Liao Z, Chen T, Wang P, Zou X, Wang Y, Xu Z, Jiang S, et al. Characterization of the subcellular localization of Epstein-Barr virus encoded proteins in live cells. Oncotarget. 2017; 8: 70006-70034.",
     doi: "10.18632/oncotarget.19549",
   },
-  {
+    {
     id: "isa-et-al-2021",
     patterns: ["Isa et al. 2021", "Isa 2021"],
     full: "Isa NF, Bensaude O, Aziz NC, Murphy S. HSV-1 ICP22 Is a Selective Viral Repressor of Cellular RNA Polymerase II-Mediated Transcription Elongation. Vaccines. 2021; 9: 1054.",
     doi: "10.3390/vaccines9101054",
   },
-  {
+    {
     id: "didychuk-et-al-2021",
     patterns: ["Didychuk et al. 2021", "Didychuk 2021"],
     full: "Didychuk AL, Gates SN, Gardner MR, Strong LM, Martin A, Glaunsinger BA. A pentameric protein ring with novel architecture is required for herpesviral packaging. eLife. 2021; 10.",
     doi: "10.7554/elife.62261",
   },
-  {
+    {
     id: "chaurushiya-et-al-2012",
     patterns: ["Chaurushiya et al. 2012", "Chaurushiya 2012"],
     full: "Chaurushiya et al. 2012. Mol Cell 46:79–90.",
     doi: "10.1016/j.molcel.2012.02.004",
   },
-  {
+    {
     id: "rossetto-et-al-2007",
     patterns: ["Rossetto et al. 2007", "Rossetto 2007"],
     full: "Rossetto et al. 2007. Virology 369:340–351.",
     doi: "10.1016/j.virol.2007.08.019",
   },
-  {
+    {
     id: "sahu-et-al-2014",
     patterns: ["Sahu et al. 2014", "Sahu 2014"],
     full: "Sahu et al. 2014. Virology 448:333–343.",
     doi: "10.1016/j.virol.2013.10.023",
   },
-  {
+    {
     id: "farina-et-al-2013",
     patterns: ["Farina et al. 2013", "Farina 2013"],
     full: "Farina et al. 2013. Virus Res 175:143–150.",
     doi: "10.1016/j.virusres.2013.04.001",
   },
-  {
+    {
     id: "boehmer-et-al-1994",
     patterns: ["Boehmer et al. 1994", "Boehmer 1994"],
     full: "Boehmer et al. 1994. J Biol Chem 269:29329–29334.",
     doi: "10.1016/s0021-9258(19)62048-x",
   },
-  {
+    {
     id: "lilley-et-al-2010",
     patterns: ["Lilley et al. 2010", "Lilley 2010"],
     full: "Lilley et al. 2010. EMBO J 29:943–955.",
     doi: "10.1038/emboj.2009.400",
   },
-  {
+    {
     id: "ling-et-al-2005",
     patterns: ["Ling et al. 2005", "Ling 2005"],
     full: "Ling et al. 2005. EMBO J 24:3565–3575.",
     doi: "10.1038/sj.emboj.7600820",
   },
-  {
+    {
     id: "tunnicliffe-et-al-2015",
     patterns: ["Tunnicliffe et al. 2015", "Tunnicliffe 2015"],
     full: "Tunnicliffe et al. 2015. Sci Rep 5:11234.",
     doi: "10.1038/srep11234",
   },
-  {
+    {
     id: "gu-et-al-2005",
     patterns: ["Gu et al. 2005", "Gu 2005"],
     full: "Gu et al. 2005. Proc Natl Acad Sci USA 102:7571–7576.",
     doi: "10.1073/pnas.0502658102",
   },
-  {
+    {
     id: "knight-et-al-2005",
     patterns: ["Knight et al. 2005", "Knight 2005"],
     full: "Knight et al. 2005. Proc Natl Acad Sci USA 102:18562–18566.",
     doi: "10.1073/pnas.0503886102",
   },
-  {
+    {
     id: "wu-et-al-2002",
     patterns: ["Wu et al. 2002", "Wu 2002"],
     full: "Wu et al. 2002. Proc Natl Acad Sci USA 99:10683–10688.",
     doi: "10.1073/pnas.162352299",
   },
-  {
+    {
     id: "purves-roizman-1992",
     patterns: ["Purves & Roizman 1992", "Purves 1992/1993", "Purves 1992"],
     full: "Purves & Roizman 1992. Proc Natl Acad Sci USA 89:7310–7314.",
     doi: "10.1073/pnas.89.16.7310",
   },
-  {
+    {
     id: "purves-ogle-roizman-1993",
     patterns: ["Purves, Ogle & Roizman 1993", "Purves et al. 1993", "Purves 1993"],
     full: "Purves FC, Ogle WO, Roizman B. Processing of the herpes simplex virus regulatory protein alpha 22 mediated by the UL13 protein kinase determines the accumulation of a subset of alpha and gamma mRNAs and proteins in infected cells. Proc Natl Acad Sci USA. 1993;90:6701–6705.",
     doi: "10.1073/pnas.90.14.6701",
   },
-  {
+    {
     id: "majerciak-et-al-2010",
     patterns: ["Majerciak et al. 2010", "Majerciak 2010"],
     full: "Majerciak et al. 2010. Caspase-7 cleavage of Kaposi sarcoma-associated herpesvirus ORF57 confers a cellular function against viral lytic gene expression. J Biol Chem 285:11297–11307.",
     doi: "10.1074/jbc.m109.068221",
   },
-  {
+    {
     id: "chang-et-al-2010",
     patterns: ["Chang et al. 2010", "Chang 2010"],
     full: "Chang et al. 2010. J Biol Chem 285:5266–5273.",
     doi: "10.1074/jbc.m109.088088",
   },
-  {
+    {
     id: "mart-nez-tang-2012",
     patterns: ["Martínez & Tang 2012", "Martínez 2012"],
     full: "Martínez & Tang 2012. J Biol Chem 287:15622–15634.",
     doi: "10.1074/jbc.m111.315861",
   },
-  {
+    {
     id: "malik-et-al-2012",
     patterns: ["Malik et al. 2012", "Malik 2012"],
     full: "Malik et al. 2012. J Biol Chem 287:12277–12292.",
     doi: "10.1074/jbc.m111.331777",
   },
-  {
+    {
     id: "hickabottom-et-al-2002",
     patterns: ["Hickabottom et al. 2002", "Hickabottom 2002"],
     full: "Hickabottom et al. 2002. J Biol Chem 277:47197–47204.",
     doi: "10.1074/jbc.m208116200",
   },
-  {
+    {
     id: "hiriart-et-al-2003-nes",
-    patterns: ["Hiriart et al. 2003", "Hiriart 2003"],
+    patterns: ["Hiriart, Farjot, Gruffat, Nguyen, Sergeant & Manet 2003", "Hiriart et al. 2003", "Hiriart 2003"],
     full: "Hiriart E, Farjot G, Gruffat H, Nguyen MV, Sergeant A, Manet E. A novel nuclear export signal and a REF interaction domain both promote mRNA export by the Epstein-Barr virus EB2 protein. J Biol Chem. 2003;278:335–342.",
     doi: "10.1074/jbc.m208656200",
   },
-  {
+    {
     id: "hiriart-et-al-2003-rna",
     patterns: ["Hiriart 2003 RNA paper", "Hiriart et al. 2003 RNA paper"],
     full: "Hiriart et al. 2003. A region of the Epstein-Barr virus (EBV) mRNA export factor EB2 containing an arginine-rich motif mediates direct binding to RNA. J Biol Chem 278:37790–37798.",
     doi: "10.1074/jbc.m305925200",
   },
-  {
+    {
     id: "canning-et-al-2004",
     patterns: ["Canning et al. 2004", "Canning 2004"],
     full: "Canning et al. 2004. J Biol Chem 279:38160–38168.",
     doi: "10.1074/jbc.m402885200",
   },
-  {
+    {
     id: "sandri-goldin-1998",
     patterns: ["Sandri-Goldin 1998"],
     full: "Sandri-Goldin 1998. Genes Dev 12:868–879.",
     doi: "10.1101/gad.12.6.868",
   },
-  {
+    {
     id: "huang-et-al-2026",
     patterns: ["Huang et al. 2026", "Huang 2026"],
     full: "Huang et al. 2026. J Virol.",
     doi: "10.1128/jvi.00271-26",
   },
-  {
+    {
     id: "ohashi-et-al-2015",
     patterns: ["Ohashi et al. 2015", "Ohashi 2015"],
     full: "Ohashi et al. 2015. PLoS Pathog 11:e1004822.",
     doi: "10.1371/journal.ppat.1004822",
   },
-  {
+    {
     id: "nascimento-et-al-2009",
-    patterns: ["Nascimento et al. 2009", "Nascimento 2009"],
-    full: "Nascimento, Dias & Parkhouse 2009. UL24-family proteins from alpha, beta, and gamma herpesviruses induce cell-cycle arrest and inactivate the mitotic complex. Arch Virol 154:1143\\u20131149.",
+    patterns: ["Nascimento, Dias & Parkhouse 2009", "Nascimento et al. 2009", "Nascimento 2009"],
+    full: "Nascimento, Dias & Parkhouse 2009. UL24-family proteins from alpha, beta, and gamma herpesviruses induce cell-cycle arrest and inactivate the mitotic complex. Arch Virol 154:1143\\\\u20131149.",
     doi: "10.1007/s00705-009-0420-y",
   },
-  {
+    {
     id: "al-mehairi-et-al-2005",
     patterns: ["Al Mehairi et al. 2005", "Al Mehairi, Cerasoli & Sinclair 2005", "Al Mehairi 2005"],
-    full: "Al Mehairi, Cerasoli & Sinclair 2005. Proposed leucine-zipper region of K-bZIP. J Virol 79:7905\\u20137910.",
+    full: "Al Mehairi, Cerasoli & Sinclair 2005. Proposed leucine-zipper region of K-bZIP. J Virol 79:7905\\\\u20137910.",
     doi: "10.1128/jvi.79.12.7905-7910.2005",
   },
-  {
+    {
     id: "van-sant-et-al-2001",
     patterns: ["Van Sant et al. 2001", "Van Sant 2001"],
-    full: "Van Sant et al. 2001. ICP0 proteasome interaction. Proc Natl Acad Sci USA 98:8815\\u20138820.",
+    full: "Van Sant et al. 2001. ICP0 proteasome interaction. Proc Natl Acad Sci USA 98:8815\\\\u20138820.",
     doi: "10.1073/pnas.161283098",
   },
-  {
+    {
     id: "boyle-et-al-1999",
-    patterns: ["Boyle et al. 1999", "Boyle 1999"],
-    full: "Boyle, Ruvolo, Gupta & Swaminathan 1999. Association with CRM1 mediates function and localization of EBV SM. J Virol 73:6872\\u20136881.",
+    patterns: ["Boyle, Ruvolo, Gupta & Swaminathan 1999", "Boyle et al. 1999", "Boyle 1999"],
+    full: "Boyle, Ruvolo, Gupta & Swaminathan 1999. Association with CRM1 mediates function and localization of EBV SM. J Virol 73:6872\\\\u20136881.",
     doi: "10.1128/jvi.73.8.6872-6881.1999",
   },
-  {
+    {
     id: "bryant-et-al-2001",
-    patterns: ["Bryant et al. 2001", "Bryant 2001"],
-    full: "Bryant, Wadd, Lamond, Silverstein & Clements 2001. ICP27 splicing inhibition. J Virol 75:4376\\u20134385.",
+    patterns: ["Bryant, Wadd, Lamond, Silverstein & Clements 2001", "Bryant et al. 2001", "Bryant 2001"],
+    full: "Bryant, Wadd, Lamond, Silverstein & Clements 2001. ICP27 splicing inhibition. J Virol 75:4376\\\\u20134385.",
     doi: "10.1128/jvi.75.9.4376-4385.2001",
   },
-  {
+    {
     id: "dai-ju-et-al-2006",
-    patterns: ["Dai-Ju et al. 2006", "Dai-Ju 2006"],
-    full: "Dai-Ju, Li, Johnson & Sandri-Goldin 2006. ICP27 binds RNA polymerase II CTD. J Virol 80:3567\\u20133581.",
+    patterns: ["Dai-Ju, Li, Johnson & Sandri-Goldin 2006", "Dai-Ju et al. 2006", "Dai-Ju 2006"],
+    full: "Dai-Ju, Li, Johnson & Sandri-Goldin 2006. ICP27 binds RNA polymerase II CTD. J Virol 80:3567\\\\u20133581.",
     doi: "10.1128/jvi.80.7.3567-3581.2006",
   },
-  {
+    {
     id: "dufva-et-al-2001",
-    patterns: ["Dufva et al. 2001", "Dufva 2001"],
-    full: "Dufva, Olsson & Rymo 2001. EBNA-LP HAX-1 interaction. J Gen Virol 82:1581\\u20131587.",
+    patterns: ["Dufva, Olsson & Rymo 2001", "Dufva et al. 2001", "Dufva 2001"],
+    full: "Dufva, Olsson & Rymo 2001. EBNA-LP HAX-1 interaction. J Gen Virol 82:1581\\\\u20131587.",
     doi: "10.1099/0022-1317-82-7-1581",
   },
-  {
+    {
     id: "farjot-et-al-2000",
-    patterns: ["Farjot et al. 2000", "Farjot 2000"],
-    full: "Farjot, Buisson, Duc Dodon & Gazzolo 2000. EBV EB2 exports unspliced RNA via a Crm-1-independent pathway. J Virol 74:6068\\u20136076.",
+    patterns: ["Farjot, Buisson, Duc Dodon & Gazzolo 2000", "Dodon & Gazzolo 2000", "Farjot et al. 2000", "Farjot 2000"],
+    full: "Farjot, Buisson, Duc Dodon & Gazzolo 2000. EBV EB2 exports unspliced RNA via a Crm-1-independent pathway. J Virol 74:6068\\\\u20136076.",
     doi: "10.1128/jvi.74.13.6068-6076.2000",
   },
-  {
+    {
     id: "fu-et-al-2019",
-    patterns: ["Fu et al. 2019", "Fu 2019"],
+    patterns: ["Fu, Verma, Burton & Swaminathan 2019", "Fu et al. 2019", "Fu 2019"],
     full: "Fu, Verma, Burton & Swaminathan 2019. DHX9 interacts with EBV SM. J Virol 93:e01244-18.",
     doi: "10.1128/jvi.01244-18",
   },
-  {
+    {
     id: "hunter-et-al-2013",
-    patterns: ["Hunter et al. 2013", "Hunter 2013"],
-    full: "Hunter, Sei, Richardson & Conrad 2013. Cooperation between KSHV ORF57 and K-bZIP. J Virol 87:4005\\u20134016.",
+    patterns: ["Hunter, Sei, Richardson & Conrad 2013", "Hunter et al. 2013", "Hunter 2013"],
+    full: "Hunter, Sei, Richardson & Conrad 2013. Cooperation between KSHV ORF57 and K-bZIP. J Virol 87:4005\\\\u20134016.",
     doi: "10.1128/jvi.03459-12",
   },
-  {
+    {
     id: "johnson-et-al-2009",
-    patterns: ["Johnson et al. 2009", "Johnson 2009"],
-    full: "Johnson, Li & Sandri-Goldin 2009. ICP27 recruits ALYREF and TAP/NXF1. J Virol 83:8831\\u20138841.",
+    patterns: ["Johnson, Li & Sandri-Goldin 2009", "Johnson et al. 2009", "Johnson 2009"],
+    full: "Johnson, Li & Sandri-Goldin 2009. ICP27 recruits ALYREF and TAP/NXF1. J Virol 83:8831\\\\u20138841.",
     doi: "10.1128/jvi.00375-09",
   },
-  {
+    {
     id: "lefort-et-al-2007",
-    patterns: ["Lefort et al. 2007", "Lefort 2007"],
-    full: "Lefort, Soucy-Faulkner, Grandvaux & Flamand 2007. K-bZIP binding to IRF3-responsive elements. J Virol 81:10950\\u201310960.",
+    patterns: ["Lefort, Soucy-Faulkner, Grandvaux & Flamand 2007", "Lefort et al. 2007", "Lefort 2007"],
+    full: "Lefort, Soucy-Faulkner, Grandvaux & Flamand 2007. K-bZIP binding to IRF3-responsive elements. J Virol 81:10950\\\\u201310960.",
     doi: "10.1128/jvi.00183-07",
   },
-  {
+    {
     id: "lomonte-et-al-2001",
-    patterns: ["Lomonte et al. 2001", "Lomonte 2001"],
-    full: "Lomonte, Sullivan & Everett 2001. ICP0 and CENP-A. J Biol Chem 276:5829\\u20135835.",
+    patterns: ["Lomonte, Sullivan & Everett 2001", "Lomonte et al. 2001", "Lomonte 2001"],
+    full: "Lomonte, Sullivan & Everett 2001. ICP0 and CENP-A. J Biol Chem 276:5829\\\\u20135835.",
     doi: "10.1074/jbc.m008547200",
   },
-  {
+    {
     id: "majerciak-et-al-2008",
-    patterns: ["Majerciak et al. 2008", "Majerciak 2008"],
-    full: "Majerciak, Yamanegi, Allemand, Kruhlak & Zheng 2008. KSHV ORF57 splicing factor. J Virol 82:2792\\u20132801.",
+    patterns: ["Majerciak, Yamanegi, Allemand, Kruhlak & Zheng 2008", "Majerciak et al. 2008", "Majerciak 2008"],
+    full: "Majerciak, Yamanegi, Allemand, Kruhlak & Zheng 2008. KSHV ORF57 splicing factor. J Virol 82:2792\\\\u20132801.",
     doi: "10.1128/jvi.01856-07",
   },
-  {
+    {
     id: "massimelli-et-al-2013",
-    patterns: ["Massimelli et al. 2013", "Massimelli 2013"],
-    full: "Massimelli, Majerciak, Kruhlak & Zheng 2013. PABPC1 and KSHV ORF57. J Virol 87:243\\u2013256.",
+    patterns: ["Massimelli, Majerciak, Kruhlak & Zheng 2013", "Massimelli et al. 2013", "Massimelli 2013"],
+    full: "Massimelli, Majerciak, Kruhlak & Zheng 2013. PABPC1 and KSHV ORF57. J Virol 87:243\\\\u2013256.",
     doi: "10.1128/jvi.01693-12",
   },
-  {
+    {
     id: "mou-et-al-2009",
-    patterns: ["Mou et al. 2009", "Mou 2009"],
-    full: "Mou, Wills & Baines 2009. US3 phosphorylation of UL31. J Virol 83:5181\\u20135191.",
+    patterns: ["Mou, Wills & Baines 2009", "Mou et al. 2009", "Mou 2009"],
+    full: "Mou, Wills & Baines 2009. US3 phosphorylation of UL31. J Virol 83:5181\\\\u20135191.",
     doi: "10.1128/jvi.00090-09",
   },
-  {
+    {
     id: "paladino-et-al-2010",
-    patterns: ["Paladino et al. 2010", "Paladino 2010"],
+    patterns: ["Paladino, Collins & Mossman 2010", "Paladino et al. 2010", "Paladino 2010"],
     full: "Paladino, Collins & Mossman 2010. ICP0 localization and IRF3. PLoS One 5:e10428.",
     doi: "10.1371/journal.pone.0010428",
   },
-  {
+    {
     id: "ruiz-et-al-2019",
-    patterns: ["Ruiz et al. 2019", "Ruiz 2019"],
+    patterns: ["Ruiz, Hunter & Conrad 2019", "Ruiz et al. 2019", "Ruiz 2019"],
     full: "Ruiz, Hunter & Conrad 2019. ORF57 protects viral transcripts from nuclear RNA decay. PLoS Pathog 15:e1007596.",
     doi: "10.1371/journal.ppat.1007596",
   },
-  {
+    {
     id: "sciabica-et-al-2003",
-    patterns: ["Sciabica et al. 2003", "Sciabica 2003"],
-    full: "Sciabica, Dai & Sandri-Goldin 2003. ICP27 and SRPK1. EMBO J 22:1608\\u20131619.",
+    patterns: ["Sciabica, Dai & Sandri-Goldin 2003", "Sciabica et al. 2003", "Sciabica 2003"],
+    full: "Sciabica, Dai & Sandri-Goldin 2003. ICP27 and SRPK1. EMBO J 22:1608\\\\u20131619.",
     doi: "10.1093/emboj/cdg166",
   },
-  {
+    {
     id: "sharma-et-al-2017",
-    patterns: ["Sharma et al. 2017", "Sharma 2017"],
+    patterns: ["Sharma, Majerciak, Kruhlak & Zheng 2017", "Sharma et al. 2017, 2019", "Sharma et al. 2017", "Sharma 2017"],
     full: "Sharma, Majerciak, Kruhlak & Zheng 2017. ORF57 blocks PKR and stress granules. PLoS Pathog 13:e1006677.",
     doi: "10.1371/journal.ppat.1006677",
   },
-  {
+    {
     id: "souki-gershon-sandri-goldin-2009",
     patterns: ["Souki, Gershon & Sandri-Goldin 2009", "Souki, Gershon and Sandri-Goldin 2009"],
-    full: "Souki, Gershon & Sandri-Goldin 2009. Arginine methylation of the ICP27 RGG box. J Virol 83:5309\\u20135320.",
+    full: "Souki, Gershon & Sandri-Goldin 2009. Arginine methylation of the ICP27 RGG box. J Virol 83:5309\\\\u20135320.",
     doi: "10.1128/jvi.00238-09",
   },
-  {
+    {
     id: "wagner-bayer-deluca-2013",
     patterns: ["Wagner, Bayer & DeLuca 2013", "Wagner, Bayer and DeLuca 2013", "Wagner et al. 2013", "Wagner 2013"],
-    full: "Wagner, Bayer & DeLuca 2013. ICP4 N-terminal activation domain. J Virol 87:1010\\u20131018.",
+    full: "Wagner, Bayer & DeLuca 2013. ICP4 N-terminal activation domain. J Virol 87:1010\\\\u20131018.",
     doi: "10.1128/jvi.02844-12",
   },
-  {
+    {
     id: "yang-et-al-2017",
-    patterns: ["Yang et al. 2017", "Yang 2017"],
+    patterns: ["Yang, Campbell & Chang 2017", "Yang et al. 2017", "Yang 2017"],
     full: "Yang, Campbell & Chang 2017. K-bZIP SUMOylates JMJD2A. PLoS Pathog 13:e1006216.",
     doi: "10.1371/journal.ppat.1006216",
   },
-  {
+    {
     id: "orzalli-et-al-2012",
     patterns: ["Orzalli et al. 2012", "Orzalli, DeLuca & Knipe 2012", "Orzalli 2012"],
     full: "Orzalli MH, DeLuca NA, Knipe DM. Nuclear IFI16 induction of IRF-3 signaling during herpesviral infection. Proc Natl Acad Sci U S A. 2012;109:E3008–E3017.",
     doi: "10.1073/pnas.1211302109",
   },
-  {
+    {
     id: "gibson-stockwell-1984",
     patterns: ["Gibson, Stockwell, Ginsburg & Barrell 1984", "Gibson, Stockwell, Ginsburg and Barrell 1984", "Gibson et al. 1984", "Gibson 1984"],
     full: "Gibson T, Stockwell P, Ginsburg M, Barrell B. Homology between two EBV early genes and HSV ribonucleotide reductase and 38K genes. Nucleic Acids Res. 1984;12:5087–5099.",
     doi: "10.1093/nar/12.12.5087",
   },
-  {
+    {
     id: "gurmu-2010",
     patterns: ["Gurmu, Dahlroth, Haas, Nordlund & Erlandsen 2010", "Gurmu et al. 2010", "Gurmu 2010"],
     full: "Gurmu D, Dahlroth SL, Haas J, Nordlund P, Erlandsen H. Expression, purification, crystallization and preliminary X-ray analysis of ORF60, the small subunit (R2) of ribonucleotide reductase from Kaposi's sarcoma-associated herpesvirus (KSHV). Acta Crystallogr Sect F Struct Biol Cryst Commun. 2010;66:734–737.",
     doi: "10.1107/S1744309110016052",
   },
-  {
+    {
     id: "wang-chen-2010-orf60",
-    patterns: ["Wang, Chen, Chen et al. 2010", "Wang et al. 2010", "Wang 2010"],
+    patterns: ["Wang, Chen & Chen 2010", "Wang, Chen, Chen et al. 2010", "Wang et al. 2010", "Wang 2010"],
     full: "Wang SS, Chen LW, Chen LY, Tsai HH, Shih YC, Yang CT, Chang PJ. Transcriptional regulation of the ORF61 and ORF60 genes of Kaposi's sarcoma-associated herpesvirus. Virology. 2010;397:311–321.",
     doi: "10.1016/j.virol.2009.11.031",
   },
-  {
+    {
     id: "gao-hayward-1998",
     patterns: ["Gao et al. 1998", "Gao 1998"],
     full: "Gao Z, Krithivas A, Finan JE, Semmes OJ, Zhou S, Wang Y, Hayward SD. The Epstein-Barr virus lytic transactivator Zta interacts with the helicase-primase replication proteins. J Virol. 1998;72:8559–8567.",
     doi: "10.1128/JVI.72.11.8559-8567.1998",
   },
-  {
+    {
     id: "liao-wu-hayward-2001",
     patterns: ["Liao, Wu & Hayward 2001", "Liao, Wu and Hayward 2001", "Liao et al. 2001", "Liao 2001"],
     full: "Liao G, Wu FY, Hayward SD. Interaction with the Epstein-Barr virus helicase targets Zta to DNA replication compartments. J Virol. 2001;75:8792–8802.",
     doi: "10.1128/JVI.75.18.8792-8802.2001",
   },
-  {
+    {
     id: "fujii-2000",
     patterns: ["Fujii et al. 2000", "Fujii 2000"],
     full: "Fujii K, Yokoyama N, Kiyono T, Kuzushima K, Homma M, Nishiyama Y, Fujita M, Tsurumi T. The Epstein-Barr virus Pol catalytic subunit physically interacts with the BBLF4-BSLF1-BBLF2/3 complex. J Virol. 2000;74:2550–2557.",
     doi: "10.1128/JVI.74.6.2550-2557.2000",
   },
-  {
+    {
     id: "sompallae-2008",
     patterns: ["Sompallae et al. 2008", "Sompallae 2008"],
     full: "Sompallae R, Gastaldello S, Hildebrand S, Zinin N, Hassink G, Lindsten K, Haas J, Persson B, Masucci MG. Epstein-Barr virus encodes three bona fide ubiquitin-specific proteases. J Virol. 2008;82:10477–10486.",
     doi: "10.1128/JVI.01113-08",
   },
-  {
+    {
     id: "dong-2021-ndrg1",
     patterns: ["Dong et al. 2021", "Dong 2021"],
     full: "Dong L, Dong J, Xiang M, Lei P, Li Z, Zhang F, Sun X, Niu D, Bai L, Lan K. NDRG1 facilitates lytic replication of Kaposi's sarcoma-associated herpesvirus by maintaining the stability of the KSHV helicase. PLoS Pathog. 2021;17:e1009645.",
     doi: "10.1371/journal.ppat.1009645",
   },
-  {
+    {
     id: "sun-2026-pfn1",
     patterns: ["Sun et al. 2026", "Sun 2026"],
     full: "Sun et al. 2026. PFN1 inhibits lytic replication of Kaposi sarcoma-associated herpesvirus through SQSTM1/p62-mediated selective autophagy targeting the KSHV helicase. Autophagy.",
     doi: "10.1080/15548627.2026.2686417",
   },
-  {
+    {
     id: "graves-woodward-1996",
     patterns: ["Graves-Woodward & Weller 1996", "Graves-Woodward and Weller 1996", "Graves-Woodward 1996"],
     full: "Graves-Woodward KL, Weller SK. Replacement of gly815 in helicase motif V alters the single-stranded DNA-dependent ATPase activity of the herpes simplex virus type 1 helicase-primase. J Biol Chem. 1996;271:13629–13635.",
     doi: "10.1074/jbc.271.23.13629",
   },
-  {
+    {
     id: "wu-dong-2025",
     patterns: ["Wu et al. 2025", "Wu 2025"],
     full: "Wu, Jiang, Chen, Li, Zhang & Dong 2025. Cell Discov. PDB 9VLQ.",
     doi: "10.1038/s41421-025-00855-4",
   },
-  {
+    {
     id: "gatherer-2021",
     patterns: ["Gatherer et al. 2021", "Gatherer 2021"],
     full: "Gatherer D, Depledge DP, Hartley CA, Szpara ML, Vaz PK, Benkő M, et al. ICTV Virus Taxonomy Profile: Herpesviridae 2021. J Gen Virol. 2021;102:001673.",
     doi: "10.1099/jgv.0.001673",
   },
-  {
+    {
     id: "fixman-1995",
     patterns: ["Fixman, Hayward & Hayward 1995", "Fixman, Hayward and Hayward 1995", "Fixman et al. 1995", "Fixman 1995"],
     full: "Fixman ED, Hayward GS, Hayward SD. Replication of Epstein-Barr virus oriLyt: lack of a dedicated virally encoded origin-binding protein and dependence on Zta in cotransfection assays. J Virol. 1995;69:2998–3006.",
     doi: "10.1128/JVI.69.5.2998-3006.1995",
   },
-  {
+    {
     id: "biswas-weller-1999",
     patterns: ["Biswas & Weller 1999", "Biswas and Weller 1999", "Biswas 1999"],
     full: "Biswas N, Weller SK. A mutation in the C-terminal putative Zn2+ finger motif of UL52 severely affects the biochemical activities of the HSV-1 helicase-primase subcomplex. J Biol Chem. 1999;274:8068–8076.",
     doi: "10.1074/jbc.274.12.8068",
   },
-  {
+    {
     id: "ambinder-1991",
-    patterns: ["Ambinder et al. 1991", "Ambinder 1991"],
+    patterns: ["Ambinder, Mullen, Chang, Hayward & Hayward 1991", "Ambinder et al. 1991", "Ambinder 1991"],
     full: "Ambinder RF, Mullen MA, Chang YN, Hayward GS, Hayward SD. Functional domains of Epstein-Barr virus nuclear antigen EBNA-1. J Virol. 1991;65:1466–78.",
     doi: "10.1128/JVI.65.3.1466-1478.1991",
   },
-  {
+    {
     id: "apcher-2009",
     patterns: ["Apcher et al. 2009", "Apcher 2009"],
     full: "Apcher S, Komarova A, Daskalogianni C, Yin Y, Malbert-Colas L, Fåhraeus R. mRNA translation regulation by the Gly-Ala repeat of Epstein-Barr virus nuclear antigen 1. J Virol. 2009;83:1289–98.",
     doi: "10.1128/JVI.01369-08",
   },
-  {
+    {
     id: "aras-2009",
-    patterns: ["Aras et al. 2009", "Aras 2009"],
+    patterns: ["Aras, Singh, Johnston, Foster & Aiyar 2009", "Aras et al. 2009", "Aras 2009"],
     full: "Aras S, Singh G, Johnston K, Foster T, Aiyar A. Zinc coordination is required for and regulates transcription activation by Epstein-Barr nuclear antigen 1. PLoS Pathog. 2009;5:e1000469.",
     doi: "10.1371/journal.ppat.1000469",
   },
-  {
+    {
     id: "bochkarev-1998",
-    patterns: ["Bochkarev et al. 1998", "Bochkarev 1998"],
+    patterns: ["Bochkarev, Bochkareva, Frappier & Edwards 1998", "Bochkarev et al. 1998", "Bochkarev 1998"],
     full: "Bochkarev A, Bochkareva E, Frappier L, Edwards AM. The 2.2 A structure of a permanganate-sensitive DNA site bound by the Epstein-Barr virus origin binding protein, EBNA1. J Mol Biol. 1998;284:1273–8.",
     doi: "10.1006/jmbi.1998.2247",
   },
-  {
+    {
     id: "cao-2014",
-    patterns: ["Cao et al. 2014", "Cao 2014"],
+    patterns: ["Cao, Shire, Landry, Gish, Pawson & Frappier 2014", "Cao et al. 2014", "Cao 2014"],
     full: "Cao JY, Shire K, Landry C, Gish GD, Pawson T, Frappier L. Identification of a novel protein interaction motif in the regulatory subunit of casein kinase 2. Mol Cell Biol. 2014;34:246–58.",
     doi: "10.1128/MCB.00968-13",
   },
-  {
+    {
     id: "deakyne-2017",
-    patterns: ["Deakyne et al. 2017", "Deakyne 2017"],
+    patterns: ["Deakyne, Malecka, Messick & Lieberman 2017", "Deakyne et al. 2017", "Deakyne 2017"],
     full: "Deakyne JS, Malecka KA, Messick TE, Lieberman PM. Structural and Functional Basis for an EBNA1 Hexameric Ring in Epstein-Barr Virus Episome Maintenance. J Virol. 2017;91:e01046–17.",
     doi: "10.1128/JVI.01046-17",
   },
-  {
+    {
     id: "dheekollu-2021",
-    patterns: ["Dheekollu et al. 2021", "Dheekollu 2021"],
+    patterns: ["Dheekollu, Wiedmer, Ayyanathan, Deakyne, Messick & Lieberman 2021", "Dheekollu et al. 2021", "Dheekollu 2021"],
     full: "Dheekollu J, Wiedmer A, Ayyanathan K, Deakyne JS, Messick TE, Lieberman PM. Cell-cycle-dependent EBNA1-DNA crosslinking promotes replication termination at oriP and viral episome maintenance. Cell. 2021;184:643–654.e13.",
     doi: "10.1016/j.cell.2020.12.022",
   },
-  {
+    {
     id: "fischer-1997",
     patterns: ["Fischer et al. 1997", "Fischer 1997"],
     full: "Fischer N, Kremmer E, Lautscham G, Mueller-Lantzsch N, Grässer FA. Epstein-Barr virus nuclear antigen 1 forms a complex with the nuclear transporter karyopherin alpha2. J Biol Chem. 1997;272:3999–4005.",
     doi: "10.1074/jbc.272.7.3999",
   },
-  {
+    {
     id: "hellert-2013",
-    patterns: ["Hellert et al. 2013", "Hellert 2013"],
+    patterns: ["Hellert et al. 2013/2015", "Hellert 2013/2015", "Hellert et al. 2013", "Hellert 2013"],
     full: "Hellert J, Weidner-Glunde M, Krausze J, Richter U, Adler H, Fedorov R, Pietrek M, Rückert J, Ritter C, Schulz TF, Lührs T. A structural basis for BRD2/4-mediated host chromatin interaction and oligomer assembly of Kaposi sarcoma-associated herpesvirus and murine gammaherpesvirus LANA proteins. PLoS Pathog. 2013;9:e1003640.",
     doi: "10.1371/journal.ppat.1003640",
   },
-  {
+    {
     id: "hodin-2013",
     patterns: ["Hodin, Najrana & Yates 2013", "Hodin, Najrana and Yates 2013", "Hodin 2013"],
     full: "Hodin TL, Najrana T, Yates JL. Efficient replication of Epstein-Barr virus-derived plasmids requires tethering by EBNA1 to host chromosomes. J Virol. 2013;87:13020–8.",
     doi: "10.1128/JVI.01606-13",
   },
-  {
+    {
     id: "holowaty-2003-ebna1",
-    patterns: ["Holowaty et al. 2003", "Holowaty 2003"],
+    patterns: ["Holowaty, Sheng, Nguyen, Arrowsmith & Frappier 2003", "Holowaty et al. 2003", "Holowaty 2003"],
     full: "Holowaty MN, Zeghouf M, Wu H, Tellam J, Athanasopoulos V, Greenblatt J, Frappier L. Protein profiling with Epstein-Barr nuclear antigen-1 reveals an interaction with the herpesvirus-associated ubiquitin-specific protease HAUSP/USP7. J Biol Chem. 2003;278:29987–94.",
     doi: "10.1074/jbc.M303977200",
   },
-  {
+    {
     id: "hung-kang-kieff-2001",
     patterns: ["Hung, Kang & Kieff 2001", "Hung, Kang and Kieff 2001", "Hung et al. 2001", "Hung 2001"],
     full: "Hung SC, Kang MS, Kieff E. Maintenance of Epstein-Barr virus (EBV) oriP-based episomes requires EBV-encoded nuclear antigen-1 chromosome-binding domains, which can be replaced by high-mobility group-I or histone H1. Proc Natl Acad Sci U S A. 2001;98:1865–70.",
     doi: "10.1073/pnas.98.4.1865",
   },
-  {
+    {
     id: "ito-2000",
     patterns: ["Ito et al. 2000", "Ito 2000"],
     full: "Ito S, Ikeda M, Kato N, Matsumoto A, Ishikawa Y, Kumakubo S, Yanagi K. Epstein-barr virus nuclear antigen-1 binds to nuclear transporter karyopherin alpha1/NPI-1 in addition to karyopherin alpha2/Rch1. Virology. 2000;266:110–9.",
     doi: "10.1006/viro.1999.0054",
   },
-  {
+    {
     id: "levitskaya-1995",
     patterns: ["Levitskaya et al. 1995", "Levitskaya 1995"],
     full: "Levitskaya J, Coram M, Levitsky V, Imreh S, Steigerwald-Mullen PM, Klein G, Kurilla MG, Masucci MG. Inhibition of antigen processing by the internal repeat region of the Epstein-Barr virus nuclear antigen-1. Nature. 1995;375:685–8.",
     doi: "10.1038/375685a0",
   },
-  {
+    {
     id: "malecka-2019",
     patterns: ["Malecka et al. 2019", "Malecka 2019"],
     full: "Malecka KA, Dheekollu J, Deakyne JS, Wiedmer A, Ramirez UD, Lieberman PM, Messick TE. Structural Basis for Cooperative Binding of EBNA1 to the Epstein-Barr Virus Dyad Symmetry Minimal Origin of Replication. J Virol. 2019;93:e00487–19.",
     doi: "10.1128/JVI.00487-19",
   },
-  {
+    {
     id: "saridakis-2005",
     patterns: ["Saridakis et al. 2005", "Saridakis 2005"],
     full: "Saridakis V, Sheng Y, Sarkari F, Holowaty MN, Shire K, Nguyen T, Zhang RG, Liao J, Lee W, Edwards AM, Arrowsmith CH, Frappier L. Structure of the p53 binding domain of HAUSP/USP7 bound to Epstein-Barr nuclear antigen 1 implications for EBV-mediated immortalization. Mol Cell. 2005;18:25–36.",
     doi: "10.1016/j.molcel.2005.02.029",
   },
-  {
+    {
     id: "shire-1999",
-    patterns: ["Shire et al. 1999", "Shire 1999"],
+    patterns: ["Shire, Ceccarelli, Avolio-Hunter & Frappier 1999", "Shire et al. 1999", "Shire 1999"],
     full: "Shire K, Ceccarelli DF, Avolio-Hunter TM, Frappier L. EBP2, a human protein that interacts with sequences of the Epstein-Barr virus nuclear antigen 1 important for plasmid maintenance. J Virol. 1999;73:2587–95.",
     doi: "10.1128/JVI.73.4.2587-2595.1999",
   },
-  {
+    {
     id: "singh-2009",
-    patterns: ["Singh et al. 2009", "Singh 2009"],
+    patterns: ["Singh, Shen, Cole & Aiyar 2009", "Singh et al. 2009", "Singh 2009"],
     full: "Singh G, Aras S, Zea AH, Koochekpour S, Aiyar A. Optimal transactivation by Epstein-Barr nuclear antigen 1 requires the UR1 and ATH1 domains. J Virol. 2009;83:4227–35.",
     doi: "10.1128/JVI.02578-08",
   },
-  {
+    {
     id: "sivachandran-cao-frappier-2010",
     patterns: ["Sivachandran, Cao & Frappier 2010", "Sivachandran, Cao and Frappier 2010", "Sivachandran et al. 2010", "Sivachandran 2010"],
     full: "Sivachandran N, Cao JY, Frappier L. Epstein-Barr virus nuclear antigen 1 Hijacks the host kinase CK2 to disrupt PML nuclear bodies. J Virol. 2010;84:11113–23.",
     doi: "10.1128/JVI.01183-10",
   },
-  {
+    {
     id: "yates-warren-sugden-1985",
     patterns: ["Yates, Warren & Sugden 1985", "Yates, Warren and Sugden 1985", "Yates et al. 1985", "Yates 1985"],
     full: "Yates JL, Warren N, Sugden B. Stable replication of plasmids derived from Epstein-Barr virus in various mammalian cells. Nature. 1985;313:812–5.",
     doi: "10.1038/313812a0",
   },
-  {
+    {
     id: "yin-2003",
     patterns: ["Yin et al. 2003", "Yin 2003"],
     full: "Yin Y, Manoury B, Fåhraeus R. Self-inhibition of synthesis and antigen presentation by Epstein-Barr virus-encoded EBNA1. Science. 2003;301:1371–4.",
     doi: "10.1126/science.1088902",
   },
-  {
+    {
     id: "ballestas-kaye-2001",
     patterns: ["Ballestas & Kaye 2001", "Ballestas and Kaye 2001", "Ballestas 2001"],
     full: "Ballestas ME, Kaye KM. Kaposi's sarcoma-associated herpesvirus latency-associated nuclear antigen 1 mediates episome persistence through cis-acting terminal repeat (TR) sequence and specifically binds TR DNA. J Virol. 2001;75:3250–8.",
     doi: "10.1128/JVI.75.7.3250-3258.2001",
   },
-  {
+    {
     id: "barbera-2004",
-    patterns: ["Barbera et al. 2004", "Barbera 2004"],
+    patterns: ["Barbera, Ballestas & Kaye 2004", "Barbera et al. 2004", "Barbera 2004"],
     full: "Barbera AJ, Ballestas ME, Kaye KM. The Kaposi's sarcoma-associated herpesvirus latency-associated nuclear antigen 1 N terminus is essential for chromosome association, DNA replication, and episome persistence. J Virol. 2004;78:294–301.",
     doi: "10.1128/jvi.78.1.294-301.2004",
   },
-  {
+    {
     id: "barbera-2006",
     patterns: ["Barbera et al. 2006", "Barbera 2006"],
     full: "Barbera AJ, Chodaparambil JV, Kelley-Clarke B, Joukov V, Walter JC, Luger K, Kaye KM. The nucleosomal surface as a docking station for Kaposi's sarcoma herpesvirus LANA. Science. 2006;311:856–61.",
     doi: "10.1126/science.1120541",
   },
-  {
+    {
     id: "cherezova-2011",
     patterns: ["Cherezova et al. 2011", "Cherezova 2011"],
     full: "Cherezova L, Burnside KL, Rose TM. Conservation of complex nuclear localization signals utilizing classical and non-classical nuclear import pathways in LANA homologs of KSHV and RFHV. PLoS One. 2011;6:e18920.",
     doi: "10.1371/journal.pone.0018920",
   },
-  {
+    {
     id: "de-leon-vazquez-2013",
-    patterns: ["De León Vázquez et al. 2013", "Vázquez et al. 2013", "De Leon Vazquez et al. 2013", "Vazquez et al. 2013", "Vázquez 2013"],
+    patterns: ["De Leon Vazquez, Carey & Kaye 2013", "De León Vázquez, Carey & Kaye 2013", "Carey & Kaye 2013", "De León Vázquez et al. 2013", "Vázquez et al. 2013", "De Leon Vazquez et al. 2013", "Vazquez et al. 2013", "Vázquez 2013"],
     full: "Vázquez Ede L, Carey VJ, Kaye KM. Identification of Kaposi's sarcoma-associated herpesvirus LANA regions important for episome segregation, replication, and persistence. J Virol. 2013;87:12270–83.",
     doi: "10.1128/JVI.01243-13",
   },
-  {
+    {
     id: "garber-hu-renne-2002",
     patterns: ["Garber, Hu & Renne 2002", "Garber, Hu and Renne 2002", "Garber et al. 2002", "Garber 2002"],
     full: "Garber AC, Hu J, Renne R. Latency-associated nuclear antigen (LANA) cooperatively binds to two sites within the terminal repeat, and both sites contribute to the ability of LANA to suppress transcription and to facilitate DNA replication. J Biol Chem. 2002;277:27401–11.",
     doi: "10.1074/jbc.M203489200",
   },
-  {
+    {
     id: "garber-2001",
-    patterns: ["Garber et al. 2001", "Garber 2001"],
+    patterns: ["Garber, Shu, Hu & Renne 2001", "Garber et al. 2001", "Garber 2001"],
     full: "Garber AC, Shu MA, Hu J, Renne R. DNA binding and modulation of gene expression by the latency-associated nuclear antigen of Kaposi's sarcoma-associated herpesvirus. J Virol. 2001;75:7882–92.",
     doi: "10.1128/jvi.75.17.7882-7892.2001",
   },
-  {
+    {
     id: "juillard-2020",
     patterns: ["Juillard et al. 2020", "Juillard 2020"],
     full: "Juillard F, de Miranda MP, Li S, Franco A, Seixas AF, Liu B, Álvarez ÁL, Tan M, Szymula A, Kaye KM, Simas JP. KSHV LANA acetylation-selective acidic domain reader sequence mediates virus persistence. Proc Natl Acad Sci U S A. 2020;117:22443–22451.",
     doi: "10.1073/pnas.2004809117",
   },
-  {
+    {
     id: "lim-2004",
-    patterns: ["Lim et al. 2004", "Lim 2004"],
+    patterns: ["Lim, Choi & Choe 2004", "Lim et al. 2004", "Lim 2004"],
     full: "Lim C, Choi C, Choe J. Mitotic chromosome-binding activity of latency-associated nuclear antigen 1 is required for DNA replication from terminal repeat sequence of Kaposi's sarcoma-associated herpesvirus. J Virol. 2004;78:7248–56.",
     doi: "10.1128/JVI.78.13.7248-7256.2004",
   },
-  {
+    {
     id: "piolot-2001",
-    patterns: ["Piolot et al. 2001", "Piolot 2001"],
+    patterns: ["Piolot, Tramier, Coppey, Nicolas & Marechal 2001", "Piolot et al. 2001", "Piolot 2001"],
     full: "Piolot T, Tramier M, Coppey M, Nicolas JC, Marechal V. Close but distinct regions of human herpesvirus 8 latency-associated nuclear antigen 1 are responsible for nuclear targeting and binding to human mitotic chromosomes. J Virol. 2001;75:3948–59.",
     doi: "10.1128/JVI.75.8.3948-3959.2001",
   },
-  {
+    {
     id: "shinohara-2002",
     patterns: ["Shinohara et al. 2002", "Shinohara 2002"],
     full: "Shinohara H, Fukushi M, Higuchi M, Oie M, Hoshi O, Ushiki T, Hayashi J, Fujii M. Chromosome binding site of latency-associated nuclear antigen of Kaposi's sarcoma-associated herpesvirus is essential for persistent episome maintenance and is functionally replaced by histone H1. J Virol. 2002;76:12917–24.",
     doi: "10.1128/jvi.76.24.12917-12924.2002",
   },
-  {
+    {
     id: "viejo-borbolla-2005",
     patterns: ["Viejo-Borbolla et al. 2005", "Viejo-Borbolla 2005"],
     full: "Viejo-Borbolla A, Ottinger M, Brüning E, Bürger A, König R, Kati E, Sheldon JA, Schulz TF. Brd2/RING3 interacts with a chromatin-binding domain in the Kaposi's Sarcoma-associated herpesvirus latency-associated nuclear antigen 1 (LANA-1) that is required for multiple functions of LANA-1. J Virol. 2005;79:13618–29.",
     doi: "10.1128/JVI.79.21.13618-13629.2005",
   },
-  {
+    {
     id: "digard-1993-pol-cterm",
     patterns: ["Digard et al. 1993", "Digard 1993"],
     full: "Digard P, Bebrin WR, Weisshart K, Coen DM. The extreme C terminus of herpes simplex virus DNA polymerase is crucial for functional interaction with processivity factor UL42 and for viral replication. J Virol. 1993;67:398–406.",
     doi: "10.1128/JVI.67.1.398-406.1993",
   },
-  {
+    {
     id: "zuccola-2000",
     patterns: ["Zuccola et al. 2000", "Zuccola 2000"],
     full: "Zuccola HJ, Filman DJ, Coen DM, Hogle JM. The crystal structure of an unusual processivity factor, herpes simplex virus UL42, bound to the C terminus of its cognate polymerase. Mol Cell. 2000;5:267–78.",
     doi: "10.1016/s1097-2765(00)80422-0",
   },
-  {
+    {
     id: "liu-2006-ul30",
     patterns: ["Liu et al. 2006", "Liu 2006"],
     full: "Liu S, Knafels JD, Chang JS, Waszak GA, Baldwin ET, Deibel MR, Thomsen DR, Homa FL, Wells PA, Tory MC, Poorman RA, Gao H, Qiu X, Seddon AP. Crystal structure of the herpes simplex virus 1 DNA polymerase. J Biol Chem. 2006;281:18193–200.",
     doi: "10.1074/jbc.M602414200",
   },
-  {
+    {
     id: "terrell-coen-2012",
     patterns: ["Terrell & Coen 2012", "Terrell and Coen 2012", "Terrell 2012"],
     full: "Terrell SL, Coen DM. The pre-NH(2)-terminal domain of the herpes simplex virus 1 DNA polymerase catalytic subunit is required for efficient viral replication. J Virol. 2012;86:11057–65.",
     doi: "10.1128/JVI.01034-12",
   },
-  {
+    {
     id: "bennett-gotte-2013",
     patterns: ["Bennett & Götte 2013", "Bennett and Götte 2013", "Bennett & Gotte 2013", "Bennett and Gotte 2013", "Bennett 2013"],
     full: "Bennett N, Götte M. Utility of the bacteriophage RB69 polymerase gp43 as a surrogate enzyme for herpesvirus orthologs. Viruses. 2013;5:54–86.",
     doi: "10.3390/v5010054",
   },
-  {
+    {
     id: "hayes-2021",
     patterns: ["Hayes et al. 2021", "Hayes 2021"],
     full: "Hayes RP, Heo MR, Mason M, Reid J, Burlein C, Armacost KA, Tellers DM, Raheem I, Shaw AW, Murray E, McKenna PM, Abeywickrema P, Sharma S, Soisson SM, Klein D. Structural understanding of non-nucleoside inhibition in an elongating herpesvirus polymerase. Nat Commun. 2021;12:3040.",
     doi: "10.1038/s41467-021-23312-8",
   },
-  {
+    {
     id: "gustavsson-2024",
     patterns: ["Gustavsson et al. 2024", "Gustavsson 2024"],
     full: "Gustavsson E, Grünewald K, Elias P, Hällberg BM. Dynamics of the Herpes simplex virus DNA polymerase holoenzyme during DNA synthesis and proof-reading revealed by Cryo-EM. Nucleic Acids Res. 2024;52:7292–7304.",
     doi: "10.1093/nar/gkae374",
   },
-  {
+    {
     id: "shankar-2024",
     patterns: ["Shankar et al. 2024", "Shankar 2024"],
     full: "Shankar S, Pan J, Yang P, Bian Y, Oroszlán G, Yu Z, Mukherjee P, Filman DJ, Hogle JM, Shekhar M, Coen DM, Abraham J. Viral DNA polymerase structures reveal mechanisms of antiviral drug resistance. Cell. 2024;187:5572–5586.e15.",
     doi: "10.1016/j.cell.2024.07.048",
   },
-  {
+    {
     id: "weller-coen-2012",
     patterns: ["Weller & Coen 2012", "Weller and Coen 2012", "Weller 2012"],
     full: "Weller SK, Coen DM. Herpes simplex viruses: mechanisms of DNA replication. Cold Spring Harb Perspect Biol. 2012;4:a013011.",
     doi: "10.1101/cshperspect.a013011",
   },
-  {
+    {
     id: "tsurumi-1991",
     patterns: ["Tsurumi 1991"],
     full: "Tsurumi T. Characterization of 3'-to 5'-exonuclease activity associated with Epstein-Barr virus DNA polymerase. Virology. 1991;182:376–81.",
     doi: "10.1016/0042-6822(91)90685-5",
   },
-  {
+    {
     id: "tsurumi-daikoku-nishiyama-1994",
     patterns: ["Tsurumi, Daikoku & Nishiyama 1994", "Tsurumi, Daikoku and Nishiyama 1994", "Tsurumi et al. 1994", "Tsurumi 1994"],
     full: "Tsurumi T, Daikoku T, Nishiyama Y. Further characterization of the interaction between the Epstein-Barr virus DNA polymerase catalytic subunit and its accessory subunit with regard to the 3'-to-5' exonucleolytic activity and stability of initiation complex at primer terminus. J Virol. 1994;68:3354–63.",
     doi: "10.1128/JVI.68.5.3354-3363.1994",
   },
-  {
+    {
     id: "lang-2002",
     patterns: ["Lang et al. 2002", "Lang 2002"],
     full: "Lang HL, Jacobsen H, Ikemizu S, Andersson C, Harlos K, Madsen L, Hjorth P, Sondergaard L, Svejgaard A, Wucherpfennig K, Stuart DI, Bell JI, Jones EY, Fugger L. A functional and structural basis for TCR cross-reactivity in multiple sclerosis. Nat Immunol. 2002;3:940–3.",
     doi: "10.1038/ni835",
   },
-  {
+    {
     id: "kawashima-2013",
     patterns: ["Kawashima et al. 2013", "Kawashima 2013"],
     full: "Kawashima D, Kanda T, Murata T, Saito S, Sugimoto A, Narita Y, Tsurumi T. Nuclear transport of Epstein-Barr virus DNA polymerase is dependent on the BMRF1 polymerase processivity factor and molecular chaperone Hsp90. J Virol. 2013;87:6482–91.",
     doi: "10.1128/JVI.03428-12",
   },
-  {
+    {
     id: "narita-2013",
     patterns: ["Narita et al. 2013", "Narita 2013"],
     full: "Narita Y, Murata T, Ryo A, Kawashima D, Sugimoto A, Kanda T, Kimura H, Tsurumi T. Pin1 interacts with the Epstein-Barr virus DNA polymerase catalytic subunit and regulates viral DNA replication. J Virol. 2013;87:2120–7.",
     doi: "10.1128/JVI.02634-12",
   },
-  {
+    {
     id: "tsurumi-1993-bmrf1",
     patterns: ["Tsurumi 1993"],
     full: "Tsurumi T. Purification and characterization of the DNA-binding activity of the Epstein-Barr virus DNA polymerase accessory protein BMRF1 gene products, as expressed in insect cells by using the baculovirus system. J Virol. 1993;67:1681–7.",
     doi: "10.1128/JVI.67.3.1681-1687.1993",
   },
-  {
+    {
     id: "zhang-1999-bmrf1",
-    patterns: ["Zhang et al. 1999", "Zhang 1999"],
+    patterns: ["Zhang, Holley-Guthrie, Dorsky & Kenney 1999", "Zhang et al. 1999", "Zhang 1999"],
     full: "Zhang Q, Holley-Guthrie E, Dorsky D, Kenney S. Identification of transactivator and nuclear localization domains in the Epstein-Barr virus DNA polymerase accessory protein, BMRF1. J Gen Virol. 1999;80 ( Pt 1):69–74.",
     doi: "10.1099/0022-1317-80-1-69",
   },
-  {
+    {
     id: "yang-2008-bmrf1",
     patterns: ["Yang et al. 2008", "Yang 2008"],
     full: "Yang PW, Chang SS, Tsai CH, Chao YH, Chen MR. Effect of phosphorylation on the transactivation activity of Epstein-Barr virus BMRF1, a major target of the viral BGLF4 kinase. J Gen Virol. 2008;89:884–895.",
     doi: "10.1099/vir.0.83546-0",
   },
-  {
+    {
     id: "salamun-2019",
     patterns: ["Salamun et al. 2019", "Salamun 2019"],
     full: "Salamun SG, Sitz J, De La Cruz-Herrera CF, Yockteng-Melgar J, Marcon E, Greenblatt J, Fradet-Turcotte A, Frappier L. The Epstein-Barr Virus BMRF1 Protein Activates Transcription and Inhibits the DNA Damage Response by Binding NuRD. J Virol. 2019;93:e01070–19.",
     doi: "10.1128/JVI.01070-19",
   },
-  {
+    {
     id: "chan-chandran-2000",
     patterns: ["Chan & Chandran 2000", "Chan and Chandran 2000", "Chan 2000"],
     full: "Chan SR, Chandran B. Characterization of human herpesvirus 8 ORF59 protein (PF-8) and mapping of the processivity and viral DNA polymerase-interacting domains. J Virol. 2000;74:10920–9.",
     doi: "10.1128/jvi.74.23.10920-10929.2000",
   },
-  {
+    {
     id: "chen-lin-ricciardi-2004",
-    patterns: ["Chen, Lin & Ricciardi 2004", "Chen, Lin and Ricciardi 2004"],
+    patterns: ["Chen et al. 2004", "Chen 2004", "Chen, Lin & Ricciardi 2004", "Chen, Lin and Ricciardi 2004"],
     full: "Chen X, Lin K, Ricciardi RP. Human Kaposi's sarcoma herpesvirus processivity factor-8 functions as a dimer in DNA synthesis. J Biol Chem. 2004;279:28375–86.",
     doi: "10.1074/jbc.M400032200",
   },
-  {
+    {
     id: "baltz-2009",
     patterns: ["Baltz et al. 2009", "Baltz 2009"],
     full: "Baltz JL, Filman DJ, Ciustea M, Silverman JE, Lautenschlager CL, Coen DM, Ricciardi RP, Hogle JM. The crystal structure of PF-8, the DNA polymerase accessory subunit from Kaposi's sarcoma-associated herpesvirus. J Virol. 2009;83:12215–28.",
     doi: "10.1128/JVI.01158-09",
   },
-  {
+    {
     id: "alvisi-2008",
     patterns: ["Alvisi et al. 2008", "Alvisi 2008"],
     full: "Alvisi G, Avanzi S, Musiani D, Camozzi D, Leoni V, Ly-Huynh JD, Ripalti A. Nuclear import of HSV-1 DNA polymerase processivity factor UL42 is mediated by a C-terminally located bipartite nuclear localization signal. Biochemistry. 2008;47:13764–77.",
     doi: "10.1021/bi800869y",
   },
-  {
+    {
     id: "randell-coen-2004",
-    patterns: ["Randell & Coen 2004", "Randell and Coen 2004", "Randell 2004"],
+    patterns: ["Randell 2005", "Randell et al. 2005", "Randell & Coen 2004", "Randell and Coen 2004", "Randell 2004"],
     full: "Randell JC, Coen DM. The herpes simplex virus processivity factor, UL42, binds DNA as a monomer. J Mol Biol. 2004;335:409–13.",
     doi: "10.1016/j.jmb.2003.10.064",
   },
-  {
+    {
     id: "avey-2016",
-    patterns: ["Avey et al. 2016", "Avey 2016"],
+    patterns: ["Avey, Tepper, Pifer, Bahga, Williams, Gillen, Li, Ogden & Zhu 2016", "Avey et al. 2016", "Avey 2016"],
     full: "Avey D, Tepper S, Pifer B, Bahga A, Williams H, Gillen J, Li W, Ogden S, Zhu F. Discovery of a Coregulatory Interaction between Kaposi's Sarcoma-Associated Herpesvirus ORF45 and the Viral Protein Kinase ORF36. J Virol. 2016;90:5953–5964.",
     doi: "10.1128/JVI.00516-16",
   },
-  {
+    {
     id: "bhatt-2016",
-    patterns: ["Bhatt et al. 2016", "Bhatt 2016"],
+    patterns: ["Bhatt, Wong, Weinberg & Host 2016", "Bhatt et al. 2016", "Bhatt 2016"],
     full: "Bhatt AP, Wong JP, Weinberg MS, Host KM, Giffin LC, Buijnink J, van Dijk E, Izumiya Y, Kung HJ, Temple BR, Damania B. A viral kinase mimics S6 kinase to enhance cell proliferation. Proc Natl Acad Sci U S A. 2016;113:7876–81.",
     doi: "10.1073/pnas.1600587113",
   },
-  {
+    {
     id: "chiu-2014",
-    patterns: ["Chiu et al. 2014", "Chiu 2014"],
+    patterns: ["Chiu, Wu, Wu, Chen, Lin, Hsu, Yang, Tsai, Takada, Chen & Chen 2014", "Chiu et al. 2014", "Chiu 2014"],
     full: "Chiu SH, Wu MC, Wu CC, Chen YC, Lin SF, Hsu JT, Yang CS, Tsai CH, Takada K, Chen MR, Chen JY. Epstein-Barr virus BALF3 has nuclease activity and mediates mature virion production during the lytic cycle. J Virol. 2014;88:4962–75.",
     doi: "10.1128/JVI.00063-14",
   },
-  {
+    {
     id: "salsman-2008",
     patterns: ["Salsman et al. 2008", "Salsman 2008"],
     full: "Salsman J, Zimmerman N, Chen T, Domagala M, Frappier L. Genome-wide screen of three herpesviruses for protein subcellular localization and alteration of PML nuclear bodies. PLoS Pathog. 2008;4:e1000100.",
     doi: "10.1371/journal.ppat.1000100",
   },
-  {
+    {
     id: "changotra-2016",
     patterns: ["Changotra et al. 2016", "Changotra 2016"],
     full: "Changotra H, Turk SM, Artigues A, Thakur N, Gore M, Muggeridge MI, Hutt-Fletcher LM. Epstein-Barr virus glycoprotein gM can interact with the cellular protein p32 and knockdown of p32 impairs virus. Virology. 2016;489:223–232.",
     doi: "10.1016/j.virol.2015.12.019",
   },
-  {
+    {
     id: "lin-dai-ricciardi-1998",
     patterns: ["Lin, Dai & Ricciardi 1998", "Lin, Dai and Ricciardi 1998", "Lin 1998"],
     full: "Lin K, Dai CY, Ricciardi RP. Cloning and functional analysis of Kaposi’s sarcoma-associated herpesvirus DNA polymerase and its processivity factor. J Virol. 1998;72:6228–6232.",
     doi: "10.1128/jvi.72.7.6228-6232.1998",
   },
-  {
+    {
     id: "chen-ciustea-ricciardi-2005",
     patterns: ["Chen, Ciustea & Ricciardi 2005", "Chen, Ciustea and Ricciardi 2005"],
     full: "Chen X, Ciustea M, Ricciardi RP. Processivity factor of KSHV contains a nuclear localization signal and binding domains for transporting viral DNA polymerase into the nucleus. Virology. 2005;340:183–191.",
     doi: "10.1016/j.virol.2005.06.017",
   },
-  {
+    {
     id: "lee-2003-k1",
     patterns: ["Lee et al. 2003", "Lee 2003"],
     full: "Lee BS, Connole M, Tang Z, Harris NL, Jung JU. Structural analysis of the Kaposi’s sarcoma-associated herpesvirus K1 protein. J Virol. 2003;77:8072–8086.",
     doi: "10.1128/jvi.77.14.8072-8086.2003",
   },
-  {
+    {
     id: "lee-2005-k1",
     patterns: ["Lee et al. 2005", "Lee 2005"],
     full: "Lee BS, Lee SH, Feng P, Chang H, Cho NH, Jung JU. Characterization of the Kaposi’s sarcoma-associated herpesvirus K1 signalosome. J Virol. 2005;79:12173–12184.",
     doi: "10.1128/jvi.79.19.12173-12184.2005",
   },
-  {
+    {
     id: "lagunoff-2001",
     patterns: ["Lagunoff et al. 2001", "Lagunoff 2001"],
     full: "Lagunoff M, Lukac DM, Ganem D. Immunoreceptor tyrosine-based activation motif-dependent signaling by Kaposi’s sarcoma-associated herpesvirus K1 protein: effects on lytic viral replication. J Virol. 2001;75:5891–5898.",
     doi: "10.1128/jvi.75.13.5891-5898.2001",
   },
-  {
+    {
     id: "kawaguchi-2003",
-    patterns: ["Kawaguchi et al. 2003", "Kawaguchi 2003"],
+    patterns: ["Kawaguchi, Kato, Tanaka, Kanamori, Nishiyama & Yamanashi 2003", "Kawaguchi et al. 2003", "Kawaguchi 2003"],
     full: "Kawaguchi Y, Kato K, Tanaka M, Kanamori M, Nishiyama Y, Yamanashi Y. Conserved protein kinases encoded by herpesviruses and cellular protein kinase cdc2 target the same phosphorylation site in eukaryotic elongation factor 1δ. J Virol. 2003;77:2359–2368.",
     doi: "10.1128/JVI.77.4.2359-2368.2003",
   },
-  {
+    {
     id: "tanaka-2005",
-    patterns: ["Tanaka et al. 2005", "Tanaka 2005"],
+    patterns: ["Tanaka, Nishiyama, Sata & Kawaguchi 2005", "Tanaka et al. 2005", "Tanaka 2005"],
     full: "Tanaka M, Nishiyama Y, Sata T, Kawaguchi Y. The role of protein kinase activity expressed by the UL13 gene of herpes simplex virus 1: the activity is not essential for optimal expression of UL41 and ICP0. Virology. 2005;341:301–312.",
     doi: "10.1016/j.virol.2005.07.010",
   },
-  {
+    {
     id: "park-2000",
-    patterns: ["Park et al. 2000", "Park 2000"],
+    patterns: ["Park, Lee, Seo, Chung & Choe 2000", "Park et al. 2000", "Park 2000"],
     full: "Park J, Lee D, Seo T, Chung J, Choe J. Kaposi’s sarcoma-associated herpesvirus (human herpesvirus-8) open reading frame 36 protein is a serine protein kinase. J Gen Virol. 2000;81:1067–1071.",
     doi: "10.1099/0022-1317-81-4-1067",
   },
-  {
+    {
     id: "liebowitz-kieff-1992",
     patterns: ["Liebowitz & Kieff 1992", "Liebowitz and Kieff 1992", "Liebowitz 1992"],
     full: "Liebowitz D, Kieff E. Phenotypes of Epstein-Barr virus LMP1 deletion mutants indicate transmembrane and amino-terminal cytoplasmic domains necessary for effects in B-lymphoma cells. J Virol. 1992;66:4612–4616.",
     doi: "10.1128/jvi.66.7.4612-4616.1992",
   },
-  {
+    {
     id: "kaykas-sugden-2002",
     patterns: ["Kaykas, Worringer & Sugden 2002", "Kaykas, Worringer and Sugden 2002", "Kaykas et al. 2002", "Kaykas 2002"],
     full: "Kaykas A, Worringer K, Sugden B. LMP-1’s transmembrane domains encode multiple functions required for LMP-1’s efficient signaling. J Virol. 2002;76:11551–11560.",
     doi: "10.1128/jvi.76.22.11551-11560.2002",
   },
-  {
+    {
     id: "zeng-1997",
     patterns: ["Zeng et al. 1997", "Zeng 1997"],
     full: "Zeng Y, Middeldorp J, Madjar JJ, Ooka T. A major DNA binding protein encoded by BALF2 open reading frame of Epstein-Barr virus (EBV) forms a complex with other EBV DNA-binding proteins: DNAase, EA-D, and DNA polymerase. Virology. 1997;239:285–295.",
     doi: "10.1006/viro.1997.8891",
   },
-  {
+    {
     id: "daikoku-2005",
     patterns: ["Daikoku et al. 2005", "Daikoku 2005"],
     full: "Daikoku T, Kudoh A, Fujita M, Sugaya Y, Isomura H, Shirata N, Tsurumi T. Architecture of replication compartments formed during Epstein-Barr virus lytic replication. J Virol. 2005;79:3409–3418.",
     doi: "10.1128/jvi.79.6.3409-3418.2005",
   },
-  {
+    {
     id: "digard-1995",
     patterns: ["Digard et al. 1995", "Digard 1995"],
     full: "Digard P, Williams KP, Hensley P, Coen DM, Partridge T, DeLucas LJ. Specific inhibition of herpes simplex virus DNA polymerase by helical peptides corresponding to the subunit interface. Proc Natl Acad Sci U S A. 1995;92:1456–1460.",
     doi: "10.1073/pnas.92.5.1456",
   },
-  {
+    {
     id: "juillard-2019",
     patterns: ["Juillard et al. 2019", "Juillard 2019"],
     full: "Juillard F, De León Vázquez E, Tan M, Li S, Kaye KM. Kaposi's sarcoma-associated herpesvirus LANA-adjacent regions with distinct functions in episome segregation or maintenance. J Virol. 2019;93:e02158-18.",
     doi: "10.1128/jvi.02158-18",
   },
-  {
+    {
     id: "de-leon-vazquez-2011",
     patterns: ["De León Vázquez & Kaye 2011", "De León Vázquez and Kaye 2011", "De Leon Vazquez & Kaye 2011", "Vázquez & Kaye 2011"],
     full: "De León Vázquez E, Kaye KM. The internal Kaposi's sarcoma-associated herpesvirus LANA regions exert a critical role on episome persistence. J Virol. 2011;85:7622–7633.",
     doi: "10.1128/jvi.00304-11",
   },
-  {
+    {
     id: "alkharsah-2012",
     patterns: ["Alkharsah & Schulz 2012", "Alkharsah and Schulz 2012", "Alkharsah 2012"],
     full: "Alkharsah KR, Schulz TF. A role for the internal repeat of the Kaposi's sarcoma-associated herpesvirus latent nuclear antigen in the persistence of an episomal viral genome. J Virol. 2012;86:1883–1887.",
     doi: "10.1128/jvi.06029-11",
   },
-  {
+    {
     id: "garcia-2013",
-    patterns: ["Garcia et al. 2013", "Garcia 2013"],
+    patterns: ["Garcia, Chen & Longnecker 2013", "Garcia et al. 2013", "Garcia 2013"],
     full: "Garcia NJ, Chen J, Longnecker R. Modulation of Epstein-Barr virus glycoprotein B (gB) fusion activity by the gB cytoplasmic tail domain. mBio. 2013;4:e00571-12.",
     doi: "10.1128/mBio.00571-12",
   },
-  {
+    {
     id: "chen-2014-gb",
-    patterns: ["Chen et al. 2014"],
+    patterns: ["Chen, Zhang, Jardetzky & Longnecker 2014", "Chen et al. 2014"],
     full: "Chen J, Zhang X, Jardetzky TS, Longnecker R. The Epstein-Barr virus (EBV) glycoprotein B cytoplasmic C-terminal tail domain regulates the energy requirement for EBV-induced membrane fusion. J Virol. 2014;88:11686–11695.",
     doi: "10.1128/jvi.01349-14",
   },
-  {
+    {
     id: "lin-spear-2007",
     patterns: ["Lin & Spear 2007", "Lin and Spear 2007"],
     full: "Lin E, Spear PG. Random linker-insertion mutagenesis to identify functional domains of herpes simplex virus type 1 glycoprotein B. Proc Natl Acad Sci U S A. 2007;104:13140–13145.",
     doi: "10.1073/pnas.0705926104",
   },
-  {
+    {
     id: "glenn-1999",
     patterns: ["Glenn et al. 1999", "Glenn 1999"],
     full: "Glenn M, Rainbow L, Auradé F, Davison A, Schulz TF. Identification of a spliced gene from Kaposi's sarcoma-associated herpesvirus encoding a protein with similarities to latent membrane proteins 1 and 2A of Epstein-Barr virus. J Virol. 1999;73:6953–6963.",
     doi: "10.1128/jvi.73.8.6953-6963.1999",
   },
-  {
+    {
     id: "abere-2017",
     patterns: ["Abere et al. 2017", "Abere 2017"],
     full: "Abere B, Mamo TM, Hartmann S, Samarina N, Hage E, Rückert J, Hotop SK, Büsche G, Schulz TF. The Kaposi's sarcoma-associated herpesvirus (KSHV) non-structural membrane protein K15 is required for viral lytic replication and may represent a therapeutic target. PLoS Pathog. 2017;13:e1006639.",
     doi: "10.1371/journal.ppat.1006639",
   },
-  {
+    {
     id: "wang-2003-gb",
-    patterns: ["Wang et al. 2003"],
+    patterns: ["Wang, Akula, Sharma-Walia, Zeng & Chandran 2003", "Wang et al. 2003"],
     full: "Wang FZ, Akula SM, Sharma-Walia N, Zeng L, Chandran B. Human herpesvirus 8 envelope glycoprotein B mediates cell adhesion via its RGD sequence. J Virol. 2003;77:3131–3147.",
     doi: "10.1128/jvi.77.5.3131-3147.2003",
   },
-  {
+    {
     id: "garrigues-2008",
-    patterns: ["Garrigues et al. 2008", "Garrigues 2008"],
+    patterns: ["Garrigues, Rubinchikova, Dipersio & Rose 2008", "Garrigues et al. 2008", "Garrigues 2008"],
     full: "Garrigues HJ, Rubinchikova YE, DiPersio CM, Rose TM. Integrin alphaVbeta3 binds to the RGD motif of glycoprotein B of Kaposi's sarcoma-associated herpesvirus and functions as an RGD-dependent entry receptor. J Virol. 2008;82:1570–1580.",
     doi: "10.1128/jvi.01673-07",
   },
-  {
+    {
     id: "vollmer-2025",
     patterns: ["Vollmer et al. 2025", "Vollmer 2025"],
     full: "Vollmer B, Ebel H, Rees R, Nentwig J, Mulvaney T, Schünemann J, Krull J, Topf M, Görlich D, Grünewald K. A nanobody specific to prefusion glycoprotein B neutralizes HSV-1 and HSV-2. Nature. 2025;646:433–441.",
     doi: "10.1038/s41586-025-09438-5",
   },
-  {
+    {
     id: "vollmer-2020",
     patterns: ["Vollmer et al. 2020", "Vollmer 2020"],
     full: "Vollmer B, Pražák V, Vasishtan D, Jefferys EE, Hernandez-Duran A, Vallbracht M, Klupp BG, Mettenleiter TC, Backovic M, Rey FA, Topf M, Grünewald K. The prefusion structure of herpes simplex virus glycoprotein B. Sci Adv. 2020;6:eabc1726.",
     doi: "10.1126/sciadv.abc1726",
   },
-  {
+    {
     id: "roark-2025",
     patterns: ["Roark et al. 2025", "Roark 2025"],
     full: "Roark RS, Schaub AJ, Shi W, Wang M, Bahna FA, Becker JE, Biju A, Chong S, Du H, Guo Y, Hong H, Katsamba PS, Mannepalli SM, Olia AS, Ou L, Rubin SK, Sabo Y, Suleiman M, Wells ML, Zhang B, Cheng C, Glasgow A, Ho DD, Huang Y, Pierson TC, Rawi R, Zhou T, Shapiro L, Kwong PD. Prefusion structure, evasion and neutralization of HSV-1 glycoprotein B. Nat Microbiol. 2025.",
     doi: "10.1038/s41564-025-02153-x",
   },
-  {
+    {
     id: "izumiya-2013",
     patterns: ["Izumiya et al. 2013", "Izumiya 2013"],
     full: "Izumiya Y, Kobayashi K, Kim KY, Pochampalli M, Izumiya C, Shevchenko B, Wang DH, Huerta SB, Martinez A, Campbell M, Kung HJ. Kaposi's Sarcoma-Associated Herpesvirus K-Rta Exhibits SUMO-Targeting Ubiquitin Ligase (STUbL) Like Activity and Is Essential for Viral Reactivation. PLoS Pathog. 2013;9:e1003506.",
     doi: "10.1371/journal.ppat.1003506",
   },
-  {
+    {
     id: "gaudreau-1987",
     patterns: ["Gaudreau, Michaud, Cohen, Langelier & Brazeau 1987", "Gaudreau, Michaud, Cohen, Langelier and Brazeau 1987", "Gaudreau et al. 1987", "Gaudreau 1987"],
     full: "Gaudreau P, Michaud J, Cohen EA, Langelier Y, Brazeau P. Structure-activity studies on synthetic peptides inhibiting herpes simplex virus ribonucleotide reductase. J Biol Chem. 1987;262:12413–12416.",
     doi: "10.1016/S0021-9258(18)45218-0",
   },
-  {
+    {
     id: "schmitzberger-2012-retraction",
     patterns: ["Schmitzberger et al. 2012", "Schmitzberger 2012"],
     full: "Schmitzberger F, Gurmu D, Dahlroth SL, Nordlund P. Retraction of Mechanistic Basis for Epstein-Barr Virus Ribonucleotide-reductase Small-Subunit Function. ACS Chem Biol. 2012;7:1764.",
     doi: "10.1021/cb300098t",
   },
-  {
+    {
     id: "majerciak-nls-2006",
-    patterns: [
-      "Majerciak, Yamanegi, Nie & Zheng 2006",
-      "Majerciak, Yamanegi, Nie and Zheng 2006",
-    ],
+    patterns: ["Majerciak, Yamanegi, Nie & Zheng 2006", "Majerciak, Yamanegi, Nie and Zheng 2006"],
     full: "Majerciak V, Yamanegi K, Nie SH, Zheng ZM. Structural and functional analyses of Kaposi sarcoma-associated herpesvirus ORF57 nuclear localization signals in living cells. J Biol Chem. 2006;281:28365–28378.",
     doi: "10.1074/jbc.M603095200",
   },
-  {
+    {
     id: "mears-lam-rice-1995",
-    patterns: [
-      "Mears, Lam & Rice 1995",
-      "Mears, Lam and Rice 1995",
-      "Mears et al. 1995",
-      "Mears 1995",
-    ],
+    patterns: ["Mears, Lam & Rice 1995", "Mears, Lam and Rice 1995", "Mears et al. 1995", "Mears 1995"],
     full: "Mears WE, Lam V, Rice SA. Identification of nuclear and nucleolar localization signals in the herpes simplex virus regulatory protein ICP27. J Virol. 1995;69:935–947.",
     doi: "10.1128/jvi.69.2.935-947.1995",
+  },
+  {
+    id: "adam-2009",
+    patterns: ["Adam et al. 2009", "Adam 2009"],
+    full: "Adam, Rabe, Suthaus, Grötzinger, Rose-John, Scheller. Unraveling Viral Interleukin-6 Binding to gp130 and Activation of STAT-Signaling Pathways Independently of the Interleukin-6 Receptor Journal of Virology 2009;83:5117-5126.",
+    doi: "10.1128/jvi.01601-08",
+  },
+  {
+    id: "ahn-1996",
+    patterns: ["Ahn et al. 1996", "Ahn 1996"],
+    full: "Ahn, Meyer, Uebel, Sempé, Djaballah, Yang, Peterson, Früh, Tampé. Molecular mechanism and species specificity of TAP inhibition by herpes simplex virus ICP47. The EMBO Journal 1996;15:3247-3255.",
+    doi: "10.1002/j.1460-2075.1996.tb00689.x",
+  },
+  {
+    id: "altmann-2005",
+    patterns: ["Altmann & Hammerschmidt 2005", "Altmann et al. 2005", "Altmann 2005"],
+    full: "Altmann, Hammerschmidt. Epstein-Barr Virus Provides a New Paradigm: A Requirement for the Immediate Inhibition of Apoptosis PLoS Biology 2005;3:e404.",
+    doi: "10.1371/journal.pbio.0030404",
+  },
+  {
+    id: "ambinder-1990",
+    patterns: ["Ambinder, Shah, Rawlins, Hayward & Hayward 1990", "Ambinder et al. 1990", "Ambinder 1990"],
+    full: "Ambinder, Shah, Rawlins, Hayward, Hayward. Definition of the sequence requirements for binding of the EBNA-1 protein to its palindromic target sites in Epstein-Barr virus DNA Journal of Virology 1990;64:2369-2379.",
+    doi: "10.1128/jvi.64.5.2369-2379.1990",
+  },
+  {
+    id: "arias-2014",
+    patterns: ["Arias et al. 2014", "Arias 2014"],
+    full: "Arias, Weisburd, Stern-Ginossar, Mercier, Madrid, Bellare, Holdorf, Weissman, Ganem. KSHV 2.0: A Comprehensive Annotation of the Kaposi's Sarcoma-Associated Herpesvirus Genome Using Next-Generation Sequencing Reveals Novel Genomic and Functional Features PLoS Pathogens 2014;10:e1003847.",
+    doi: "10.1371/journal.ppat.1003847",
+  },
+  {
+    id: "ariza-2009",
+    patterns: ["Ariza, Glaser, Kaumaya, Jones & Williams 2009", "Ariza et al. 2009", "Ariza 2009"],
+    full: "Ariza, Glaser, Kaumaya, Jones, Williams. The EBV-Encoded dUTPase Activates NF-κB through the TLR2 and MyD88-Dependent Signaling Pathway The Journal of Immunology 2009;182:851-859.",
+    doi: "10.4049/jimmunol.182.2.851",
+  },
+  {
+    id: "ariza-2014",
+    patterns: ["Ariza et al. 2014", "Ariza 2014"],
+    full: "Ariza, Glaser, Williams. Human herpesviruses-encoded dUTPases: a family of proteins that modulate dendritic cell function and innate immunity Frontiers in Microbiology 2014;5.",
+    doi: "10.3389/fmicb.2014.00504",
+  },
+  {
+    id: "arvanitakis-1997",
+    patterns: ["Arvanitakis et al. 1997", "Arvanitakis 1997"],
+    full: "Arvanitakis, Geras-Raaka, Varma, Gershengorn, Cesarman. Human herpesvirus KSHV encodes a constitutively active G-protein-coupled receptor linked to cell proliferation Nature 1997;385:347-350.",
+    doi: "10.1038/385347a0",
+  },
+  {
+    id: "asai-2006",
+    patterns: ["Asai, Kato, Kato, Kanamori-Koyama, Sugimoto, Sairenji, Nishiyama & Kawaguchi 2006", "Asai et al. 2006", "Asai 2006"],
+    full: "Asai, Kato, Kato, Kanamori-Koyama, Sugimoto, Sairenji, Nishiyama, Kawaguchi. Epstein-Barr Virus Protein Kinase BGLF4 Is a Virion Tegument Protein That Dissociates from Virions in a Phosphorylation-Dependent Process and Phosphorylates the Viral Immediate-Early Protein BZLF1 Journal of Virology 2006;80:5125-5134.",
+    doi: "10.1128/jvi.02674-05",
+  },
+  {
+    id: "asai-2007",
+    patterns: ["Asai, Ohno, Kato & Kawaguchi 2007", "Asai et al. 2007", "Asai 2007"],
+    full: "Asai, Ohno, Kato, Kawaguchi. Identification of proteins directly phosphorylated by UL13 protein kinase from herpes simplex virus 1. Microbes Infect 2007;9:1434-8.",
+    doi: "10.1016/j.micinf.2007.07.008",
+  },
+  {
+    id: "avitabile-2007",
+    patterns: ["Avitabile et al. 2007", "Avitabile 2007"],
+    full: "Avitabile, Forghieri, Campadelli-Fiume. Complexes between herpes simplex virus glycoproteins gD, gB, and gH detected in cells by complementation of split enhanced green fluorescent protein. J Virol 2007;81:11532-7.",
+    doi: "10.1128/JVI.01343-07",
+  },
+  {
+    id: "baines-1995",
+    patterns: ["Baines et al. 1995", "Baines 1995"],
+    full: "Baines, Jacob, Simmerman, Roizman. The herpes simplex virus 1 UL11 proteins are associated with cytoplasmic and nuclear membranes and with nuclear bodies of infected cells Journal of Virology 1995;69:825-833.",
+    doi: "10.1128/jvi.69.2.825-833.1995",
+  },
+  {
+    id: "ballestas-1999",
+    patterns: ["Ballestas, Chatis & Kaye 1999", "Ballestas et al. 1999", "Ballestas 1999"],
+    full: "Ballestas, Chatis, Kaye. Efficient Persistence of Extrachromosomal KSHV DNA Mediated by Latency-Associated Nuclear Antigen Science 1999;284:641-644.",
+    doi: "10.1126/science.284.5414.641",
+  },
+  {
+    id: "beisser-2005",
+    patterns: ["Beisser et al. 2005", "Beisser 2005"],
+    full: "Beisser, Verzijl, Gruijthuijsen, Beuken, Smit, Leurs, Bruggeman, Vink. The Epstein-Barr Virus BILF1 Gene Encodes a G Protein-Coupled Receptor That Inhibits Phosphorylation of RNA-Dependent Protein Kinase Journal of Virology 2005;79:441-449.",
+    doi: "10.1128/jvi.79.1.441-449.2005",
+  },
+  {
+    id: "bentz-2012",
+    patterns: ["Bentz, Shackelford & Pagano 2012", "Bentz et al. 2012", "Bentz 2012"],
+    full: "Bentz, Shackelford, Pagano. Epstein-Barr Virus Latent Membrane Protein 1 Regulates the Function of Interferon Regulatory Factor 7 by Inducing Its Sumoylation Journal of Virology 2012;86:12251-12261.",
+    doi: "10.1128/jvi.01407-12",
+  },
+  {
+    id: "bhende-2005",
+    patterns: ["Bhende et al. 2005", "Bhende 2005"],
+    full: "Bhende, Seaman, Delecluse, Kenney. BZLF1 Activation of the Methylated Form of the <i>BRLF1</i> Immediate-Early Promoter Is Regulated by BZLF1 Residue 186 Journal of Virology 2005;79:7338-7348.",
+    doi: "10.1128/jvi.79.12.7338-7348.2005",
+  },
+  {
+    id: "biggin-1987",
+    patterns: ["Biggin et al. 1987", "Biggin 1987"],
+    full: "Biggin, Bodescot, Perricaudet, Farrell. Epstein-Barr virus gene expression in P3HR1-superinfected Raji cells Journal of Virology 1987;61:3120-3132.",
+    doi: "10.1128/jvi.61.10.3120-3132.1987",
+  },
+  {
+    id: "bjerke-2003",
+    patterns: ["Bjerke et al. 2003", "Bjerke 2003"],
+    full: "Bjerke, Cowan, Kerr, Reynolds, Baines, Roller. Effects of Charged Cluster Mutations on the Function of Herpes Simplex Virus Type 1 U <sub>L</sub> 34 Protein Journal of Virology 2003;77:7601-7610.",
+    doi: "10.1128/jvi.77.13.7601-7610.2003",
+  },
+  {
+    id: "bogani-2010",
+    patterns: ["Bogani et al. 2010", "Bogani 2010"],
+    full: "Bogani, Corredeira, Fernandez, Sattler, Rutvisuttinunt, Defais, Boehmer. Association between the Herpes Simplex Virus-1 DNA Polymerase and Uracil DNA Glycosylase Journal of Biological Chemistry 2010;285:27664-27672.",
+    doi: "10.1074/jbc.m110.131235",
+  },
+  {
+    id: "borza-1998",
+    patterns: ["Borza & Hutt-Fletcher 1998", "Borza et al. 1998", "Borza 1998"],
+    full: "Borza, Hutt-Fletcher. Epstein-Barr Virus Recombinant Lacking Expression of Glycoprotein gp150 Infects B Cells Normally but Is Enhanced for Infection of Epithelial Cells Journal of Virology 1998;72:7577-7582.",
+    doi: "10.1128/jvi.72.9.7577-7582.1998",
+  },
+  {
+    id: "bridges-2000",
+    patterns: ["Bridges et al. 2000", "Bridges 2000"],
+    full: "Bridges, Hua, Brigham-Burke, Martin, Hensley, Dahl, Digard, Weiss, Coen. Secondary Structure and Structure-Activity Relationships of Peptides Corresponding to the Subunit Interface of Herpes Simplex Virus DNA Polymerase Journal of Biological Chemistry 2000;275:472-478.",
+    doi: "10.1074/jbc.275.1.472",
+  },
+  {
+    id: "brulois-2014",
+    patterns: ["Brulois et al. 2014", "Brulois 2014"],
+    full: "Brulois, Toth, Wong, Feng, Gao, Ensser, Jung. Kaposi's Sarcoma-Associated Herpesvirus K3 and K5 Ubiquitin E3 Ligases Have Stage-Specific Immune Evasion Roles during Lytic Replication Journal of Virology 2014;88:9335-9349.",
+    doi: "10.1128/jvi.00873-14",
+  },
+  {
+    id: "bu-2024",
+    patterns: ["Bu et al. 2024", "Bu 2024"],
+    full: "Bu, Kumar, Board, Kim, Dowdell, Zhang, Lei, Hostal, Krogmann, Wang, Pittaluga, Marcotrigiano. Epstein-Barr virus gp42 antibodies reveal sites of vulnerability for receptor binding and fusion to B cells Immunity 2024;57:559-573.e6.",
+    doi: "10.1016/j.immuni.2024.02.008",
+  },
+  {
+    id: "cabras-2005",
+    patterns: ["Cabras et al. 2005", "Cabras 2005"],
+    full: "Cabras, Decaussin, Zeng, Djennaoui, Melouli, Broully, Bouguermouh, Ooka. Epstein–Barr virus encoded BALF1 gene is transcribed in Burkitt's lymphoma cell lines and in nasopharyngeal carcinoma's biopsies Journal of Clinical Virology 2005;34:26-34.",
+    doi: "10.1016/j.jcv.2004.12.016",
+  },
+  {
+    id: "cadwell-2005",
+    patterns: ["Cadwell & Coscoy 2005", "Cadwell et al. 2005", "Cadwell 2005"],
+    full: "Cadwell, Coscoy. Ubiquitination on Nonlysine Residues by a Viral E3 Ubiquitin Ligase Science 2005;309:127-130.",
+    doi: "10.1126/science.1110340",
+  },
+  {
+    id: "cai-2020",
+    patterns: ["Cai et al. 2020", "Cai 2020"],
+    full: "Cai, Liao, Zou, Xu, Wang, Li, Li, Ou, Deng, Guo, Peng, Li. Herpes Simplex Virus 1 UL2 Inhibits the TNF-α–Mediated NF-κB Activity by Interacting With p65/p50 Frontiers in Immunology 2020;11.",
+    doi: "10.3389/fimmu.2020.00549",
+  },
+  {
+    id: "cannon-2003",
+    patterns: ["Cannon et al. 2003/2004", "Cannon 2003", "Cannon et al. 2003", "Cannon & Cesarman 2004", "Cannon et al. 2004", "Cannon 2004"],
+    full: "Cannon, Philpott, Cesarman. The Kaposi's Sarcoma-Associated Herpesvirus G Protein-Coupled Receptor Has Broad Signaling Effects in Primary Effusion Lymphoma Cells Journal of Virology 2003;77:57-67.",
+    doi: "10.1128/jvi.77.1.57-67.2003",
+  },
+  {
+    id: "cano-monreal-2009",
+    patterns: ["Cano-Monreal, Wylie, Cao, Tavis & Morrison 2009", "Cano-Monreal et al. 2009", "Cano-Monreal 2009"],
+    full: "Cano-Monreal, Wylie, Cao, Tavis, Morrison. Herpes simplex virus 2 UL13 protein kinase disrupts nuclear lamins Virology 2009;392:137-147.",
+    doi: "10.1016/j.virol.2009.06.051",
+  },
+  {
+    id: "cano-monreal-2008",
+    patterns: ["Cano-Monreal, Tavis & Morrison 2008", "Cano-Monreal et al. 2008", "Cano-Monreal 2008"],
+    full: "Cano-Monreal, Tavis, Morrison. Substrate specificity of the herpes simplex virus type 2 UL13 protein kinase Virology 2008;374:1-10.",
+    doi: "10.1016/j.virol.2007.11.023",
+  },
+  {
+    id: "caradonna-1981",
+    patterns: ["Caradonna & Cheng 1981", "Caradonna et al. 1981", "Caradonna 1981"],
+    full: "Caradonna, Cheng. Induction of uracil-DNA glycosylase and dUTP nucleotidohydrolase activity in herpes simplex virus-infected human cells. Journal of Biological Chemistry 1981;256:9834-9837.",
+    doi: "10.1016/s0021-9258(19)68704-1",
+  },
+  {
+    id: "cesarman-1996",
+    patterns: ["Cesarman et al. 1996", "Cesarman 1996"],
+    full: "Cesarman, Nador, Bai, Bohenzky, Russo, Moore, Chang, Knowles. Kaposi's sarcoma-associated herpesvirus contains G protein-coupled receptor and cyclin D homologs which are expressed in Kaposi's sarcoma and malignant lymphoma Journal of Virology 1996;70:8218-8223.",
+    doi: "10.1128/jvi.70.11.8218-8223.1996",
+  },
+  {
+    id: "cha-2018",
+    patterns: ["Cha, Kang & Seo 2018", "Cha et al. 2018", "Cha 2018"],
+    full: "Cha, Kang, Seo. KSHV vPK inhibits Wnt signaling via preventing interactions between β-catenin and TCF4 Biochemical and Biophysical Research Communications 2018;497:381-387.",
+    doi: "10.1016/j.bbrc.2018.02.089",
+  },
+  {
+    id: "chang-2005",
+    patterns: ["Chang et al. 2005", "Chang 2005"],
+    full: "Chang. Activation of Sp1-mediated transcription by Rta of Epstein-Barr virus via an interaction with MCAF1 Nucleic Acids Research 2005;33:6528-6539.",
+    doi: "10.1093/nar/gki956",
+  },
+  {
+    id: "chang-2015",
+    patterns: ["Chang, Lee, Su, Tsai & Chen 2015", "Chang et al. 2015", "Chang 2015"],
+    full: "Chang, Lee, Su, Tsai, Chen. BGLF4 Kinase Modulates the Structure and Transport Preference of the Nuclear Pore Complex To Facilitate Nuclear Import of Epstein-Barr Virus Lytic Proteins Journal of Virology 2015;89:1703-1718.",
+    doi: "10.1128/jvi.02880-14",
+  },
+  {
+    id: "chatterjee-2002",
+    patterns: ["Chatterjee et al. 2002", "Chatterjee 2002"],
+    full: "Chatterjee, Osborne, Bestetti, Chang, Moore. Viral IL-6-Induced Cell Proliferation and Immune Evasion of Interferon Activity Science 2002;298:1432-1435.",
+    doi: "10.1126/science.1074883",
+  },
+  {
+    id: "chattopadhyay-2007",
+    patterns: ["Chattopadhyay & Weller 2007", "Chattopadhyay et al. 2007", "Chattopadhyay 2007"],
+    full: "Chattopadhyay, Weller. Direct Interaction between the N- and C-Terminal Portions of the Herpes Simplex Virus Type 1 Origin Binding Protein UL9 Implies the Formation of a Head-to-Tail Dimer Journal of Virology 2007;81:13659-13667.",
+    doi: "10.1128/jvi.01204-07",
+  },
+  {
+    id: "chee-1989",
+    patterns: ["Chee, Lawrence & Barrell 1989", "Chee et al. 1989", "Chee 1989"],
+    full: "Chee, Lawrence, Barrell. Alpha-, Beta- and Gammaherpesviruses Encode a Putative Phosphotransferase Journal of General Virology 1989;70:1151-1160.",
+    doi: "10.1099/0022-1317-70-5-1151",
+  },
+  {
+    id: "chen-1999",
+    patterns: ["Chen et al. 1999", "Chen 1999", "Chen, Smith, Ambinder & Hayward 1999"],
+    full: "Chen H, Smith P, Ambinder RF, Hayward SD. Expression of Epstein-Barr virus BamHI-A rightward transcripts in latently infected B cells from peripheral blood. Blood 1999;93:3026–3032.",
+    doi: "10.1182/blood.v93.9.3026",
+  },
+  {
+    id: "chen-1991",
+    patterns: ["Chen et al. 1991", "Chen 1991"],
+    full: "Chen, Hsu, Lin, Chen, Yang. Cloning and Characterization of cDNA Clones Corresponding to Transcripts from the BamHI G Region of the Epstein-Barr Virus Genome and Expression of BGLF2 Journal of General Virology 1991;72:3047-3055.",
+    doi: "10.1099/0022-1317-72-12-3047",
+  },
+  {
+    id: "chen-2000",
+    patterns: ["Chen, Chang, Huang & Chen 2000"],
+    full: "Chen, Chang, Huang, Chen. A Protein Kinase Activity Associated with Epstein-Barr Virus BGLF4 Phosphorylates the Viral Early Antigen EA-D In Vitro Journal of Virology 2000;74:3093-3104.",
+    doi: "10.1128/jvi.74.7.3093-3104.2000",
+  },
+  {
+    id: "chesnokova-2009",
+    patterns: ["Chesnokova et al. 2009", "Chesnokova 2009"],
+    full: "Chesnokova, Nishimura, Hutt-Fletcher. Fusion of epithelial cells by Epstein-Barr virus proteins is triggered by binding of viral glycoproteins gHgL to integrins alphavbeta6 or alphavbeta8. Proc Natl Acad Sci U S A 2009;106:20464-9.",
+    doi: "10.1073/pnas.0907508106",
+  },
+  {
+    id: "chmura-2017",
+    patterns: ["Chmura et al. 2017", "Chmura 2017"],
+    full: "Chmura, Herold, Ruffin, Atuobi, Fabiyi, Mitchell, Choi, Ehrlich. The Itch ubiquitin ligase is required for KSHV RTA induced vFLIP degradation Virology 2017;501:119-126.",
+    doi: "10.1016/j.virol.2016.11.016",
+  },
+  {
+    id: "chou-1990",
+    patterns: ["Chou et al. 1990", "Chou 1990"],
+    full: "Chou, Kern, Whitley, Roizman. Mapping of Herpes Simplex Virus-1 Neurovirulence to γ <sub>1</sub> 34.5, a Gene Nonessential for Growth in Culture Science 1990;250:1262-1266.",
+    doi: "10.1126/science.2173860",
+  },
+  {
+    id: "chow-1995",
+    patterns: ["Chow & Coen 1995", "Chow et al. 1995", "Chow 1995"],
+    full: "Chow, Coen. Mutations that specifically impair the DNA binding activity of the herpes simplex virus protein UL42 Journal of Virology 1995;69:6965-6971.",
+    doi: "10.1128/jvi.69.11.6965-6971.1995",
+  },
+  {
+    id: "cockrell-2009",
+    patterns: ["Cockrell et al. 2009", "Cockrell 2009"],
+    full: "Cockrell, Sanchez, Erazo, Homa. Role of the UL25 Protein in Herpes Simplex Virus DNA Encapsidation Journal of Virology 2009;83:47-57.",
+    doi: "10.1128/jvi.01889-08",
+  },
+  {
+    id: "cole-2013",
+    patterns: ["Cole et al. 2013", "Cole 2013"],
+    full: "Cole, Sapir, Ryzhenkova, Baltulionis, Hornyak, Savva. Crystallographic Structure of HHV-1 Uracil-DNA Glycosylase complexed with the Bacillus phage PZA inhibitor protein p56 Worldwide Protein Data Bank 2013.",
+    doi: "10.2210/pdb4l5n/pdb",
+  },
+  {
+    id: "coller-2007",
+    patterns: ["Coller et al. 2007", "Coller 2007"],
+    full: "Coller, Lee, Ueda, Smith. The Capsid and Tegument of the Alphaherpesviruses Are Linked by an Interaction between the UL25 and VP1/2 Proteins Journal of Virology 2007;81:11790-11797.",
+    doi: "10.1128/jvi.01113-07",
+  },
+  {
+    id: "cotter-1999",
+    patterns: ["Cotter & Robertson 1999", "Cotter et al. 1999", "Cotter 1999"],
+    full: "Cotter, Robertson. The Latency-Associated Nuclear Antigen Tethers the Kaposi's Sarcoma-Associated Herpesvirus Genome to Host Chromosomes in Body Cavity-Based Lymphoma Cells Virology 1999;264:254-264.",
+    doi: "10.1006/viro.1999.9999",
+  },
+  {
+    id: "crump-2004",
+    patterns: ["Crump et al. 2004", "Crump 2004"],
+    full: "Crump, Bruun, Bell, Pomeranz, Minson, Browne. Alphaherpesvirus glycoprotein M causes the relocalization of plasma membrane proteins Journal of General Virology 2004;85:3517-3527.",
+    doi: "10.1099/vir.0.80361-0",
+  },
+  {
+    id: "de-2018",
+    patterns: ["Cruz-Herrera et al. 2018", "Cruz-Herrera 2018"],
+    full: "De La Cruz-Herrera, Shire, Siddiqi, Frappier. A genome-wide screen of Epstein-Barr virus proteins that modulate host SUMOylation identifies a SUMO E3 ligase conserved in herpesviruses PLOS Pathogens 2018;14:e1007176.",
+    doi: "10.1371/journal.ppat.1007176",
+  },
+  {
+    id: "cunningham-1992",
+    patterns: ["Cunningham, Davison, Dolan, Frame, McGeoch, Meredith, Moss & Orr 1992", "Cunningham et al. 1992", "Cunningham 1992"],
+    full: "Cunningham, Davison, Dolan, Frame, McGeoch, Meredith, Moss, Orr. The UL13 virion protein of herpes simplex virus type 1 is phosphorylated by a novel virus-induced protein kinase Journal of General Virology 1992;73:303-311.",
+    doi: "10.1099/0022-1317-73-2-303",
+  },
+  {
+    id: "daikoku-1997",
+    patterns: ["Daikoku, Shibata, Goshima, Oshima, Tsurumi, Yamada, Yamashita & Nishiyama 1997", "Daikoku et al. 1997", "Daikoku 1997"],
+    full: "Daikoku, Shibata, Goshima, Oshima, Tsurumi, Yamada, Yamashita, Nishiyama. Purification and Characterization of the Protein Kinase Encoded by the UL13 Gene of Herpes Simplex Virus Type 2 Virology 1997;235:82-93.",
+    doi: "10.1006/viro.1997.8653",
+  },
+  {
+    id: "daikoku-1998",
+    patterns: ["Daikoku et al. 1998", "Daikoku 1998"],
+    full: "Daikoku, Nishiyama, Yamada, Goshima, Ikenoya. Identification and characterization of the herpes simplex virus type 1 UL51 gene product. Journal of General Virology 1998;79:3027-3031.",
+    doi: "10.1099/0022-1317-79-12-3027",
+  },
+  {
+    id: "dalrymple-1985",
+    patterns: ["Dalrymple et al. 1985", "Dalrymple 1985"],
+    full: "Dalrymple, McGeoch, Davison, Preston. DNA sequence of the herpes simplex virus type 1 gene whose product is responsible for transcriptional activation of immediate early promoters Nucleic Acids Research 1985;13:7865-7879.",
+    doi: "10.1093/nar/13.21.7865",
+  },
+  {
+    id: "deb-1991",
+    patterns: ["Deb et al. 1991", "Deb & Deb 1991", "Deb 1991"],
+    full: "Deb, Deb. A 269-amino-acid segment with a pseudo-leucine zipper and a helix-turn-helix motif codes for the sequence-specific DNA-binding domain of herpes simplex virus type 1 origin-binding protein Journal of Virology 1991;65:2829-2838.",
+    doi: "10.1128/jvi.65.6.2829-2838.1991",
+  },
+  {
+    id: "desai-2003",
+    patterns: ["Desai & Person 2003", "Desai et al. 2003", "Desai 2003"],
+    full: "Desai, Akpa, Person. Residues of VP26 of Herpes Simplex Virus Type 1 That Are Required for Its Interaction with Capsids Journal of Virology 2003;77:391-404.",
+    doi: "10.1128/jvi.77.1.391-404.2003",
+  },
+  {
+    id: "desai-1993",
+    patterns: ["Desai, DeLuca, Glorioso & Person 1993", "Desai et al. 1993", "Desai 1993"],
+    full: "Desai, DeLuca, Glorioso, Person. Mutations in herpes simplex virus type 1 genes encoding VP5 and VP23 abrogate capsid formation and cleavage of replicated DNA Journal of Virology 1993;67:1357-1364.",
+    doi: "10.1128/jvi.67.3.1357-1364.1993",
+  },
+  {
+    id: "dheekollu-2017",
+    patterns: ["Dheekollu et al. 2017", "Dheekollu 2017"],
+    full: "Dheekollu, Malecka, Wiedmer, Delecluse, Chiang, Altieri, Messick, Lieberman. Carcinoma-risk variant of EBNA1 deregulates Epstein-Barr Virus episomal latency Oncotarget 2017;8:7248-7264.",
+    doi: "10.18632/oncotarget.14540",
+  },
+  {
+    id: "dickerson-2009",
+    patterns: ["Dickerson et al. 2009", "Dickerson 2009"],
+    full: "Dickerson, Xing, Robinson, Seaman, Gruffat, Kenney. Methylation-Dependent Binding of the Epstein-Barr Virus BZLF1 Protein to Viral Promoters PLoS Pathogens 2009;5:e1000356.",
+    doi: "10.1371/journal.ppat.1000356",
+  },
+  {
+    id: "dolan-1998",
+    patterns: ["Dolan et al. 1998", "Dolan 1998"],
+    full: "Dolan, Jamieson, Cunningham, Barnett, McGeoch. The Genome Sequence of Herpes Simplex Virus Type 2 Journal of Virology 1998;72:2010-2021.",
+    doi: "10.1128/jvi.72.3.2010-2021.1998",
+  },
+  {
+    id: "dorjsuren-2003",
+    patterns: ["Dorjsuren et al. 2003", "Dorjsuren 2003"],
+    full: "Dorjsuren, Badralmaa, Mikovits, Li, Fisher, Ricciardi, Shoemaker, Sei. Expression and purification of recombinant Kaposi's sarcoma-associated herpesvirus DNA polymerase using a Baculovirus vector system. Protein Expr Purif 2003;29:42-50.",
+    doi: "10.1016/s1046-5928(03)00017-2",
+  },
+  {
+    id: "douglas-2004",
+    patterns: ["Douglas et al. 2004", "Douglas 2004"],
+    full: "Douglas, Diefenbach, Homa, Miranda-Saksena, Rixon, Vittone, Byth, Cunningham. Herpes Simplex Virus Type 1 Capsid Protein VP26 Interacts with Dynein Light Chains RP3 and Tctex1 and Plays a Role in Retrograde Cellular Transport Journal of Biological Chemistry 2004;279:28522-28530.",
+    doi: "10.1074/jbc.m311671200",
+  },
+  {
+    id: "duro-1999",
+    patterns: ["Duro et al. 1999", "Duro 1999"],
+    full: "Duro, Schulze, Vogt, Bartek, Mittnacht, Jansen-D√ºrr. Activation of cyclin A gene expression by the cyclin encoded by human herpesvirus-8. Journal of General Virology 1999;80:549-555.",
+    doi: "10.1099/0022-1317-80-3-549",
+  },
+  {
+    id: "eisenberg-1987",
+    patterns: ["Eisenberg et al. 1987", "Eisenberg 1987"],
+    full: "Eisenberg, de Leon, Friedman, Fries, Frank, Hastings, Cohen. Complement component C3b binds directly to purified glycoprotein C of herpes simplex virus types 1 and 2 Microbial Pathogenesis 1987;3:423-435.",
+    doi: "10.1016/0882-4010(87)90012-x",
+  },
+  {
+    id: "el-guindy-2004",
+    patterns: ["El-Guindy & Miller 2004", "El-Guindy et al. 2004", "El-Guindy 2004"],
+    full: "El-Guindy, Miller. Phosphorylation of Epstein-Barr Virus ZEBRA Protein at Its Casein Kinase 2 Sites Mediates Its Ability To Repress Activation of a Viral Lytic Cycle Late Gene by Rta Journal of Virology 2004;78:7634-7644.",
+    doi: "10.1128/jvi.78.14.7634-7644.2004",
+  },
+  {
+    id: "el-guindy-2010",
+    patterns: ["El-Guindy, Heston & Miller 2010", "El-Guindy et al. 2010", "El-Guindy 2010"],
+    full: "El-Guindy, Heston, Miller. A Subset of Replication Proteins Enhances Origin Recognition and Lytic Replication by the Epstein-Barr Virus ZEBRA Protein PLoS Pathogens 2010;6:e1001054.",
+    doi: "10.1371/journal.ppat.1001054",
+  },
+  {
+    id: "elgadi-1999",
+    patterns: ["Elgadi, Hayes & Smiley 1999", "Elgadi et al. 1999", "Elgadi 1999"],
+    full: "Elgadi, Hayes, Smiley. The Herpes Simplex Virus vhs Protein Induces Endoribonucleolytic Cleavage of Target RNAs in Cell Extracts Journal of Virology 1999;73:7153-7164.",
+    doi: "10.1128/jvi.73.9.7153-7164.1999",
+  },
+  {
+    id: "elliott-1992",
+    patterns: ["Elliott & Meredith 1992", "Elliott et al. 1992", "Elliott 1992"],
+    full: "Elliott, Meredith. The herpes simplex virus type 1 tegument protein VP22 is encoded by gene UL49 Journal of General Virology 1992;73:723-726.",
+    doi: "10.1099/0022-1317-73-3-723",
+  },
+  {
+    id: "erlandsen-2026",
+    patterns: ["Erlandsen et al. 2026", "Erlandsen 2026"],
+    full: "Erlandsen, Krucinska, Wilderman, Makkay, Szczepaniak, Wright, Weller, Wright. The crystal structure of the herpes virus ICP8 protein in complex with single-stranded DNA reveals the molecular determinants of nucleotide recognition Journal of Biological Chemistry 2026;302:111366.",
+    doi: "10.1016/j.jbc.2026.111366",
+  },
+  {
+    id: "ersing-2013",
+    patterns: ["Ersing, Bernhardt & Gewurz 2013", "Ersing et al. 2013", "Ersing 2013"],
+    full: "Ersing, Bernhardt, Gewurz. NF-κB and IRF7 Pathway Activation by Epstein-Barr Virus Latent Membrane Protein 1 Viruses 2013;5:1587-1606.",
+    doi: "10.3390/v5061587",
+  },
+  {
+    id: "farnsworth-2006",
+    patterns: ["Farnsworth & Johnson 2006", "Farnsworth et al. 2006", "Farnsworth 2006"],
+    full: "Farnsworth, Johnson. Herpes Simplex Virus gE/gI Must Accumulate in the <i>trans</i> -Golgi Network at Early Times and Then Redistribute to Cell Junctions To Promote Cell-Cell Spread Journal of Virology 2006;80:3167-3179.",
+    doi: "10.1128/jvi.80.7.3167-3179.2006",
+  },
+  {
+    id: "farrell-1989",
+    patterns: ["Farrell et al. 1989", "Farrell 1989"],
+    full: "Farrell, Rowe, Rooney, Kouzarides. Epstein‐Barr virus BZLF1 trans‐activator specifically binds to a consensus AP‐1 site and is related to c‐fos. The EMBO Journal 1989;8:127-132.",
+    doi: "10.1002/j.1460-2075.1989.tb03356.x",
+  },
+  {
+    id: "feederle-2000",
+    patterns: ["Feederle et al. 2000", "Feederle 2000"],
+    full: "Feederle, Kost, Baumann, Janz, Drouet, Hammerschmidt, Delecluse. The Epstein–Barr virus lytic program is controlled by the co‐operative functions of two transactivators The EMBO Journal 2000;19:3080-3089.",
+    doi: "10.1093/emboj/19.12.3080",
+  },
+  {
+    id: "feederle-2009",
+    patterns: ["Feederle et al. 2009", "Feederle 2009"],
+    full: "Feederle, Bannert, Lips, Müller-Lantzsch, Delecluse. The Epstein-Barr Virus Alkaline Exonuclease BGLF5 Serves Pleiotropic Functions in Virus Replication Journal of Virology 2009;83:4952-4962.",
+    doi: "10.1128/jvi.00170-09",
+  },
+  {
+    id: "fiorillo-2005",
+    patterns: ["Fiorillo et al. 2005", "Fiorillo 2005"],
+    full: "Fiorillo, Rückert, Hülsmeyer, Sorrentino, Saenger, Ziegler, Uchanska-Ziegler. Allele-dependent Similarity between Viral and Self-peptide Presentation by HLA-B27 Subtypes Journal of Biological Chemistry 2005;280:2962-2971.",
+    doi: "10.1074/jbc.m410807200",
+  },
+  {
+    id: "fisher-1986",
+    patterns: ["Fisher & Preston 1986", "Fisher et al. 1986", "Fisher 1986"],
+    full: "Fisher, Preston. Isolation and characterisation of herpes simplex virus type 1 mutants which fail to induce dUTPase activity. Virology 1986;148:190-7.",
+    doi: "10.1016/0042-6822(86)90414-9",
+  },
+  {
+    id: "flanagan-2008",
+    patterns: ["Flanagan & Letai 2008", "Flanagan et al. 2008", "Flanagan 2008"],
+    full: "Flanagan, Letai. BH3 domains define selective inhibitory interactions with BHRF-1 and KSHV BCL-2 Cell Death &amp; Differentiation 2008;15:580-588.",
+    doi: "10.1038/sj.cdd.4402292",
+  },
+  {
+    id: "focher-1993",
+    patterns: ["Focher, Verri, Spadari, Manservigi, Gambino & Wright 1993", "Focher et al. 1993", "Focher 1993"],
+    full: "Focher, Verri, Spadari, Manservigi, Gambino, Wright. <i>Herpes simplex</i> virus type 1 uracil-DNA glycosylase: isolation and selective inhibition by novel uracil derivatives Biochemical Journal 1993;292:883-889.",
+    doi: "10.1042/bj2920883",
+  },
+  {
+    id: "foster-2001",
+    patterns: ["Foster et al. 2001", "Foster 2001"],
+    full: "Foster, Rybachuk, Kousoulas. Glycoprotein K Specified by Herpes Simplex Virus Type 1 Is Expressed on Virions as a Golgi Complex-Dependent Glycosylated Species and Functions in Virion Entry Journal of Virology 2001;75:12431-12438.",
+    doi: "10.1128/jvi.75.24.12431-12438.2001",
+  },
+  {
+    id: "geiger-2006",
+    patterns: ["Geiger & Martin 2006", "Geiger et al. 2006", "Geiger 2006"],
+    full: "Geiger, Martin. The Epstein-Barr Virus-Encoded LMP-1 Oncoprotein Negatively Affects Tyk2 Phosphorylation and Interferon Signaling in Human B Cells Journal of Virology 2006;80:11638-11650.",
+    doi: "10.1128/jvi.01570-06",
+  },
+  {
+    id: "gershburg-2002",
+    patterns: ["Gershburg & Pagano 2002", "Gershburg et al. 2002", "Gershburg 2002"],
+    full: "Gershburg, Pagano. Phosphorylation of the Epstein-Barr Virus (EBV) DNA Polymerase Processivity Factor EA-D by the EBV-Encoded Protein Kinase and Effects of the <scp>l</scp> -Riboside Benzimidazole 1263W94 Journal of Virology 2002;76:998-1003.",
+    doi: "10.1128/jvi.76.3.998-1003.2002",
+  },
+  {
+    id: "gershburg-2008",
+    patterns: ["Gershburg, Raffa, Torrisi & Pagano 2007", "Gershburg 2007", "Gershburg et al. 2007", "Gershburg & Pagano 2008", "Gershburg et al. 2008", "Gershburg 2008"],
+    full: "Gershburg, Pagano. Conserved herpesvirus protein kinases Biochimica et Biophysica Acta (BBA) - Proteins and Proteomics 2008;1784:203-212.",
+    doi: "10.1016/j.bbapap.2007.08.009",
+  },
+  {
+    id: "gibbs-1988",
+    patterns: ["Gibbs et al. 1988", "Gibbs 1988"],
+    full: "Gibbs, Chiou, Bastow, Cheng, Coen. Identification of amino acids in herpes simplex virus DNA polymerase involved in substrate and drug recognition. Proceedings of the National Academy of Sciences 1988;85:6672-6676.",
+    doi: "10.1073/pnas.85.18.6672",
+  },
+  {
+    id: "gires-1997",
+    patterns: ["Gires et al. 1997", "Gires 1997"],
+    full: "Gires, Zimber‐Strobl, Gonnella, Ueffing, Marschall, Zeidler, Pich, Hammerschmidt. Latent membrane protein 1 of Epstein–Barr virus mimics a constitutively active receptor molecule The EMBO Journal 1997;16:6131-6140.",
+    doi: "10.1093/emboj/16.20.6131",
+  },
+  {
+    id: "glaser-2006",
+    patterns: ["Glaser 2006", "Glaser et al. 2006", "Glaser et al. 2005", "Glaser 2005"],
+    full: "Glaser, Litsky, Padgett, Baiocchi, Yang, Chen, Yeh, Green-Church, Caligiuri, Williams. EBV-encoded dUTPase induces immune dysregulation: Implications for the pathophysiology of EBV-associated disease Virology 2006;346:205-218.",
+    doi: "10.1016/j.virol.2005.10.034",
+  },
+  {
+    id: "golas-2025",
+    patterns: ["Golas, Park & Wong 2025", "Golas et al. 2025", "Golas 2025"],
+    full: "Golas, Park, Wong. Glycoproteins gM and gN are indispensable factors for rhesus macaque rhadinovirus replication and spread but can be reconstituted by KSHV chimeras Journal of Virology 2025;99.",
+    doi: "10.1128/jvi.01922-24",
+  },
+  {
+    id: "goldstein-1988",
+    patterns: ["Goldstein & Weller 1988", "Goldstein et al. 1988", "Goldstein 1988"],
+    full: "Goldstein, Weller. Herpes simplex virus type 1-induced ribonucleotide reductase activity is dispensable for virus growth and DNA synthesis: isolation and characterization of an ICP6 lacZ insertion mutant Journal of Virology 1988;62:196-205.",
+    doi: "10.1128/jvi.62.1.196-205.1988",
+  },
+  {
+    id: "gottlieb-1990",
+    patterns: ["Gottlieb et al. 1990", "Gottlieb 1990"],
+    full: "Gottlieb, Marcy, Coen, Challberg. The herpes simplex virus type 1 UL42 gene product: a subunit of DNA polymerase that functions to increase processivity Journal of Virology 1990;64:5976-5987.",
+    doi: "10.1128/jvi.64.12.5976-5987.1990",
+  },
+  {
+    id: "granato-2006",
+    patterns: ["Granato et al. 2006", "Granato 2006"],
+    full: "Granato, Farina, Gonnella, Santarelli, Frati, Faggioni, Angeloni. Regulation of the expression of the Epstein-Barr virus early gene BFRF1. Virology 2006;347:109-16.",
+    doi: "10.1016/j.virol.2005.11.046",
+  },
+  {
+    id: "guo-2015",
+    patterns: ["Guo, Omoto, Harris & Mocarski 2015", "Guo et al. 2015", "Guo 2015"],
+    full: "Guo, Omoto, Harris, Finger, Bertin, Gough, Kaiser, Mocarski. Herpes Simplex Virus Suppresses Necroptosis in Human Cells Cell Host &amp; Microbe 2015;17:243-251.",
+    doi: "10.1016/j.chom.2015.01.003",
+  },
+  {
+    id: "guo-2018",
+    patterns: ["Guo, Gilley, Fisher et al. 2018", "Guo et al. 2018", "Guo 2018"],
+    full: "Guo, Gilley, Fisher, Lane, Landsteiner, Ragan, Dovey, Carette, Upton, Mocarski, Kaiser. Species-independent contribution of ZBP1/DAI/DLM-1-triggered necroptosis in host defense against HSV1 Cell Death &amp; Disease 2018;9.",
+    doi: "10.1038/s41419-018-0868-3",
+  },
+  {
+    id: "hamza-2004",
+    patterns: ["Hamza, Reyes, Izumiya, Wisdom, Kung & Luciw 2004", "Hamza et al. 2004", "Hamza 2004"],
+    full: "Hamza, Reyes, Izumiya, Wisdom, Kung, Luciw. ORF36 Protein Kinase of Kaposi's Sarcoma Herpesvirus Activates the c-Jun N-terminal Kinase Signaling Pathway Journal of Biological Chemistry 2004;279:38325-38330.",
+    doi: "10.1074/jbc.m400964200",
+  },
+  {
+    id: "he-1997",
+    patterns: ["He, Gross & Roizman 1997", "He et al. 1997", "He 1997"],
+    full: "He, Gross, Roizman. The γ <sub>1</sub> 34.5 protein of herpes simplex virus 1 complexes with protein phosphatase 1α to dephosphorylate the α subunit of the eukaryotic translation initiation factor 2 and preclude the shutoff of protein synthesis by double-stranded RNA-activated protein kinase Proceedings of the National Academy of Sciences 1997;94:843-848.",
+    doi: "10.1073/pnas.94.3.843",
+  },
+  {
+    id: "hennessy-1986",
+    patterns: ["Hennessy et al. 1986", "Hennessy 1986"],
+    full: "Hennessy, Wang, Bushman, Kieff. Definitive identification of a member of the Epstein-Barr virus nuclear protein 3 family. Proceedings of the National Academy of Sciences 1986;83:5693-5697.",
+    doi: "10.1073/pnas.83.15.5693",
+  },
+  {
+    id: "hewitt-2002",
+    patterns: ["Hewitt et al. 2002", "Hewitt 2002"],
+    full: "Hewitt, Duncan, Mufti, Baker, Stevenson, Lehner. Ubiquitylation of MHC class I by the K3 viral protein signals internalization and TSG101‐dependent degradation The EMBO Journal 2002;21:2418-2429.",
+    doi: "10.1093/emboj/21.10.2418",
+  },
+  {
+    id: "hikita-2015",
+    patterns: ["Hikita, Yanagi & Ohno 2015", "Hikita et al. 2015", "Hikita 2015"],
+    full: "Hikita, Yanagi, Ohno. Murine gammaherpesvirus 68 ORF35 is required for efficient lytic replication and latency. J Gen Virol 2015;96:3624-3634.",
+    doi: "10.1099/jgv.0.000310",
+  },
+  {
+    id: "ho-2007",
+    patterns: ["Ho et al. 2007", "Ho 2007"],
+    full: "Ho, Hsu, Fong, Tai, Hsieh, Chen. Epstein-Barr Virus Transcription Activator Rta Upregulates Decoy Receptor 3 Expression by Binding to Its Promoter Journal of Virology 2007;81:4837-4847.",
+    doi: "10.1128/jvi.02448-06",
+  },
+  {
+    id: "hong-2023",
+    patterns: ["Hong et al. 2023", "Hong 2023"],
+    full: "Hong, Zhong, Liu, Wu, Zhang, Chen, Wei, Sun, Zhou, Zhang, Kang, Huang. Non-overlapping epitopes on the gHgL-gp42 complex for the rational design of a triple-antibody cocktail against EBV infection Cell Reports Medicine 2023;4:101296.",
+    doi: "10.1016/j.xcrm.2023.101296",
+  },
+  {
+    id: "huang-2020",
+    patterns: ["Huang et al. 2020", "Huang 2020"],
+    full: "Huang, Wang, Feng, Chang. Rta is an Epstein-Barr virus tegument protein that improves the stability of capsid protein BORF1 Biochemical and Biophysical Research Communications 2020;523:773-779.",
+    doi: "10.1016/j.bbrc.2020.01.017",
+  },
+  {
+    id: "huen-1995",
+    patterns: ["Huen et al. 1995", "Huen 1995", "Huen, Henderson, Croom-Carter & Rowe 1995"],
+    full: "Huen DS, Henderson SA, Croom-Carter D, Rowe M. The Epstein-Barr virus latent membrane protein-1 (LMP1) mediates activation of NF-kappa B and cell surface phenotype via two effector regions in its carboxy-terminal cytoplasmic domain. Oncogene 1995;10:549–560.",
+    doi: "https://pubmed.ncbi.nlm.nih.gov/7845680/",
+  },
+  {
+    id: "hunte-2018",
+    patterns: ["Hunte et al. 2018", "Hunte 2018"],
+    full: "Hunte, Alonso, Thomas, Bazile, Ramos, van der Weyden, Dominguez-Bendala, Khan, Shembade. CADM1 is essential for KSHV-encoded vGPCR-and vFLIP-mediated chronic NF-κB activation PLOS Pathogens 2018;14:e1006968.",
+    doi: "10.1371/journal.ppat.1006968",
+  },
+  {
+    id: "ikeda-2009",
+    patterns: ["Ikeda et al. 2009", "Ikeda 2009"],
+    full: "Ikeda, Sekine, Mizushima, Oritani, Yasui, Fujimuro, Muromoto, Nanbo, Matsuda. BS69 negatively regulates the canonical NF‐κB activation induced by Epstein–Barr virus‐derived LMP1 FEBS Letters 2009;583:1567-1574.",
+    doi: "10.1016/j.febslet.2009.04.022",
+  },
+  {
+    id: "ikeda-2010",
+    patterns: ["Ikeda et al. 2010", "Ikeda 2010"],
+    full: "Ikeda, Miyasaka, Yoshida, Mizushima, Oritani, Sekine, Kuroda, Yasui, Fujimuro, Muromoto, Nanbo, Matsuda. BS69 cooperates with TRAF3 in the regulation of Epstein–Barr virus‐derived LMP1/CTAR1‐induced NF‐κB activation FEBS Letters 2010;584:865-872.",
+    doi: "10.1016/j.febslet.2010.01.060",
+  },
+  {
+    id: "ishido-2000",
+    patterns: ["Ishido et al. 2000", "Ishido 2000"],
+    full: "Ishido, Wang, Lee, Cohen, Jung. Downregulation of major histocompatibility complex class I molecules by Kaposi's sarcoma-associated herpesvirus K3 and K5 proteins. J Virol 2000;74:5300-9.",
+    doi: "10.1128/jvi.74.11.5300-5309.2000",
+  },
+  {
+    id: "jiang-1998",
+    patterns: ["Jiang et al. 1998", "Jiang 1998"],
+    full: "Jiang, Wada, Oshima, Daikoku, Nishiyama, Goshima, Yamada. Characterization of the herpes simplex virus type 2 (HSV-2) US2 gene product and a US2-deficient HSV-2 mutant. Journal of General Virology 1998;79:2777-2784.",
+    doi: "10.1099/0022-1317-79-11-2777",
+  },
+  {
+    id: "juillard-2012",
+    patterns: ["Juillard et al. 2012", "Juillard 2012"],
+    full: "Juillard, Bazot, Mure, Tafforeau, Macri, Rabourdin-Combe, Lotteau, Manet, Gruffat. Epstein-Barr virus protein EB2 stimulates cytoplasmic mRNA accumulation by counteracting the deleterious effects of SRp20 on viral mRNAs. Nucleic Acids Res 2012;40:6834-49.",
+    doi: "10.1093/nar/gks319",
+  },
+  {
+    id: "jung-1994",
+    patterns: ["Desrosiers 1994", "Jung, Stäger & Desrosiers 1994", "Jung et al. 1994", "Jung 1994"],
+    full: "Jung, Stäger, Desrosiers. Virus-Encoded Cyclin Molecular and Cellular Biology 1994;14:7235-7244.",
+    doi: "10.1128/mcb.14.11.7235-7244.1994",
+  },
+  {
+    id: "kamga-2019",
+    patterns: ["Kamga et al. 2019", "Kamga 2019"],
+    full: "Kamga, Gil, Song, Brody, Ghersi, Aslan, Stern, Selin, Luzuriaga. CDR3α drives selection of the immunodominant Epstein Barr virus (EBV) BRLF1-specific CD8 T cell receptor repertoire in primary infection. PLoS Pathog 2019;15:e1008122.",
+    doi: "10.1371/journal.ppat.1008122",
+  },
+  {
+    id: "kerdiles-1990",
+    patterns: ["Kerdiles et al. 1990", "Kerdiles 1990"],
+    full: "Kerdiles, Walls, Triki, Perricaudet, Joab. cDNA cloning and transient expression of the Epstein-Barr virus-determined nuclear antigen EBNA3B in human cells and identification of novel transcripts from its coding region Journal of Virology 1990;64:1812-1816.",
+    doi: "10.1128/jvi.64.4.1812-1816.1990",
+  },
+  {
+    id: "kledal-1997",
+    patterns: ["Kledal et al. 1997", "Kledal 1997"],
+    full: "Kledal, Rosenkilde, Coulin, Simmons, Johnsen, Alouani, Power, Lüttichau, Gerstoft, Clapham, Clark-Lewis, Wells. A broad-spectrum chemokine antagonist encoded by Kaposi's sarcoma-associated herpesvirus. Science 1997;277:1656-9.",
+    doi: "10.1126/science.277.5332.1656",
+  },
+  {
+    id: "ko-2012",
+    patterns: ["Ko et al. 2012", "Ko 2012"],
+    full: "Ko, Tsai, Wang, Wu, Lin, Chen, Chen, Lin. Suppressive Regulation of KSHV RTA with O-GlcNAcylation Journal of Biomedical Science 2012;19.",
+    doi: "10.1186/1423-0127-19-12",
+  },
+  {
+    id: "komazin-meredith-2008",
+    patterns: ["Komazin-Meredith et al. 2008", "Komazin-Meredith 2008"],
+    full: "Komazin-Meredith, Santos, Filman, Hogle, Verdine, Coen. The Positively Charged Surface of Herpes Simplex Virus UL42 Mediates DNA Binding Journal of Biological Chemistry 2008;283:6154-6161.",
+    doi: "10.1074/jbc.m708691200",
+  },
+  {
+    id: "kouzarides-1991",
+    patterns: ["Kouzarides et al. 1991", "Kouzarides 1991", "Kouzarides, Packham, Cook & Farrell 1991"],
+    full: "Kouzarides T, Packham G, Cook A, Farrell PJ. The BZLF1 protein of EBV has a coiled coil dimerisation domain without a heptad leucine repeat but with homology to the C/EBP leucine zipper. Oncogene 1991;6:195–204.",
+    doi: "https://pubmed.ncbi.nlm.nih.gov/1847997/",
+  },
+  {
+    id: "kremmer-1999",
+    patterns: ["Kremmer et al. 1999", "Kremmer 1999"],
+    full: "Kremmer, Sommer, Holzer, Galetsky, Molochkov, Gurtsevitch, Winkelmann, Lisner, Niedobitek, Gr√§sser. Kaposi's sarcoma-associated herpesvirus (human herpesvirus-8) ORF54 encodes a functional dUTPase expressed in the lytic replication cycle. Journal of General Virology 1999;80:1305-1310.",
+    doi: "10.1099/0022-1317-80-5-1305",
+  },
+  {
+    id: "krummenacher-2005",
+    patterns: ["Krummenacher et al. 2005", "Krummenacher 2005"],
+    full: "Krummenacher, Supekar, Whitbeck, Lazear, Connolly, Eisenberg, Cohen, Wiley, Carfí. Structure of unliganded HSV gD reveals a mechanism for receptor‐mediated activation of virus entry The EMBO Journal 2005;24:4144-4153.",
+    doi: "10.1038/sj.emboj.7600875",
+  },
+  {
+    id: "krusong-2005",
+    patterns: ["Krusong, Carpenter, Bellamy, Savva & Baldwin 2006", "Krusong et al. 2006", "Krusong 2006"],
+    full: "Krusong, Carpenter, Bellmy, Savva, Baldwin. A comparative study of uracil DNA glycosylases from human and herpes simplex virus type 1 Worldwide Protein Data Bank 2005.",
+    doi: "10.2210/pdb2c53/pdb",
+  },
+  {
+    id: "kumar-2009",
+    patterns: ["Kumar et al. 2009", "Kumar 2009"],
+    full: "Kumar, Vahedi-Faridi, Saenger, Merino, López de Castro, Uchanska-Ziegler, Ziegler. Structural Basis for T Cell Alloreactivity among Three HLA-B14 and HLA-B27 Antigens Journal of Biological Chemistry 2009;284:29784-29797.",
+    doi: "10.1074/jbc.m109.038497",
+  },
+  {
+    id: "lang-2013",
+    patterns: ["Lang et al. 2013", "Lang 2013"],
+    full: "Lang, Bynoe, Karki, Tartell, Means. Kaposi’s Sarcoma-Associated Herpesvirus K3 and K5 Proteins Down Regulate Both DC-SIGN and DC-SIGNR PLoS ONE 2013;8:e58056.",
+    doi: "10.1371/journal.pone.0058056",
+  },
+  {
+    id: "larder-1987",
+    patterns: ["Larder, Kemp & Darby 1987", "Larder et al. 1987", "Larder 1987"],
+    full: "Larder, Kemp, Darby. Related functional domains in virus DNA polymerases. The EMBO Journal 1987;6:169-175.",
+    doi: "10.1002/j.1460-2075.1987.tb04735.x",
+  },
+  {
+    id: "leader-1988",
+    patterns: ["Leader et al. 1988", "Leader 1988"],
+    full: "Leader, Purves. The herpesvirus protein kinase: a new departure in protein phosphorylation? Trends Biochem Sci 1988;13:244-6.",
+    doi: "10.1016/0968-0004(88)90157-0",
+  },
+  {
+    id: "leang-2011",
+    patterns: ["Leang et al. 2011", "Leang 2011"],
+    full: "Leang, Wu, Hwang, Liang, Tong, Truong, Sun. The Anti-interferon Activity of Conserved Viral dUTPase ORF54 is Essential for an Effective MHV-68 Infection PLoS Pathogens 2011;7:e1002292.",
+    doi: "10.1371/journal.ppat.1002292",
+  },
+  {
+    id: "lee-2007",
+    patterns: ["Lee, Chen, Wang, Kimura, Takemoto, Lu & Chen 2007", "Lee et al. 2007, 2008", "Lee et al. 2007", "Lee 2007"],
+    full: "Lee, Chen, Wang, Kimura, Takemoto, Lu, Chen. Epstein-Barr Virus BGLF4 Kinase Induces Premature Chromosome Condensation through Activation of Condensin and Topoisomerase II Journal of Virology 2007;81:5166-5180.",
+    doi: "10.1128/jvi.00120-07",
+  },
+  {
+    id: "lee-2014",
+    patterns: ["Lee et al. 2014", "Lee 2014"],
+    full: "Lee, Doğanay, Chung, Toth, Brulois, Lee, Kanketayeva, Feng, Ha, Jung. Kaposi's Sarcoma-Associated Herpesvirus Viral Interferon Regulatory Factor 4 (vIRF4) Targets Expression of Cellular IRF4 and the Myc Gene To Facilitate Lytic Replication Journal of Virology 2014;88:2183-2194.",
+    doi: "10.1128/jvi.02106-13",
+  },
+  {
+    id: "lee-2008",
+    patterns: ["Lee, Huang, Lin, Chang, Chang, Takada & Chen 2008", "Lee et al. 2008", "Lee 2008"],
+    full: "Lee, Huang, Lin, Chang, Chang, Takada, Chen. Epstein-Barr Virus BGLF4 Kinase Induces Disassembly of the Nuclear Lamina To Facilitate Virion Production Journal of Virology 2008;82:11913-11926.",
+    doi: "10.1128/jvi.01100-08",
+  },
+  {
+    id: "lembo-2009",
+    patterns: ["Lembo & Brune 2009", "Lembo et al. 2009", "Lembo 2009"],
+    full: "Lembo, Brune. Tinkering with a viral ribonucleotide reductase Trends in Biochemical Sciences 2009;34:25-32.",
+    doi: "10.1016/j.tibs.2008.09.008",
+  },
+  {
+    id: "li-2002",
+    patterns: ["Li & Nicholas 2002", "Li et al. 2002", "Li 2002"],
+    full: "Li, Nicholas. Identification of Amino Acid Residues of gp130 Signal Transducer and gp80 α Receptor Subunit That Are Involved in Ligand Binding and Signaling by Human Herpesvirus 8-Encoded Interleukin-6 Journal of Virology 2002;76:5627-5636.",
+    doi: "10.1128/jvi.76.11.5627-5636.2002",
+  },
+  {
+    id: "liu-1993",
+    patterns: ["Liu & Roizman 1993", "Liu et al. 1993", "Liu 1993"],
+    full: "Liu, Roizman. Characterization of the protease and other products of amino-terminus-proximal cleavage of the herpes simplex virus 1 UL26 protein Journal of Virology 1993;67:1300-1309.",
+    doi: "10.1128/jvi.67.3.1300-1309.1993",
+  },
+  {
+    id: "liu-2019",
+    patterns: ["Liu et al. 2019", "Liu 2019"],
+    full: "Liu, Jih, Dai, Bi, Zhou. Cryo-EM structures of herpes simplex virus type 1 portal vertex and packaged genome Nature 2019;570:257-261.",
+    doi: "10.1038/s41586-019-1248-6",
+  },
+  {
+    id: "long-2021",
+    patterns: ["Long et al. 2021", "Long 2021"],
+    full: "Long, Yang, Zhang, Yang, Li, Wang, Li, Kuang. BRLF1 suppresses RNA Pol III-mediated RIG-I inflammasome activation in the early EBV lytic lifecycle The EMBO Reports 2021;22.",
+    doi: "10.15252/embr.202050714",
+  },
+  {
+    id: "luoto-2025",
+    patterns: ["Luoto, Caragliano, Schneider et al. 2025", "Luoto et al. 2025", "Luoto 2025"],
+    full: "Luoto, Caragliano, Schneider, Reimer, Brune. Kaposi’s sarcoma-associated herpesvirus ORF61 protein sequesters APOBEC3B in filamentous aggregates Journal of Virology 2025;99.",
+    doi: "10.1128/jvi.00789-25",
+  },
+  {
+    id: "lussignol-2013",
+    patterns: ["Lussignol et al. 2013", "Lussignol 2013"],
+    full: "Lussignol, Queval, Bernet-Camard, Cotte-Laffitte, Beau, Codogno, Esclatine. The Herpes Simplex Virus 1 Us11 Protein Inhibits Autophagy through Its Interaction with the Protein Kinase PKR Journal of Virology 2013;87:859-871.",
+    doi: "10.1128/jvi.01158-12",
+  },
+  {
+    id: "lyman-2006",
+    patterns: ["Lyman et al. 2006", "Lyman 2006"],
+    full: "Lyman, Randall, Calton, Banfield. Localization of ERK/MAP Kinase Is Regulated by the Alphaherpesvirus Tegument Protein Us2 Journal of Virology 2006;80:7159-7168.",
+    doi: "10.1128/jvi.00592-06",
+  },
+  {
+    id: "lymberopoulos-2007",
+    patterns: ["Lymberopoulos & Pearson 2007", "Lymberopoulos et al. 2007", "Lymberopoulos 2007"],
+    full: "Lymberopoulos, Pearson. Involvement of UL24 in herpes-simplex-virus-1-induced dispersal of nucleolin Virology 2007;363:397-409.",
+    doi: "10.1016/j.virol.2007.01.028",
+  },
+  {
+    id: "lyngaa-2010",
+    patterns: ["Lyngaa et al. 2010", "Lyngaa 2010"],
+    full: "Lyngaa, Nørregaard, Kristensen, Kubale, Rosenkilde, Kledal. Cell transformation mediated by the Epstein–Barr virus G protein-coupled receptor BILF1 is dependent on constitutive signaling Oncogene 2010;29:4388-4398.",
+    doi: "10.1038/onc.2010.173",
+  },
+  {
+    id: "maclean-1987",
+    patterns: ["MacLean et al. 1987", "MacLean 1987"],
+    full: "MacLean, Rixon, Marsden. The Products of Gene US11 of Herpes Simplex Virus Type 1 Are DNA-binding and Localize to the Nucleoli of Infected Cells Journal of General Virology 1987;68:1921-1937.",
+    doi: "10.1099/0022-1317-68-7-1921",
+  },
+  {
+    id: "maclean-1992",
+    patterns: ["MacLean et al. 1992", "MacLean 1992"],
+    full: "MacLean, Dolan, Jamieson, McGeoch. The myristylated virion proteins of herpes simplex virus type 1: investigation of their role in the virus life cycle Journal of General Virology 1992;73:539-547.",
+    doi: "10.1099/0022-1317-73-3-539",
+  },
+  {
+    id: "majerciak-2009",
+    patterns: ["Majerciak & Zheng 2009", "Majerciak et al. 2009", "Majerciak 2009"],
+    full: "Majerciak. Kaposi's sarcoma-associated herpesvirus ORF57 in viral RNA processing Frontiers in Bioscience 2009;Volume:1516.",
+    doi: "10.2741/3322",
+  },
+  {
+    id: "makhov-2004",
+    patterns: ["Makhov et al. 2004", "Makhov 2004"],
+    full: "Makhov, Subramanian, Holley-Guthrie, Kenney, Griffith. The Epstein-Barr Virus Polymerase Accessory Factor BMRF1 Adopts a Ring-shaped Structure as Visualized by Electron Microscopy Journal of Biological Chemistry 2004;279:40358-40361.",
+    doi: "10.1074/jbc.m408733200",
+  },
+  {
+    id: "manet-1993",
+    patterns: ["Manet et al. 1993", "Manet 1993"],
+    full: "Manet E, Allera C, Gruffat H, Mikaelian I, Rigolet A, Sergeant A. The acidic activation domain of the Epstein-Barr virus transcription factor R interacts in vitro with both TBP and TFIIB and is cell-specifically potentiated by a proline-rich region. Gene Expr. 1993;3:49–59.",
+    doi: "https://pubmed.ncbi.nlm.nih.gov/8389627/",
+  },
+  {
+    id: "mark-2004",
+    patterns: ["Mark et al. 2004", "Mark 2004"],
+    full: "Mark, Lee, Spiller, Proctor, Blackbourn, Villoutreix, Blom. The Kaposi's Sarcoma-associated Herpesvirus Complement Control Protein Mimics Human Molecular Mechanisms for Inhibition of the Complement System Journal of Biological Chemistry 2004;279:45093-45101.",
+    doi: "10.1074/jbc.m407558200",
+  },
+  {
+    id: "mccool-2026",
+    patterns: ["McCool et al. 2026", "McCool 2026"],
+    full: "McCool, Acreman, Powell, Picucci, Stieh, Chou, Huynh, Caruso, Park, O’Rear, Chen, Palanski. Structure and immunogenicity of an engineered soluble prefusion-stabilized EBV gB antigen Nature Communications 2026;17.",
+    doi: "10.1038/s41467-025-67969-x",
+  },
+  {
+    id: "mcdowell-2013",
+    patterns: ["McDowell, Purushothaman, Rossetto, Pari & Verma 2013", "McDowell et al. 2013", "McDowell 2013"],
+    full: "McDowell, Purushothaman, Rossetto, Pari, Verma. Phosphorylation of Kaposi's Sarcoma-Associated Herpesvirus Processivity Factor ORF59 by a Viral Kinase Modulates Its Ability To Associate with RTA and <i>ori</i> Lyt Journal of Virology 2013;87:8038-8052.",
+    doi: "10.1128/jvi.03460-12",
+  },
+  {
+    id: "mcgeoch-1990",
+    patterns: ["McGeoch et al. 1990", "McGeoch 1990"],
+    full: "McGeoch. Protein sequence comparisons show that the ‘pseudoproteases’ encoded by poxviruses and certain retroviruses belong to the deoxyuridine triphosphatase family Nucleic Acids Research 1990;18:4105-4110.",
+    doi: "10.1093/nar/18.14.4105",
+  },
+  {
+    id: "mcgeoch-1999",
+    patterns: ["McGeoch and Davison 1999", "McGeoch et al. 1999", "McGeoch 1999"],
+    full: "McGeoch, Davison. The descent of human herpesvirus 8. Semin Cancer Biol 1999;9:201-9.",
+    doi: "10.1006/scbi.1999.0093",
+  },
+  {
+    id: "mcgeoch-1991",
+    patterns: ["McGeoch et al. 1991", "McGeoch 1991"],
+    full: "McGeoch, Cunningham, McIntyre, Dolan. Comparative Sequence Analysis of the Long Repeat Regions and Adjoining Parts of the Long Unique Regions in the Genomes of Herpes Simplex Viruses Types 1 and 2 Journal of General Virology 1991;72:3057-3075.",
+    doi: "10.1099/0022-1317-72-12-3057",
+  },
+  {
+    id: "mclean-1990",
+    patterns: ["McLean et al. 1990", "McLean 1990"],
+    full: "McLean, Rixon, Langeland, Haarr, Marsden. Identification and Characterization of the Virion Protein Products of Herpes Simplex Virus Type 1 Gene UL47 Journal of General Virology 1990;71:2953-2960.",
+    doi: "10.1099/0022-1317-71-12-2953",
+  },
+  {
+    id: "mcnab-1998",
+    patterns: ["McNab et al. 1998", "McNab 1998"],
+    full: "McNab, Desai, Person, Roof, Thomsen, Newcomb, Brown, Homa. The product of the herpes simplex virus type 1 UL25 gene is required for encapsidation but not for cleavage of replicated viral DNA. J Virol 1998;72:1060-70.",
+    doi: "10.1128/JVI.72.2.1060-1070.1998",
+  },
+  {
+    id: "meckes-2008",
+    patterns: ["Meckes & Wills 2008", "Meckes et al. 2008", "Meckes 2008"],
+    full: "Meckes, Wills. Structural rearrangement within an enveloped virus upon binding to the host cell. J Virol 2008;82:10429-35.",
+    doi: "10.1128/JVI.01223-08",
+  },
+  {
+    id: "melancon-2005",
+    patterns: ["Melancon et al. 2005", "Melancon 2005"],
+    full: "Melancon, Luna, Foster, Kousoulas. Herpes Simplex Virus Type 1 gK Is Required for gB-Mediated Virus-Induced Cell Fusion, While neither gB and gK nor gB and UL20p Function Redundantly in Virion De-Envelopment Journal of Virology 2005;79:299-313.",
+    doi: "10.1128/jvi.79.1.299-313.2005",
+  },
+  {
+    id: "meng-2010",
+    patterns: ["Meng et al. 2010", "Meng 2010"],
+    full: "Meng, Hagemeier, Fingeroth, Gershburg, Pagano, Kenney. The Epstein-Barr Virus (EBV)-Encoded Protein Kinase, EBV-PK, but Not the Thymidine Kinase (EBV-TK), Is Required for Ganciclovir and Acyclovir Inhibition of Lytic Viral Production Journal of Virology 2010;84:4534-4542.",
+    doi: "10.1128/jvi.02487-09",
+  },
+  {
+    id: "messick-2019",
+    patterns: ["Messick et al. 2019", "Messick 2019"],
+    full: "Messick, Smith, Soldan, McDonnell, Deakyne, Malecka, Tolvinski, van den Heuvel, Gu, Cassel, Tran, Wassermann. Structure-based design of small-molecule inhibitors of EBNA1 DNA binding blocks Epstein-Barr virus latent infection and tumor growth Science Translational Medicine 2019;11.",
+    doi: "10.1126/scitranslmed.aau5612",
+  },
+  {
+    id: "messick-2020",
+    patterns: ["Messick et al. 2020", "Messick 2020"],
+    full: "Messick, Tolvinski, Zartler, Moberg, Frostell, Smith, Reitz, Lieberman. Biophysical Screens Identify Fragments That Bind to the Viral DNA-Binding Proteins EBNA1 and LANA Molecules 2020;25:1760.",
+    doi: "10.3390/molecules25071760",
+  },
+  {
+    id: "moore-1990",
+    patterns: ["Moore et al. 1990", "Moore 1990"],
+    full: "Moore, Vieira, Fiorentino, Trounstine, Khan, Mosmann. Homology of Cytokine Synthesis Inhibitory Factor (IL-10) to the Epstein-Barr Virus Gene BCRFI Science 1990;248:1230-1234.",
+    doi: "10.1126/science.2161559",
+  },
+  {
+    id: "morales-2007",
+    patterns: ["Morales et al. 2007", "Morales 2007"],
+    full: "Morales, Ramirez-Espain, Shaw, Martin-Malpartida, Yraola, Sánchez-Tilló, Farrera, Celada, Royo, Macias. NMR Structural Studies of the ItchWW3 Domain Reveal that Phosphorylation at T30 Inhibits the Interaction with PPxY-Containing Ligands Structure 2007;15:473-483.",
+    doi: "10.1016/j.str.2007.03.005",
+  },
+  {
+    id: "morgan-1984",
+    patterns: ["Morgan et al. 1984", "Morgan 1984"],
+    full: "Morgan, Smith, Barker, Epstein. A Structural Investigation of the Epstein--Barr (EB) Virus Membrane Antigen Glycoprotein, gp340 Journal of General Virology 1984;65:397-404.",
+    doi: "10.1099/0022-1317-65-2-397",
+  },
+  {
+    id: "morris-2012",
+    patterns: ["Morris et al. 2012", "Morris 2012"],
+    full: "Morris, Punjabi, Wells, Wittkopp, Vart, Lagunoff. The KSHV viral IL-6 homolog is sufficient to induce blood to lymphatic endothelial cell differentiation Virology 2012;428:112-120.",
+    doi: "10.1016/j.virol.2012.03.013",
+  },
+  {
+    id: "mullaney-1989",
+    patterns: ["Mullaney, Moss & McGeoch 1989", "Mullaney et al. 1989", "Mullaney 1989"],
+    full: "Mullaney, McL. Moss, McGeoch. Gene UL2 of Herpes Simplex Virus Type 1 Encodes a Uracil-DNA Glycosylase Journal of General Virology 1989;70:449-454.",
+    doi: "10.1099/0022-1317-70-2-449",
+  },
+  {
+    id: "murata-2023",
+    patterns: ["Murata et al. 2023", "Murata 2023"],
+    full: "Murata. Tegument proteins of Epstein-Barr virus: Diverse functions, complex networks, and oncogenesis Tumour Virus Research 2023;15:200260.",
+    doi: "10.1016/j.tvr.2023.200260",
+  },
+  {
+    id: "murata-2009",
+    patterns: ["Murata et al. 2009", "Murata 2009"],
+    full: "Murata, Isomura, Yamashita, Toyama, Sato, Nakayama, Kudoh, Iwahori, Kanda, Tsurumi. Efficient production of infectious viruses requires enzymatic activity of Epstein-Barr virus protein kinase Virology 2009;389:75-81.",
+    doi: "10.1016/j.virol.2009.04.007",
+  },
+  {
+    id: "neipel-1997",
+    patterns: ["Neipel, Albrecht & Fleckenstein 1997", "Neipel et al. 1997", "Neipel 1997"],
+    full: "Neipel, Albrecht, Fleckenstein. Cell-homologous genes in the Kaposi's sarcoma-associated rhadinovirus human herpesvirus 8: determinants of its pathogenicity? Journal of Virology 1997;71:4187-4192.",
+    doi: "10.1128/jvi.71.6.4187-4192.1997",
+  },
+  {
+    id: "neuhierl-2006",
+    patterns: ["Neuhierl & Delecluse 2006", "Neuhierl et al. 2006", "Neuhierl 2006"],
+    full: "Neuhierl, Delecluse. The Epstein-Barr Virus BMRF1 Gene Is Essential for Lytic Virus Replication Journal of Virology 2006;80:5078-5081.",
+    doi: "10.1128/jvi.80.10.5078-5081.2006",
+  },
+  {
+    id: "newcomb-2001",
+    patterns: ["Newcomb et al. 2001", "Newcomb 2001"],
+    full: "Newcomb, Juhas, Thomsen, Homa, Burch, Weller, Brown. The UL6 Gene Product Forms the Portal for Entry of DNA into the Herpes Simplex Virus Capsid Journal of Virology 2001;75:10923-10932.",
+    doi: "10.1128/jvi.75.22.10923-10932.2001",
+  },
+  {
+    id: "newcomb-2006",
+    patterns: ["Newcomb, Homa & Brown 2006", "Newcomb et al. 2006", "Newcomb 2006"],
+    full: "Newcomb, Homa, Brown. Herpes Simplex Virus Capsid Structure: DNA Packaging Protein UL25 Is Located on the External Surface of the Capsid near the Vertices Journal of Virology 2006;80:6286-6294.",
+    doi: "10.1128/jvi.02648-05",
+  },
+  {
+    id: "ng-1998",
+    patterns: ["Ng, Ogle & Roizman 1998", "Ng et al. 1998", "Ng 1998"],
+    full: "Ng, Ogle, Roizman. UL13 Protein Kinase of Herpes Simplex Virus 1 Complexes with Glycoprotein E and Mediates the Phosphorylation of the Viral Fc Receptor: Glycoproteins E and I Virology 1998;241:37-48.",
+    doi: "10.1006/viro.1997.8963",
+  },
+  {
+    id: "nicholson-1994",
+    patterns: ["Nicholson et al. 1994", "Nicholson 1994"],
+    full: "Nicholson, Addison, Cross, Kennard, Preston, Rixon. Localization of the Herpes Simplex Virus Type 1 Major Capsid Protein VP5 to the Cell Nucleus Requires the Abundant Scaffolding Protein VP22a Journal of General Virology 1994;75:1091-1099.",
+    doi: "10.1099/0022-1317-75-5-1091",
+  },
+  {
+    id: "nijmeijer-2010",
+    patterns: ["Nijmeijer et al. 2010", "Nijmeijer 2010"],
+    full: "Nijmeijer, Leurs, Smit, Vischer. The Epstein-Barr Virus-encoded G Protein-coupled Receptor BILF1 Hetero-oligomerizes with Human CXCR4, Scavenges Gαi Proteins, and Constitutively Impairs CXCR4 Functioning Journal of Biological Chemistry 2010;285:29632-29641.",
+    doi: "10.1074/jbc.m110.115618",
+  },
+  {
+    id: "ogasawara-2001",
+    patterns: ["Ogasawara et al. 2001", "Ogasawara 2001"],
+    full: "Ogasawara, Suzutani, Yoshida, Azuma. Role of the UL25 Gene Product in Packaging DNA into the Herpes Simplex Virus Capsid: Location of UL25 Product in the Capsid and Demonstration that It Binds DNA Journal of Virology 2001;75:1427-1436.",
+    doi: "10.1128/jvi.75.3.1427-1436.2001",
+  },
+  {
+    id: "ojala-1999",
+    patterns: ["Ojala et al. 1999", "Ojala 1999"],
+    full: "Ojala, Tiainen, Salven, Veikkola, Castaños-Vélez, Sarid, Biberfeld, Mäkelä. Kaposi's sarcoma-associated herpesvirus-encoded v-cyclin triggers apoptosis in cells with high levels of cyclin-dependent kinase 6. Cancer Res 1999;59:4984-9.",
+    doi: "https://pubmed.ncbi.nlm.nih.gov/10519412/",
+  },
+  {
+    id: "ojala-2000",
+    patterns: ["Ojala et al. 2000", "Ojala 2000"],
+    full: "Ojala, Yamamoto, Castaños-Vélez, Biberfeld, Korsmeyer, Mäkelä. The apoptotic v-cyclin–CDK6 complex phosphorylates and inactivates Bcl-2 Nature Cell Biology 2000;2:819-825.",
+    doi: "10.1038/35041064",
+  },
+  {
+    id: "okoye-2006",
+    patterns: ["Okoye et al. 2006", "Okoye 2006"],
+    full: "Okoye, Sexton, Huang, McCaffery, Desai. Functional Analysis of the Triplex Proteins (VP19C and VP23) of Herpes Simplex Virus Type 1 Journal of Virology 2006;80:929-940.",
+    doi: "10.1128/jvi.80.2.929-940.2006",
+  },
+  {
+    id: "orbaum-harel-2024",
+    patterns: ["Orbaum-Harel & Sarid 2024", "Orbaum-Harel et al. 2024", "Orbaum-Harel 2024"],
+    full: "Orbaum-Harel, Sarid. Comparative Review of the Conserved UL24 Protein Family in Herpesviruses International Journal of Molecular Sciences 2024;25:11268.",
+    doi: "10.3390/ijms252011268",
+  },
+  {
+    id: "overton-1992",
+    patterns: ["Overton, McMillan, Klavinskis, Hope, Ritchie & Wong-kai-in 1992", "Overton et al. 1992", "Overton 1992"],
+    full: "Overton, McMillan, Klavinskis, Hope, Ritchie, Wong-Kai-In. Herpes simplex virus type 1 gene UL13 encodes a phosphoprotein that is a component of the virion Virology 1992;190:184-192.",
+    doi: "10.1016/0042-6822(92)91204-8",
+  },
+  {
+    id: "ozgur-2011",
+    patterns: ["Ozgur, Damania & Griffith 2011", "Ozgur et al. 2011", "Ozgur 2011/2014", "Ozgur 2011"],
+    full: "Ozgur, Damania, Griffith. The Kaposi’s sarcoma-associated herpesvirus ORF6 DNA binding protein forms long DNA-free helical protein filaments Journal of Structural Biology 2011;174:37-43.",
+    doi: "10.1016/j.jsb.2010.10.015",
+  },
+  {
+    id: "padgett-2004",
+    patterns: ["Padgett et al. 2004", "Padgett 2004"],
+    full: "Padgett, Hotchkiss, Pyter, Nelson, Yang, Yeh, Litsky, Williams, Glaser. Epstein–Barr virus‐encoded dUTPase modulates immune function and induces sickness behavior in mice Journal of Medical Virology 2004;74:442-448.",
+    doi: "10.1002/jmv.20196",
+  },
+  {
+    id: "paladino-2014",
+    patterns: ["Paladino et al. 2014", "Paladino 2014"],
+    full: "Paladino, Marcon, Greenblatt, Frappier. Identification of Herpesvirus Proteins That Contribute to G <sub>1</sub> /S Arrest Journal of Virology 2014;88:4480-4492.",
+    doi: "10.1128/jvi.00059-14",
+  },
+  {
+    id: "pasdeloup-2009",
+    patterns: ["Pasdeloup et al. 2009", "Pasdeloup 2009"],
+    full: "Pasdeloup, Blondel, Isidro, Rixon. Herpesvirus capsid association with the nuclear pore complex and viral DNA release involve the nucleoporin CAN/Nup214 and the capsid protein pUL25. J Virol 2009;83:6610-23.",
+    doi: "10.1128/JVI.02655-08",
+  },
+  {
+    id: "paulsen-2005",
+    patterns: ["Paulsen et al. 2005", "Paulsen 2005"],
+    full: "Paulsen, Rosenkilde, Eugen-Olsen, Kledal. Epstein-Barr Virus-Encoded BILF1 Is a Constitutively Active G Protein-Coupled Receptor Journal of Virology 2005;79:536-546.",
+    doi: "10.1128/jvi.79.1.536-546.2005",
+  },
+  {
+    id: "peng-2007",
+    patterns: ["Peng et al. 2007", "Peng 2007"],
+    full: "Peng, Zhao, Chen, Chou, Lai, Lin, Hsu, Kieff. Hsp72 up-regulates Epstein-Barr virus EBNALP coactivation with EBNA2 Blood 2007;109:5447-5454.",
+    doi: "10.1182/blood-2006-08-040634",
+  },
+  {
+    id: "perry-1988",
+    patterns: ["Perry & McGeoch 1988", "Perry et al. 1988", "Perry 1988"],
+    full: "Perry, McGeoch. The DNA Sequences of the Long Repeat Region and Adjoining Parts of the Long Unique Region in the Genome of Herpes Simplex Virus Type 1 Journal of General Virology 1988;69:2831-2846.",
+    doi: "10.1099/0022-1317-69-11-2831",
+  },
+  {
+    id: "perry-1986",
+    patterns: ["Perry et al. 1986", "Perry 1986"],
+    full: "Perry, Rixon, Everett, Frame, McGeoch. Characterization of the IE110 Gene of Herpes Simplex Virus Type 1 Journal of General Virology 1986;67:2365-2380.",
+    doi: "10.1099/0022-1317-67-11-2365",
+  },
+  {
+    id: "petti-1988",
+    patterns: ["Petti, Sample & Kieff 1988", "Petti et al. 1988", "Petti 1988"],
+    full: "Petti, Sample, Wang, Kieff. A fifth Epstein-Barr virus nuclear protein (EBNA3C) is expressed in latently infected growth-transformed lymphocytes Journal of Virology 1988;62:1330-1338.",
+    doi: "10.1128/jvi.62.4.1330-1338.1988",
+  },
+  {
+    id: "petti-1990",
+    patterns: ["Petti, Sample & Kieff 1990", "Petti et al. 1990", "Petti 1990"],
+    full: "Petti, Sample, Kieff. Subnuclear localization and phosphorylation of Epstein-Barr virus latent infection nuclear proteins Virology 1990;176:563-574.",
+    doi: "10.1016/0042-6822(90)90027-o",
+  },
+  {
+    id: "preston-1984",
+    patterns: ["Preston & Fisher 1984", "Preston et al. 1984", "Preston 1984"],
+    full: "Preston, Fisher. Identification of the herpes simplex virus type 1 gene encoding the dUTPase Virology 1984;138:58-68.",
+    doi: "10.1016/0042-6822(84)90147-8",
+  },
+  {
+    id: "preston-2008",
+    patterns: ["Preston et al. 2008", "Preston 2008"],
+    full: "Preston, Murray, Preston, McDougall, Stow. The UL25 Gene Product of Herpes Simplex Virus Type 1 Is Involved in Uncoating of the Viral Genome Journal of Virology 2008;82:6654-6666.",
+    doi: "10.1128/jvi.00257-08",
+  },
+  {
+    id: "purves-1991",
+    patterns: ["Purves et al. 1991", "Purves 1991"],
+    full: "Purves, Spector, Roizman. The herpes simplex virus 1 protein kinase encoded by the US3 gene mediates posttranslational modification of the phosphoprotein encoded by the UL34 gene Journal of Virology 1991;65:5757-5764.",
+    doi: "10.1128/jvi.65.11.5757-5764.1991",
+  },
+  {
+    id: "pyles-1994",
+    patterns: ["Pyles & Thompson 1994", "Pyles et al. 1994", "Pyles 1994"],
+    full: "Pyles, Thompson. Evidence that the herpes simplex virus type 1 uracil DNA glycosylase is required for efficient viral replication and latency in the murine nervous system Journal of Virology 1994;68:4963-4972.",
+    doi: "10.1128/jvi.68.8.4963-4972.1994",
+  },
+  {
+    id: "pyles-1992",
+    patterns: ["Pyles, Sawtell & Thompson 1992", "Pyles et al. 1992", "Pyles 1992"],
+    full: "Pyles, Sawtell, Thompson. Herpes simplex virus type 1 dUTPase mutants are attenuated for neurovirulence, neuroinvasiveness, and reactivation from latency Journal of Virology 1992;66:6706-6713.",
+    doi: "10.1128/jvi.66.11.6706-6713.1992",
+  },
+  {
+    id: "quinn-2016",
+    patterns: ["Quinn et al. 2016", "Quinn 2016"],
+    full: "Quinn, Williams, White, Forrest, Zuo, Rowe. The Missing Link in Epstein-Barr Virus Immune Evasion: the BDLF3 Gene Induces Ubiquitination and Downregulation of Major Histocompatibility Complex Class I (MHC-I) and MHC-II Journal of Virology 2016;90:356-367.",
+    doi: "10.1128/jvi.02183-15",
+  },
+  {
+    id: "ragoczy-2001",
+    patterns: ["Ragoczy & Miller 2001", "Ragoczy et al. 2001", "Ragoczy 2001"],
+    full: "Ragoczy, Miller. Autostimulation of the Epstein-Barr Virus BRLF1 Promoter Is Mediated through Consensus Sp1 and Sp3 Binding Sites Journal of Virology 2001;75:5240-5251.",
+    doi: "10.1128/jvi.75.11.5240-5251.2001",
+  },
+  {
+    id: "rainbow-1997",
+    patterns: ["Rainbow et al. 1997", "Rainbow 1997"],
+    full: "Rainbow, Platt, Simpson, Sarid, Gao, Stoiber, Herrington, Moore, Schulz. The 222- to 234-kilodalton latent nuclear protein (LNA) of Kaposi's sarcoma-associated herpesvirus (human herpesvirus 8) is encoded by orf73 and is a component of the latency-associated nuclear antigen Journal of Virology 1997;71:5915-5921.",
+    doi: "10.1128/jvi.71.8.5915-5921.1997",
+  },
+  {
+    id: "ramaswamy-1992",
+    patterns: ["Ramaswamy & Holland 1992", "Ramaswamy et al. 1992", "Ramaswamy 1992"],
+    full: "Ramaswamy, Cholland. In vitro characterization of the HSV-1 UL53 gene product Virology 1992;186:579-587.",
+    doi: "10.1016/0042-6822(92)90024-j",
+  },
+  {
+    id: "rawlins-1985",
+    patterns: ["Rawlins, Milman, Hayward & Hayward 1985", "Rawlins et al. 1985", "Rawlins 1985"],
+    full: "Rawlins, Milman, Hayward, Hayward. Sequence-specific DNA binding of the Epstein-Barr virus nuclear antigen (EBNA-1) to clustered sites in the plasmid maintenance region Cell 1985;42:859-868.",
+    doi: "10.1016/0092-8674(85)90282-x",
+  },
+  {
+    id: "reiling-2000",
+    patterns: ["Reiling et al. 2000", "Reiling 2000"],
+    full: "Reiling, Pray, Craik, Stroud. Functional consequences of the Kaposi's sarcoma-associated herpesvirus protease structure: regulation of activity and dimerization by conserved structural elements. Biochemistry 2000;39:12796-803.",
+    doi: "10.1021/bi001019h",
+  },
+  {
+    id: "ren-2012",
+    patterns: ["Ren, Bell, Zenner, Lau & Crump 2012", "Ren et al. 2012", "Ren 2012"],
+    full: "Ren, Bell, Zenner, Lau, Crump. Glycoprotein M is important for the efficient incorporation of glycoprotein H–L into herpes simplex virus type 1 particles Journal of General Virology 2012;93:319-329.",
+    doi: "10.1099/vir.0.035444-0",
+  },
+  {
+    id: "rezaee-2006",
+    patterns: ["Rezaee, Cunningham, Davison & Blackbourn 2006", "Rezaee et al. 2006", "Rezaee 2006"],
+    full: "Rezaee, Cunningham, Davison, Blackbourn. Kaposi's sarcoma-associated herpesvirus immune modulation: an overview Journal of General Virology 2006;87:1781-1804.",
+    doi: "10.1099/vir.0.81919-0",
+  },
+  {
+    id: "richards-2017",
+    patterns: ["Richards et al. 2017", "Richards 2017"],
+    full: "Richards, Sollars, Pitts, Stults, Heldwein, Pickard, Smith. The pUL37 tegument protein guides alpha-herpesvirus retrograde axonal transport to promote neuroinvasion PLOS Pathogens 2017;13:e1006741.",
+    doi: "10.1371/journal.ppat.1006741",
+  },
+  {
+    id: "rixon-1984",
+    patterns: ["Rixon & McGeoch 1984", "Rixon et al. 1984", "Rixon 1984"],
+    full: "Rixon, McGeoch. A 3′ co-terminal family of mRNAs from the herpes simplex virus type 1 short region: two overlapping reading frames encode unrelated polypeptides one of which has a highly reiterated amino acid sequence Nucleic Acids Research 1984;12:2473-2487.",
+    doi: "10.1093/nar/12.5.2473",
+  },
+  {
+    id: "rixon-1996",
+    patterns: ["Rixon et al. 1996", "Rixon 1996"],
+    full: "Rixon, Addison, McGregor, Macnab, Nicholson, Preston, Tatman. Multiple Interactions Control the Intracellular Localization of the Herpes Simplex Virus Type 1 Capsid Proteins Journal of General Virology 1996;77:2251-2260.",
+    doi: "10.1099/0022-1317-77-9-2251",
+  },
+  {
+    id: "rowe-2007",
+    patterns: ["Rowe et al. 2007", "Rowe 2007"],
+    full: "Rowe, Glaunsinger, van Leeuwen, Zuo, Sweetman, Ganem, Middeldorp, Wiertz, Ressing. Host shutoff during productive Epstein–Barr virus infection is mediated by BGLF5 and may contribute to immune evasion Proceedings of the National Academy of Sciences 2007;104:3366-3371.",
+    doi: "10.1073/pnas.0611128104",
+  },
+  {
+    id: "rozen-2008",
+    patterns: ["Rozen et al. 2008", "Rozen 2008"],
+    full: "Rozen, Sathish, Li, Yuan. Virion-wide protein interactions of Kaposi's sarcoma-associated herpesvirus. J Virol 2008;82:4742-50.",
+    doi: "10.1128/JVI.02745-07",
+  },
+  {
+    id: "rux-2002",
+    patterns: ["Rux et al. 2002", "Rux 2002"],
+    full: "Rux, Lou, Lambris, Friedman, Eisenberg, Cohen. Kinetic Analysis of Glycoprotein C of Herpes Simplex Virus Types 1 and 2 Binding to Heparin, Heparan Sulfate, and Complement Component C3b Virology 2002;294:324-332.",
+    doi: "10.1006/viro.2001.1326",
+  },
+  {
+    id: "ryckman-2004",
+    patterns: ["Ryckman & Roller 2004", "Ryckman et al. 2004", "Ryckman 2004"],
+    full: "Ryckman, Roller. Herpes Simplex Virus Type 1 Primary Envelopment: UL34 Protein Modification and the US3-UL34 Catalytic Relationship Journal of Virology 2004;78:399-412.",
+    doi: "10.1128/jvi.78.1.399-412.2004",
+  },
+  {
+    id: "sakakibara-2011",
+    patterns: ["Sakakibara & Tosato 2011", "Sakakibara et al. 2011", "Sakakibara 2011"],
+    full: "Sakakibara, Tosato. Viral Interleukin-6: Role in Kaposi's Sarcoma-Associated Herpesvirus–Associated Malignancies Journal of Interferon &amp; Cytokine Research 2011;31:791-801.",
+    doi: "10.1089/jir.2011.0043",
+  },
+  {
+    id: "salahuddin-2019",
+    patterns: ["Salahuddin et al. 2019", "Salahuddin 2019"],
+    full: "Salahuddin, Fath, Biel, Ray, Moss, Patel, Patel, Hilding, Varn, Ross, Cramblet, Lowrey. Epstein-Barr Virus Latent Membrane Protein-1 Induces the Expression of SUMO-1 and SUMO-2/3 in LMP1-positive Lymphomas and Cells Scientific Reports 2019;9.",
+    doi: "10.1038/s41598-018-36312-4",
+  },
+  {
+    id: "sanchez-2005",
+    patterns: ["Sanchez et al. 2005", "Sanchez 2005"],
+    full: "Sanchez, Gumperz, Ganem. Regulation of CD1d expression and function by a herpesvirus infection Journal of Clinical Investigation 2005;115:1369-1378.",
+    doi: "10.1172/jci200524041",
+  },
+  {
+    id: "sandri-goldin-2008",
+    patterns: ["Sandri-Goldin et al. 2008", "Sandri-Goldin 2008"],
+    full: "Sandri-Goldin. The many roles of the regulatory protein ICP27 during herpes simplex virus infection Frontiers in Bioscience 2008;Volume:5241.",
+    doi: "10.2741/3078",
+  },
+  {
+    id: "sathiyamoorthy-2017",
+    patterns: ["Sathiyamoorthy et al. 2017", "Sathiyamoorthy 2017"],
+    full: "Sathiyamoorthy, Jiang, Möhl, Chen, Zhou, Longnecker, Jardetzky. Inhibition of EBV-mediated membrane fusion by anti-gHgL antibodies Proceedings of the National Academy of Sciences 2017;114.",
+    doi: "10.1073/pnas.1704661114",
+  },
+  {
+    id: "sathiyamoorthy-2016",
+    patterns: ["Sathiyamoorthy et al. 2016", "Sathiyamoorthy 2016"],
+    full: "Sathiyamoorthy, Hu, Möhl, Chen, Longnecker, Jardetzky. Structural basis for Epstein–Barr virus host cell tropism mediated by gp42 and gHgL entry glycoproteins Nature Communications 2016;7.",
+    doi: "10.1038/ncomms13557",
+  },
+  {
+    id: "schepers-1993",
+    patterns: ["Schepers, Pich & Hammerschmidt 1993", "Schepers et al. 1993", "Schepers 1993"],
+    full: "Schepers, Pich, Hammerschmidt. A transcription factor with homology to the AP‐1 family links RNA transcription and DNA replication in the lytic cycle of Epstein‐Barr virus. The EMBO Journal 1993;12:3921-3929.",
+    doi: "10.1002/j.1460-2075.1993.tb06070.x",
+  },
+  {
+    id: "schmitz-1995",
+    patterns: ["Schmitz et al. 1995", "Schmitz 1995"],
+    full: "Schmitz, Albright, Kinchington, Jenkins. The UL37 Protein of Herpes Simplex Virus Type 1 Is Associated with the Tegument of Purified Virions Virology 1995;206:1055-1065.",
+    doi: "10.1006/viro.1995.1028",
+  },
+  {
+    id: "serrano-solis-2019",
+    patterns: ["Serrano-Solis et al. 2019", "Serrano-Solis 2019"],
+    full: "Serrano-Solis, Carlos, Maracaja-Coutinho, de. Prediction of MicroRNAs in the Epstein-Barr Virus Reveals Potential Targets for the Viral Self-Regulation. Indian J Microbiol 2019;59:73-80.",
+    doi: "10.1007/s12088-018-0775-4",
+  },
+  {
+    id: "seto-2005",
+    patterns: ["Seto et al. 2005", "Seto 2005"],
+    full: "Seto, Yang, Middeldorp, Sheen, Chen, Fukayama, Eizuru, Ooka, Takada. Epstein-Barr virus (EBV)-encodedBARF1 gene is expressed in nasopharyngeal carcinoma and EBV-associated gastric carcinoma tissues in the absence of lytic gene expression Journal of Medical Virology 2005;76:82-88.",
+    doi: "10.1002/jmv.20327",
+  },
+  {
+    id: "shah-1992",
+    patterns: ["Shah, Ambinder, Hayward & Hayward 1992", "Shah et al. 1992", "Shah 1992"],
+    full: "Shah, Ambinder, Hayward, Hayward. Binding of EBNA-1 to DNA creates a protease-resistant domain that encompasses the DNA recognition and dimerization functions Journal of Virology 1992;66:3355-3362.",
+    doi: "10.1128/jvi.66.6.3355-3362.1992",
+  },
+  {
+    id: "shanmugam-2021",
+    patterns: ["Shanmugam, Baker, Sanz-Hernandez et al. 2021", "Shanmugam et al. 2021", "Shanmugam 2021"],
+    full: "Shanmugam, Baker, Sanz-Hernandez, Sierecki, Gambin, Steain, Pham, Sunde. Herpes simplex virus encoded ICP6 protein forms functional amyloid assemblies with necroptosis-associated host proteins Biophysical Chemistry 2021;269:106524.",
+    doi: "10.1016/j.bpc.2020.106524",
+  },
+  {
+    id: "simpson-2011",
+    patterns: ["Simpson et al. 2011", "Simpson 2011"],
+    full: "Simpson, Mohammed, Salim, Tranter, Rickinson, Stauss, Moss, Steven, Willcox. Structural and energetic evidence for highly peptide-specific tumor antigen targeting via allo-MHC restriction Proceedings of the National Academy of Sciences 2011;108:21176-21181.",
+    doi: "10.1073/pnas.1108422109",
+  },
+  {
+    id: "sivachandran-2008",
+    patterns: ["Sivachandran, Sarkari & Frappier 2008", "Sivachandran et al. 2008", "Sivachandran 2008"],
+    full: "Sivachandran, Sarkari, Frappier. Epstein-Barr Nuclear Antigen 1 Contributes to Nasopharyngeal Carcinoma through Disruption of PML Nuclear Bodies PLoS Pathogens 2008;4:e1000170.",
+    doi: "10.1371/journal.ppat.1000170",
+  },
+  {
+    id: "smith-1989",
+    patterns: ["Smith & Smith 1989", "Smith et al. 1989", "Smith 1989"],
+    full: "Smith, Smith. Identification of new protein kinase-related genes in three herpesviruses, herpes simplex virus, varicella-zoster virus, and Epstein-Barr virus Journal of Virology 1989;63:450-455.",
+    doi: "10.1128/jvi.63.1.450-455.1989",
+  },
+  {
+    id: "snijder-2018",
+    patterns: ["Snijder et al. 2018", "Snijder 2018"],
+    full: "Snijder, Ortego, Weidle, Stuart, Gray, McElrath, Pancera, Veesler, McGuire. An Antibody Targeting the Fusion Machinery Neutralizes Dual-Tropic Infection and Defines a Site of Vulnerability on Epstein-Barr Virus Immunity 2018;48:799-811.e9.",
+    doi: "10.1016/j.immuni.2018.03.026",
+  },
+  {
+    id: "soh-2024",
+    patterns: ["Kaufer & Bosse 2024", "Soh et al. 2024", "Soh 2024"],
+    full: "Soh, Ognibene, Sanders, Schäper, Kaufer, Bosse. A proteome-wide structural systems approach reveals insights into protein families of all human herpesviruses Nature Communications 2024;15.",
+    doi: "10.1038/s41467-024-54668-2",
+  },
+  {
+    id: "sommer-1996",
+    patterns: ["Sommer et al. 1996", "Sommer 1996"],
+    full: "Sommer, Kremmer, Bier, Konig, Zalud, Zeppezauer, Jones, Mueller-Lantzsch, Grasser. Cloning and expression of the Epstein--Barr virus-encoded dUTPase: patients with acute, reactivated or chronic virus infection develop antibodies against the enzyme Journal of General Virology 1996;77:2795-2805.",
+    doi: "10.1099/0022-1317-77-11-2795",
+  },
+  {
+    id: "song-2008",
+    patterns: ["Song et al. 2008", "Song 2008"],
+    full: "Song, Izumi, Shinners, Gewurz, Kieff. IRF7 activation by Epstein–Barr virus latent membrane protein 1 requires localization at activation sites and TRAF6, but not TRAF2 or TRAF3 Proceedings of the National Academy of Sciences 2008;105:18448-18453.",
+    doi: "10.1073/pnas.0809933105",
+  },
+  {
+    id: "spires-2023",
+    patterns: ["Spires et al. 2023", "Spires 2023"],
+    full: "Spires, Wind, Papp, Toth. KSHV RTA utilizes the host E3 ubiquitin ligase complex RNF20/40 to drive lytic reactivation Journal of Virology 2023;97.",
+    doi: "10.1128/jvi.01389-23",
+  },
+  {
+    id: "stow-1998",
+    patterns: ["Stow et al. 1998", "Stow 1998"],
+    full: "Stow, Brown, Cross, Abbotts. Identification of Residues within the Herpes Simplex Virus Type 1 Origin-Binding Protein That Contribute to Sequence-Specific DNA Binding Virology 1998;240:183-192.",
+    doi: "10.1006/viro.1997.8910",
+  },
+  {
+    id: "summers-1996",
+    patterns: ["Summers, Barwell, Pfuetzner, Edwards & Frappier 1996", "Summers et al. 1996", "Summers 1996"],
+    full: "Summers, Barwell, Pfuetzner, Edwards, Frappier. Cooperative assembly of EBNA1 on the Epstein-Barr virus latent origin of replication Journal of Virology 1996;70:1228-1231.",
+    doi: "10.1128/jvi.70.2.1228-1231.1996",
+  },
+  {
+    id: "sun-2025",
+    patterns: ["Sun et al. 2025", "Sun 2025"],
+    full: "Sun, Fang, Bu, Zhong, Xie, Zhao, Sui, Liu, Zeng. Structural basis of Epstein-Barr virus gp350 receptor recognition and neutralization Cell Reports 2025;44:115168.",
+    doi: "10.1016/j.celrep.2024.115168",
+  },
+  {
+    id: "szpakowska-2016",
+    patterns: ["Szpakowska et al. 2016", "Szpakowska 2016"],
+    full: "Szpakowska, Dupuis, Baragli, Counson, Hanson, Piette, Chevigné. Human herpesvirus 8-encoded chemokine vCCL2/vMIP-II is an agonist of the atypical chemokine receptor ACKR3/CXCR7 Biochemical Pharmacology 2016;114:14-21.",
+    doi: "10.1016/j.bcp.2016.05.012",
+  },
+  {
+    id: "tanaka-2002",
+    patterns: ["Tanaka et al. 2002", "Tanaka 2002"],
+    full: "Tanaka, Yokoyama, Igarashi, Matsuda, Kato, Kanamori, Hirai, Kawaguchi, Yamanashi. Conserved Region CR2 of Epstein-Barr Virus Nuclear Antigen Leader Protein Is a Multifunctional Domain That Mediates Self-Association as well as Nuclear Localization and Nuclear Matrix Association Journal of Virology 2002;76:1025-1032.",
+    doi: "10.1128/jvi.76.3.1025-1032.2002",
+  },
+  {
+    id: "tenney-1993",
+    patterns: ["Tenney et al. 1993", "Tenney 1993"],
+    full: "Tenney, Hurlburt, Bifano, Stevens, Micheletti, Hamatake, Cordingley. Deletions of the carboxy terminus of herpes simplex virus type 1 UL42 define a conserved amino-terminal functional domain Journal of Virology 1993;67:1959-1966.",
+    doi: "10.1128/jvi.67.4.1959-1966.1993",
+  },
+  {
+    id: "terrell-2014",
+    patterns: ["Terrell, Pesola & Coen 2014", "Terrell et al. 2014", "Terrell 2014"],
+    full: "Terrell, Pesola, Coen. Roles of conserved residues within the pre-NH2-terminal domain of herpes simplex virus 1 DNA polymerase in replication and latency in mice Journal of General Virology 2014;95:940-947.",
+    doi: "10.1099/vir.0.061903-0",
+  },
+  {
+    id: "thomas-2008",
+    patterns: ["Thomas et al. 2008", "Thomas 2008"],
+    full: "Thomas, Boname, Field, Nejentsev, Salio, Cerundolo, Wills, Lehner. Down-regulation of NKG2D and NKp80 ligands by Kaposi's sarcoma-associated herpesvirus K5 protects against NK cell cytotoxicity Proceedings of the National Academy of Sciences 2008;105:1656-1661.",
+    doi: "10.1073/pnas.0707883105",
+  },
+  {
+    id: "thomsen-2003",
+    patterns: ["Thomsen et al. 2003", "Thomsen 2003"],
+    full: "Thomsen, Oien, Hopkins, Knechtel, Brideau, Wathen, Homa. Amino Acid Changes within Conserved Region III of the Herpes Simplex Virus and Human Cytomegalovirus DNA Polymerases Confer Resistance to 4-Oxo-Dihydroquinolines, a Novel Class of Herpesvirus Antiviral Agents Journal of Virology 2003;77:1868-1876.",
+    doi: "10.1128/jvi.77.3.1868-1876.2003",
+  },
+  {
+    id: "tomishima-2001",
+    patterns: ["Tomishima & Enquist 2001", "Tomishima et al. 2001", "Tomishima 2001"],
+    full: "Tomishima, Enquist. A conserved alpha-herpesvirus protein necessary for axonal localization of viral membrane proteins. J Cell Biol 2001;154:741-52.",
+    doi: "10.1083/jcb.200011146",
+  },
+  {
+    id: "tomlinson-2004",
+    patterns: ["Tomlinson & Damania 2004", "Tomlinson et al. 2004", "Tomlinson 2004"],
+    full: "Tomlinson, Damania. The K1 Protein of Kaposi's Sarcoma-Associated Herpesvirus Activates the Akt Signaling Pathway Journal of Virology 2004;78:1918-1927.",
+    doi: "10.1128/jvi.78.4.1918-1927.2004",
+  },
+  {
+    id: "trego-2005",
+    patterns: ["Trego, Zhu & Parris 2005", "Trego et al. 2005", "Trego 2005"],
+    full: "Trego. The herpes simplex virus type 1 DNA polymerase processivity factor, UL42, does not alter the catalytic activity of the UL9 origin-binding protein but facilitates its loading onto DNA Nucleic Acids Research 2005;33:536-545.",
+    doi: "10.1093/nar/gki196",
+  },
+  {
+    id: "trus-2007",
+    patterns: ["Trus et al. 2007", "Trus 2007"],
+    full: "Trus, Newcomb, Cheng, Cardone, Marekov, Homa, Brown, Steven. Allosteric Signaling and a Nuclear Exit Strategy: Binding of UL25/UL17 Heterodimers to DNA-Filled HSV-1 Capsids Molecular Cell 2007;26:479-489.",
+    doi: "10.1016/j.molcel.2007.04.010",
+  },
+  {
+    id: "tunnicliffe-2011",
+    patterns: ["Tunnicliffe et al. 2011", "Tunnicliffe 2011"],
+    full: "Tunnicliffe, Hautbergue, Kalra, Jackson, Whitehouse, Wilson, Golovanov. Structural Basis for the Recognition of Cellular mRNA Export Factor REF by Herpes Viral Proteins HSV-1 ICP27 and HVS ORF57 PLoS Pathogens 2011;7:e1001244.",
+    doi: "10.1371/journal.ppat.1001244",
+  },
+  {
+    id: "visalli-2019",
+    patterns: ["Visalli, Schwartz, Patel & Visalli 2019", "Visalli et al. 2019", "Visalli 2019"],
+    full: "Visalli, Schwartz, Patel, Visalli. Identification of the Epstein Barr Virus portal Virology 2019;529:152-159.",
+    doi: "10.1016/j.virol.2019.01.003",
+  },
+  {
+    id: "wagner-2009",
+    patterns: ["Wagner & Smiley 2009", "Wagner et al. 2009", "Wagner 2009"],
+    full: "Wagner, Smiley. Herpes Simplex Virus Requires VP11/12 To Induce Phosphorylation of the Activation Loop Tyrosine (Y394) of the Src Family Kinase Lck in T Lymphocytes Journal of Virology 2009;83:12452-12461.",
+    doi: "10.1128/jvi.01364-09",
+  },
+  {
+    id: "wagner-2012",
+    patterns: ["Wagner et al. 2012", "Wagner 2012"],
+    full: "Wagner, Lester, Sivrich, DeLuca. The N Terminus and C Terminus of Herpes Simplex Virus 1 ICP4 Cooperate To Activate Viral Gene Expression Journal of Virology 2012;86:6862-6874.",
+    doi: "10.1128/jvi.00651-12",
+  },
+  {
+    id: "wang-2009",
+    patterns: ["Wang, Doong, Teng, Lee, Tsai & Chen 2009", "Wang et al. 2009", "Wang 2009"],
+    full: "Wang, Doong, Teng, Lee, Tsai, Chen. Epstein-Barr Virus BGLF4 Kinase Suppresses the Interferon Regulatory Factor 3 Signaling Pathway Journal of Virology 2009;83:1856-1869.",
+    doi: "10.1128/jvi.01099-08",
+  },
+  {
+    id: "wang-2020",
+    patterns: ["Wang et al. 2020", "Wang 2020"],
+    full: "Wang, Deng, Guo, Xu, Li, Ou, Xie, Lu, Zhong, Li, Hu, Deng. Epstein-Barr Virus Early Protein BFRF1 Suppresses IFN-β Activity by Inhibiting the Activation of IRF3 Frontiers in Immunology 2020;11.",
+    doi: "10.3389/fimmu.2020.513383",
+  },
+  {
+    id: "wang-2014",
+    patterns: ["Wang, Li, Liu et al. 2014", "Wang, Li et al. 2014"],
+    full: "Wang, Li, Liu, Yu, Li, Shi, He, Li, Xu, Hu, Yu, Yang. Direct activation of RIP3/MLKL-dependent necrosis by herpes simplex virus 1 (HSV-1) protein ICP6 triggers host antiviral defense Proceedings of the National Academy of Sciences 2014;111:15438-15443.",
+    doi: "10.1073/pnas.1412767111",
+  },
+  {
+    id: "wei-1989",
+    patterns: ["Wei & Ooka 1989", "Wei et al. 1989", "Wei 1989"],
+    full: "Wei, Ooka. A transforming function of the BARF1 gene encoded by Epstein‐Barr virus. The EMBO Journal 1989;8:2897-2903.",
+    doi: "10.1002/j.1460-2075.1989.tb08438.x",
+  },
+  {
+    id: "whitehurst-2012",
+    patterns: ["Whitehurst et al. 2012", "Whitehurst 2012"],
+    full: "Whitehurst, Vaziri, Shackelford, Pagano. Epstein-Barr Virus BPLF1 Deubiquitinates PCNA and Attenuates Polymerase η Recruitment to DNA Damage Sites Journal of Virology 2012;86:8097-8106.",
+    doi: "10.1128/jvi.00588-12",
+  },
+  {
+    id: "williams-1984",
+    patterns: ["Williams et al. 1984", "Williams 1984"],
+    full: "Williams. Deoxyuridine triphosphate nucleotidohydrolase induced by herpes simplex virus type 1. Purification and characterization of induced enzyme. Journal of Biological Chemistry 1984;259:10080-10084.",
+    doi: "10.1016/s0021-9258(18)90931-2",
+  },
+  {
+    id: "williams-2016",
+    patterns: ["Williams, Cox & Ariza 2017", "Williams et al. 2017", "Williams 2017"],
+    full: "Williams, Cox, Ariza. Herpesviruses dUTPases: A New Family of Pathogen-Associated Molecular Pattern (PAMP) Proteins with Implications for Human Disease Pathogens 2016;6:2.",
+    doi: "10.3390/pathogens6010002",
+  },
+  {
+    id: "wu-2000",
+    patterns: ["Wu, Lo, Yu, Stoops, Forghani & Zhou 2000", "Wu et al. 2000", "Wu 2000"],
+    full: "Wu, Lo, Yu, Stoops, Forghani, Zhou. Three-Dimensional Structure of the Human Herpesvirus 8 Capsid Journal of Virology 2000;74:9646-9654.",
+    doi: "10.1128/jvi.74.20.9646-9654.2000",
+  },
+  {
+    id: "wyatt-2023",
+    patterns: ["Wyatt et al. 2023", "Wyatt 2023"],
+    full: "Wyatt, Glover, Dasanna, Lewison, González-García, Colbert, Sinha. Epstein–Barr Virus Encoded BCL2, BHRF1, Downregulates Autophagy by Noncanonical Binding of BECN1 Biochemistry 2023;62:2934-2951.",
+    doi: "10.1021/acs.biochem.3c00225",
+  },
+  {
+    id: "xiao-2017",
+    patterns: ["Xiao et al. 2017", "Xiao 2017"],
+    full: "Xiao, Ye, Tadwal, Shen, Ren. Dual non-contiguous peptide occupancy of HLA class I evoke antiviral human CD8 T cell response and form neo-epitopes with self-antigens Scientific Reports 2017;7.",
+    doi: "10.1038/s41598-017-05171-w",
+  },
+  {
+    id: "xing-2012",
+    patterns: ["Xing et al. 2012", "Xing 2012"],
+    full: "Xing, Wang, Lin, Mossman, Zheng. Herpes Simplex Virus 1 Tegument Protein US11 Downmodulates the RLR Signaling Pathway via Direct Interaction with RIG-I and MDA-5 Journal of Virology 2012;86:3528-3540.",
+    doi: "10.1128/jvi.06713-11",
+  },
+  {
+    id: "yates-2000",
+    patterns: ["Yates, Camiolo & Bashaw 2000", "Yates et al. 2000", "Yates 2000"],
+    full: "Yates, Camiolo, Bashaw. The Minimal Replicator of Epstein-Barr Virus <i>oriP</i> Journal of Virology 2000;74:4512-4522.",
+    doi: "10.1128/jvi.74.10.4512-4522.2000",
+  },
+  {
+    id: "zhang-1996",
+    patterns: ["Zhang, Hong & Dorsky 1996", "Zhang et al. 1996", "Zhang 1996"],
+    full: "Zhang, Hong, Dorsky, Holley-Guthrie, Zalani, Elshiekh, Kiehl, Le, Kenney. Functional and physical interactions between the Epstein-Barr virus (EBV) proteins BZLF1 and BMRF1: Effects on EBV transcription and lytic replication Journal of Virology 1996;70:5131-5142.",
+    doi: "10.1128/jvi.70.8.5131-5142.1996",
+  },
+  {
+    id: "zhang-1997",
+    patterns: ["Zhang et al. 1997", "Zhang 1997"],
+    full: "Zhang, Holley-Guthrie, Ge, Dorsky, Kenney. The Epstein–Barr Virus (EBV) DNA Polymerase Accessory Protein, BMRF1, Activates the Essential Downstream Component of the EBV oriLyt Virology 1997;230:22-34.",
+    doi: "10.1006/viro.1997.8470",
+  },
+  {
+    id: "zhang-2019",
+    patterns: ["Zhang, Lv & Li 2019", "Zhang et al. 2019", "Zhang 2019"],
+    full: "Zhang, Lv, Li. Conserved Herpesvirus Protein Kinases Target SAMHD1 to Facilitate Virus Replication Cell Reports 2019;28:449-459.e5.",
+    doi: "10.1016/j.celrep.2019.04.020",
+  },
+  {
+    id: "zhao-2015",
+    patterns: ["Zhao et al. 2015", "Zhao 2015"],
+    full: "Zhao, Liang, Sun, Jia, Xia, Xiao, Lan. Kaposi's Sarcoma-Associated Herpesvirus-Encoded Replication and Transcription Activator Impairs Innate Immunity via Ubiquitin-Mediated Degradation of Myeloid Differentiation Factor 88 Journal of Virology 2015;89:415-427.",
+    doi: "10.1128/jvi.02591-14",
+  },
+  {
+    id: "zhou-2000",
+    patterns: ["Zhou et al. 2000", "Zhou 2000"],
+    full: "Zhou, Dougherty, Jakana, He, Rixon, Chiu. Seeing the Herpesvirus Capsid at 8.5 Å Science 2000;288:877-880.",
+    doi: "10.1126/science.288.5467.877",
+  },
+  {
+    id: "zhu-2002",
+    patterns: ["Zhu et al. 2002", "Zhu 2002"],
+    full: "Zhu, King, Smith, Levy, Yuan. A Kaposi's sarcoma-associated herpesviral protein inhibits virus-mediated induction of type I interferon by blocking IRF-7 phosphorylation and nuclear accumulation Proceedings of the National Academy of Sciences 2002;99:5573-5578.",
+    doi: "10.1073/pnas.082420599",
+  },
+  {
+    id: "zhu-2003",
+    patterns: ["Zhu et al. 2003", "Zhu 2003"],
+    full: "Zhu, Yuan. The ORF45 Protein of Kaposi's Sarcoma-Associated Herpesvirus Is Associated with Purified Virions Journal of Virology 2003;77:4221-4230.",
+    doi: "10.1128/jvi.77.7.4221-4230.2003",
+  },
+  {
+    id: "zhu-2009",
+    patterns: ["Zhu, Liao, Shan, Zhang, Chen, Hayward, Hayward, Desai & Zhu 2009", "Zhu et al. 2009", "Zhu 2009"],
+    full: "Zhu, Liao, Shan, Zhang, Chen, Hayward, Hayward, Desai, Zhu. Protein Array Identification of Substrates of the Epstein-Barr Virus Protein Kinase BGLF4 Journal of Virology 2009;83:5219-5231.",
+    doi: "10.1128/jvi.02378-08",
+  },
+  {
+    id: "zimring-1998",
+    patterns: ["Zimring et al. 1998", "Zimring 1998"],
+    full: "Zimring, Goodbourn, Offermann. Human Herpesvirus 8 Encodes an Interferon Regulatory Factor (IRF) Homolog That Represses IRF-1-Mediated Transcription Journal of Virology 1998;72:701-707.",
+    doi: "10.1128/jvi.72.1.701-707.1998",
+  },
+  {
+    id: "zuo-2009",
+    patterns: ["Zuo et al. 2009", "Zuo 2009"],
+    full: "Zuo, Currin, Griffin, Shannon-Lowe, Thomas, Ressing, Wiertz, Rowe. The Epstein-Barr Virus G-Protein-Coupled Receptor Contributes to Immune Evasion by Targeting MHC Class I Molecules for Degradation PLoS Pathogens 2009;5:e1000255.",
+    doi: "10.1371/journal.ppat.1000255",
+  },
+  {
+    id: "mcgeoch-1986",
+    patterns: ["McGeoch, Dolan, Donald & Brauer 1986"],
+    full: "McGeoch DJ, Dolan A, Donald S, Brauer DH. Complete DNA sequence of the short repeat region in the genome of herpes simplex virus type 1. Nucleic Acids Res. 1986;14:1727–1745.",
+    doi: "10.1093/nar/14.4.1727",
+  },
+  {
+    id: "mcgeoch-1986-2",
+    patterns: ["McGeoch, Dolan and Frame 1986"],
+    full: "McGeoch DJ, Dolan A, Frame MC. DNA sequence of the region in the genome of herpes simplex virus type 1 containing the exonuclease gene and neighbouring genes. Nucleic Acids Res. 1986;14:3435–3448.",
+    doi: "10.1093/nar/14.8.3435",
+  },
+  {
+    id: "chan-1998",
+    patterns: ["Chan, Bloomer & Chandran 1998", "Chan et al. 1998", "Chan 1998"],
+    full: "Chan SR, Bloomer C, Chandran B. Identification and characterization of human herpesvirus-8 lytic cycle-associated ORF 59 protein and the encoding cDNA by monoclonal antibody. Virology 1998;240:118–126.",
+    doi: "10.1006/viro.1997.8911",
+  },
+  {
+    id: "han-2022",
+    patterns: ["Han et al. 2022", "Han 2022"],
+    full: "Han C, Zhang D, Gui C, Huang L. KSHV RTA antagonizes SMC5/6 complex-induced viral chromatin compaction by hijacking the ubiquitin-proteasome system. PLoS Pathog. 2022;18:e1010744.",
+    doi: "10.1371/journal.ppat.1010744",
+  },
+  {
+    id: "li-2026",
+    patterns: ["Li et al. 2026", "Li 2026"],
+    full: "Li M, Chen D, Xu C, Chen X. Herpes simplex virus 1 UL2 protein inhibits RIG-I-like receptor pathway-induced IFN-β activity by disrupting IRF3 activation. Int J Med Microbiol. 2026;323:151720.",
+    doi: "10.1016/j.ijmm.2026.151720",
+  },
+  {
+    id: "cheng-2019",
+    patterns: ["Cheng et al. 2019 JVI"],
+    full: "Cheng AZ, Moraes SN, Attarian C, Yockteng-Melgar J. A Conserved Mechanism of APOBEC3 Relocalization by Herpesviral Ribonucleotide Reductase Large Subunits. J Virol. 2019;93:e01539-19.",
+    doi: "10.1128/JVI.01539-19",
+  },
+  {
+    id: "davison-1986",
+    patterns: ["Davison and Scott 1986", "Davison & Scott 1986", "Davison 1986"],
+    full: "Davison AJ, Scott JE. DNA sequence of the major capsid protein gene of herpes simplex virus type 1. J Gen Virol. 1986;67:2279–2286.",
+    doi: "10.1099/0022-1317-67-10-2279",
+  },
+  {
+    id: "dolan-1992",
+    patterns: ["Dolan et al. 1992", "Dolan 1992"],
+    full: "Dolan A, McKie E, MacLean AR, McGeoch DJ. Status of the ICP34.5 gene in herpes simplex virus type 1 strain 17. J Gen Virol. 1992;73:971–973.",
+    doi: "10.1099/0022-1317-73-4-971",
+  },
+  {
+    id: "kato-2006",
+    patterns: ["Kato, Yamamoto, Ohno, Tanaka, Sata, Nishiyama & Kawaguchi 2006", "Kato et al. 2006", "Kato 2006"],
+    full: "Kato A, Yamamoto M, Ohno T, Tanaka M. Herpes simplex virus 1-encoded protein kinase UL13 phosphorylates viral Us3 protein kinase and regulates nuclear localization of viral envelopment factors UL34 and UL31. J Virol. 2006;80:1476–1486.",
+    doi: "10.1128/JVI.80.3.1476-1486.2006",
+  },
+  {
+    id: "kato-2003",
+    patterns: ["Kato et al. 2003", "Kato 2003"],
+    full: "Kato, Yokoyama, Tohya, Akashi, Nishiyama, Kawaguchi. Identification of protein kinases responsible for phosphorylation of Epstein–Barr virus nuclear antigen leader protein at serine-35, which regulates its coactivator function. J Gen Virol. 2003;84:3381–3392.",
+    doi: "10.1099/vir.0.19454-0",
+  },
+  {
+    id: "savva-1995",
+    patterns: ["Savva, McAuley-Hecht, Brown & Pearl 1995", "Savva et al. 1995"],
+    full: "Savva R, McAuley-Hecht K, Brown T, Pearl LH. The structural basis of specific base-excision repair by uracil-DNA glycosylase. Nature 1995;373:487–493.",
+    doi: "10.1038/373487a0",
+  },
+  {
+    id: "savva-1995-2",
+    patterns: ["Savva and Pearl 1995", "Savva & Pearl 1995"],
+    full: "Savva R, Pearl LH. Nucleotide mimicry in the crystal structure of the uracil-DNA glycosylase-uracil glycosylase inhibitor protein complex. Nat Struct Biol. 1995;2:752–757.",
+    doi: "10.1038/nsb0995-752",
+  },
+  {
+    id: "person-1998",
+    patterns: ["Person and Desai 1998", "Person & Desai 1998"],
+    full: "Person S, Desai P. Capsids are formed in a mutant virus blocked at the maturation site of the UL26 and UL26.5 open reading frames of herpes simplex virus type 1 but are not formed in a null mutant of UL38 (VP19C). Virology 1998;242:193–203.",
+    doi: "10.1006/viro.1997.9005",
+  },
+  {
+    id: "fennewald-1984",
+    patterns: ["van Santen & Kieff 1984", "Santen and Kieff 1984", "Santen & Kieff 1984"],
+    full: "Fennewald S, van Santen V, Kieff E. Nucleotide sequence of an mRNA transcribed in latent growth-transforming virus infection indicates that it may encode a membrane protein. J Virol. 1984;51:411–419.",
+    doi: "10.1128/JVI.51.2.411-419.1984",
+  },
+  {
+    id: "tsurumi-2021",
+    patterns: ["Iwaisako et al. 2021", "Tsurumi et al. 2021", "Iwaisako 2021"],
+    full: "Tsurumi S, Watanabe T, Iwaisako Y, Suzuki Y, Nakano T, Fujimuro M. Kaposi's sarcoma-associated herpesvirus ORF17 plays a key role in capsid maturation. Virology 2021.",
+    doi: "10.1016/j.virol.2021.02.009",
+  },
+  {
+    id: "carroll-2007",
+    patterns: ["Carroll et al. 2007", "Carroll 2007"],
+    full: "Carroll KD, Khadim F, Spadavecchia S, Palmeri D, Lukac DM. Direct interactions of Kaposi's sarcoma-associated herpesvirus/human herpesvirus 8 ORF50/Rta protein with the cellular protein octamer-1 and DNA are critical for specifying transactivation of a delayed-early promoter and stimulating viral reactivation. J Virol. 2007;81:8451–8467.",
+    doi: "10.1128/jvi.00265-07",
+  },
+  {
+    id: "chouljenko-2012",
+    patterns: ["Chouljenko et al. 2012", "Chouljenko 2012"],
+    full: "Chouljenko DV, Kim IJ, Chouljenko VN, Subramanian R, Walker JD, Kousoulas KG. Functional hierarchy of herpes simplex virus 1 viral glycoproteins in cytoplasmic virion envelopment and egress. J Virol. 2012;86:4262–4270.",
+    doi: "10.1128/jvi.06766-11",
+  },
+  {
+    id: "g-sp-r-2002",
+    patterns: ["Gáspár, De Clercq & Neyts 2002", "Gaspar, De Clercq & Neyts 2002", "Clercq & Neyts 2002"],
+    full: "Gáspár G, De Clercq E, Neyts J. Human herpesvirus 8 gene encodes a functional thymidylate synthase. J Virol. 2002;76:10530–10532.",
+    doi: "10.1128/jvi.76.20.10530-10532.2002",
+  },
+  {
+    id: "li-2003",
+    patterns: ["Li, Zhang, Wang, Jiang, Liu, Liu & Zeng 2003", "Li et al. 2003"],
+    full: "Li A, Zhang XS, Wang HH, Jiang JH, Liu XQ, Liu QC, Zeng YX. Expression of Epstein-Barr virus A73 gene in nasopharyngeal carcinoma tissues and its subcellular location. Ai Zheng 2003;22:597–601.",
+    doi: "https://pubmed.ncbi.nlm.nih.gov/12948408/",
+  },
+  {
+    id: "greaves-1990",
+    patterns: ["Greaves and O'Hare 1990", "Greaves & O’Hare 1990", "Greaves & O'Hare 1990"],
+    full: "Greaves RF, O'Hare P. Structural requirements in the herpes simplex virus type 1 transactivator Vmw65 for interaction with the cellular octamer-binding protein and target TAATGARAT sequences. J Virol. 1990;64:2716–2724.",
+    doi: "10.1128/JVI.64.6.2716-2724.1990",
+  },
+  {
+    id: "k-hn-1996",
+    patterns: ["Kuhn and Knopf 1996", "Kuhn & Knopf 1996", "Kühn & Knopf 1996"],
+    full: "Kühn FJ, Knopf CW. Herpes simplex virus type 1 DNA polymerase. Mutational analysis of the 3'-5'-exonuclease domain. J Biol Chem. 1996;271:29245–29254.",
+    doi: "10.1074/jbc.271.46.29245",
+  },
+  {
+    id: "di-2011",
+    patterns: ["Di Giovine et al. 2011", "Giovine et al. 2011", "Giovine 2011"],
+    full: "Di Giovine P, Settembre EC, Bhargava AK, Luftig MA. Structure of herpes simplex virus glycoprotein D bound to the human receptor nectin-1. PLoS Pathog. 2011;7:e1002277.",
+    doi: "10.1371/journal.ppat.1002277",
+  },
+  {
+    id: "li-2005-rpms1",
+    patterns: ["Li et al. 2005", "Li 2005"],
+    full: "Li A, Zhang XS, Jiang JH, Wang HH, Liu XQ, Pan ZG, Zeng YX. Transcriptional expression of RPMS1 in nasopharyngeal carcinoma and its oncogenic potential. Cell Cycle. 2005;4:304–309.",
+    doi: "10.4161/cc.4.2.1416",
+  },
+  {
+    id: "li-liu-cao-2007",
+    patterns: ["Li, Liu & Cao 2007", "Li, Liu and Cao 2007"],
+    full: "Li Y, Liu D, Cao R, Kumar S, Dong C, An J, Wilson SR, Gao YG, Huang Z. Crystal structure of chemically synthesized vMIP-II. Proteins. 2007;67:243–246.",
+    doi: "10.1002/prot.21172",
   },
 ];
 
 export function doiHref(doi: string): string {
+  if (/^https?:\/\//i.test(doi)) return doi;
   return `https://doi.org/${encodeURI(doi)}`;
 }
 
