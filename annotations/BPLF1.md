@@ -29,7 +29,7 @@ Pairwise identity / similarity on `pipeline/work/BPLF1/msa.afa` (ungapped column
 - EBV–HSV-1: 24.2% id / 38.3% sim, n=2706
 - KSHV–HSV-1: 18.1% id / 32.6% sim, n=2332
 
-Catalog `hasCore` is false. Live `fit.core` is `[41, 258]`, the UniProt peptidase C76 domain. The fit on that window left 0 MSA-paired Cα within the 3.5 Å cutoff, so models are shown without a successful core overlay. HSV-1 UL36 has no strain-17 model in this overlay yet.
+Catalog `hasCore` is false. Live `fit.core` is `[41, 258]`, the UniProt peptidase C76 domain. The fit on that window left 0 MSA-paired Cα within the 3.5 Å cutoff, so models are shown without a successful core overlay. HSV-1 UL36 strain-17 ColabFold model P10220 is present as an unfitted homolog ribbon (mean Cα pLDDT 43.23). The literature-core overlay failed (138 Cα / 39.13 Å).
 
 ## Published domain / core cut
 
