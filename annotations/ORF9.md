@@ -62,7 +62,7 @@ Homology mapping of the Liu et al. 2006 HSV domain cut onto ORF9 (MAFFT; not a K
 
 HSV 638–652 has no KSHV partner in this MSA. The mapped NH2-return therefore ends at ORF9 554 (HSV 637), and the short linker starts at ORF9 555 (HSV 653).
 
-**Recommended overlay core:** ORF9 **95–1010** (mapped NH2 domain through thumb), with the Baltz C-terminal peptide 985–1012 nested at the end. Do not use EBV pLDDT island 179–417 as a KSHV literature core.
+**Recommended overlay core:** ORF9 **95–1010** (mapped NH2 domain through thumb), with the Baltz C-terminal peptide 985–1012 nested at the end. Do not use EBV BALF5 88–1013 as a KSHV literature core.
 
 Bennett & Götte 2013 Table 1 lists KSHV ORF9 as 1013 aa and places a “FYNPYL” window at residues 3–9. UniProt Q2HRD0 is 1012 aa and starts MDFFNPFI. That table is not used for KSHV residue calls.
 

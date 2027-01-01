@@ -10,7 +10,7 @@ Same gL set as BKRF2.md. ViralZone: UL1 · BKRF2 · ORF47.
 
 MSA: HSV–EBV 30.5% id / 40.0% sim, n=105; HSV–KSHV 20.9% id / 31.8% sim, n=129.
 
-Catalog `hasCore` is true on the UL1 record and false on the BKRF2 record. Current trio fit is null.
+Catalog `hasCore` is true. Current BKRF2 trio `fit.core` is `[24, 131]`. HSV overlay n = 6, RMSD 1.32 Å.
 
 ## Domain / core cut
 
@@ -40,8 +40,8 @@ homologNote: EBV disulfides are C28–C56 and C29–C79 (UniProt P03212). MSA do
 
 - No strain 17 UL1 experimental structure.
 - 3M1C is HSV-2 P28278.
-- Catalog hasCore disagrees with the EBV BKRF2 record.
-- Pipeline fit is null.
+- Catalog hasCore is true on BKRF2 and UL1.
+- Pipeline HSV overlay n = 6, RMSD 1.32 Å.
 
 ## Citations
 

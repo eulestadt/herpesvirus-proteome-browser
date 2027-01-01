@@ -66,7 +66,7 @@ Pertel 2002: KSHV gB, gH, and gL mediate cell fusion; deleting the distal 58 aa 
 
 Ito et al. 2025: D470P in the DIII central helix blocked gB incorporation into virions; the recombinant ectodomain still adopted the postfusion fold.
 
-Recommended overlay core if KSHV is priority: ORF8 54–677, Ito et al. 2025 resolved ectodomain. Pipeline EBV core 477–622 is not a KSHV cut.
+Recommended overlay core if KSHV is priority: ORF8 54–677, Ito et al. 2025 resolved ectodomain. Pipeline EBV core 42–679 is not a KSHV cut.
 
 ## Ligands
 
@@ -133,7 +133,7 @@ UniProt F5HB81 FUNCTION: envelope spike; RGD binding to ITGAV–ITGB3; fusion wi
 - Fang methods furin numbering 437–441 versus 447–451.
 - 8Y48 RCSB mutation field is empty despite SEQADV substitutions.
 - No KSHV fusion-loop point-mutant paper equivalent to Backovic 2007 was read.
-- Pipeline overlay is EBV-priority; HSV fit n = 0.
+- Pipeline overlay is EBV-priority BALF4 42–679; HSV fit n = 306, RMSD 1.55 Å.
 - UniProt F5HB81 does not list a furin SITE feature.
 
 ## Citations
