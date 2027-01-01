@@ -4774,9 +4774,15 @@ export const CITATIONS: Citation[] = [
   },
     {
     id: "digard-1993-pol-cterm",
-    patterns: ["Digard et al. 1993", "Digard 1993"],
+    patterns: ["Digard, Bebrin, Weisshart & Coen 1993", "Digard, Bebrin, Weisshart and Coen 1993", "Digard et al. 1993", "Digard 1993"],
     full: "Digard P, Bebrin WR, Weisshart K, Coen DM. The extreme C terminus of herpes simplex virus DNA polymerase is crucial for functional interaction with processivity factor UL42 and for viral replication. J Virol. 1993;67:398–406.",
     doi: "10.1128/JVI.67.1.398-406.1993",
+  },
+    {
+    id: "digard-1993-ul42",
+    patterns: ["Digard, Chow, Pirrit & Coen 1993", "Digard, Chow, Pirrit and Coen 1993", "Digard, Chow et al. 1993"],
+    full: "Digard P, Chow CS, Pirrit L, Coen DM. Functional analysis of the herpes simplex virus UL42 protein. J Virol. 1993;67:1159–1168.",
+    doi: "10.1128/jvi.67.3.1159-1168.1993",
   },
     {
     id: "zuccola-2000",
@@ -4906,9 +4912,15 @@ export const CITATIONS: Citation[] = [
   },
     {
     id: "randell-coen-2004",
-    patterns: ["Randell 2005", "Randell et al. 2005", "Randell & Coen 2004", "Randell and Coen 2004", "Randell 2004"],
+    patterns: ["Randell & Coen 2004", "Randell and Coen 2004", "Randell 2004"],
     full: "Randell JC, Coen DM. The herpes simplex virus processivity factor, UL42, binds DNA as a monomer. J Mol Biol. 2004;335:409–13.",
     doi: "10.1016/j.jmb.2003.10.064",
+  },
+    {
+    id: "randell-2005-ul42",
+    patterns: ["Randell, Komazin, Jiang, Hwang & Coen 2005", "Randell, Komazin, Jiang, Hwang and Coen 2005", "Randell et al. 2005", "Randell 2005"],
+    full: "Randell JCW, Komazin G, Jiang C, Hwang CBC, Coen DM. Effects of substitutions of arginine residues on the basic surface of herpes simplex virus UL42 support a role for DNA binding in processive DNA synthesis. J Virol. 2005;79:12025–12034.",
+    doi: "10.1128/JVI.79.18.12025-12034.2005",
   },
     {
     id: "wang-sun-2016-orf36",
