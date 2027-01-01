@@ -712,3 +712,15 @@ The existing BALF2 MSA plus iterative 3.5 Å Cα Kabsch on live core 9–981 pro
 | UL29 | P04296 | BALF2 | 72.80 | HSV 612 Cα / 1.74 Å (KSHV unchanged 876 / 1.10); Tolun/Nicholls NTD 9–981 |
 
 Mean pLDDT is the mean of Cα B-factors. Locked BXLF1 remains KSHV 263 / 0.93 and HSV 170 / 1.44. Landed count is 65 of 73. UL29 left the empty-PDB list.
+
+## HSV ligand recheck — 2026-12-31
+
+RCSB UniProt search covered the catalog accessions. HSV crystal ligands were seated only when the deposit matched the catalog strain-17 protein, the HSV overlay was already on main, and the experimental chain-to-overlay Cα transform stayed under 5 Å. Overlay coordinates were not rewritten. `catalog.json`, locked BXLF1, and `annotations/*.md` were not edited. BBLF4, BaRF1, BBLF2, and BSLF1 were not given ligand files.
+
+| Trio | Ligand | PDB | Transform |
+| --- | --- | --- | --- |
+| BALF2 | HSV UL29 zinc | 28OV chain B | HSV crystal Cα onto overlay HSV chain; n=1014, RMSD 2.45 Å |
+| BALF2 | HSV UL29 oriS* DNA | 28OV chain D | same HSV transform; 12 nt, each with P and C1′ |
+| BMLF1 | HSV UL54 zinc | 4YXP chain A | HSV crystal Cα onto overlay HSV chain; n=268, RMSD 1.45 Å |
+
+These poses are experimental, not docked, and are labeled as HSV crystal poses in the overlay frame. EBV BALF2 zinc and ssDNA from 9BYP, and KSHV ORF57 zinc from 5ZB1, were kept. 9RU1 and 9RUY match catalog UL29 but the overlay transform is 21.06 Å and 20.71 Å, so those ssDNA poses were not seated. UL9 28OW DNA transform is 4.82 Å and clashes with the ColabFold ribbon, so UL9 DNA stayed unseated. US6 3U82 nectin-1 was not seated: the US6 note already treats nectin-1 as a receptor chain, not a ligand toggle, and the transformed receptor clashes with the full-length ribbon. 9ZLY UL32, 4ZXS UL34, and 6T5A UL7 each have a catalog sequence mismatch, so those complexes were not seated. BGRF1 6M5U ADP transform is 19.89 Å. BALF3 6M5U transform is 10.02 Å. BFLF2 4ZXS transform is 8.05 Å. BALF4 UL27 deposits are glycan or antibody complexes. BXLF2 2LQY is an NMR peptide. BOLF1 5VYL has no non-glycan ligand. BGLF4 / ORF36 / UL13 still have no experimental complex.

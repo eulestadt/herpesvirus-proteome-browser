@@ -94,7 +94,7 @@ LOCKED = {"BXLF1"}
 LIGANDS: dict[str, list[str]] = {
     "BXLF1": ["thymidine", "atp"],
     "BLLF3": ["dump", "iminodutp"],
-    "BALF2": ["zinc", "ssdna"],
+    "BALF2": ["zinc", "ssdna", "hsv_zn", "hsv_ssdna"],
     "BVRF2": ["isp"],
     "ORF70": ["dump", "raltitrexed"],
     "BFLF1": ["zinc"],
@@ -109,7 +109,7 @@ LIGANDS: dict[str, list[str]] = {
     "BBRF2": ["bsrf1"],
     "ORF74": ["cxcl1"],
     "BLLF1": ["cr2"],
-    "BMLF1": ["orf57_zn"],
+    "BMLF1": ["orf57_zn", "hsv_zn"],
     "BZLF2": ["hladr1"],
 }
 
