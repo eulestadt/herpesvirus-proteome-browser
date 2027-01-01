@@ -10,7 +10,11 @@
     "kshv": {
       "n": 226,
       "rmsd": 0.56
+    },
+    "hsv": {
+      "n": 199,
+      "rmsd": 1.16
     }
   },
-  "note": "Homolog AlphaFold models superimposed on the Géoui et al. 2007 PDB 2J8X chain A modeled Cα set, EBV BKRF3 26–255 (Cα of MSA-paired residues, iterative 3.5 Å cutoff). This core is the 2J8X modeled Cα set, not the DBREF construct span 25–255. Residue 25 has no Cα. Residues outside that window ride along in AlphaFold geometry."
+  "note": "Homolog AlphaFold models superimposed on the G\u00e9oui et al. 2007 PDB 2J8X chain A modeled C\u03b1 set, EBV BKRF3 26\u2013255 (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). This core is the 2J8X modeled C\u03b1 set, not the DBREF construct span 25\u2013255. Residue 25 has no C\u03b1. Residues outside that window ride along in AlphaFold geometry. HSV-1 UL2 strain-17 ColabFold model P10186, mean pLDDT 77.97, superimposed on that literature core: 199 C\u03b1 / 1.16 \u00c5."
 }

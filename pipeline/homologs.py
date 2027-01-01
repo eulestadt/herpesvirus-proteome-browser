@@ -99,7 +99,7 @@ LIGANDS: dict[str, list[str]] = {
     "ORF70": ["dump", "raltitrexed"],
     "BFLF1": ["zinc"],
     "BFLF2": ["zinc"],
-    "BKRF3": ["ugi", "saugi", "orf46_dna", "orf46_saugi"],
+    "BKRF3": ["ugi", "saugi", "orf46_dna", "orf46_saugi", "hsv_ura", "hsv_dna", "hsv_saugi", "hsv_p56"],
     "BORF2": ["a3b"],
     "BHRF1": ["bak", "bid", "puma"],
     "EBNA1": ["dna"],
