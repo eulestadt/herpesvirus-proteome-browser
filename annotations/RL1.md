@@ -4,7 +4,7 @@ Priority chain: HSV-1 strain 17 RL1 / ICP34.5, UniProt P36313, 248 aa.
 Homolog call: **none**. Host GADD34 / PPP1R15A is a functional analog of the C-terminal domain, not a herpesvirus homolog edge.
 Annotation confidence for this pass: `literature` where a paper names the cut; otherwise labeled.
 
-Numbering: residue numbers below are P36313 / strain 17. Many ICP34.5 papers use strain F, UniProt P08353, 263 aa. Pairwise comparison: N-termini match through residue 52; C-termini match for the last 20 residues; strain F has 15 extra residues in the Ala-Thr-Pro repeat tract. Strain F Val193/Phe195 map to strain 17 Val178/Phe180. Strain F peptide 190–203 maps to strain 17 175–188. Strain F eIF2α-binding 233–248 maps to strain 17 218–233.
+Numbering: residue numbers below are P36313 / strain 17. Many ICP34.5 papers use strain F, UniProt P08353, 263 aa. Pairwise comparison: N-termini match through residue 52; C-termini match for the last 20 residues; strain F has 15 extra residues in the Ala-Thr-Pro repeat tract. Strain F Val193/Phe195 map to strain 17 Val178/Phe180. Strain F peptide 190–203 maps to strain 17 175–188. Strain F eIF2α-binding 233–248 maps to strain 17 218–233. Orvedahl et al. 2007 Beclin 1 deletion mapping used strain 17 ICP34.5, so amino acids 68–87 in that paper are P36313 residues 68–87.
 
 Dolan et al. 1992 corrected the strain 17 ICP34.5 sequence. DOI 10.1099/0022-1317-73-4-971
 
@@ -25,7 +25,7 @@ Why the call is none:
 - Catalog `homologs` for RL1 lists only `hsv: RL1`. `homologSource` is null.
 - He, Gross & Roizman 1997: ICP34.5 C-terminus is homologous to MyD116/GADD34 and functionally interchangeable for eIF2α phosphatase targeting. DOI 10.1073/pnas.94.3.843
 
-Current trio JSON `RL1.json`: `fit` is null. This pass does not rewrite that JSON or any PDB.
+Current trio JSON `RL1.json`: `fit` is null. Nested literature window `beclin` 68–87 records the Orvedahl et al. 2007 strain 17 deletion. Overlay PDBs were not rewritten. HSV model source fields were not changed.
 
 ## Published domain / core cut
 
@@ -38,7 +38,7 @@ Published experimental cuts, remapped onto P36313 where the paper used strain F 
 - He et al. 1998: PP1-binding peptide strain F 190–203; Val193 and Phe195 required. On P36313 that peptide is 175–188 and the required residues are Val178 and Phe180. DOI 10.1074/jbc.273.33.20737
 - Cheng et al. 2001: strain F Val193Glu and Phe195Leu abolish eIF2α phosphatase activity; deletion of strain F 238–258 abolishes eIF2α phosphatase activity but not PP1 binding; deletion of strain F 258–263 had no effect. Mapped to P36313 Val178/Phe180, deletion 223–243, and C-terminal 243–248. DOI 10.1128/jvi.75.8.3666-3674.2001
 - Li et al. 2011: eIF2α-binding region strain F 233–248, mapping to P36313 218–233. DOI 10.1074/jbc.m111.232439. Strain F numbering in that paper.
-- Orvedahl et al. 2007: ICP34.5 binds Beclin 1 and inhibits autophagy. DOI 10.1016/j.chom.2006.12.001
+- Orvedahl et al. 2007: ICP34.5 binds Beclin 1 and inhibits autophagy. DOI 10.1016/j.chom.2006.12.001. Yeast two-hybrid used HSV-1 strain F ICP34.5. The deletion map used HSV-1 strain 17 ICP34.5: deletion of amino acids 68–87 abolished Beclin 1 coimmunoprecipitation and starvation-induced autophagy inhibition; deletions of 48–67 or 88–107 kept both activities; the GADD34 domain was dispensable for Beclin 1 binding. Strain 17 numbering in that map is already P36313 numbering. Residues 68–87 on P36313 are HVPESASDDDDDDDWPDSPP. Strain F residues 68–87 are the same peptide, so those bounds also map onto P36313 without a shift. Strain F 48–67 and 88–107 are not the same peptides as P36313 48–67 and 88–107.
 - UniProt P36313: nucleolar localization 1–16; disordered 1–129 and 149–174; NES 128–137; ATP repeats 161–175; PP1 binding 175–188; bipartite NLS 200–218; eIF2α interaction 218–233; interferon-resistance region 190–248.
 
 Recommended overlay core for a later rebuild: none.
@@ -53,6 +53,7 @@ No experimental ICP34.5 complex. GADD34–PP1 structures are host analogs and ar
 | --- | --- | --- | --- |
 | ncap | 1–16 | Nucleolar localization stretch | uniprot |
 | nbody | 17–127 | N-terminal body before NES | predicted |
+| beclin | 68–87 | Beclin 1-binding window (nested) | literature |
 | nes | 128–137 | Nuclear export signal | uniprot |
 | linker | 138–160 | Linker before ATP repeats | predicted |
 | atp | 161–175 | Ala-Thr-Pro repeats | uniprot |
@@ -71,9 +72,15 @@ homologNote: No homolog window. Confidence `uniprot`.
 
 ### nbody 17–127 — N-terminal body before NES
 
-function: UniProt disordered 1–129. Orvedahl et al. 2007 Beclin-1 binding maps to the N-terminal domain in strain F numbering; exact P36313 bounds were not remapped from that paper in this pass.
+function: UniProt disordered 1–129. Orvedahl et al. 2007 nested window 68–87 is the Beclin 1-binding cut. Confidence of 17–127 stays `predicted`.
 
 homologNote: No homolog window. Confidence `predicted`.
+
+### beclin 68–87 — Beclin 1-binding window (nested)
+
+function: Orvedahl et al. 2007: deletion of HSV-1 strain 17 ICP34.5 amino acids 68–87 abolished Beclin 1 binding and inhibition of Beclin 1-dependent autophagy. Deletion of 48–67 or 88–107 did not. The GADD34 domain was dispensable for Beclin 1 binding. These strain 17 bounds are P36313 bounds. Sequence HVPESASDDDDDDDWPDSPP.
+
+homologNote: No homolog window.
 
 ### nes 128–137 — Nuclear export signal
 
@@ -138,8 +145,7 @@ ICP34.5 is a neurovirulence factor (Chou et al. 1990) that redirects PP1 to deph
 - Homolog call is none. GADD34 is an analog only.
 - Strain F versus strain 17 numbering must not be mixed.
 - No experimental ICP34.5 structure.
-- Beclin-1 binding bounds were not remapped onto P36313 in this pass.
-- Current trio JSON sections are UniProt seeds with empty function text.
+- Orvedahl et al. 2007 flanking deletions 48–67 and 88–107 were recorded as strain 17 bounds that kept Beclin 1 binding. Those strain F peptides were not pasted onto P36313.
 
 ## Citations
 
