@@ -18,7 +18,7 @@ Numbering: Q2HRC8 / GK18.
 
 Analog note, not a homolog edge: EBV LF2 is sometimes named as a positional counterpart in reviews. Catalog does not list that edge, and no reciprocal overlay is made here.
 
-Current trio JSON `ORF11.json`: pipeline `fit.core` `[81, 153]` is a pLDDT island. This pass does not rewrite that JSON or any PDB.
+Current trio JSON `ORF11.json`: pipeline `fit.core` `[81, 153]` with note “No shared globular core — models are not overlaid.” This pass does not rewrite that JSON or any PDB.
 
 ## Published domain / core cut
 
@@ -45,7 +45,7 @@ homologNote: No homolog window.
 
 ### mid 58–407 — Remainder of the chain
 
-function: No published point mutant in this window was read. Murphy et al. 2023 treat full-length ORF11 as the pre-40S-associated factor. Pipeline island 81–153 is a pLDDT prediction, not a paper cut.
+function: No published point mutant in this window was read. Murphy et al. 2023 treat full-length ORF11 as the pre-40S-associated factor. Live `fit.core` is 81–153. Models are not overlaid.
 
 homologNote: No homolog window. Confidence `predicted`.
 
@@ -57,7 +57,7 @@ ORF11 is a KSHV lytic protein that associates with pre-40S ribosome complexes an
 
 - Thin residue-level literature. No domain deletion map.
 - No experimental structure.
-- Pipeline core 81–153 is a pLDDT island.
+- Pipeline `fit.core` is `[81, 153]`. Models are not overlaid.
 - This file does not rewrite `public/data/trios/ORF11.json`.
 
 ## Citations
