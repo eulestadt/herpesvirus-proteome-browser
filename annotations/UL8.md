@@ -112,7 +112,7 @@ Crute et al. 1989: UL5, UL8, and UL52 form the helicase-primase complex. UniProt
 - Yu et al. 2026 UL5/UL52/UL30 accessions are not the strain-17 catalog accessions.
 - Marsden 1997 C-terminal window was not residue-mapped in this pass.
 - No EBV or KSHV experimental structure.
-- Pipeline did not overlay this trio.
+- Pipeline fit remains null. The strain-17 UL8 model is shown as an unfitted homolog ribbon.
 
 ## Citations
 

@@ -21,7 +21,7 @@ Why the call is none:
 - Catalog `homologs` for US2 lists only `hsv: US2`. `homologSource` is null.
 - UniProt P06485 function comment is empty. Interaction: host KRT18.
 
-Current trio JSON `US2.json`: `fit` is null. This pass does not rewrite that JSON or any PDB.
+Current trio JSON `US2.json`: `fit.core` is `[121, 180]` with note “No shared globular core — models are not overlaid.” This pass does not rewrite that JSON or any PDB.
 
 ## Published domain / core cut
 

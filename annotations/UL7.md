@@ -27,7 +27,7 @@ MSA on `pipeline/work/BBRF2/msa.afa`:
 | UL7 vs BBRF2 | 22.8% | 41.8% | 232 |
 | UL7 vs ORF42 | 23.0% | 37.4% | 235 |
 
-Current EBV-priority fit has HSV n = 0. This pass does not rewrite that fit.
+Current EBV-priority fit has HSV n = 114, RMSD 1.78 Å, on BBRF2 envelope 17–277. This pass does not rewrite that fit.
 
 ## Published domain / core cut
 
@@ -37,7 +37,7 @@ Strain note: 6T5A UL7 maps to UniProt P10191. 6T5A UL51 maps to UniProt D3YPL0, 
 
 Albecka et al. 2017: ΔUL7, ΔUL51, and double deletion give similar 10- to 100-fold titer drops and unenveloped cytoplasmic capsids. Residues 29–170 of UL51 suffice for UL7 binding.
 
-**Recommended overlay core:** HSV-1 UL7 **11–296**, the modeled CUSTARD chain, excluding disordered 235–252 from the fit if a later overlay is built. Current pipeline did not fit HSV.
+**Recommended overlay core:** HSV-1 UL7 **11–296**, the modeled CUSTARD chain, excluding disordered 235–252 from the fit if a later overlay is built. Current EBV-priority overlay fits HSV n = 114, RMSD 1.78 Å.
 
 ## Sections (HSV-1 UL7 numbering)
 
