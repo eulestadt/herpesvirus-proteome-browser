@@ -510,18 +510,18 @@ HSV protein `pdb` path is non-empty on these trios. Source is taken from the tri
 | BaRF1 | UL40 | `/structures/BaRF1/homolog_hsv.pdb` | not named in trio sources |
 | BcLF1 | UL19 | `/structures/BcLF1/homolog_hsv.pdb` | ColabFold |
 | BMRF1 | UL42 | `/structures/BMRF1/homolog_hsv.pdb` | ColabFold, unfitted ribbon |
-| RL1 | RL1 | `/structures/RL1/priority.pdb` | AlphaFold DB (EBI) |
+| RL1 | RL1 | `/structures/RL1/priority.pdb` | not named in trio sources |
 | RL2 | RL2 | `/structures/RL2/priority.pdb` | ColabFold |
 | RS1 | RS1 | `/structures/RS1/priority.pdb` | ColabFold |
 | UL14 | UL14 | `/structures/UL14/priority.pdb` | not named in trio sources |
-| UL20 | UL20 | `/structures/UL20/priority.pdb` | AlphaFold DB (EBI) |
+| UL20 | UL20 | `/structures/UL20/priority.pdb` | ColabFold |
 | UL21 | UL21 | `/structures/UL21/priority.pdb` | not named in trio sources |
 | UL41 | UL41 | `/structures/UL41/priority.pdb` | ColabFold |
-| UL3 | UL3 | `/structures/UL3/priority.pdb` | AlphaFold DB (EBI) |
-| UL4 | UL4 | `/structures/UL4/priority.pdb` | AlphaFold DB (EBI) |
+| UL3 | UL3 | `/structures/UL3/priority.pdb` | ColabFold |
+| UL4 | UL4 | `/structures/UL4/priority.pdb` | ColabFold |
 | UL43 | UL43 | `/structures/UL43/priority.pdb` | ColabFold |
 | UL44 | UL44 | `/structures/UL44/priority.pdb` | ColabFold |
-| UL45 | UL45 | `/structures/UL45/priority.pdb` | AlphaFold DB (EBI) |
+| UL45 | UL45 | `/structures/UL45/priority.pdb` | ColabFold |
 | UL46 | UL46 | `/structures/UL46/priority.pdb` | ColabFold |
 | UL47 | UL47 | `/structures/UL47/priority.pdb` | ColabFold |
 | UL48 | UL48 | `/structures/UL48/priority.pdb` | ColabFold |
@@ -530,20 +530,20 @@ HSV protein `pdb` path is non-empty on these trios. Source is taken from the tri
 | UL51 | UL51 | `/structures/UL51/priority.pdb` | ColabFold |
 | UL53 | UL53 | `/structures/UL53/priority.pdb` | ColabFold |
 | UL55 | UL55 | `/structures/UL55/priority.pdb` | not named in trio sources |
-| UL56 | UL56 | `/structures/UL56/priority.pdb` | AlphaFold DB (EBI) |
+| UL56 | UL56 | `/structures/UL56/priority.pdb` | ColabFold |
 | US1 | US1 | `/structures/US1/priority.pdb` | ColabFold |
-| US10 | US10 | `/structures/US10/priority.pdb` | AlphaFold DB (EBI) |
-| US11 | US11 | `/structures/US11/priority.pdb` | AlphaFold DB (EBI) |
-| US12 | US12 | `/structures/US12/priority.pdb` | AlphaFold DB (EBI) |
-| US2 | US2 | `/structures/US2/priority.pdb` | AlphaFold DB (EBI) |
+| US10 | US10 | `/structures/US10/priority.pdb` | not named in trio sources |
+| US11 | US11 | `/structures/US11/priority.pdb` | not named in trio sources |
+| US12 | US12 | `/structures/US12/priority.pdb` | not named in trio sources |
+| US2 | US2 | `/structures/US2/priority.pdb` | not named in trio sources |
 | US3 | US3 | `/structures/US3/priority.pdb` | ColabFold |
 | US4 | US4 | `/structures/US4/priority.pdb` | ColabFold |
 | US5 | US5 | `/structures/US5/priority.pdb` | existing strain-17 model kept |
 | US6 | US6 | `/structures/US6/priority.pdb` | ColabFold |
 | US7 | US7 | `/structures/US7/priority.pdb` | ColabFold |
 | US8 | US8 | `/structures/US8/priority.pdb` | ColabFold |
-| US8.5 | US8.5 | `/structures/US8.5/priority.pdb` | AlphaFold DB (EBI) |
-| US9 | US9 | `/structures/US9/priority.pdb` | AlphaFold DB (EBI) |
+| US8.5 | US8.5 | `/structures/US8.5/priority.pdb` | ColabFold |
+| US9 | US9 | `/structures/US9/priority.pdb` | ColabFold |
 
 HSV genes whose trio HSV `pdb` path is still empty: none.
 
