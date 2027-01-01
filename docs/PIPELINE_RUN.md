@@ -477,7 +477,7 @@ HSV protein `pdb` path is non-empty on these trios. Source is taken from the tri
 | BALF3 | UL28 | `/structures/BALF3/homolog_hsv.pdb` | ColabFold |
 | BALF4 | UL27 | `/structures/BALF4/homolog_hsv.pdb` | ColabFold |
 | BALF5 | UL30 | `/structures/BALF5/homolog_hsv.pdb` | ColabFold |
-| BBLF1 | UL11 | `/structures/BBLF1/homolog_hsv.pdb` | source not recorded in trio JSON |
+| BBLF1 | UL11 | `/structures/BBLF1/homolog_hsv.pdb` | ColabFold |
 | BBLF2 | UL8 | `/structures/BBLF2/homolog_hsv.pdb` | ColabFold |
 | BBLF4 | UL5 | `/structures/BBLF4/homolog_hsv.pdb` | ColabFold |
 | BBRF1 | UL6 | `/structures/BBRF1/homolog_hsv.pdb` | ColabFold |
@@ -487,7 +487,7 @@ HSV protein `pdb` path is non-empty on these trios. Source is taken from the tri
 | BFLF1 | UL32 | `/structures/BFLF1/homolog_hsv.pdb` | ColabFold |
 | BFLF2 | UL31 | `/structures/BFLF2/homolog_hsv.pdb` | ColabFold |
 | BFRF1 | UL34 | `/structures/BFRF1/homolog_hsv.pdb` | ColabFold |
-| BFRF1A | UL33 | `/structures/BFRF1A/homolog_hsv.pdb` | source not recorded in trio JSON |
+| BFRF1A | UL33 | `/structures/BFRF1A/homolog_hsv.pdb` | ColabFold |
 | BFRF3 | UL35 | `/structures/BFRF3/homolog_hsv.pdb` | source not recorded in trio JSON |
 | BGLF1 | UL17 | `/structures/BGLF1/homolog_hsv.pdb` | ColabFold |
 | BGRF1 | UL15 | `/structures/BGRF1/homolog_hsv.pdb` | ColabFold |
@@ -512,12 +512,12 @@ HSV protein `pdb` path is non-empty on these trios. Source is taken from the tri
 | BaRF1 | UL40 | `/structures/BaRF1/homolog_hsv.pdb` | ColabFold |
 | BcLF1 | UL19 | `/structures/BcLF1/homolog_hsv.pdb` | ColabFold |
 | BMRF1 | UL42 | `/structures/BMRF1/homolog_hsv.pdb` | ColabFold, unfitted ribbon |
-| RL1 | RL1 | `/structures/RL1/priority.pdb` | source not recorded in trio JSON |
+| RL1 | RL1 | `/structures/RL1/priority.pdb` | ColabFold |
 | RL2 | RL2 | `/structures/RL2/priority.pdb` | ColabFold |
 | RS1 | RS1 | `/structures/RS1/priority.pdb` | ColabFold |
 | UL14 | UL14 | `/structures/UL14/priority.pdb` | ColabFold |
 | UL20 | UL20 | `/structures/UL20/priority.pdb` | ColabFold |
-| UL21 | UL21 | `/structures/UL21/priority.pdb` | source not recorded in trio JSON |
+| UL21 | UL21 | `/structures/UL21/priority.pdb` | AlphaFold DB |
 | UL41 | UL41 | `/structures/UL41/priority.pdb` | ColabFold |
 | UL3 | UL3 | `/structures/UL3/priority.pdb` | ColabFold |
 | UL4 | UL4 | `/structures/UL4/priority.pdb` | ColabFold |
@@ -534,13 +534,13 @@ HSV protein `pdb` path is non-empty on these trios. Source is taken from the tri
 | UL55 | UL55 | `/structures/UL55/priority.pdb` | ColabFold |
 | UL56 | UL56 | `/structures/UL56/priority.pdb` | ColabFold |
 | US1 | US1 | `/structures/US1/priority.pdb` | ColabFold |
-| US10 | US10 | `/structures/US10/priority.pdb` | source not recorded in trio JSON |
-| US11 | US11 | `/structures/US11/priority.pdb` | source not recorded in trio JSON |
-| US12 | US12 | `/structures/US12/priority.pdb` | source not recorded in trio JSON |
-| US2 | US2 | `/structures/US2/priority.pdb` | source not recorded in trio JSON |
+| US10 | US10 | `/structures/US10/priority.pdb` | AlphaFold DB |
+| US11 | US11 | `/structures/US11/priority.pdb` | ColabFold |
+| US12 | US12 | `/structures/US12/priority.pdb` | ColabFold |
+| US2 | US2 | `/structures/US2/priority.pdb` | ColabFold |
 | US3 | US3 | `/structures/US3/priority.pdb` | ColabFold |
 | US4 | US4 | `/structures/US4/priority.pdb` | ColabFold |
-| US5 | US5 | `/structures/US5/priority.pdb` | source not recorded in trio JSON |
+| US5 | US5 | `/structures/US5/priority.pdb` | ColabFold |
 | US6 | US6 | `/structures/US6/priority.pdb` | ColabFold |
 | US7 | US7 | `/structures/US7/priority.pdb` | ColabFold |
 | US8 | US8 | `/structures/US8/priority.pdb` | ColabFold |
