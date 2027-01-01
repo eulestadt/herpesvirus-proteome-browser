@@ -52,7 +52,7 @@ UniProt: palmitoyl Cys11; disordered 199–218. B95-8 sequence 11 is C. No BSRF1
 
 ## Function and homologNote drafts
 
-Function: Yanagi et al. 2019 and He et al. 2020 as above. Masud et al. 2019: BBRF2 stabilizes BSRF1 against proteasomal degradation.
+Function: Yanagi et al. 2019 and He et al. 2020 as above. Masud et al. 2019 Microorganisms: BBRF2 stabilizes BSRF1 against proteasomal degradation.
 
 HomologNote: Nozawa et al. 2003 mapped HSV-1 UL51 palmitoyl Cys9. Zhou et al. 2024 mapped KSHV ORF55 palmitoyl Cys10 and Cys11. Those are homolog papers. Do not paste UL51 Cys9 onto BSRF1. Catalog does not overlay UL51 or ORF55.
 
@@ -74,7 +74,7 @@ No small-molecule ligand. 6LQO contains BBRF2.
 
 1. Baer et al. 1984. DOI 10.1038/310207a0. PubMed 6087149.
 2. Yanagi et al. 2019. Initial Characterization of the Epstein–Barr Virus BSRF1 Gene Product. Viruses 11:285. DOI 10.3390/v11030285. PubMed 30901892.
-3. Masud et al. 2019. DOI 10.3390/microorganisms7120705. PubMed 31888254.
+3. Masud et al. 2019 Microorganisms. DOI 10.3390/microorganisms7120705. PubMed 31888254.
 4. He et al. 2020. DOI 10.1038/s41467-020-19259-x. PubMed 33106493. PDB 6LQO.
 5. Nozawa et al. 2003. DOI 10.1128/jvi.77.5.3204-3216.2003. PubMed 12584344. Homolog comparison only.
 6. Zhou et al. 2024. DOI 10.1371/journal.ppat.1012141. PubMed 38626263. Homolog comparison only.

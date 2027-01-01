@@ -34,7 +34,7 @@ Catalog `hasCore` is true. Current pipeline core is EBV BOLF1 homolog-map envelo
 
 No BOLF1 crystal. RCSB search for P03189 returned no hit.
 
-Masud et al. 2019: BOLF1 knockout leaves protein expression, DNA synthesis, and extracellular particle release largely intact and lowers infectivity; nuclear transport of incoming nucleocapsids drops. BOLF1 interacts with BKRF4 and with BPLF1. No BOLF1 residue map of those contacts was reported beyond UniProt region 618–1239.
+Masud et al. 2019 Virology: BOLF1 knockout leaves protein expression, DNA synthesis, and extracellular particle release largely intact and lowers infectivity; nuclear transport of incoming nucleocapsids drops. BOLF1 interacts with BKRF4 and with BPLF1. No BOLF1 residue map of those contacts was reported beyond UniProt region 618–1239.
 
 UniProt: disordered 1–20, 672–708, 1090–1239.
 
@@ -50,9 +50,9 @@ UniProt: disordered 1–20, 672–708, 1090–1239.
 
 ## Function and homologNote drafts
 
-Function: Masud et al. 2019 knockout and BKRF4/BPLF1 interactions. Johannsen et al. 2004 detected BOLF1 in purified virions.
+Function: Masud et al. 2019 Virology knockout and BKRF4/BPLF1 interactions. Johannsen et al. 2004 detected BOLF1 in purified virions.
 
-HomologNote: Koenigsberg & Heldwein 2017 UL37N domains, Zhao et al. 2016 UL37 RIG-I deamidation, and Zhang et al. 2018 UL37 cGAS deamidation are HSV-1 papers. Gregory et al. 2011 ORF63 inflammasome inhibition is KSHV. Do not write UL37 deamidase Cys819/Cys850 or ORF63 NLRP1 binding onto BOLF1. Masud et al. 2019 themselves compare BOLF1 with HSV UL37 and KSHV ORF63; that comparison is labeled.
+HomologNote: Koenigsberg & Heldwein 2017 UL37N domains, Zhao et al. 2016 UL37 RIG-I deamidation, and Zhang et al. 2018 UL37 cGAS deamidation are HSV-1 papers. Gregory et al. 2011 ORF63 inflammasome inhibition is KSHV. Do not write UL37 deamidase Cys819/Cys850 or ORF63 NLRP1 binding onto BOLF1. Masud et al. 2019 Virology themselves compare BOLF1 with HSV UL37 and KSHV ORF63; that comparison is labeled.
 
 ## Ligands
 
@@ -68,7 +68,7 @@ None. No PDB.
 
 1. Baer et al. 1984. DOI 10.1038/310207a0. PubMed 6087149.
 2. Johannsen et al. 2004. DOI 10.1073/pnas.0407320101. PubMed 15534216.
-3. Masud et al. 2019. The BOLF1 gene is necessary for effective Epstein-Barr viral infectivity. Virology 531:114–125. DOI 10.1016/j.virol.2019.02.015. PubMed 30856483.
+3. Masud et al. 2019 Virology. The BOLF1 gene is necessary for effective Epstein-Barr viral infectivity. Virology 531:114–125. DOI 10.1016/j.virol.2019.02.015. PubMed 30856483.
 4. Koenigsberg & Heldwein 2017. DOI 10.1128/JVI.01244-17. PubMed 28768862. Homolog structure only.
 5. Zhao et al. 2016. DOI 10.1016/j.chom.2016.10.011. PubMed 27866900. Homolog comparison only.
 6. Gregory et al. 2011. DOI 10.1126/science.1199478. PubMed 21252346. Homolog comparison only.

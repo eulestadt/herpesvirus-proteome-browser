@@ -50,7 +50,7 @@ UniProt disordered 321–366, 378–398, 414–466, 486–537.
 
 ## Function and homologNote drafts
 
-Function: Watanabe 2015/2017 egress and localization cuts. Hu et al. 2025 cGAS/EV result. UniProt early-endosome / secreted location.
+Function: Watanabe et al. 2015 and Watanabe et al. 2017 egress and localization cuts. Hu et al. 2025 cGAS/EV result. UniProt early-endosome / secreted location.
 
 HomologNote: No catalog homolog. KSHV ORF48 STING/lytic-replication results (Veronese et al. 2024) are KSHV biology. Do not paste BRRF2 1–180 onto ORF48 1–228.
 
