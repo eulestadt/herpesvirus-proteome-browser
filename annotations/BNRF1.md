@@ -124,7 +124,7 @@ homologNote: No catalog homolog.
 
 ## Whole-protein EBV function
 
-BNRF1 is the EBV major tegument protein. Feederle et al. 2006: required for efficient primary B-cell infection after endosomal entry, not for particle production. Tsai et al. 2011 and 2014: binds Daxx, disrupts DAXX–ATRX, and reprograms Daxx–H3.3 loading. Huang et al. 2016: DAXX contact is required for PML-NB localization and latent-gene activation. Yiu et al. 2022: BNRF1 depletes SMC5/6 to support replication-compartment formation. UniProt P03179 FUNCTION cites DAXX–ATRX disruption and SMC5/6 degradation.
+BNRF1 is the EBV major tegument protein. Feederle et al. 2006: required for efficient primary B-cell infection after endosomal entry, not for particle production. Tsai et al. 2011 and Tsai et al. 2014: binds Daxx, disrupts DAXX–ATRX, and reprograms Daxx–H3.3 loading. Huang et al. 2016: DAXX contact is required for PML-NB localization and latent-gene activation. Yiu et al. 2022: BNRF1 depletes SMC5/6 to support replication-compartment formation. UniProt P03179 FUNCTION cites DAXX–ATRX disruption and SMC5/6 degradation.
 
 ## Gaps
 

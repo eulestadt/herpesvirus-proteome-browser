@@ -63,7 +63,7 @@ None. Do not seat HSV-1 helicase-primase inhibitors or Zn on BBLF2.
 
 ### chain 1–709
 
-function: Fixman, Hayward & Hayward 1992 and 1995: spliced BBLF2/3 is required for oriLyt replication and is not a UL9-like origin-binding protein. Yokoyama et al. 1999: co-assembly with BBLF4 and BSLF1. Gao et al. 1998: Zta relocalizes the BSLF1–BBLF2/3 subcomplex. Fujii et al. 2000: contact with BALF5. Liao, Huang, Fixman & Hayward 2005: origin tethering through ZBRK1 and KAP-1. Thierry et al. 2015: monomeric SAXS envelope compatible with a B-family polymerase shape. No published EBV residue domain cut.
+function: Fixman, Hayward & Hayward 1992 and Fixman, Hayward & Hayward 1995: spliced BBLF2/3 is required for oriLyt replication and is not a UL9-like origin-binding protein. Yokoyama et al. 1999: co-assembly with BBLF4 and BSLF1. Gao et al. 1998: Zta relocalizes the BSLF1–BBLF2/3 subcomplex. Fujii et al. 2000: contact with BALF5. Liao, Huang, Fixman & Hayward 2005: origin tethering through ZBRK1 and KAP-1. Thierry et al. 2015: monomeric SAXS envelope compatible with a B-family polymerase shape. No published EBV residue domain cut.
 
 homologNote: HSV-1 UL8 cryo-EM shows a polymerase-like fold (Yao et al. 2025; Baranovskiy et al. 2025). That fold is HSV-1 evidence. Thierry et al. 2015 SAXS is the EBV low-resolution envelope. Wu et al. 2001: KSHV ORF40/41 shares over 20% identity with BBLF2/3.
 

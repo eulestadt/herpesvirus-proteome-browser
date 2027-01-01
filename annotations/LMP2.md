@@ -22,7 +22,7 @@ UniProt P13285 alternative sequence: isoform LMP2B lacks residues 1–119. Catal
 
 - Fruehling & Longnecker 1997: LMP2A N-terminal cytoplasmic domain 119 aa; ITAM tyrosines 74 and 85; 12 transmembrane domains; 27-aa C-terminus. Y74F or Y85F loses Syk binding and the BCR-signal block. DOI 10.1006/viro.1997.8690
 - Fruehling et al. 1996: N-terminal deletions Δ21–36, Δ21–64, Δ21–85. DOI 10.1128/jvi.70.9.6216-6226.1996
-- Ikeda et al. 2000 and 2001: PY motifs PY1 56–60 and PY2 97–101 (PPPPY) recruit Nedd4-family WW ligases. DOI 10.1006/viro.1999.0166 ; DOI 10.1128/jvi.75.12.5711-5718.2001
+- Ikeda et al. 2000 and Ikeda et al. 2001: PY motifs PY1 56–60 and PY2 97–101 (PPPPY) recruit Nedd4-family WW ligases. DOI 10.1006/viro.1999.0166 ; DOI 10.1128/jvi.75.12.5711-5718.2001
 - Ikeda et al. 2001: Lyn binds tyrosine 112.
 - UniProt P13285: cytoplasmic 1–123; 12 helical transmembrane segments; disordered 1–108; PPxY 97–101; phosphotyrosine 112; mutagenesis Y74 and Y85 lose SYK interaction; Y112 loses phosphorylation.
 - Sequence check on P13285: PY1 PPPPY at 56–60; Y74; Y85; PY2 PPPPY at 97–101; Y112. Residue 120 begins MNPVCL, matching the LMP2B start after the UniProt 1–119 replacement.

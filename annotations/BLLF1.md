@@ -43,10 +43,10 @@ Experimental complexes only. Do not seat a docked pose. NAG is an experimental g
 | PDB | Method | What is bound | Notes |
 | --- | --- | --- | --- |
 | 2H6O | X-ray 3.50 Å | none modeled | Szakonyi 2006. UniProt Q9QP87 1–470. No non-polymer entity on the RCSB record. |
-| 8SGN | X-ray 2.20 Å | Fab Cy651H02 + NAG | Joyce 2025. UniProt P03200 1–425. |
-| 8SIC | X-ray 2.76 Å | Fab Cy137C02 + NAG | Joyce 2025. UniProt P03200 1–425. |
-| 8SM0 | X-ray 1.68 Å | CR2 SCR1–2 + NAG | Joyce 2025. CR2 is the host receptor. UniProt P03200 1–425. |
-| 8SM1 | X-ray 3.29 Å | Fab 769A9 + NAG | Joyce 2025. UniProt P03200 1–425. |
+| 8SGN | X-ray 2.20 Å | Fab Cy651H02 + NAG | Joyce et al. 2025. UniProt P03200 1–425. |
+| 8SIC | X-ray 2.76 Å | Fab Cy137C02 + NAG | Joyce et al. 2025. UniProt P03200 1–425. |
+| 8SM0 | X-ray 1.68 Å | CR2 SCR1–2 + NAG | Joyce et al. 2025. CR2 is the host receptor. UniProt P03200 1–425. |
+| 8SM1 | X-ray 3.29 Å | Fab 769A9 + NAG | Joyce et al. 2025. UniProt P03200 1–425. |
 | 8ZNI | cryo-EM 3.29 Å | CR2 + NAG | Sun 2025. DOI 10.1016/j.celrep.2024.115168. PMID 39792550. gp350 chain maps UniProt Q3KST4, not P03200. |
 | 9MA0 | cryo-EM 3.33 Å | Fab 4A11 | RCSB primary citation: Ma & Sun, no DOI/PMID on the entry record. UniProt P03200 1–470. |
 | 9MA7 | cryo-EM 3.14 Å | Fabs 1A12, 1H5, 2E9 | Same deposition authors; no DOI/PMID on the entry record. UniProt P03200 1–470. |
@@ -90,7 +90,7 @@ homologNote: No homolog window.
 
 ### d2 165–305 — β-barrel domain 2
 
-function: Szakonyi / Young: D2 residues 165–305. CR2 contacts D208, E210, D215, D296 fall in or at the edge of this domain.
+function: Szakonyi et al. 2006 / Young et al. 2008: D2 residues 165–305. CR2 contacts D208, E210, D215, D296 fall in or at the edge of this domain.
 
 homologNote: No homolog window.
 
@@ -102,7 +102,7 @@ homologNote: No homolog window.
 
 ### d3 317–426 — β-barrel domain 3
 
-function: Szakonyi / Young: D3 residues 317–426. Joyce 2025 crystals of P03200 cover 1–425. UniProt disordered region starts at 423.
+function: Szakonyi et al. 2006 / Young et al. 2008: D3 residues 317–426. Joyce et al. 2025 crystals of P03200 cover 1–425. UniProt disordered region starts at 423.
 
 homologNote: No homolog window.
 
