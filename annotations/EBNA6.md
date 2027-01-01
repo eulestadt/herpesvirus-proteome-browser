@@ -27,11 +27,12 @@ Published EBV cuts on P03204:
 - Petti et al. 1988: EBNA3C expressed in latently infected growth-transformed lymphocytes. DOI 10.1128/jvi.62.4.1330-1338.1988
 - Robertson et al. 1996: EBNA3C aa 1–183 sufficient for RBPJ interaction. DOI 10.1128/jvi.70.5.3068-3074.1996
 - Sequence on P03204: 209–212 is TFGC; 227–229 is WTP.
+- Calderwood et al. 2011: RBP/CSL-interacting residues within EBNA3C aa 211–233; 227-WTP-229; W227S impaired RBP/CSL beta-trefoil-domain binding. Flag-tagged EBNA3C aa 11–992 matches catalog P03204 length 992. DOI 10.1016/j.virol.2011.02.018. PMID 21440926.
 - Touitou et al. 2001: CtBP interaction. DOI 10.1128/jvi.75.16.7749-7755.2001
 - Banerjee et al. 2014: PIM1 interaction; UniProt region 130–159. DOI 10.1371/journal.ppat.1004304
 - Tomkinson et al. 1993: EBNA-3C essential for transformation. DOI 10.1128/jvi.67.4.2014-2025.1993
 
-**Recommended overlay core:** none. Current trio JSON `fit` is null. Not a published domain cut. This pass does not rewrite that JSON.
+**Recommended overlay core:** none. Current trio JSON `fit` is null. Not a published domain cut.
 
 ## Ligands
 
@@ -51,7 +52,7 @@ HLA peptide complexes only.
 
 ### rbpj 1–183 and tfgc 209–212
 
-function: Robertson et al. 1996: EBNA3C 1–183 sufficient for RBPJ binding. Sequence 209–212 is TFGC, the EBNA3C equivalent of the EBNA3A TLGC motif. Calderwood-lab work cited in later papers identifies W227 as a second RBPJ-associated residue; this pass records W227 from sequence and from that literature trail, and did not re-open the Calderwood primary paper.
+function: Robertson et al. 1996: EBNA3C 1–183 sufficient for RBPJ binding. Sequence 209–212 is TFGC, the EBNA3C equivalent of the EBNA3A TLGC motif. Calderwood et al. 2011 mapped RBP/CSL-interacting residues to EBNA3C aa 211–233, including 227-WTP-229. W227S impaired binding to the RBP/CSL beta-trefoil domain. Catalog P03204 residue 227 is W.
 
 homologNote: EBNA3A and EBNA3B have their own RBPJ windows. Do not copy 1–183 onto those proteins.
 
@@ -68,7 +69,7 @@ EBNA-3C is required for LCL outgrowth (Tomkinson 1993). It binds RBPJ (Robertson
 ## Gaps
 
 - No full-length structure.
-- W227 claim is recorded with incomplete primary-paper remapping in this pass.
+- Calderwood et al. 2011 also names window 211–233. That window was not added as a new section in this pass; W227 was confirmed on P03204.
 - Trio JSON `fit` is null.
 - Distinct from EBNA3 and EBNA4.
 
@@ -76,6 +77,7 @@ EBNA-3C is required for LCL outgrowth (Tomkinson 1993). It binds RBPJ (Robertson
 
 - Bajaj et al. 2008. J Virol 82:4082–4090. DOI 10.1128/jvi.02500-07
 - Banerjee et al. 2014. PLoS Pathog 10:e1004304. DOI 10.1371/journal.ppat.1004304
+- Calderwood et al. 2011. Virology 414:19–25. DOI 10.1016/j.virol.2011.02.018. PMID 21440926.
 - Jha et al. 2014. J Virol 88:3776–3788. DOI 10.1128/jvi.03568-13
 - Knight et al. 2005. Proc Natl Acad Sci USA 102:18562–18566. DOI 10.1073/pnas.0503886102
 - Ohashi et al. 2021. PLoS Pathog 17:e1009419. DOI 10.1371/journal.ppat.1009419
