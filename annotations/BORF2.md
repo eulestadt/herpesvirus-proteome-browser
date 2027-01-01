@@ -47,7 +47,7 @@ Computational / database cuts:
 - UniProt P03190: active sites 387, 389, 391; disulfide 187–403; electron-transfer sites 725–726; thioredoxin/glutaredoxin sites 822 and 825; disordered 747–769. Binding-site lists are UniProt/HAMAP features, not a 7RW6 nucleotide pose. 7RW6 has no nucleotide.
 - Pipeline `fit.json` currently uses core 6–730, the Shaban et al. 2022 / 7RW6 modeled span. The previous 62–422 window was a pLDDT island.
 
-Live overlay core is EBV 6–730, the 7RW6 modeled span, with 1–5 and 731–826 omitted. The previous 62–422 window was a pLDDT island.
+Live overlay core is EBV 6–730, the 7RW6 modeled span, with 1–5 and 731–826 omitted. The previous 62–422 window was a pLDDT island. Current HSV fit is 576 Cα / 1.24 Å on that literature core, and `BORF2.json` now points at the strain-17 UL39 ColabFold overlay. UniProt P08543 has no AlphaFoldDB cross-reference. HSV-1 UL39 residue numbers were not copied onto EBV BORF2.
 
 ## Ligands
 
@@ -158,8 +158,8 @@ BORF2 is the EBV ribonucleotide-reductase large subunit (Gibson et al. 1984; Uni
 - LLI residue bounds were not extracted from the Shaban figures.
 - Shaban et al. 2022 write both C403 and C483 for redox cysteines; residue 483 is Ser.
 - Cheng 2019 deletion bounds 26–50 and 688–739 are from the PMC figure legend.
-- Pipeline core 6–730 is the 7RW6 modeled span. HSV overlay n = 0.
-- HSV-1 strain 17 AlphaFold PDB is missing from UniProt P08543 and from this repo.
+- Pipeline core 6–730 is the 7RW6 modeled span. HSV overlay is 576 Cα / 1.24 Å on that literature core.
+- UniProt P08543 still has no AlphaFoldDB cross-reference. The pipeline HSV overlay is the strain-17 ColabFold model.
 - No experimental structure of ORF61 or UL39.
 
 ## Citations
