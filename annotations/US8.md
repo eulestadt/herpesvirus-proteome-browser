@@ -69,7 +69,7 @@ homologNote: none.
 
 ### ctail and tegument
 
-function: Farnsworth 2007 cytoplasmic requirements. UniProt 470–495. Miriagou 2000 phosphorylation.
+function: Farnsworth, Wisner & Johnson 2007 cytoplasmic requirements. UniProt 470–495. Miriagou 2000 phosphorylation.
 
 ## Whole-protein HSV-1 function
 
