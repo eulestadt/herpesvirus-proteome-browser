@@ -45,7 +45,7 @@ Later crystals:
 
 Kato et al. 2025, strain F: S302 phosphorylation is required for activity; Q177L/D178N loses UNG activity. Strain 17 P10186 has Gln177, Asp178, His300, and Ser302.
 
-UniProt disordered 1–63 and 79–104. No strain-17 AlphaFold model was returned for P10186. This repo’s BKRF3 trio JSON has `proteins.hsv.pdb` empty and HSV fit n = 0.
+UniProt disordered 1–63 and 79–104. UniProt P10186 still has no AlphaFoldDB cross-reference. This repo’s BKRF3 trio JSON now carries the strain-17 UL2 ColabFold overlay, fitted on EBV literature core 26–255 at 199 Cα / 1.16 Å.
 
 Recommended overlay core if HSV-1 is priority: UL2 **91–334**, the Savva crystal fragment. Omit the disordered N-terminal extension from the Kabsch fit. Current pipeline core is EBV 26–255.
 
@@ -119,7 +119,7 @@ Mullaney et al. 1989: UL2 insertion mutant in1601 grows like wild type in tissue
 - Kato et al. 2025 used HSV-1 strain F. Catalytic and Ser302 residues match strain 17 at 177, 178, and 302; other strain-F differences were not surveyed here.
 - Krusong fragment numbering is converted to strain 17 by the RCSB UniProt alignment and the deposited sequence.
 - No HSV-1 UL2 duplex DNA crystal in the UniProt/RCSB hit list.
-- No strain-17 AlphaFold model; pipeline HSV overlay is absent.
+- UniProt P10186 still has no AlphaFoldDB cross-reference. The pipeline HSV overlay is the strain-17 ColabFold model.
 - Li et al. 2026 and Kato et al. 2025 full texts were read as abstract plus, for Kato, figure legends from the publisher page.
 
 ## Citations (DOI or PubMed verified)
