@@ -42,7 +42,7 @@ Published observations:
 - Smith et al. 2000: RPMS1 is a nuclear protein that can bind CBF1 and inhibit NotchIC- or EBNA-2-driven CBF1 activation. DOI 10.1128/jvi.74.7.3082-3092.2000. PMID 10708423.
 - Zhang, Chen, Weinmaster & Hayward 2001: RPMS interacts with CBF1 and with corepressors CIR and Sin3A, represses transcription as a Gal4 fusion, and interferes with SKIP–CIR interaction. DOI 10.1128/JVI.75.6.2946-2956.2001. PMID 11222720.
 - Al-Mozaini et al. 2009: monoclonal antibodies detected recombinant RPMS1 but not endogenous RPMS1 in the cell lines tested. DOI 10.1099/vir.0.006551-0. PMID 19141439.
-- Li et al. 2005: RPMS1 ORF expression in HEK293 cells increased anchorage-independent growth and produced tumors in nude mice. PMID 15725729. No DOI on the PubMed record.
+- Li et al. 2005: RPMS1 ORF expression in HEK293 cells increased anchorage-independent growth and produced tumors in nude mice. PMID 15725729. DOI 10.4161/cc.4.2.1416.
 - Later papers describe RPMS1 sequence polymorphism, circRPMS1 RNA, and BART transcript diversity. Those papers are not used here as protein-function sources.
 
 No paper read here publishes a residue-level domain cut on Q9Q2P0.
@@ -83,6 +83,6 @@ PubMed searches used: `RPMS1` with Epstein-Barr or EBV; `RPMS1` with protein, CB
 - Chen et al. 1999. Blood 93:3026–3032. PMID 10216099. No DOI on the PubMed record.
 - Smith et al. 2000. J Virol 74:3082–3092. DOI 10.1128/jvi.74.7.3082-3092.2000. PMID 10708423.
 - Zhang et al. 2001. J Virol 75:2946–2956. DOI 10.1128/JVI.75.6.2946-2956.2001. PMID 11222720.
-- Li et al. 2005. Cell Cycle 4:304–309. PMID 15725729. No DOI on the PubMed record.
+- Li et al. 2005. Cell Cycle 4:304–309. PMID 15725729. DOI 10.4161/cc.4.2.1416.
 - Al-Mozaini et al. 2009. J Gen Virol 90:307–316. DOI 10.1099/vir.0.006551-0. PMID 19141439.
 - de Jesus et al. 2003. J Gen Virol 84:1443–1450. DOI 10.1099/vir.0.19054-0. PMID 12771413.
