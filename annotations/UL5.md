@@ -25,7 +25,7 @@ Published cuts:
 
 UniProt P10189: disordered 1–29; binding site 97–104. Strain 17 sequence 97–104 is GNAGSGKS, K103.
 
-Recommended overlay core if HSV-1 is priority: UL5 33–882, the 9NQP modeled span. Current pipeline has no HSV PDB for this trio. Do not seat HSV ligands on the EBV overlay while the HSV chain is absent.
+Recommended overlay core if HSV-1 is priority: UL5 33–882, the 9NQP modeled span. Current EBV-priority overlay fits HSV n = 604, RMSD 1.42 Å, on BBLF4 13–809. Do not seat HSV ligands on the EBV overlay.
 
 ## Ligands
 
@@ -57,7 +57,7 @@ homologNote: MSA pairs UL5 K103 with BBLF4 K78 and ORF44 K79. Those EBV/KSHV lys
 
 ## Gaps
 
-- Strain-17 model is missing from this overlay; pipeline did not overlay HSV.
+- Strain-17 UL5 model is present; HSV overlay n = 604, RMSD 1.42 Å.
 - Yao structures prepared with ATP-γ-S did not retain a modeled nucleotide in the entries previously inspected.
 
 ## Citations
