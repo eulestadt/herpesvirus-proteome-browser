@@ -6878,6 +6878,18 @@ export const CITATIONS: Citation[] = [
     full: "Martínez-Martín N, Viejo-Borbolla A, Alcami A. Herpes simplex virus particles interact with chemokines and enhance cell migration. J Gen Virol. 2016;97:3007–3016.",
     doi: "10.1099/jgv.0.000616",
   },
+  {
+    id: "yang-wills-baines-2009",
+    patterns: ["Yang, Wills & Baines 2009", "Yang, Wills and Baines 2009", "Yang et al. 2009", "Yang 2009"],
+    full: "Yang K, Wills E, Baines JD. The putative leucine zipper of the UL6-encoded portal protein of herpes simplex virus 1 is necessary for interaction with pUL15 and pUL28 and their association with capsids. J Virol. 2009;83:4557–4564.",
+    doi: "10.1128/jvi.00026-09",
+  },
+  {
+    id: "ohta-et-al-2011",
+    patterns: ["Ohta, Yamauchi, Muto, Kimura & Nishiyama 2011", "Ohta et al. 2011", "Ohta 2011"],
+    full: "Ohta A, Yamauchi Y, Muto Y, Kimura H, Nishiyama Y. Herpes simplex virus type 1 UL14 tegument protein regulates intracellular compartmentalization of major tegument protein VP16. Virol J. 2011;8:365.",
+    doi: "10.1186/1743-422X-8-365",
+  },
 ];
 
 export function doiHref(doi: string): string {

@@ -36,9 +36,9 @@ UniProt P03218 features:
 
 Published experimental observations:
 
-- Mackett et al. 1990: BILF2 ORF B95-8 nucleotides 150525–149782. Vaccinia recombinants produce diffuse glycoproteins around 80 kDa and 55 kDa. N-glycanase of the EBV-produced protein yields a 28 kDa polypeptide. gp78/55 is a late envelope glycoprotein. Most EBV-seropositive sera recognize it. DOI 10.1128/jvi.64.6.2545-2552.1990.
+- Mackett et al. 1990: BILF2 ORF B95-8 nucleotides 150525–149782. Vaccinia recombinants produce diffuse glycoproteins around 80 kDa and 55 kDa. N-glycanase of the EBV-produced protein yields a 28 kDa polypeptide. gp78/55 is a late envelope glycoprotein. Most EBV-seropositive sera recognize it. A sequence representing residues 173 to 190 within this reading frame was selected for synthesis, and a rabbit antibody was made to it. Catalog P03218 173–190 is TSHRPHRRPVSKRPTHKP. DOI 10.1128/jvi.64.6.2545-2552.1990.
 
-No published BILF2 deletion virus, point mutant, or structure was found. Hutt-Fletcher 2015 states that no function had been ascribed.
+No published BILF2 deletion virus, point mutant, or structure was found. The Mackett 173–190 peptide is serology, not a functional domain deletion. Hutt-Fletcher 2015 states that no function had been ascribed.
 
 ## Ligands
 
@@ -52,6 +52,7 @@ None.
 | ig | 19–125 | Predicted Ig-like domain | uniprot |
 | cys | 40–115 | Predicted disulfide | uniprot |
 | stalk | 126–209 | Ectodomain after the Ig-like window | predicted |
+| pep173 | 173–190 | Mackett 1990 antibody peptide 173–190 | literature |
 | basic | 175–188 | Basic disordered stretch | uniprot |
 | tm | 210–230 | Transmembrane helix | uniprot |
 | ctail | 231–248 | Cytoplasmic tail | uniprot |
@@ -64,7 +65,7 @@ homologNote: none.
 
 ### stalk, tm, ctail, basic
 
-function: UniProt topology and MobiDB disorder. Mackett et al. 1990: type-1-like membrane glycoprotein in the virion envelope, inferred from the original characterization. No published mutant or structure was found for these windows.
+function: UniProt topology and MobiDB disorder. Mackett et al. 1990: type-1-like membrane glycoprotein in the virion envelope, inferred from the original characterization. Nested literature peptide pep173 records the Mackett 173–190 antibody peptide as serology, not as a functional domain deletion. UniProt basic 175–188 stays uniprot.
 
 homologNote: none.
 
@@ -74,7 +75,7 @@ BILF2 encodes gp78/55, a late virion glycoprotein with a ~28 kDa backbone after 
 
 ## Gaps
 
-- Literature is too thin for experimental section cuts.
+- Mackett et al. 1990 antibody peptide 173–190 is literature serology. No functional domain deletion was landed.
 - No published mutant or structure.
 - UniProt Ig-like domain and glycosylation sites are predictions.
 - Function remains unassigned in the primary literature read here.
