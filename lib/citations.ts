@@ -8,6 +8,12 @@ export type Citation = {
 
 export const CITATIONS: Citation[] = [
     {
+    id: "borozan-2018-bblf4",
+    patterns: ["Borozan, Zapatka, Frappier & Ferretti 2018", "Borozan, Zapatka, Frappier and Ferretti 2018", "Borozan et al. 2018", "Borozan 2018"],
+    full: "Borozan I, Zapatka M, Frappier L, Ferretti V. Analysis of Epstein-Barr Virus Genomes and Expression Profiles in Gastric Adenocarcinoma. J Virol. 2018;92:e01239-17.",
+    doi: "10.1128/JVI.01239-17",
+  },
+    {
     id: "luo-2026-bblf4",
     patterns: ["Luo, Huang, Shi, Chen, Xiang, Ren, Xia & Tang 2026", "Luo, Huang, Shi, Chen, Xiang, Ren, Xia and Tang 2026", "Luo et al. 2026", "Luo 2026"],
     full: "Luo S, Huang Z, Shi N, Chen F, Xiang W, Ren Y, Xia W, Tang A. Targeted Epstein-Barr virus capture sequencing identifies BBLF4-L322M as an independent prognostic variant in nasopharyngeal carcinoma. Microbiol Spectr. 2026;14:e02927-25.",

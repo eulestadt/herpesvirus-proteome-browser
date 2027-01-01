@@ -15,7 +15,7 @@ Literature pass for the herpesvirus proteome browser. Evidence is limited to pap
 
 UniProt FUNCTION is marked “By similarity”: replication of viral genomic DNA; six-protein replication complex; intrinsic RNase H activity. No KSHV paper read in this pass measured ORF9 RNase H. Do not treat that UniProt sentence as a KSHV experiment.
 
-UniProt features on reviewed Q2HRD0: chain 1–1012; disordered 1–31 (MobiDB-lite); low-complexity 21–31. No PDB cross-reference. RCSB UniProt search for Q2HRD0 returned no entry. Unreviewed TrEMBL O40915 lists automatic Pfam domains 226–460 and 524–987; those bounds are not on Q2HRD0 and were not used as KSHV cuts. InterPro residue lookup for Q2HRD0 returned an empty object.
+UniProt features on reviewed Q2HRD0: chain 1–1012; disordered 1–31 (MobiDB-lite); low-complexity 21–31. No PDB cross-reference. RCSB UniProt search for Q2HRD0 returned no entry. Unreviewed TrEMBL O40915 lists automatic Pfam domains 226–460 and 524–987; those bounds are not on Q2HRD0 and were not used as KSHV cuts. InterPro residue lookup for Q2HRD0 now returns computational matches, including Pfam exonuclease 226–460, Pfam family-B polymerase 524–987, and the family-B conserved site 750–758. Those InterPro bounds are automatic signatures, not KSHV mutants, and were not used to upgrade segment badges.
 
 ## Homolog call
 
@@ -145,7 +145,7 @@ None. No experimental ORF9 structure and no ORF9–ligand complex on RCSB. PDB 3
 - Chen et al. 2023 mapped ORF9–ORF59 colocalization and Hsp90 dependence of the replisome; no ORF9 residue cut.
 - RCSB entries returned for KSHV plus “DNA polymerase” were PF-8 (3HSL, 3I2M), LANA, vIRF-1, ORF45, and vFLIP structures, not ORF9.
 - Pipeline overlay currently uses EBV numbering; KSHV priority ranges above are ORF9 numbering.
-- InterPro residue lookup for Q2HRD0 returned an empty object.
+- InterPro residue lookup for Q2HRD0 returns computational family-B matches, including exonuclease 226–460, polymerase domain 524–987, and conserved site 750–758. Those bounds were not used as KSHV literature cuts.
 
 ## Citations (DOI or PubMed verified)
 

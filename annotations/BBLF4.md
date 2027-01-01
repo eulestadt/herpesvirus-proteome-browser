@@ -53,14 +53,22 @@ None on BBLF4. HSV-1 UL5 complexes contain pritelivir, amenamevir, ADP, Mg, and 
 | --- | --- | --- | --- |
 | chain | 1–809 | BBLF4 helicase subunit | literature |
 | nterm | 1–12 | N-terminus before the UL5 33 map | predicted |
+| r37 | 37 | Arg37, named as Arg37Lys | literature |
 | walker | 72–79 | Walker A GTAGAGKS | uniprot |
 | k78 | 78 | Walker lysine K78 | uniprot |
 | l322 | 322 | Leu322, named as BBLF4-L322M | literature |
+| a339 | 339 | Ala339, named as Ala339Thr | literature |
 | motif2 | 202–203 | Asp202 Glu203, MSA pair of UL5 D249 E250 | predicted |
 
 ### chain 1–809
 
 function: Fixman, Hayward & Hayward 1992 place BBLF4 in the oriLyt replication set. Yokoyama et al. 1999 show tripartite assembly. Gao et al. 1998 and Liao, Wu & Hayward 2001 show Zta-dependent nuclear relocalization. Fujii et al. 2000 show contact with BALF5. Thierry et al. 2015 measure ssDNA-stimulated ATPase of the complex.
+
+### r37 37
+
+function: Borozan, Zapatka, Frappier & Ferretti 2018 named BBLF4 Arg37Lys in Table 4. The change was found in 100% of gastric-carcinoma EBV isolates compared with B95-8. Sequence at 37 is R. The paper assembled clinical genomes. It did not mutate R37 or measure helicase activity.
+
+homologNote: MSA pairs EBV R37 with KSHV N39 and HSV-1 Q57. Borozan et al. 2018 named the EBV residue only.
 
 ### walker 72–79 and k78 78
 
@@ -74,13 +82,19 @@ function: Luo, Huang, Shi, Chen, Xiang, Ren, Xia & Tang 2026 named BBLF4-L322M, 
 
 homologNote: MSA pairs EBV L322 with KSHV M321 and HSV-1 M369. Luo et al. 2026 named the EBV residue only.
 
+### a339 339
+
+function: Borozan, Zapatka, Frappier & Ferretti 2018 named BBLF4 Ala339Thr in Table 4. The change was found in at least 60% of gastric-carcinoma EBV isolates compared with B95-8. Sequence at 339 is A. The paper assembled clinical genomes. It did not mutate A339 or measure helicase activity.
+
+homologNote: MSA pairs EBV A339 with KSHV L338 and HSV-1 A386. Borozan et al. 2018 named the EBV residue only.
+
 ### motif2 202–203
 
 function: No EBV mutant. Asp202 and Glu203 are the MSA partners of HSV-1 UL5 D249 and E250 named by Baranovskiy et al. 2025. Predicted homology map. Yokoyama et al. 1999 named six SF1 motifs without residue numbers.
 
 ## Gaps
 
-- No BBLF4 structure or ligand. No published BBLF4 point-mutant assay was read. Luo et al. 2026 named L322 as a sequenced variant, not as a helicase mutant.
+- No BBLF4 structure or ligand. No published BBLF4 point-mutant assay was read. Luo et al. 2026 named L322 as a sequenced variant, not as a helicase mutant. Borozan et al. 2018 named R37 and A339 as sequenced gastric-carcinoma variants, not as helicase mutants.
 - Walker A assignment is UniProt plus sequence, not an EBV crystal.
 - SF1 motif windows other than the sequence Walker A are HSV maps.
 - Overlay core 13–809 is a homolog structure map.
@@ -95,6 +109,7 @@ function: No EBV mutant. Asp202 and Glu203 are the MSA partners of HSV-1 UL5 D24
 - Gao et al. 1998. J Virol 72:8559–8567. DOI 10.1128/JVI.72.11.8559-8567.1998.
 - Gatherer et al. 2021. DOI 10.1099/jgv.0.001673.
 - Liao, Wu & Hayward 2001. J Virol 75:8792–8802. DOI 10.1128/JVI.75.18.8792-8802.2001. PMID 11507224.
+- Borozan, Zapatka, Frappier & Ferretti 2018. J Virol 92:e01239-17. DOI 10.1128/JVI.01239-17. PMID 29093097.
 - Luo, Huang, Shi, Chen, Xiang, Ren, Xia & Tang 2026. Microbiol Spectr 14:e02927-25. DOI 10.1128/spectrum.02927-25. PMID 42059632.
 - Thierry et al. 2015. DOI 10.1007/s11262-015-1233-6.
 - Yokoyama et al. 1999. DOI 10.1099/0022-1317-80-11-2879.
