@@ -3597,6 +3597,12 @@ export const CITATIONS: Citation[] = [
     doi: "10.1128/JVI.00315-08",
   },
     {
+    id: "calderwood-2011",
+    patterns: ["Calderwood et al. 2011", "Calderwood 2011"],
+    full: "Calderwood MA, Lee S, Holthaus AM, Blacklow SC, Kieff E, Johannsen E. Epstein-Barr virus nuclear protein 3C binds to the N-terminal (NTD) and beta trefoil domains (BTD) of RBP/CSL; only the NTD interaction is essential for lymphoblastoid cell growth. Virology. 2011;414:19–25.",
+    doi: "10.1016/j.virol.2011.02.018",
+  },
+    {
     id: "wu-2009-lf2",
     patterns: ["Wu et al. 2009", "Wu 2009"],
     full: "Wu L, Fossum E, Joo CH, Inn KS, Shin YC, Johannsen E, Hutt-Fletcher LM, Hass J, Jung JU. Epstein-Barr virus LF2: an antagonist to type I interferon. J Virol. 2009;83:1140–1146.",
