@@ -53,7 +53,9 @@ None. 6PPB, 6PPD, 6PPH, and 6B43 report no nonpolymer or branched entities. Do n
 
 ## Sections (KSHV numbering)
 
-KSHV paper cuts are used where Dai et al. 2018 named residues. Remaining windows are MSA maps of the Liu et al. 2020 EBV cuts and are labeled `predicted`.
+KSHV paper cuts are used where Dai et al. 2018 named residues. Remaining windows are MSA maps of the Liu et al. 2020 EBV cuts and are labeled `predicted`. Stretches that neither a Dai residue cut nor those MSA maps cover are listed as predicted remainders, not as paper cuts.
+
+This table is written to `segmentsByPriority.kshv` on `BcLF1.json`. The EBV primary table is unchanged. Live KSHV N-lasso is 1–60, not the MSA map 1–58 of EBV 1–60.
 
 | id | KSHV | title | confidence |
 | --- | --- | --- | --- |
@@ -65,8 +67,11 @@ KSHV paper cuts are used where Dai et al. 2018 named residues. Remaining windows
 | cys1231 | 1231 | Cys1231, partner of Cys443 | literature |
 | gap | 1142–1163 | Residues omitted from the 6B43 hexon MCP model list | literature |
 | jfold_map | 59–187 | Johnson-fold map of EBV 61–189 | predicted |
+| floor_gap | 188–290 | Floor stretch without a Dai residue cut | predicted |
 | dimer_map | 291–369 | Dimerization map of EBV 295–374 | predicted |
+| jfold3_gap | 370–405 | Johnson-fold stretch without a Dai residue cut | predicted |
 | channel_map | 406–477 | Channel map of EBV 411–483 | predicted |
+| tower_gap | 1034–1113 | Tower stretch without a Dai residue cut | predicted |
 | buttress_map | 1114–1323 | Buttress map of EBV 1120–1328 | predicted |
 | ctail | 1324–1376 | C-terminal channel map of EBV 1329–1381 | predicted |
 
@@ -113,6 +118,12 @@ homologNote: This is a KSHV model-coverage gap, not an EBV deletion.
 function: Dai et al. 2018 name these domains without a complete KSHV residue table in the text read here. The ranges in the section table are MSA maps of Liu et al. 2020 EBV cuts. Confidence `predicted`.
 
 homologNote: EBV bounds stay on BcLF1.md. HSV-1 numbered domains stay on UL19.md.
+
+### floor_gap 188–290, jfold3_gap 370–405, tower_gap 1034–1113
+
+function: Dai et al. 2018 did not publish a complete numbered domain table in the main text read here. This stretch is not a Dai residue cut.
+
+homologNote: EBV Liu et al. 2020 numbered domains stay on BcLF1.md. Do not copy those EBV bounds onto KSHV as if they were KSHV paper cuts.
 
 ## Whole-protein KSHV function
 
