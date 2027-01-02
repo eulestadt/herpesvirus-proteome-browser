@@ -33,12 +33,18 @@ NAG on 7B7N is an experimental glycan. CL and NA are ions. EphA2 and Fabs are pr
 | light | 21–128 | Light et al. 2021 gL map | literature |
 | wan | 129–130 | 9Z3Q measured extra | literature |
 | outside | 131–167 | Outside the Light and 9Z3Q maps | uniprot |
+| light2130 | 21–30 | Light 2021 N-terminal segment 21–30 | literature |
+| c26c74 | 26–74 | Light 2021 disulfide C26–C74 | literature |
+| c27c54 | 27–54 | Light 2021 disulfide C27–C54 | literature |
+| q30n | 30 | Light 2021 Q30N | literature |
+| d68n | 68 | Light 2021 D68N | literature |
+| gl_d135 | 135–164 | Großkopf 2018 gLΔ135–164 | literature |
 
-function light: Light et al. 2021 gL 21–128. 7B7N deposit differs at C58S.
+function light: Light et al. 2021 gL 21–128. 7B7N deposit differs at C58S. Nested literature rows light2130, c26c74, c27c54, q30n, and d68n sit under this covering map.
 
 function wan: 9Z3Q measured Cα include 129–130. Not a longer Light paper cut.
 
-function outside: 131–167 sit outside both maps. UniProt disordered 142–167.
+function outside: 131–167 sit outside both maps. UniProt disordered 142–167. Nested literature row gl_d135 records Großkopf et al. 2018 gLΔ135–164. This outside row stays uniprot.
 
 homologNote: EBV gH/gL crystal is 3PHF (Matsuura 2010). EBV EphA2 complex is 7CZE (Su 2020). Those are EBV structures. Do not paste EBV 3PHF 24–131 onto ORF47.
 
@@ -54,5 +60,6 @@ This table is written to `segmentsByPriority.kshv` on `BKRF2.json`.
 ## Citations
 
 - Light et al. 2021. PLoS Biol. DOI 10.1371/journal.pbio.3001392. PDB 7B7N.
+- Großkopf et al. 2018. PLoS Pathog. DOI 10.1371/journal.ppat.1006912.
 - Wan et al. 2026. PLoS Pathog. DOI 10.1371/journal.ppat.1013772. PDB 9Z3Q.
 - EBV papers: BKRF2.md.
