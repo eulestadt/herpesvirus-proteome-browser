@@ -25,7 +25,14 @@ import { RichCopy } from "@/components/rich-copy";
 import { MolViewerCanvas } from "@/components/mol-viewer";
 import { SectionPanel } from "@/components/section-panel";
 import { SequencePanel } from "@/components/sequence-panel";
-import { findGene, normalizeCatalog } from "@/lib/catalog";
+import {
+  findGene,
+  normalizeCatalog,
+  parseExplicitPriority,
+  priorityCatalogGene,
+  SOFTWARE_CITE,
+  VIRUS_LABEL,
+} from "@/lib/catalog";
 import { ligandCite } from "@/lib/ligands";
 import { CORE_ISOLATE_ID, coreSegmentIds, nestedSegmentIds } from "@/lib/segments";
 import { materialize } from "@/lib/trio";
@@ -45,17 +52,12 @@ const COLOR_MODES: { id: ColorMode; label: string }[] = [
   { id: "conservation", label: "Conservation" },
 ];
 
-function parsePriority(value: string | null): VirusId {
-  if (value === "kshv" || value === "hsv" || value === "ebv") return value;
-  return "ebv";
-}
-
 export function ProteomeBrowser() {
   const router = useRouter();
   const pathname = usePathname();
   const searchParams = useSearchParams();
   const geneParam = searchParams.get("gene");
-  const priority = parsePriority(searchParams.get("priority"));
+  const explicitPriority = parseExplicitPriority(searchParams.get("priority"));
 
   const [catalog, setCatalog] = useState<Catalog | null>(null);
   const [catalogError, setCatalogError] = useState<string | null>(null);
@@ -86,8 +88,12 @@ export function ProteomeBrowser() {
 
   const gene = useMemo(() => {
     if (!catalog) return null;
-    return findGene(catalog, geneParam, priority);
-  }, [catalog, geneParam, priority]);
+    return findGene(catalog, geneParam, explicitPriority ?? "ebv");
+  }, [catalog, geneParam, explicitPriority]);
+
+  const priority: VirusId = explicitPriority ?? gene?.virus ?? "ebv";
+  const requestedGene = geneParam?.trim() || null;
+  const geneMissing = Boolean(catalog && requestedGene && !gene);
 
   useEffect(() => {
     if (!gene) return;
@@ -169,9 +175,10 @@ export function ProteomeBrowser() {
 
   useEffect(() => {
     if (!gene) return;
-    if (geneParam === gene.id && searchParams.get("priority") === priority) return;
-    setQuery(gene.id, priority);
-  }, [gene, geneParam, priority, searchParams, setQuery]);
+    const nextPriority = explicitPriority ?? gene.virus;
+    if (geneParam === gene.id && searchParams.get("priority") === nextPriority) return;
+    setQuery(gene.id, nextPriority);
+  }, [explicitPriority, gene, geneParam, searchParams, setQuery]);
 
   const residue = useMemo(() => {
     if (!data) return null;
@@ -272,13 +279,59 @@ export function ProteomeBrowser() {
     );
   }
 
-  if (!catalog || !gene) {
+  if (!catalog) {
     return (
       <div className="flex h-full items-center justify-center overflow-hidden text-sm text-muted-foreground">
         Loading catalog…
       </div>
     );
   }
+
+  if (geneMissing && requestedGene) {
+    return (
+      <TooltipProvider>
+        <div className="flex h-full flex-col overflow-hidden bg-background">
+          <header className="flex shrink-0 flex-wrap items-center gap-x-4 gap-y-1.5 border-b px-3 py-1.5">
+            <GenePicker
+              catalog={catalog}
+              gene={null}
+              priority={priority}
+              visible={visibleProteins}
+              onPriority={(next) => {
+                const params = new URLSearchParams();
+                params.set("gene", requestedGene);
+                params.set("priority", next);
+                router.replace(`${pathname}?${params.toString()}`);
+              }}
+              onGene={(next: CatalogGene) => setQuery(next.id, next.virus)}
+              onToggleChain={() => undefined}
+            />
+          </header>
+          <div className="flex flex-1 items-center justify-center p-6 text-sm text-muted-foreground">
+            <div className="max-w-md">
+              <p className="font-medium text-foreground">
+                Gene {requestedGene} was not found in the catalog.
+              </p>
+              <p className="mt-2">
+                No catalog id, alias, or UniProt accession matches that token. Pick a gene from the
+                header, or open a catalog URL such as /?gene=BXLF1&priority=ebv.
+              </p>
+            </div>
+          </div>
+        </div>
+      </TooltipProvider>
+    );
+  }
+
+  if (!gene) {
+    return (
+      <div className="flex h-full items-center justify-center overflow-hidden text-sm text-muted-foreground">
+        Loading catalog…
+      </div>
+    );
+  }
+
+  const priorityProtein = priorityCatalogGene(catalog, gene, priority);
 
   const modelPresent = data
     ? {
@@ -306,12 +359,20 @@ export function ProteomeBrowser() {
     />
   );
 
+  const citeLine = (
+    <p className="w-full text-[10px] leading-snug text-muted-foreground">
+      {VIRUS_LABEL[priorityProtein.virus]} {priorityProtein.id} · UniProt {priorityProtein.uniprot}
+      {priorityProtein.strain ? ` · strain ${priorityProtein.strain}` : ""}. {SOFTWARE_CITE}
+    </p>
+  );
+
   if (trioMissing) {
     return (
       <TooltipProvider>
         <div className="flex h-full flex-col overflow-hidden bg-background">
           <header className="flex shrink-0 flex-wrap items-center gap-x-4 gap-y-1.5 border-b px-3 py-1.5">
             {picker}
+            {citeLine}
           </header>
           <div className="flex flex-1 items-center justify-center p-6 text-sm text-muted-foreground">
             <div className="max-w-md">
@@ -359,6 +420,7 @@ export function ProteomeBrowser() {
       <div className="flex h-full flex-col overflow-hidden bg-background">
         <header className="flex shrink-0 flex-wrap items-center gap-x-4 gap-y-1.5 border-b px-3 py-1.5">
           {picker}
+          {citeLine}
           <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
             <Separator orientation="vertical" className="hidden h-4 sm:block" />
             <div className="flex rounded-md bg-muted p-0.5">
