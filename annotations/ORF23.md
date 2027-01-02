@@ -2,7 +2,7 @@
 
 Priority chain: KSHV GK18 ORF23, UniProt F5HIM6, 404 aa.
 Homolog call: **none**. Catalog `homologs` lists only `kshv: ORF23`.
-Annotation confidence for this pass: `literature` for the interaction claims; residue cuts remain `predicted`.
+Annotation confidence for this pass: `literature` for the interaction claims and for the nested Nabiee et al. 2020 virion peptides; the full-chain row remains `predicted`.
 
 Numbering: F5HIM6 / GK18.
 

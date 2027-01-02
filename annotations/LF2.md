@@ -30,7 +30,7 @@ UniProt FUNCTION: blocks IRF7-mediated innate immunity; may inhibit viral replic
 
 Catalog `homologs` lists only `ebv: LF2`. `homologSource` is null.
 
-Current trio JSON `LF2.json`: `fit` is null; one EBV chain; predicted high-pLDDT island 32–245. This pass does not rewrite that JSON or any PDB.
+Current trio JSON `LF2.json`: `fit` is null; one EBV chain; nested literature rows d1_50 through d401_429 and pep2644 with non-empty function text; predicted high-pLDDT island 32–245.
 
 ## Published domain / core cut
 

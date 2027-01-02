@@ -2,7 +2,7 @@
 
 Priority chain: KSHV GK18 ORF27, UniProt F5HDY6, 290 aa.
 Homolog call: **none**. Catalog `homologs` lists only `kshv: ORF27`.
-Annotation confidence for this pass: `literature` for virion detection; functional residue cuts are absent.
+Annotation confidence for this pass: `literature` for virion detection and for the nested Zhu et al. 2005 and Nabiee et al. 2020 virion peptides; the full-chain row remains `predicted`.
 
 Numbering: F5HDY6 / GK18.
 
