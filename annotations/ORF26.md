@@ -52,10 +52,12 @@ No numbered KSHV domain table was read. One chain section plus the published mut
 | --- | --- | --- | --- |
 | chain | 1–305 | Full chain | uniprot |
 | groove | 216–244 | CATC-groove mutant window | literature |
+| cys212 | 212 | Dai 2018 Cys212 | literature |
+| cys222 | 222 | Dai 2018 Cys222 | literature |
 
 ### chain 1–305 — Full chain
 
-function: UniProt chain 1–305. Dai et al. 2018 model Tri2A and Tri2B without a numbered domain table in the main text used here.
+function: UniProt chain 1–305. Dai et al. 2018 model Tri2A and Tri2B without a numbered domain table in the main text used here. Nested literature rows cys212 and cys222 record Dai et al. 2018 BAC16 Cys212 and Cys222. Dai Tri2 windows 2–141, 142–282, and 283–305 stay refused.
 
 homologNote: EBV Liu et al. 2020 clamp 1–89, trunk 90–191 and 282–299, embracing arm 192–281.
 
@@ -64,6 +66,8 @@ homologNote: EBV Liu et al. 2020 clamp 1–89, trunk 90–191 and 282–299, emb
 function: Gong et al. 2019 Tri2-A216R, L217R, A216R/L217R, and V244R. A216R/L217R virion production under detection limit.
 
 homologNote: EBV Li et al. 2020 Tri2A loop 163–167 inserts into a BGLF1 groove. That is an EBV result.
+
+Live `BDLF1.json` `segmentsByPriority.kshv` carries nested literature rows cys212 and cys222. Covering chain and groove rows stay.
 
 ## Whole-protein KSHV function
 
