@@ -6914,6 +6914,18 @@ export const CITATIONS: Citation[] = [
     full: "Tsurumi T, Daikoku T, Kurachi R, Nishiyama Y. Functional interaction between Epstein-Barr virus DNA polymerase catalytic subunit and its accessory subunit in vitro. J Virol. 1993;67:7648–7653.",
     doi: "10.1128/jvi.67.12.7648-7653.1993",
   },
+  {
+    id: "grosskopf-2018-gh",
+    patterns: ["Großkopf, Ensser, Neipel, Jungnickl, Schlagowski, Desrosiers & Hahn 2018", "Großkopf et al. 2018", "Grosskopf et al. 2018", "Großkopf 2018", "Grosskopf 2018"],
+    full: "Großkopf AK, Ensser A, Neipel F, Jungnickl D, Schlagowski S, Desrosiers RC, Hahn AS. A conserved Eph family receptor-binding motif on the gH/gL complex of Kaposi’s sarcoma-associated herpesvirus and rhesus monkey rhadinovirus. PLoS Pathog. 2018;14:e1006912.",
+    doi: "10.1371/journal.ppat.1006912",
+  },
+  {
+    id: "chen-2020-epha2-sites",
+    patterns: ["Chen, Schaller, Jardetzky & Longnecker 2020", "Chen, Schaller, Jardetzky and Longnecker 2020", "Chen et al. 2020", "Chen 2020"],
+    full: "Chen J, Schaller S, Jardetzky TS, Longnecker R. Epstein-Barr Virus gH/gL and Kaposi’s Sarcoma-Associated Herpesvirus gH/gL Bind to Different Sites on EphA2 To Trigger Fusion. J Virol. 2020;94:e01454-20.",
+    doi: "10.1128/jvi.01454-20",
+  },
 ];
 
 export function doiHref(doi: string): string {

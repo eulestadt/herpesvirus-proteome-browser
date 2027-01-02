@@ -47,7 +47,9 @@ Published experimental cuts:
 
 - Pertel 2002: HHV-8 gB, gH, and gL mediate cell fusion. DOI 10.1128/jvi.76.9.4390-4400.2002. PMID 11932406.
 - Hahn et al. 2012: EphA2 is a cellular receptor for KSHV; gH/gL binds EphA2. DOI 10.1038/nm.2805. PMID 22635007.
-- Su et al. 2020: EphA2 LBD binds the tip of gH D-I and gL; KSHV gH/gL KD ~17.5 nM versus EBV ~4.12 µM. Buried surface 1180 Å².
+- Großkopf et al. 2018: conserved KSHV gH motif E-L-E-F-N; E52A/F53A and E52K abolish EphA2 binding; recombinant virus gH-ELAAN. DOI 10.1371/journal.ppat.1006912. PMID 29432452.
+- Chen, Schaller, Jardetzky & Longnecker 2020: ELEFN 50–54 to ELAAN lowers KSHV fusion. DOI 10.1128/jvi.01454-20. PMID 32847853.
+- Su et al. 2020: EphA2 LBD binds the tip of gH D-I and gL; KSHV gH/gL KD ~17.5 nM versus EBV ~4.12 µM. Buried surface 1180 Å². Su listed KSHV gH contact residues E52, F53, and N54.
 - Light et al. 2021: KSHV gH/gL–EphA2 structure 7B7N. DOI 10.1371/journal.pbio.3001392. PMID 34499637. 7B7N gH also maps to Q98142, not F5HAK9.
 - Wan et al. 2026: neutralizing mAbs map to five epitope clusters on KSHV gH/gL; MLKH1 and MLKH5 block EphA2 binding. 9Z3Q is MLKH3/MLKH10, not the EphA2-site antibodies.
 
@@ -72,6 +74,9 @@ Do not seat EBV gp42 or an HSV-1 gH glycan on ORF22. Antibodies are not counted 
 | --- | --- | --- | --- |
 | signal | 1–21 | Signal peptide | uniprot |
 | di | 22–87 | D-I | literature |
+| elefn | 50–54 | ELEFN Eph-binding motif | literature |
+| e52 | 52 | Glu52, EphA2 contact | literature |
+| f53 | 53 | Phe53, EphA2 contact | literature |
 | dii | 88–365 | D-II | literature |
 | gl | 190–254 | gL interaction region | uniprot |
 | diii | 366–552 | D-III | literature |
@@ -84,9 +89,15 @@ This table is written to `segmentsByPriority.kshv` on `BXLF2.json`. The EBV prim
 
 ### di 22–87
 
-function: Su et al. 2020 D-I A22–I87. gL binds D-I. EphA2 LBD contacts the tip of D-I and gL. Hahn et al. 2012: EphA2 is a KSHV receptor. Catalog F5HAK9 residue 87 is L; Su et al. 2020 printed I87. The numbered window stays 22–87.
+function: Su et al. 2020 D-I A22–I87. gL binds D-I. EphA2 LBD contacts the tip of D-I and gL. Hahn et al. 2012: EphA2 is a KSHV receptor. Catalog F5HAK9 residue 87 is L; Su et al. 2020 printed I87. The numbered window stays 22–87. Großkopf et al. 2018 nested ELEFN 50–54 inside this window.
 
 homologNote: MSA pairs KSHV 22–87 with EBV 15–65. Matsuura 2010 EBV D-I is gH 20–65. Do not paste EBV L65/L69 onto ORF22.
+
+### elefn 50–54, e52 52, f53 53
+
+function: Großkopf et al. 2018 named KSHV gH motif E-L-E-F-N. E52A/F53A abolished EphA2 binding without affecting gL association; E52K also abolished EphA2 binding. Recombinant KSHV gH-ELAAN carries E52A and F53A. Catalog residues 50–54 are ELEFN. Chen, Schaller, Jardetzky & Longnecker 2020 mutated ELEFN 50–54 to ELAAN and measured lower KSHV fusion. Su et al. 2020 listed E52, F53, and N54 among KSHV gH contacts with EphA2 LBD. Light et al. 2021: gH E52 salt-bridges EphA2 R103.
+
+homologNote: MSA pairs KSHV 50–54 with EBV 28–32. Chen, Schaller, Jardetzky & Longnecker 2020 named EBV DIEGH 28–32 as the corresponding stretch and found that swapping in ELEFN did not raise EBV fusion. That EBV result stays on BXLF2. No HSV-1 residue was paired to KSHV 50–54 in this MSA.
 
 ### dii 88–365, gl 190–254
 
@@ -114,12 +125,14 @@ UniProt F5HAK9 FUNCTION: gH/gL required for fusion with gB; targets host EPHA2. 
 
 - 7CZF and 7B7N map to UniProt Q98142, not catalog F5HAK9. Sequences are identical; accessions are not.
 - 9Z3Q has no deposited glycan.
-- No KSHV gH residue mutagenesis table equivalent to Matsuura L65/L69 was read here.
+- Großkopf et al. 2018 is the KSHV gH mutagenesis table used here: ELEFN 50–54, E52, and F53. L60A and W62A were not printed in the main text read here.
 - Pipeline core on the EBV-priority trio is BXLF2 20–672.
 - HSV overlay n = 172, RMSD 1.69 Å.
 
 ## Citations
 
+- Chen, Schaller, Jardetzky & Longnecker 2020. J Virol 94:e01454-20. DOI 10.1128/jvi.01454-20. PMID 32847853.
+- Großkopf et al. 2018. PLoS Pathog 14:e1006912. DOI 10.1371/journal.ppat.1006912. PMID 29432452.
 - Hahn et al. 2012. Nat Med 18:961–966. DOI 10.1038/nm.2805. PMID 22635007.
 - Light et al. 2021. PLoS Biol 19:e3001392. DOI 10.1371/journal.pbio.3001392. PMID 34499637. PDB 7B7N.
 - Matsuura et al. 2010. Proc Natl Acad Sci U S A 107:22641–22646. DOI 10.1073/pnas.1011806108. PMID 21149717.

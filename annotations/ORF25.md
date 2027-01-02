@@ -36,6 +36,7 @@ Published KSHV cuts from Dai et al. 2018:
 - N-terminal 60 residues encompass the N-lasso. ΔN8 retained titre; ΔN16 reduced titre 98.7%; ΔN32, ΔN40, and ΔN60 abolished detectable virions; ΔN40 abolished capsid assembly.
 - MCPud construct used for SCP pulldown: aa 478–1033.
 - Helix 763–778 borders the SCP stem-helix groove.
+- Tyr774, Val839, Phe840, and Leu883 are named MCP residues in the SCP contact. Hydrophilic substitution of that hydrophobic set on MCPud 478–1033 abolished SCP co-immunoprecipitation.
 - Hexon MCP model: aa 1–1141 and 1164–1376 (1142–1163 not in that model list).
 - Extended Data: N-terminal segment 1–186 includes N-lasso, N-arm, E-loop, and spine helix.
 - Cys443–Cys1231 disulfide across neighbouring MCPs secures the hexon channel wall.
@@ -63,6 +64,10 @@ This table is written to `segmentsByPriority.kshv` on `BcLF1.json`. The EBV prim
 | narm | 1–186 | N-terminal floor segment in Extended Data Fig. 7 | literature |
 | mcpud | 478–1033 | Upper-domain construct | literature |
 | scpgroove | 763–778 | Helix bordering the SCP groove | literature |
+| y774 | 774 | Tyr774, SCP contact | literature |
+| v839 | 839 | Val839, SCP contact | literature |
+| f840 | 840 | Phe840, SCP contact | literature |
+| l883 | 883 | Leu883, SCP contact | literature |
 | cys443 | 443 | Cys443, hexon-channel disulfide | literature |
 | cys1231 | 1231 | Cys1231, partner of Cys443 | literature |
 | gap | 1142–1163 | Residues omitted from the 6B43 hexon MCP model list | literature |
@@ -97,9 +102,15 @@ homologNote: MSA pairs KSHV 478–1033 with EBV 484–1039. EBV upper domain Liu
 
 ### scpgroove 763–778 — Helix bordering the SCP groove
 
-function: Dai et al. 2018: KSHV helix 763–778 borders the groove that binds the SCP stem helix. The corresponding HSV-1 stretch 767–781 is a loop.
+function: Dai et al. 2018: KSHV helix 763–778 borders the groove that binds the SCP stem helix. The corresponding HSV-1 stretch 767–781 is a loop. Tyr774 on this helix is named separately.
 
 homologNote: This helix/loop difference is a KSHV–HSV-1 comparison in the KSHV paper. No EBV residue was named for that groove in Liu 2020 main text read here.
+
+### y774 774, v839 839, f840 840, l883 883 — SCP-contact residues
+
+function: Dai et al. 2018 named Tyr774, Val839, Phe840, and Leu883 as hydrophobic MCP residues that contact SCP. Phe840 inserts into an SCP pocket formed by SCP Leu15, Leu24, Val25, Leu49, Leu52, and Ile53. Tyr774 stacks with SCP Phe51. Hydrophilic substitution of the named hydrophobic set on MCPud 478–1033 abolished SCP co-immunoprecipitation; three control substitutions away from SCP did not. Catalog Q2HRA7 residues are Y774, V839, F840, and L883.
+
+homologNote: MSA pairs KSHV 774 with EBV 780; KSHV 839 with EBV 845 and HSV 846; KSHV 840 with EBV 846 and HSV 847; KSHV 883 with EBV 889 and HSV 890. Those homolog residues were not mutated in Dai et al. 2018. Do not copy the KSHV numbers onto BcLF1 or UL19.
 
 ### cys443 443 and cys1231 1231 — Hexon-channel disulfide
 
