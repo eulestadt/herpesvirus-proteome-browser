@@ -8,6 +8,30 @@ export type Citation = {
 
 export const CITATIONS: Citation[] = [
     {
+    id: "mccutcheon-2026",
+    patterns: ["McCutcheon, Bodansky, Ngo, Caspar, Quintana, Asaki, Zhou, Caillier, Sharathchandra, Waldrop, Dandekar, Zorn, Tubati, Gupta, Sabatino, Cuneo, Oksenberg, Wallin, Cree, Hauser, Pleasure, Derisi & Wilson 2026", "McCutcheon et al. 2026", "McCutcheon 2026"],
+    full: "McCutcheon KM, Bodansky A, Ngo TT, Caspar C, Quintana S, Asaki J, Zhou J, Caillier SJ, Sharathchandra A, Waldrop G, Dandekar R, Zorn K, Tubati A, Gupta S, Sabatino JJ, Cuneo R, Oksenberg J, Wallin MT, Cree BAC, Hauser SL, Pleasure S, Derisi J, Wilson MR. Development of a Diagnostic Autoantibody Assay to a Consensus Motif for the Risk Prediction of Epstein-Barr Virus–Related Multiple Sclerosis. Neurol Neuroimmunol Neuroinflamm. 2026;13:e200551.",
+    doi: "10.1212/NXI.0000000000200551",
+  },
+    {
+    id: "gu-lu-2009",
+    patterns: ["Gu, Lu, Xie, Chen, Feng, Kang, Jia & Zeng 2009", "Gu, Lu, Xie, Chen, Feng, Kang, Jia and Zeng 2009", "Gu et al. 2009", "Gu 2009"],
+    full: "Gu AD, Lu LX, Xie YB, Chen LZ, Feng QS, Kang T, Jia WH, Zeng YX. Clinical values of multiple Epstein-Barr virus (EBV) serological biomarkers detected by xMAP technology. J Transl Med. 2009;7:73.",
+    doi: "10.1186/1479-5876-7-73",
+  },
+    {
+    id: "bieling-2017",
+    patterns: ["Bieling, Tischer, Kalinke, Blasczyk, Buus, Maecker-Kolhoff & Eiz-Vesper 2017", "Bieling, Tischer, Kalinke, Blasczyk, Buus, Maecker-Kolhoff and Eiz-Vesper 2017", "Bieling et al. 2017", "Bieling 2017"],
+    full: "Bieling M, Tischer S, Kalinke U, Blasczyk R, Buus S, Maecker-Kolhoff B, Eiz-Vesper B. Personalized adoptive immunotherapy for patients with EBV-associated tumors and complications: Evaluation of novel naturally processed and presented EBV-derived T-cell epitopes. Oncotarget. 2017;9:4737–4757.",
+    doi: "10.18632/oncotarget.23531",
+  },
+    {
+    id: "roy-kellman-2026",
+    patterns: ["Roy, Kellman, Hsu, Nziza, Parker, Germosen, Bonifer, Pfeiffer, Yu, Michels, Chen, Goldstein, Waterboer, Wang, Kumar, Jain, Newell, Streeck, Alter, Hildesheim, Liu & Julg 2026", "Roy et al. 2026", "Roy et al. 2025", "Roy 2026", "Roy 2025"],
+    full: "Roy V, Kellman BP, Hsu WL, Nziza N, Parker L, Germosen D, Bonifer R, Pfeiffer RM, Yu KJ, Michels B, Chen TC, Chen CJ, Goldstein AM, Waterboer T, Wang CP, Kumar N, Jain A, Newell EW, Streeck H, Alter G, Hildesheim A, Liu Z, Julg B. Epstein-Barr-virus-specific functional antibody signatures in the context of nasopharyngeal carcinoma development. Med. 2026;7:100925.",
+    doi: "10.1016/j.medj.2025.100925",
+  },
+    {
     id: "kato-tsuda-2014",
     patterns: ["Kato, Tsuda, Liu, Kozuka-Hata, Oyama & Kawaguchi 2014", "Kato, Tsuda, Liu, Kozuka-Hata, Oyama and Kawaguchi 2014", "Kato et al. 2014", "Kato 2014"],
     full: "Kato A, Tsuda S, Liu Z, Kozuka-Hata H, Oyama M, Kawaguchi Y. Herpes simplex virus 1 protein kinase Us3 phosphorylates viral dUTPase and regulates its catalytic activity in infected cells. J Virol. 2014;88:655–666.",
