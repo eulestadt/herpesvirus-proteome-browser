@@ -42,10 +42,13 @@ Gillen et al. 2015: ORF45 C-terminal 19 aa bind ORF33; ORF45 stabilizes ORF33 vi
 | id | range | title | confidence |
 | --- | --- | --- | --- |
 | chain | 1–334 | Full chain; no published ORF33 domain cut | predicted |
+| stop13 | 13 | Stop after codon 13, literature null | literature |
+
+Wu et al. 2016 changed codons 14–15 from AAG/GAA to TAG/TAA, introducing stops after the 13th codon. Catalog 13–15 NKE. Landed as a literature null, not a domain window.
 
 ## Function and homologNote drafts
 
-Function: Wu et al. 2016 and Gillen et al. 2015 as above. No published ORF33 point mutant was found.
+Function: Wu et al. 2016 and Gillen et al. 2015 as above. Wu et al. 2016 printed the stop-after-codon-13 null. No published ORF33 point mutant was found.
 
 HomologNote: Hung et al. 2020 BGLF2 KKK 67–69 is EBV. Chadha et al. 2017 UL16 NTD 1–155 is HSV-1. Do not paste those cuts onto ORF33. ViralZone lists KSHV ORF45 as the BKRF4 partner; ORF45 is not a catalog homolog of BGLF2.
 
