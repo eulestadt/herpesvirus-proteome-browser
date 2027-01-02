@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { Button } from "@/components/ui/button";
 import {
   Popover,
@@ -13,14 +13,14 @@ import {
   TooltipTrigger,
 } from "@/components/ui/tooltip";
 import { PROTEIN_COLORS } from "@/lib/colors";
-import { homologChip, searchGenes, VIRUS_LABEL } from "@/lib/catalog";
+import { homologChip, searchGenes, trioFunctionText, VIRUS_LABEL } from "@/lib/catalog";
 import type { Catalog, CatalogGene, VirusId } from "@/lib/types";
 
 const VIRUSES: VirusId[] = ["ebv", "kshv", "hsv"];
 
 type Props = {
   catalog: Catalog;
-  gene: CatalogGene;
+  gene: CatalogGene | null;
   priority: VirusId;
   visible: Record<VirusId, boolean>;
   /** True when that virus has a non-empty overlay PDB path. Omit while trio data is unknown. */
@@ -43,15 +43,46 @@ export function GenePicker({
   const [open, setOpen] = useState(false);
   const [query, setQuery] = useState("");
   const [active, setActive] = useState(0);
+  const [functionTextByTrio, setFunctionTextByTrio] = useState<Record<string, string>>({});
+  const [functionIndexReady, setFunctionIndexReady] = useState(false);
+
+  useEffect(() => {
+    if (!open) return;
+    let cancelled = false;
+    const trioIds = [...new Set(catalog.genes.map((row) => row.trioId))];
+    setFunctionIndexReady(false);
+    (async () => {
+      const next: Record<string, string> = {};
+      await Promise.all(
+        trioIds.map(async (trioId) => {
+          try {
+            const res = await fetch(`/data/trios/${trioId}.json`);
+            if (!res.ok) return;
+            next[trioId] = trioFunctionText(await res.json());
+          } catch {
+            // Keep catalog matches if one trio JSON cannot be read.
+          }
+        }),
+      );
+      if (!cancelled) {
+        setFunctionTextByTrio(next);
+        setFunctionIndexReady(true);
+      }
+    })();
+    return () => {
+      cancelled = true;
+    };
+  }, [catalog, open]);
+
   const rows = useMemo(() => {
-    const filtered = searchGenes(catalog, query, priority);
+    const filtered = searchGenes(catalog, query, priority, functionTextByTrio);
     return catalog.groups
       .map((group) => ({
         group,
         genes: filtered.filter((g) => g.group === group.id),
       }))
       .filter((row) => row.genes.length > 0);
-  }, [catalog, priority, query]);
+  }, [catalog, functionTextByTrio, priority, query]);
   const flat = useMemo(() => rows.flatMap((row) => row.genes), [rows]);
 
   return (
@@ -70,10 +101,12 @@ export function GenePicker({
       </div>
       <Popover open={open} onOpenChange={setOpen}>
         <PopoverTrigger className="inline-flex h-7 max-w-[16rem] items-center truncate rounded-md border border-border bg-background px-2 text-left text-xs font-medium">
-          {gene.id}
-          <span className="ml-1 truncate font-normal text-muted-foreground">
-            {gene.functionHint ?? gene.proteinName}
-          </span>
+          {gene ? gene.id : "Pick a gene"}
+          {gene ? (
+            <span className="ml-1 truncate font-normal text-muted-foreground">
+              {gene.functionHint ?? gene.proteinName}
+            </span>
+          ) : null}
         </PopoverTrigger>
         <PopoverContent align="start" className="w-[min(28rem,calc(100vw-1.5rem))] p-2">
           <input
@@ -108,7 +141,11 @@ export function GenePicker({
           />
           <div className="max-h-72 overflow-auto">
             {rows.length === 0 ? (
-              <p className="px-1 py-2 text-xs text-muted-foreground">No matching gene.</p>
+              <p className="px-1 py-2 text-xs text-muted-foreground">
+                {query.trim() && !functionIndexReady
+                  ? "Searching cited function text…"
+                  : "No matching gene."}
+              </p>
             ) : (
               rows.map(({ group, genes }) => (
                 <div key={group.id} className="mb-2">
@@ -156,7 +193,8 @@ export function GenePicker({
           </div>
         </PopoverContent>
       </Popover>
-      <div className="flex flex-wrap items-center gap-1">
+      {gene ? (
+        <div className="flex flex-wrap items-center gap-1">
         {VIRUSES.map((virus) => {
           const chip = homologChip(catalog, gene, virus);
           if (!chip) {
@@ -208,6 +246,7 @@ export function GenePicker({
           );
         })}
       </div>
+      ) : null}
     </div>
   );
 }

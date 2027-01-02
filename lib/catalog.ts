@@ -6,6 +6,10 @@ export const VIRUS_LABEL: Record<VirusId, string> = {
   hsv: "HSV-1",
 };
 
+/** Short software cite from CITATION.cff. GitHub repository URL only. */
+export const SOFTWARE_CITE =
+  "Wang, Phoenix (2026). Herpesvirus proteome structure browser. https://github.com/eulestadt/herpesvirus-proteome-browser. CC BY 4.0.";
+
 const DEFAULT_GROUPS: Catalog["groups"] = [
   { id: "latency", label: "Latency" },
   { id: "immune", label: "Immune modulation" },
@@ -31,6 +35,73 @@ function resolveTrioId(gene: Partial<CatalogGene> & { id: string; virus: VirusId
   return gene.id;
 }
 
+/** Split catalog geneNames / aliases on whitespace, slash, and semicolon. */
+export function splitGeneNameTokens(value: string): string[] {
+  return value
+    .split(/[\s/;]+/)
+    .map((token) => token.trim())
+    .filter(Boolean);
+}
+
+function aliasTokens(raw: Record<string, unknown>): string[] | undefined {
+  if (Array.isArray(raw.aliases)) {
+    const tokens = raw.aliases.flatMap((alias) => splitGeneNameTokens(String(alias)));
+    return tokens.length > 0 ? tokens : undefined;
+  }
+  if (typeof raw.geneNames === "string") {
+    const tokens = splitGeneNameTokens(raw.geneNames);
+    return tokens.length > 0 ? tokens : undefined;
+  }
+  return undefined;
+}
+
+function geneLookupKeys(gene: CatalogGene): string[] {
+  return [gene.id, gene.gene, gene.uniprot, ...(gene.aliases ?? [])].filter(Boolean);
+}
+
+function pickMatch(matches: CatalogGene[], priority: VirusId): CatalogGene | null {
+  if (matches.length === 0) return null;
+  return matches.find((gene) => gene.virus === priority) ?? matches[0];
+}
+
+export function parseExplicitPriority(value: string | null | undefined): VirusId | null {
+  if (value === "kshv" || value === "hsv" || value === "ebv") return value;
+  return null;
+}
+
+/** Catalog row for the protein whose numbering and function text are shown. */
+export function priorityCatalogGene(
+  catalog: Catalog,
+  gene: CatalogGene,
+  priority: VirusId,
+): CatalogGene {
+  if (gene.virus === priority) return gene;
+  const homologId = homologChip(catalog, gene, priority);
+  if (!homologId) return gene;
+  return (
+    catalog.genes.find((row) => row.virus === priority && row.id === homologId) ?? gene
+  );
+}
+
+export function trioFunctionText(trio: unknown): string {
+  const obj = (trio ?? {}) as Record<string, unknown>;
+  const chunks: string[] = [];
+  const take = (rows: unknown) => {
+    if (!Array.isArray(rows)) return;
+    for (const row of rows) {
+      if (!row || typeof row !== "object") continue;
+      const fn = (row as { function?: unknown }).function;
+      if (typeof fn === "string" && fn) chunks.push(fn);
+    }
+  };
+  take(obj.segments);
+  const byPriority = obj.segmentsByPriority;
+  if (byPriority && typeof byPriority === "object") {
+    for (const rows of Object.values(byPriority as Record<string, unknown>)) take(rows);
+  }
+  return chunks.join("\n");
+}
+
 function normalizeGene(raw: Record<string, unknown>): CatalogGene | null {
   const virus = asVirus(raw.virus);
   const id = typeof raw.id === "string" ? raw.id : typeof raw.gene === "string" ? raw.gene : null;
@@ -45,11 +116,7 @@ function normalizeGene(raw: Record<string, unknown>): CatalogGene | null {
     id,
     virus,
     gene: typeof raw.gene === "string" ? raw.gene : id,
-    aliases: Array.isArray(raw.aliases)
-      ? raw.aliases.map(String)
-      : typeof raw.geneNames === "string"
-        ? raw.geneNames.split(/\s+/).filter(Boolean)
-        : undefined,
+    aliases: aliasTokens(raw),
     proteinName: typeof raw.proteinName === "string" ? raw.proteinName : id,
     uniprot: typeof raw.uniprot === "string" ? raw.uniprot : "",
     length: Number(raw.length ?? 0),
@@ -122,13 +189,23 @@ export function findGene(
     );
   }
   const needle = gene.trim();
+  const exactId = pickMatch(
+    catalog.genes.filter((g) => g.id === needle),
+    priority,
+  );
+  if (exactId) return exactId;
+  const exactKey = pickMatch(
+    catalog.genes.filter((g) => geneLookupKeys(g).some((key) => key === needle)),
+    priority,
+  );
+  if (exactKey) return exactKey;
   const upper = needle.toUpperCase();
-  const matches = catalog.genes.filter((g) => {
-    const keys = [g.id, g.gene, g.uniprot, ...(g.aliases ?? [])];
-    return keys.some((k) => k.toUpperCase() === upper);
-  });
-  if (matches.length === 0) return null;
-  return matches.find((g) => g.virus === priority) ?? matches[0];
+  return pickMatch(
+    catalog.genes.filter((g) =>
+      geneLookupKeys(g).some((key) => key.toUpperCase() === upper),
+    ),
+    priority,
+  );
 }
 
 export function genesForPriority(catalog: Catalog, priority: VirusId): CatalogGene[] {
@@ -145,13 +222,17 @@ export function searchGenes(
   catalog: Catalog,
   query: string,
   priority: VirusId,
+  functionTextByTrio?: Record<string, string>,
 ): CatalogGene[] {
   const q = query.trim().toLowerCase();
   const pool = q ? catalog.genes : genesForPriority(catalog, priority);
   if (!q) return pool;
-  return pool.filter((g) =>
-    (g.search ?? `${g.id} ${g.gene} ${g.proteinName} ${g.uniprot}`).toLowerCase().includes(q),
-  );
+  return pool.filter((g) => {
+    const haystack = (g.search ?? `${g.id} ${g.gene} ${g.proteinName} ${g.uniprot}`).toLowerCase();
+    if (haystack.includes(q)) return true;
+    const functionText = functionTextByTrio?.[g.trioId];
+    return Boolean(functionText && functionText.toLowerCase().includes(q));
+  });
 }
 
 export function homologChip(

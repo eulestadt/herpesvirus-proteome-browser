@@ -26,9 +26,15 @@ export function loadCatalog(): Catalog {
 }
 
 export function parsePriorityParam(value: string | string[] | undefined): VirusId {
+  return parseExplicitPriorityParam(value) ?? "ebv";
+}
+
+export function parseExplicitPriorityParam(
+  value: string | string[] | undefined,
+): VirusId | null {
   const raw = Array.isArray(value) ? value[0] : value;
   if (raw === "kshv" || raw === "hsv" || raw === "ebv") return raw;
-  return "ebv";
+  return null;
 }
 
 export function parseGeneParam(value: string | string[] | undefined): string | null {

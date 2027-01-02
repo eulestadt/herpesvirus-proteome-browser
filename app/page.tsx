@@ -12,8 +12,8 @@ import {
   genePageLabel,
   jsonLdGraph,
   loadCatalog,
+  parseExplicitPriorityParam,
   parseGeneParam,
-  parsePriorityParam,
   requestOrigin,
 } from "@/lib/seo";
 
@@ -27,9 +27,10 @@ export async function generateMetadata({
   const params = await searchParams;
   const origin = await requestOrigin();
   const catalog = loadCatalog();
-  const priority = parsePriorityParam(params.priority);
+  const explicitPriority = parseExplicitPriorityParam(params.priority);
   const geneParam = parseGeneParam(params.gene);
-  const gene = geneFromSearch(catalog, geneParam, priority);
+  const gene = geneFromSearch(catalog, geneParam, explicitPriority ?? "ebv");
+  const priority = explicitPriority ?? gene?.virus ?? "ebv";
   const title = gene ? genePageLabel(catalog, gene) : SITE_TITLE;
   const description = gene
     ? `${genePageLabel(catalog, gene)}. ${SITE_DESCRIPTION}`
