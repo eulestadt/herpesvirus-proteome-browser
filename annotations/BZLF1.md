@@ -62,11 +62,13 @@ Ranges are inclusive on P03206. Homolog windows: none.
 | br1 | 157–162 | BR1 / nls1 RRTRKP | literature |
 | acid | 163–177 | Acidic spacer between BR1 and the basic motif | literature |
 | nls | 157–194 | Bipartite NLS overlapping DNA binding | literature |
+| db172 | 172–227 | Taylor DNA-binding fragment 172–227 | literature |
 | basic | 178–195 | Basic DNA-binding motif | literature |
+| kry178 | 178–180 | Basic triplet KRY 178–180 | literature |
 | s186 | 186 | Ser186 methylation / latency switch (nested in basic) | literature |
+| rkc187 | 187–189 | Basic triplet RKC 187–189 | literature |
 | bzip | 170–228 | bZIP domain | uniprot |
-
-Live `bzip` stays 170–228 `uniprot`. Taylor et al. 1991 named DNA-binding fragment 172–227. Petosa et al. 2006 crystallized 175–245, deleted 237–245 for the 2.25 Å form, and described the bZIP domain as approximately 175–220. Those named windows do not cover 170–228. The live window was not rewritten to 172–227 or 175–236.
+| xtal | 175–236 | Petosa crystal body 175–236 | literature |
 | zipper | 196–228 | Coiled-coil dimerization region | literature |
 | ctail | 229–245 | C-terminal accessory activation / tail | literature |
 
@@ -108,9 +110,15 @@ homologNote: No homolog window.
 
 ### bzip 170–228 — bZIP domain
 
-function: UniProt domain 170–228. Petosa et al. 2006: variant bZIP fold; C-terminal moiety stabilizes the coiled coil; crystals cover 175–236. Taylor et al. 1991 DNA-binding fragment 172–227. Confidence stays `uniprot` because those named windows do not cover 170–228.
+function: UniProt domain 170–228. Taylor et al. 1991 DNA-binding fragment 172–227 is live as `db172`. Petosa et al. 2006 crystal body 175–236 is live as `xtal`. Confidence stays `uniprot` because those named windows do not cover 170–228. Do not stretch Taylor 172–227 to UniProt 170–228.
 
 homologNote: No homolog window. Do not fit this bZIP onto K-bZIP.
+
+### db172 172–227, kry178 178–180, rkc187 187–189, and xtal 175–236
+
+function: Taylor, Flemington, Kolman & Speck 1991: residues 172–227 are required for specific DNA binding. Deletion mapping used a Raji BZLF1 cDNA. Mutagenesis of basic residues 178–180 (KRY to EEL) or 187–189 (RKC to EES) abrogates binding; those point mutants used B95-8 BZLF1 cDNA. Catalog 178–180 is KRY; 187–189 is RKC. Methods, abstract, and Fig. 2 print 187–189. One results sentence says 188–190 while naming the same RKC change; catalog 188–190 is KCR, so the landed triplet is 187–189. Petosa et al. 2006 crystallized 175–245 and deleted 237–245 for the 2.25 Å form, leaving crystal body 175–236.
+
+homologNote: No homolog window.
 
 ### zipper 196–228 — Coiled-coil dimerization region
 
@@ -135,7 +143,7 @@ BZLF1 is the EBV immediate-early bZIP switch protein. It binds AP-1-like and met
 - 2C9L is Mutation(s): Yes. 5SZX and 7NX5 carry C189S.
 - 3SPV RCSB citation has no DOI or PMID on the entry record used here.
 - Pipeline core 175–236 is the Petosa et al. 2006 bZIP crystal body.
-- Current trio JSON sections are UniProt seeds with empty function text. This file does not rewrite `public/data/trios/BZLF1.json`.
+- Live trio JSON now carries the Taylor and Petosa literature rows. UniProt bZIP 170–228 stays labeled as the database window.
 - HLA peptide structures are antigen-presentation complexes, not BZLF1 functional ligands.
 
 ## Citations
