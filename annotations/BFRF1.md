@@ -47,6 +47,8 @@ Zinc is on the NEC crystal with BFLF2. No separate BFRF1 ligand.
 | --- | --- | --- | --- |
 | xtal | 1–195 | Crystallized NEC2 domain | literature |
 | r43 | 43 | Budding residue | literature |
+| l87 | 87 | L87W budding mutant (nested) | literature |
+| n121 | 121 | N121Q budding mutant (nested) | literature |
 | linker | 196–315 | Linker to the transmembrane helix | predicted |
 | tm | 316–333 | Transmembrane helix | uniprot |
 | ctail | 334–336 | Nuclear tail | uniprot |
@@ -56,6 +58,7 @@ TM bounds are HAMAP. Confidence `uniprot`.
 ## Gaps
 
 - Pipeline core 1–194 is the modeled NEC2 span. HSV overlay n = 76, RMSD 1.40 Å.
+- Thorsen et al. 2022 L87W and N121Q are nested literature rows. Q43 remains live row r43. HSV-1 UL34 V92 / T123 / E37 were not copied onto BFRF1.
 - TM bounds are database features.
 
 ## Citations

@@ -26,7 +26,7 @@ Published HSV-1 cuts:
 
 - Fraser & Rice 2007: ICP22 triggers loss of Ser-2-phosphorylated RNA polymerase II. DOI 10.1128/jvi.00184-07
 - Zaborowska et al. 2014: ICP22 binds CDK9; UniProt maps the CDK9 / Ser-2 inhibition region to 193–296. DOI 10.1371/journal.pone.0107654
-- Isa et al. 2021: selective repression of cellular Pol II elongation; UniProt sites 191, 225, 230 for FACT interaction. DOI 10.3390/vaccines9101054
+- Isa et al. 2021: L191, Y230 and C225 crosslink to both subunits of the FACT complex. Peptide 224-DCYLMGYCR-232 includes Y230. Catalog P04485 matches those residues and that peptide. Body text also writes C255; catalog residue 255 is L, so C255 was refused. PMC transcription H225/L230 was not used. DOI 10.3390/vaccines9101054
 - O'Toole et al. 2003: mutation of the tyrosine-kinase consensus site; UniProt phosphotyrosine 193. DOI 10.1006/viro.2002.1746
 - Purves & Roizman 1992 / Purves et al. 1993: UL13 is required for ICP22 processing. DOI 10.1073/pnas.89.16.7310; 10.1073/pnas.90.14.6701
 - UniProt disordered 1–172, 315–341, 373–393.
@@ -42,14 +42,18 @@ None.
 | id | HSV | title | confidence |
 | --- | --- | --- | --- |
 | nterm | 1–172 | N-terminal disordered half | uniprot |
+| l191 | 191 | FACT crosslink L191 | literature |
 | y193 | 193 | Phosphotyrosine Y193 | literature |
 | cdk9 | 193–296 | CDK9 interaction / Pol II Ser-2 inhibition window | literature |
+| pep224232 | 224–232 | Crosslink peptide 224–232 DCYLMGYCR | literature |
+| c225 | 225 | FACT crosslink C225 | literature |
+| y230 | 230 | FACT crosslink Y230 | literature |
 | cdis | 315–393 | C-terminal disordered stretches | uniprot |
 | ctail | 394–420 | C-terminal tail | predicted |
 
 ### cdk9 193–296 — CDK9 interaction window
 
-function: Zaborowska et al. 2014: ICP22 directly interacts with CDK9 and inhibits Pol II CTD phosphorylation. UniProt region 193–296. Fraser & Rice 2007: ICP22 is required for loss of Ser-2-phosphorylated Pol II. Fox et al. 2017: ICP22 promotes transcription elongation of viral transcripts. Birkenheuer et al. 2022: ICP22 decreases RNA polymerase processivity.
+function: Zaborowska et al. 2014: ICP22 directly interacts with CDK9 and inhibits Pol II CTD phosphorylation. UniProt region 193–296. Fraser & Rice 2007: ICP22 is required for loss of Ser-2-phosphorylated Pol II. Fox et al. 2017: ICP22 promotes transcription elongation of viral transcripts. Birkenheuer et al. 2022: ICP22 decreases RNA polymerase processivity. Nested literature rows c225, y230, and pep224232 are Isa et al. 2021 FACT crosslink residues and peptide 224–232.
 
 homologNote: No catalog homolog.
 
@@ -66,7 +70,7 @@ ICP22 is an IE regulator of Pol II elongation (Fraser 2007; Zaborowska 2014; Fox
 ## Gaps
 
 - No ICP22 structure.
-- FACT contact residues 191/225/230 are UniProt sites citing Isa 2021; this pass did not remap every mutant.
+- Isa et al. 2021 L191, C225, Y230, and peptide 224–232 are nested literature rows. C255 was refused: catalog residue 255 is L.
 - US1.5 is not a catalog chain.
 - Catalog has no homolog.
 
