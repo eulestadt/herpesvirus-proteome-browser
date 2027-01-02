@@ -124,7 +124,7 @@ homologNote: No homolog window.
 
 ## Whole-protein KSHV function
 
-ORF50 / Rta is necessary and sufficient for KSHV reactivation from latency (Lukac et al. 1999; Bu et al. 2007). It binds viral promoters directly (Lukac et al. 2001; Chang et al. 2002) and cooperates with ORF57 (Malik et al. 2004). UniProt also records PARP1 inhibition (Ko et al. 2012), STUbL-like activity (Izumiya et al. 2013), MyD88 degradation (Zhao et al. 2015), Itch-dependent vFLIP turnover (Chmura et al. 2017), SMC5/6 antagonism (Han et al. 2022), and RNF20/40 use (Spires et al. 2023). Direct targets identified by Bu et al. 2008 include PAN, ORF57, ORF56, K2, ORF37, K14, K9, and ORF52.
+ORF50 / Rta is necessary and sufficient for KSHV reactivation from latency (Lukac et al. 1999; Bu et al. 2007). It binds viral promoters directly (Lukac et al. 2001; Chang et al. 2002) and cooperates with ORF57 (Malik, Blackbourn et al. 2004). UniProt also records PARP1 inhibition (Ko et al. 2012), STUbL-like activity (Izumiya et al. 2013), MyD88 degradation (Zhao et al. 2015), Itch-dependent vFLIP turnover (Chmura et al. 2017), SMC5/6 antagonism (Han et al. 2022), and RNF20/40 use (Spires et al. 2023). Direct targets identified by Bu et al. 2008 include PAN, ORF57, ORF56, K2, ORF37, K14, K9, and ORF52.
 
 ## Gaps
 
@@ -151,7 +151,7 @@ ORF50 / Rta is necessary and sufficient for KSHV reactivation from latency (Luka
 - Ko et al. 2012. J Biomed Sci 19:12. DOI 10.1186/1423-0127-19-12. PMID 22300411.
 - Lukac, Kirshner & Ganem 1999. J Virol 73:9348–9361. DOI 10.1128/jvi.73.11.9348-9361.1999.
 - Lukac et al. 2001. J Virol 75:6786–6799. DOI 10.1128/jvi.75.15.6786-6799.2001. PMID 11435557.
-- Malik et al. 2004. J Gen Virol. DOI 10.1099/vir.0.79784-0. PMID 15269354.
+- Malik, Blackbourn et al. 2004. J Gen Virol. DOI 10.1099/vir.0.79784-0. PMID 15269354.
 - Manet et al. 1991. Nucleic Acids Res 19:2661–2667. DOI 10.1093/nar/19.10.2661. Homolog note.
 - Spires et al. 2023. J Virol. DOI 10.1128/jvi.01389-23. PMID 37888983.
 - Staudt & Dittmer. Curr Top Microbiol Immunol 312:71–100. DOI 10.1007/978-3-540-34344-8_3. PMID 17089794.

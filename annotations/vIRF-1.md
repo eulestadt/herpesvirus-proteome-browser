@@ -17,7 +17,7 @@ Annotation confidence for this pass: `literature` where a paper or structure nam
 Why the call is none:
 
 - Catalog `homologs` for vIRF-1 lists only `kshv: vIRF-1`. `homologSource` is null.
-- Gao et al. 1997: K9 / vIRF is an IRF homolog. Host-family homology. DOI 10.1038/sj.onc.1201571
+- Gao, Boshoff et al. 1997: K9 / vIRF is an IRF homolog. Host-family homology. DOI 10.1038/sj.onc.1201571
 
 Current trio JSON `vIRF-1.json`: `fit` is null. Models are not overlaid. This pass does not rewrite that JSON or any PDB.
 
@@ -121,7 +121,7 @@ homologNote: No homolog window. Confidence `predicted`.
 
 ## Whole-protein KSHV function
 
-vIRF-1 represses interferon responses by blocking IRF-1 and IRF-3 transcription (Gao et al. 1997; Zimring et al. 1998; Lin et al. 2001). The isolated DBD binds DNA (Hew et al. 2013).
+vIRF-1 represses interferon responses by blocking IRF-1 and IRF-3 transcription (Gao, Boshoff et al. 1997; Zimring et al. 1998; Lin et al. 2001). The isolated DBD binds DNA (Hew et al. 2013).
 
 ## Gaps
 
@@ -133,7 +133,7 @@ vIRF-1 represses interferon responses by blocking IRF-1 and IRF-3 transcription 
 ## Citations
 
 - Chavoshi et al. 2016. Identification of Kaposi sarcoma herpesvirus (KSHV) vIRF1 protein as a novel interaction partner of human deubiquitinase USP7. J Biol Chem 291:6281–6291. DOI 10.1074/jbc.m115.710632. PMID 26786098. PDB 4YSI.
-- Gao et al. 1997. KSHV ORF K9 (vIRF) is an oncogene which inhibits the interferon signaling pathway. Oncogene 15:1979–1985. DOI 10.1038/sj.onc.1201571. PMID 9365244.
+- Gao, Boshoff et al. 1997. KSHV ORF K9 (vIRF) is an oncogene which inhibits the interferon signaling pathway. Oncogene 15:1979–1985. DOI 10.1038/sj.onc.1201571. PMID 9365244.
 - Hew et al. 2013. The crystal structure of the DNA-binding domain of vIRF-1 from the oncogenic KSHV reveals a conserved fold for DNA binding and reinforces its role as a transcription factor. Nucleic Acids Res 41:4295–4306. DOI 10.1093/nar/gkt082. PMID 23435230. PDB 4HLY.
 - Lee et al. 2011. Bilateral inhibition of HAUSP deubiquitinase by a viral interferon regulatory factor protein. Nat Struct Mol Biol 18:1336–1344. DOI 10.1038/nsmb.2142. vIRF-4 paper; analog comparison only.
 - Lin et al. 2001. HHV-8 encoded vIRF-1 represses the interferon antiviral response by blocking IRF-3 recruitment of the CBP/p300 coactivators. Oncogene 20:800–811. DOI 10.1038/sj.onc.1204163. PMID 11314014.
