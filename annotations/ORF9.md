@@ -99,7 +99,7 @@ YGDTDS, KKRY, motif A, and the Exo I DIE triplet are present on the UniProt sequ
 
 Function: Lin, Dai & Ricciardi 1998: Pol-8 bound PF-8 in vitro, including after ethidium bromide wash. Pol-8 alone incorporated only a few nucleotides on primed M13; with PF-8 it synthesized full-length 7249-nt products. HSV-1 UL30 and HHV-6 polymerase / processivity factor did not replace the KSHV pair. Chan & Chandran 2000: PF-8 co-immunoprecipitated Pol-8; PF-8 stimulated Pol-8 processivity on poly(dA)-oligo(dT). AuCoin et al. 2004: ORF9 is one of the six core proteins required for KSHV oriLyt replication. Dorjsuren et al. 2003 abstract: purified His6-tagged POL synthesized DNA in vitro, and foscarnet and cidofovir diphosphate blocked that synthesis. Chen et al. 2023: F-ORF9 is cytoplasmic alone; GFP-ORF59 conveys F-ORF9 to the nucleus. None of these papers named an ORF9 residue.
 
-HomologNote: Tsurumi et al. 1993 measured the same class of processivity jump for EBV BALF5 plus BMRF1. That is EBV biochemistry. HSV UL42–UL30 is a third pair (Digard et al. 1993). Lin 1998 showed the three pairs are not interchangeable.
+HomologNote: Tsurumi, Daikoku, Kurachi & Nishiyama 1993 measured the same class of processivity jump for EBV BALF5 plus BMRF1. That is EBV biochemistry. HSV UL42–UL30 is a third pair (Digard et al. 1993). Lin 1998 showed the three pairs are not interchangeable.
 
 ### ndis (1–31), nmot (3–8), pren (1–94)
 
@@ -158,7 +158,7 @@ None. No experimental ORF9 structure and no ORF9–ligand complex on RCSB. PDB 3
 7. Narita et al. 2015. Sci Rep 5:11767. DOI 10.1038/srep11767. EBV comparator only.
 8. Terrell & Coen 2012. J Virol 86:11057–11065. DOI 10.1128/JVI.01034-12. HSV comparator only.
 9. Rosemarie, Kirschstein & Sugden 2023. mBio 14:e02686-22. DOI 10.1128/mbio.02686-22. EBV comparator only.
-10. Tsurumi et al. 1993. J Virol 67:7648–7653. DOI 10.1128/jvi.67.12.7648-7653.1993. EBV comparator only.
+10. Tsurumi, Daikoku, Kurachi & Nishiyama 1993. J Virol 67:7648–7653. DOI 10.1128/jvi.67.12.7648-7653.1993. EBV comparator only.
 11. Digard et al. 1993. J Virol 67:398–406. DOI 10.1128/jvi.67.1.398-406.1993. HSV comparator only.
 12. Zuccola et al. 2000. Mol Cell 5:267–278. DOI 10.1016/S1097-2765(00)80422-0. HSV comparator only.
 13. Kawashima et al. 2013. J Virol 87:6482–6491. DOI 10.1128/JVI.03428-12. EBV comparator only.
