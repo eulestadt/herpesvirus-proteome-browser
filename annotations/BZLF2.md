@@ -44,7 +44,7 @@ Experimental complexes only.
 | 5W0K | X-ray 3.10 Å | gH/gL and CL40 Fab | gp42 N-domain UniProt 47–81. Sathiyamoorthy 2017. |
 | 5T1D | X-ray 3.10 Å | gH/gL and E1D1 Fab | gp42 chain maps to UniProt P0C6Z5, not P03205. Strain mismatch. |
 | 6C5V | EM 4.8 Å | gH/gL, AMMO1 Fab; NAG | gp42 P03205; gL chain maps to Q1HVF6, not P03212. |
-| 7S07 / 7S1B | X-ray | gH/gL/gp42 plus Fabs; NAG | Chen 2022. |
+| 7S07 / 7S1B | X-ray | gH/gL/gp42 plus Fabs; NAG | Chen 2022 Immunity. |
 | 7YOY | cryo-EM | gH/gL-gp42 plus Fabs | Hong 2023. |
 | 8TNN / 8TNT / 8TOO | X-ray | gp42 or gH/gL/gp42 plus Fabs; NAG on 8TNN/8TNT | Bu 2024. 8TOO is gp42–4C12, UniProt 85–223. |
 
@@ -163,7 +163,7 @@ gp42 complexes with gH/gL and is required for B-cell infection; antibody F-2-1 b
 
 - Baer et al. 1984. Nature 310:207–211. DOI 10.1038/310207a0.
 - Bu et al. 2024. Epstein-Barr virus gp42 antibodies reveal sites of vulnerability for receptor binding and fusion to B cells. Immunity. DOI 10.1016/j.immuni.2024.02.008. PMID 38479361. PDB 8TNN / 8TNT / 8TOO.
-- Chen et al. 2022. Epstein-Barr virus gH/gL has multiple sites of vulnerability for virus neutralization and fusion inhibition. Immunity. DOI 10.1016/j.immuni.2022.10.003. PMID 36306784. PDB 7S07 / 7S1B.
+- Chen et al. 2022 Immunity. Epstein-Barr virus gH/gL has multiple sites of vulnerability for virus neutralization and fusion inhibition. Immunity. DOI 10.1016/j.immuni.2022.10.003. PMID 36306784. PDB 7S07 / 7S1B.
 - Hong et al. 2023. Non-overlapping epitopes on the gHgL-gp42 complex. Cell Rep Med. DOI 10.1016/j.xcrm.2023.101296. PMID 37992686. PDB 7YOY.
 - Kirschner et al. 2007. Binding-Site Interactions between Epstein-Barr Virus Fusion Proteins gp42 and gH/gL. J Virol. DOI 10.1128/jvi.00575-07.
 - Kirschner et al. 2009. Structure of Epstein-Barr virus glycoprotein 42 suggests a mechanism for triggering receptor-activated virus entry. Structure 17:223–233. DOI 10.1016/j.str.2008.12.010. PMID 19217393. PDB 3FD4.

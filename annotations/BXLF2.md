@@ -71,7 +71,7 @@ Verified experimental glycans only. gp42, EphA2, and antibodies are complex part
 | 5W0K | X-ray | 3.10 Å | none deposited | gH/gL/CL40/gp42 N-domain. Sathiyamoorthy et al. 2017. DOI 10.1073/pnas.1704661114. PMID 28939750. |
 | 6C5V | cryo-EM | 4.80 Å | NAG | AMMO1 complex. gL maps to UniProt Q1HVF6, not B95-8 P03212. Snijder et al. 2018. DOI 10.1016/j.immuni.2018.03.026. PMID 29669253. |
 | 7CZE | X-ray | 3.00 Å | NAG | gH/gL + EphA2 LBD. Su et al. 2020. DOI 10.1038/s41467-020-19617-9. PMID 33235207. |
-| 7S07 | X-ray | 3.29 Å | NAG | gH/gL/gp42-peptide + Fabs. Chen et al. 2022. DOI 10.1016/j.immuni.2022.10.003. PMID 36306784. |
+| 7S07 | X-ray | 3.29 Å | NAG | gH/gL/gp42-peptide + Fabs. Chen et al. 2022 Immunity. DOI 10.1016/j.immuni.2022.10.003. PMID 36306784. |
 | 7S1B | X-ray | 3.03 Å | NAG | same paper as 7S07. |
 | 7YP1 | cryo-EM | 3.54 Å | none deposited | localized gH 20–220. Hong et al. 2023. DOI 10.1016/j.xcrm.2023.101296. PMID 37992686. |
 | 7YP2 | cryo-EM | 3.52 Å | none deposited | localized gH 361–674. Same paper. |
@@ -139,7 +139,7 @@ UniProt P03231 FUNCTION: gH/gL heterodimer required for fusion with gB; targets 
 - Baer et al. 1984. Nature 310:207–211. DOI 10.1038/310207a0. PMID 6087149.
 - Bu et al. 2024. Immunity 57:559–573.e6. DOI 10.1016/j.immuni.2024.02.008. PMID 38479361.
 - Chen et al. 2018. Nat Microbiol 3:172–180. DOI 10.1038/s41564-017-0081-7. PMID 29292384.
-- Chen et al. 2022. Immunity 55:2135–2148.e6. DOI 10.1016/j.immuni.2022.10.003. PMID 36306784.
+- Chen et al. 2022 Immunity. 55:2135–2148.e6. DOI 10.1016/j.immuni.2022.10.003. PMID 36306784.
 - Chowdary et al. 2010. Nat Struct Mol Biol 17:882–888. DOI 10.1038/nsmb.1837. PMID 20601960.
 - Heineman, Gong, Sample & Kieff 1988. J Virol 62:1101–1107. DOI 10.1128/JVI.62.4.1101-1107.1988. PMID 2831372.
 - Hong et al. 2023. Cell Rep Med 4:101296. DOI 10.1016/j.xcrm.2023.101296. PMID 37992686.

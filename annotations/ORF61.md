@@ -92,7 +92,7 @@ ORF61 is the KSHV RNR large subunit (ICTV; Wang et al. 2010; UniProt Q2HR67). Lu
 ## Citations
 
 - Cheng et al. 2019. DOI 10.1038/s41564-018-0284-6. PMID 30420783.
-- Cheng et al. 2019. DOI 10.1128/jvi.01539-19. PMID 31534038.
+- Cheng et al. 2019 J Virol. DOI 10.1128/jvi.01539-19. PMID 31534038.
 - Gatherer et al. 2021. DOI 10.1099/jgv.0.001673.
 - Luoto, Caragliano, Schneider et al. 2025. Kaposi’s sarcoma-associated herpesvirus ORF61 protein sequesters APOBEC3B in filamentous aggregates. J Virol. DOI 10.1128/jvi.00789-25.
 - Shaban et al. 2022. DOI 10.1126/sciadv.abm2827. Homolog structure only.

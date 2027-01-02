@@ -153,7 +153,7 @@ HomologNote: No KSHV ORF9 or HSV-1 UL30 paper read here deleted the mapped homol
 
 ### Whole-protein EBV facts that are not a single section
 
-- Tsurumi et al. 1993: BMRF1 raises BALF5 processivity from about 50 nt to >7200 nt on primed M13 and stimulates salt-sensitive polymerase activity.
+- Tsurumi, Daikoku, Kurachi & Nishiyama 1993: BMRF1 raises BALF5 processivity from about 50 nt to >7200 nt on primed M13 and stimulates salt-sensitive polymerase activity.
 - Fujii et al. 2000: BALF5, not BMRF1, contacts the BBLF4–BSLF1–BBLF2/3 complex.
 - Zeng et al. 1997: BALF2 forms a complex with DNase, EA-D, and DNA polymerase.
 - Daikoku et al. 2005: BALF5 localizes to replication-compartment dots with BALF2 and BBLF2/3.
@@ -180,7 +180,7 @@ None. No experimental BALF5 polymerase–ligand complex is on RCSB. PDB 1H15 con
 
 1. Baer et al. 1984. DNA sequence and expression of the B95-8 Epstein-Barr virus genome. Nature 310:207–211. DOI 10.1038/310207a0. PubMed 6087149.
 2. Tsurumi et al. 1993. Functional expression and characterization of the Epstein-Barr virus DNA polymerase catalytic subunit. J Virol 67:4651–4658. DOI 10.1128/jvi.67.8.4651-4658.1993.
-3. Tsurumi et al. 1993. Functional interaction between Epstein-Barr virus DNA polymerase catalytic subunit and its accessory subunit in vitro. J Virol 67:7648–7653. DOI 10.1128/jvi.67.12.7648-7653.1993.
+3. Tsurumi, Daikoku, Kurachi & Nishiyama 1993. Functional interaction between Epstein-Barr virus DNA polymerase catalytic subunit and its accessory subunit in vitro. J Virol 67:7648–7653. DOI 10.1128/jvi.67.12.7648-7653.1993.
 4. Tsurumi, Daikoku & Nishiyama 1994. Further characterization of the interaction between the Epstein-Barr virus DNA polymerase catalytic subunit and its accessory subunit with regard to the 3′-to-5′ exonucleolytic activity and stability of initiation complex at primer terminus. J Virol 68:3354–3363. DOI 10.1128/jvi.68.5.3354-3363.1994.
 5. Zeng et al. 1997. A major DNA binding protein encoded by BALF2 open reading frame of Epstein-Barr virus (EBV) forms a complex with other EBV DNA-binding proteins: DNAase, EA-D, and DNA polymerase. Virology 239:285–295. DOI 10.1006/viro.1997.8891. PubMed 9434720.
 6. Fujii et al. 2000. The Epstein-Barr virus pol catalytic subunit physically interacts with the BBLF4-BSLF1-BBLF2/3 complex. J Virol 74:2550–2557. DOI 10.1128/jvi.74.6.2550-2557.2000. PubMed 10684269.
