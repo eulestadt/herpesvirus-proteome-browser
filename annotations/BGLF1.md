@@ -26,7 +26,7 @@ Catalog homologs: KSHV ORF32 and HSV-1 UL17.
 
 MAFFT: BGLF1 vs ORF32 28.6% id / 40.3% sim, n=434; BGLF1 vs UL17 26.7% id / 43.0% sim, n=472.
 
-Current trio JSON `BGLF1.json`: `fit.core` is `[1, 504]`, KSHV n=196 RMSD 2.17 Å, HSV n=68 RMSD 1.16 Å. This pass does not rewrite that JSON.
+Current trio JSON `BGLF1.json`: `fit.core` is `[1, 504]`, KSHV n=196 RMSD 2.17 Å, HSV n=68 RMSD 1.16 Å. Nested literature rows nhelix, n125, anchor, helix, and cstrand have non-empty function text.
 
 ## Published domain / core cut
 

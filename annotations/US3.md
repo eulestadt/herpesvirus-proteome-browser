@@ -21,7 +21,7 @@ Why the call is none:
 - Catalog `homologs` for US3 lists only `hsv: US3`. `homologSource` is null.
 - US3 is an alphaherpesvirus kinase distinct from UL13. Catalog does not pair US3 with BGLF4 or UL13.
 
-Current trio JSON `US3.json`: `fit` is null. This pass does not rewrite that JSON or any PDB.
+Current trio JSON `US3.json`: `fit` is null; nested literature row s147 147 with non-empty function text.
 
 ## Published domain / core cut
 
@@ -114,7 +114,7 @@ US3 is a serine/threonine kinase required for nuclear egress phosphorylation of 
 
 - Homolog call is none.
 - No experimental structure.
-- Current trio JSON sections are UniProt seeds with empty function text.
+- Live trio JSON `US3.json` has nested literature row s147 147 with non-empty function text.
 - Leader 1988 was not re-read; kinase-family citation is UniProt.
 
 ## Citations

@@ -18,7 +18,7 @@ vIRF-3 is also called LANA2. It is not ORF73 / LANA1.
 
 Catalog `homologs` for vIRF-3 lists only `kshv: vIRF-3`. `homologSource` is null.
 
-Current trio JSON `vIRF-3.json`: `fit` is null. This pass does not rewrite that JSON or any PDB.
+Current trio JSON `vIRF-3.json`: `fit` is null; nested literature rows usp7, egpswin, egps187, and egps214 with non-empty function text.
 
 ## Published domain / core cut
 
@@ -114,7 +114,7 @@ vIRF-3 / LANA2 interferes with IRF3/IRF7 transactivation and MHC class II presen
 - Baresova et al. 2012 named the c-Myc/Skp2 window 346–455. Xiang et al. 2018 USP7 181–223 and EGPS windows are nested literature rows.
 - Muñoz-Fontela et al. 2003 paper numbers 367–384 are one residue later than the printed NLS sequence on catalog F5HIC6.
 - Thin residue literature.
-- Current trio JSON sections are UniProt seeds with empty function text.
+- Live trio JSON `vIRF-3.json` has nested literature rows usp7 181–223, egpswin 187–217, egps187 187–190, and egps214 214–217, all with non-empty function text.
 
 ## Citations
 

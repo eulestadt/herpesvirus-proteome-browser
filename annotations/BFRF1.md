@@ -26,7 +26,7 @@ Catalog homologs: KSHV ORF67 and HSV-1 UL34.
 
 MAFFT: BFRF1 vs ORF67 40.7% id / 59.7% sim, n=263; BFRF1 vs UL34 25.8% id / 42.5% sim, n=233.
 
-Current trio JSON `BFRF1.json`: `fit.core` `[1, 194]`, KSHV n=157 RMSD 1.21 Å, HSV n=76 RMSD 1.40 Å. That window is the modeled NEC2 span on the complete 7T7I chains. The previous 27–101 window was a pLDDT island. This pass does not rewrite that JSON.
+Current trio JSON `BFRF1.json`: `fit.core` `[1, 194]`, KSHV n=157 RMSD 1.21 Å, HSV n=76 RMSD 1.40 Å. That window is the modeled NEC2 span on the complete 7T7I chains. The previous 27–101 window was a pLDDT island. Nested literature rows r43, l87, and n121 have non-empty function text.
 
 ## Published domain / core cut
 
