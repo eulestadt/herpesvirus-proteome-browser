@@ -21,7 +21,7 @@ Why the call is none:
 - Catalog `homologs` for BARF1 lists only `ebv: BARF1`. `homologSource` is null.
 - Strockbine et al. 1998: BARF1 is a soluble CSF-1 receptor homolog. That is host-receptor homology, not a KSHV or HSV-1 ortholog call. DOI 10.1128/jvi.72.5.4015-4021.1998
 
-Current trio JSON `BARF1.json`: `fit` is null. Models are not overlaid. This pass does not rewrite that JSON or any PDB.
+Current trio JSON `BARF1.json`: `fit` is null. Models are not overlaid. Nested literature row mature 21–221 has non-empty function text.
 
 ## Published domain / core cut
 
@@ -108,7 +108,7 @@ BARF1 is a secreted hexameric decoy receptor for CSF-1 (Strockbine et al. 1998; 
 - Trio JSON `fit` is null. Models are not overlaid.
 - 3UEZ is marked Mutation(s): Yes on RCSB.
 - CSF-1 contact residues were not remapped from 3UEZ in this pass.
-- Current trio JSON sections are UniProt seeds with empty function text. This file does not rewrite `public/data/trios/BARF1.json`.
+- Live trio JSON `BARF1.json` has nested literature row mature 21–221 with non-empty function text.
 
 ## Citations
 

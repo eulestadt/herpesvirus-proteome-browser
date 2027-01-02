@@ -151,7 +151,7 @@ BPLF1 is the EBV large tegument protein. Whitehurst et al. 2009: N-terminal DUB 
 - Most of residues 585–3112 have no published EBV point mutant in the papers read here.
 - 8X9Z / 8XA0 are VZV capsid entries that map P10220; they are not HSV-1 strain 17 structures.
 - KSHV ORF64 UniProt lists only two references; ORF64 catalytic biology is mostly family copy plus the Gong 2019 CATC stub.
-- Current trio JSON is UniProt-seeded. This file does not rewrite `public/data/trios/BPLF1.json`.
+- Live trio JSON `BPLF1.json` has nested literature row n1027 1–1027 with non-empty function text.
 
 ## Citations
 

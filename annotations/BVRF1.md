@@ -26,7 +26,7 @@ Catalog homologs: KSHV ORF19 and HSV-1 UL25.
 
 MAFFT: BVRF1 vs ORF19 42.8% id / 58.7% sim, n=537; BVRF1 vs UL25 24.2% id / 39.3% sim, n=524.
 
-Current trio JSON `BVRF1.json`: `fit.core` `[10, 93]`, KSHV n=64 RMSD 1.05 Å, HSV n=37 RMSD 1.51 Å. That window is the N-terminal CATC fragment. The previous 489–566 window was a pLDDT island. This pass does not rewrite that JSON.
+Current trio JSON `BVRF1.json`: `fit.core` `[10, 93]`, KSHV n=64 RMSD 1.05 Å, HSV n=37 RMSD 1.51 Å. That window is the N-terminal CATC fragment. The previous 489–566 window was a pLDDT island. Nested literature rows n1093, n2087, and mcp291 have non-empty function text.
 
 ## Published domain / core cut
 
