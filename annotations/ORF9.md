@@ -73,8 +73,14 @@ Bennett & Götte 2013 Table 1 lists KSHV ORF9 as 1013 aa and places a “FYNPYL�
 | ndis | 1–31 | N-terminal disordered stretch (UniProt MobiDB) | uniprot |
 | nmot | 3–8 | N-terminal FFNPFI; not a published KSHV FYNP mutant | predicted |
 | pren | 1–94 | Pre-NH2-terminal stretch (HSV map) | predicted |
+| nab69 | 69–82 | Nabiee peptide 69–82 | literature |
+| nab70 | 70–82 | Nabiee peptide 70–82 | literature |
 | ntd | 95–290 | NH2-terminal domain (HSV map) | predicted |
+| nab154 | 154–164 | Nabiee peptide 154–164 | literature |
 | exo | 291–510 | 3′–5′ exonuclease domain (HSV map) | predicted |
+| nab323 | 323–336 | Nabiee peptide 323–336 | literature |
+| nab396 | 396–404 | Nabiee peptide 396–404 | literature |
+| nab470 | 470–482 | Nabiee peptide 470–482 | literature |
 | exoi | 295–299 | Exo I register, FDIEC; Asp296 Glu298 | predicted |
 | exoii | 383 | Candidate Exo II aspartate | predicted |
 | exoiii | 498 | Candidate Exo III aspartate | predicted |
@@ -83,21 +89,25 @@ Bennett & Götte 2013 Table 1 lists KSHV ORF9 as 1013 aa and places a “FYNPYL�
 | palm1 | 569–635 | Palm, N-terminal fragment (HSV map) | predicted |
 | motifa | 585–594 | Motif A register, DFASLYPS | predicted |
 | fingers | 636–695 | Fingers domain (HSV map) | predicted |
+| nab671 | 671–677 | Nabiee peptide 671–677 | literature |
 | motifb | 681–692 | Motif B window (HSV map) | predicted |
 | palm2 | 696–822 | Palm, C-terminal fragment (HSV map) | predicted |
 | ygdtds | 750–755 | YGDTDS motif present in the sequence | predicted |
 | kkry | 804–807 | KKRY motif present in the sequence | predicted |
 | thumb | 823–1010 | Thumb (HSV map) | predicted |
+| nab933 | 933–940 | Nabiee peptide 933–940 | literature |
+| nab938 | 938–950 | Nabiee peptide 938–950 | literature |
+| nab989 | 989–999 | Nabiee peptide 989–999 | literature |
 | pf8 | 985–1012 | C-terminal 28-mer tested against PF-8 | literature |
 | c15 | 998–1012 | C-terminal 15-mer; weak PF-8 inhibition | literature |
 
-YGDTDS, KKRY, motif A, and the Exo I DIE triplet are present on the UniProt sequence. Confidence stays `predicted` until a KSHV paper mutates them. The Baltz peptides are the only ORF9 residue windows with a KSHV experiment in the papers read here.
+YGDTDS, KKRY, motif A, and the Exo I DIE triplet are present on the UniProt sequence. Confidence stays `predicted` until a KSHV paper mutates them. Baltz et al. 2009 named C-terminal peptides 985–1012 and 998–1012. Nabiee et al. 2020 printed catalog-matching ORF9 peptides nested on this table. Those windows are virion-detection prints, not functional domain mutants.
 
 ## Function and homologNote drafts
 
 ### Whole protein
 
-Function: Lin, Dai & Ricciardi 1998: Pol-8 bound PF-8 in vitro, including after ethidium bromide wash. Pol-8 alone incorporated only a few nucleotides on primed M13; with PF-8 it synthesized full-length 7249-nt products. HSV-1 UL30 and HHV-6 polymerase / processivity factor did not replace the KSHV pair. Chan & Chandran 2000: PF-8 co-immunoprecipitated Pol-8; PF-8 stimulated Pol-8 processivity on poly(dA)-oligo(dT). AuCoin et al. 2004: ORF9 is one of the six core proteins required for KSHV oriLyt replication. Dorjsuren et al. 2003 abstract: purified His6-tagged POL synthesized DNA in vitro, and foscarnet and cidofovir diphosphate blocked that synthesis. Chen et al. 2023: F-ORF9 is cytoplasmic alone; GFP-ORF59 conveys F-ORF9 to the nucleus. None of these papers named an ORF9 residue.
+Function: Lin, Dai & Ricciardi 1998: Pol-8 bound PF-8 in vitro, including after ethidium bromide wash. Pol-8 alone incorporated only a few nucleotides on primed M13; with PF-8 it synthesized full-length 7249-nt products. HSV-1 UL30 and HHV-6 polymerase / processivity factor did not replace the KSHV pair. Chan & Chandran 2000: PF-8 co-immunoprecipitated Pol-8; PF-8 stimulated Pol-8 processivity on poly(dA)-oligo(dT). AuCoin et al. 2004: ORF9 is one of the six core proteins required for KSHV oriLyt replication. Dorjsuren et al. 2003 abstract: purified His6-tagged POL synthesized DNA in vitro, and foscarnet and cidofovir diphosphate blocked that synthesis. Chen et al. 2023: F-ORF9 is cytoplasmic alone; GFP-ORF59 conveys F-ORF9 to the nucleus. Baltz et al. 2009 named C-terminal peptides 985–1012 and 998–1012. Nabiee et al. 2020 printed catalog-matching ORF9 peptides nested on this table. Those windows are virion-detection prints, not functional domain mutants.
 
 HomologNote: Tsurumi, Daikoku, Kurachi & Nishiyama 1993 measured the same class of processivity jump for EBV BALF5 plus BMRF1. That is EBV biochemistry. HSV UL42–UL30 is a third pair (Digard et al. 1993). Lin 1998 showed the three pairs are not interchangeable.
 
@@ -118,6 +128,21 @@ HomologNote: Rosemarie, Kirschstein & Sugden 2023 mutated EBV BALF5 YGDTDS. Haye
 Function: Baltz et al. 2009 synthesized Pol-8 peptides 985–1012 and 998–1012. The sequences printed in that paper are QCLFQNNTSATVAMLYNFLDIPVTFPTP and MLYNFLDIPVTFPTP. UniProt Q2HRD0 (GK18) has Ile998, so the same windows on the catalog sequence are QCLFQNNTSATVAILYNFLDIPVTFPTP and ILYNFLDIPVTFPTP. The paper does not name the strain of the peptide sequence. The 28-mer inhibited PF-8-stimulated synthesis (IC50 ~50 µM). The 15-mer and a scrambled 28-mer did not (IC50 >250 µM). The PF-8 crystal in that paper is residues 1–304 of ORF59, not ORF9.
 
 HomologNote: HSV UL42 binds a C-terminal UL30 peptide (Digard et al. 1993; Zuccola et al. 2000). Baltz et al. 2009 invoked that analogy, then tested KSHV peptides. The KSHV result is the peptide IC50, not an HSV crystal pose on ORF9. EBV BMRF1–BALF5 binding residues on BALF5 remain unmapped in the papers read here.
+
+### Nested Nabiee et al. 2020 peptides
+
+Nabiee et al. 2020 printed these windows on BAC16 / iSLK KSHV virions. Printed windows were kept as printed. Catalog Q2HRD0 residue 998 is I. Peptide 989–999 overlaps live Baltz windows and is a distinct printed window. These windows are virion-detection prints, not functional domain mutants. Do not copy them onto BALF5 or UL30. DOI 10.3390/v12121382.
+
+- nab69 69–82 `RGEVFAGETGSIWK` Table S3 `69-82: K.RGEVFAGETGSIWK.T`
+- nab70 70–82 `GEVFAGETGSIWK` Table S3 `70-82: R.GEVFAGETGSIWK.T`
+- nab154 154–164 `FYTLAPQGVNL` Table S6 `154-164: Y.FYTLAPQGVNL.T`
+- nab323 323–336 `HTVGNDKPYTRMLL` Table S6 `323-336: L.HTVGNDKPYTRMLL.G`
+- nab396 396–404 `DFKLQDFTK` Table S3 `396-404: Y.DFKLQDFTK.I`
+- nab470 470–482 `DDISYKDIPPLFK` Table S3 `470-482: K.DDISYKDIPPLFK.S`
+- nab671 671–677 `TILDKQQ` Table S3 `671-677: K.TILDKQQ.L`
+- nab933 933–940 `QIHDRIPY` Table S6 `933-940: P.QIHDRIPY.V`
+- nab938 938–950 `IPYVFVDAPGSLR` Table S3 `938-950: R.IPYVFVDAPGSLR.S`
+- nab989 989–999 `QNNTSATVAIL` Table S6 `989-999: F.QNNTSATVAIL.Y`. Catalog residue 998 is I. Residues 998–999 of this peptide are IL.
 
 ### Nuclear import (whole protein, not a residue cut)
 
@@ -170,5 +195,6 @@ None. No experimental ORF9 structure and no ORF9–ligand complex on RCSB. PDB 3
 19. Chen et al. 2023. Microbiol Spectr 11:e02254-23. DOI 10.1128/spectrum.02254-23. PubMed 37874136.
 20. Zhu, Burnette, Dorjsuren, Roberts, Huleihel, Shoemaker, Marquez, Agbaria & Sei 2005. Antimicrob Agents Chemother 49:4965–4973. DOI 10.1128/AAC.49.12.4965-4973.2005. PubMed 16304159.
 21. Coen, Duraffour, Topalis, Snoeck & Andrei 2014. Antimicrob Agents Chemother 58:7312–7323. DOI 10.1128/AAC.03957-14. PubMed 25267682. HVS mutants; KSHV conservation stated without KSHV residue numbers.
+22. Nabiee et al. 2020. An update of the virion proteome of Kaposi sarcoma-associated herpesvirus. Viruses 12:1382. DOI 10.3390/v12121382.
 
 PDB DOI: 10.2210/pdb3HSL/pdb (PF-8, not ORF9).
