@@ -56,7 +56,19 @@ function aliasTokens(raw: Record<string, unknown>): string[] | undefined {
 }
 
 function geneLookupKeys(gene: CatalogGene): string[] {
-  return [gene.id, gene.gene, gene.uniprot, ...(gene.aliases ?? [])].filter(Boolean);
+  const keys = [gene.id, gene.gene, gene.uniprot, ...(gene.aliases ?? [])].filter(Boolean);
+  const nameTokens = [
+    ...(gene.aliases ?? []),
+    ...splitGeneNameTokens(gene.proteinName),
+  ];
+  if (nameTokens.includes("LANA1")) keys.push("LANA");
+  if (splitGeneNameTokens(gene.proteinName).includes("VP16")) keys.push("VP16");
+  const icp27Tokens = [
+    ...splitGeneNameTokens(gene.proteinName),
+    ...splitGeneNameTokens(gene.homologSource ?? ""),
+  ];
+  if (icp27Tokens.includes("ICP27")) keys.push("ICP27");
+  return keys;
 }
 
 function pickMatch(matches: CatalogGene[], priority: VirusId): CatalogGene | null {

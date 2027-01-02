@@ -52,7 +52,7 @@ export function genePageLabel(catalog: Catalog, gene: CatalogGene): string {
     ),
   ];
   const name = gene.functionHint ?? gene.proteinName;
-  return `${ids.join(" / ")} ${name}`;
+  return `${gene.id} · ${VIRUS_LABEL[gene.virus]} · ${ids.join(" / ")} ${name}`;
 }
 
 export function geneFromSearch(
@@ -100,7 +100,11 @@ export function absoluteUrl(origin: string | null, path: string): string {
   return new URL(path, origin.endsWith("/") ? origin : `${origin}/`).toString();
 }
 
-export function jsonLdGraph(origin: string | null) {
+export function jsonLdGraph(
+  origin: string | null,
+  gene?: CatalogGene | null,
+  priority?: VirusId,
+) {
   const url = absoluteUrl(origin, "/");
   const catalog = loadCatalog();
   const proteomes = (
@@ -162,6 +166,33 @@ export function jsonLdGraph(origin: string | null) {
           "AlphaFold and ColabFold predicted models; locked experimental BXLF1 overlay coordinates from the thymidine-kinase browser",
         size: `${catalog.genes.length} catalog genes`,
       },
+      ...(gene
+        ? [
+            {
+              "@type": "WebPage",
+              name: genePageLabel(catalog, gene),
+              url: absoluteUrl(origin, geneCanonicalPath(gene, priority ?? gene.virus)),
+              description: `${genePageLabel(catalog, gene)}. ${SITE_DESCRIPTION}`,
+              isPartOf: {
+                "@type": "WebApplication",
+                name: SITE_NAME,
+                url: absoluteUrl(origin, "/"),
+              },
+              about: {
+                "@type": "Thing",
+                name: gene.proteinName,
+                identifier: gene.uniprot,
+                alternateName: [
+                  ...new Set(
+                    [gene.id, gene.gene, ...(gene.aliases ?? [])].filter(
+                      (value): value is string => Boolean(value),
+                    ),
+                  ),
+                ],
+              },
+            },
+          ]
+        : []),
     ],
   };
 }
