@@ -94,7 +94,14 @@ export function HoverPanel({
         <p className="mt-0.5 font-mono text-[11px] text-muted-foreground">
           {VIRUS_LABEL[data.priority]} {formatRange(segment.range)}
           {homologs.map((v) => ` · ${VIRUS_LABEL[v]} ${formatRange(segment.ranges[v])}`).join("")}
+          {segment.confidence ? ` · ${segment.confidence}` : ""}
         </p>
+        {data.annotation ? (
+          <p className="mt-0.5 text-[10px] text-muted-foreground">
+            Annotation confidence: {data.annotation}.
+            {data.annotation !== "literature" ? " Not a literature pass." : ""}
+          </p>
+        ) : null}
       </div>
 
       <section>

@@ -17,6 +17,16 @@ type Props = {
   className?: string;
 };
 
+function citationLinkLabel(doi: string): string {
+  if (/^https?:\/\/(?:www\.)?pubmed\.ncbi\.nlm\.nih\.gov\//i.test(doi)) {
+    return doi;
+  }
+  if (/^https?:\/\//i.test(doi)) {
+    return doi;
+  }
+  return `doi:${doi}`;
+}
+
 export function RichCopy({ text, data, segment, onJump, className }: Props) {
   const parts = annotateCopy(text, data, segment);
   return (
@@ -54,7 +64,7 @@ export function RichCopy({ text, data, segment, onJump, className }: Props) {
                 >
                   {part.cite.full}
                   <span className="mt-1 block font-mono text-[11px] text-muted-foreground no-underline">
-                    doi:{part.cite.doi}
+                    {citationLinkLabel(part.cite.doi)}
                   </span>
                 </a>
               </PopoverContent>

@@ -50,6 +50,7 @@ export function GenePicker({
   const [active, setActive] = useState(0);
   const [functionTextByTrio, setFunctionTextByTrio] = useState<Record<string, string>>({});
   const [functionIndexReady, setFunctionIndexReady] = useState(false);
+  const [functionIndexFailed, setFunctionIndexFailed] = useState(false);
 
   useEffect(() => {
     if (!open || functionIndexReady) return;
@@ -62,11 +63,15 @@ export function GenePicker({
       .then((json) => {
         if (cancelled) return;
         setFunctionTextByTrio(normalizeFunctionSearchIndex(json));
+        setFunctionIndexFailed(false);
         setFunctionIndexReady(true);
       })
       .catch(() => {
         // Keep catalog matches if the compact search index cannot be read.
-        if (!cancelled) setFunctionIndexReady(true);
+        if (!cancelled) {
+          setFunctionIndexFailed(true);
+          setFunctionIndexReady(true);
+        }
       });
     return () => {
       cancelled = true;
@@ -139,11 +144,18 @@ export function GenePicker({
             className="mb-2 h-8 w-full rounded-md border border-input bg-background px-2 text-xs outline-none"
           />
           <div className="max-h-72 overflow-auto">
+            {functionIndexFailed && rows.length > 0 ? (
+              <p className="px-1 py-2 text-xs text-muted-foreground">
+                Could not load /data/function-search.json. Catalog matches are still shown.
+              </p>
+            ) : null}
             {rows.length === 0 ? (
               <p className="px-1 py-2 text-xs text-muted-foreground">
                 {query.trim() && !functionIndexReady
                   ? "Searching cited function text…"
-                  : "No matching gene."}
+                  : functionIndexFailed
+                    ? "Could not load /data/function-search.json. Catalog matches are still shown."
+                    : "No matching gene."}
               </p>
             ) : (
               rows.map(({ group, genes }) => (
@@ -175,6 +187,9 @@ export function GenePicker({
                           </span>
                           <span className="shrink-0 font-mono text-[10px] text-muted-foreground">
                             {row.uniprot} · {row.length}
+                          </span>
+                          <span className="shrink-0 font-mono text-[10px] text-muted-foreground">
+                            {row.annotation}
                           </span>
                           <span className="shrink-0 font-mono text-[10px]">
                             {VIRUSES.filter((v) => v !== priority)
