@@ -30,7 +30,7 @@ Published facts:
 - Lubyova & Pitha 2000: vIRF-3 homologous to viral and cellular IRFs; expressed in PEL. DOI 10.1128/jvi.74.17.8194-8201.2000
 - Baresova et al. 2012: vIRF-3 binds Skp2 F-box. DOI 10.1074/jbc.m111.335216
 - Zuo et al. 2013: vIRF-3 modulates MHC class II presentation. DOI 10.1128/jvi.00250-13
-- Xiang et al. 2018: vIRF-1 and vIRF-3 interact with USP7. DOI 10.1128/jvi.02003-17
+- Xiang et al. 2018: vIRF-1 and vIRF-3 interact with USP7. USP7 binding region of vIRF-3 is residues 181 to 223. Two EGPS motifs are contained within residues 187 to 217. Catalog F5HIC6 EGPS strings sit at 187–190 and 214–217. Those four-residue bounds are catalog positions inside the printed 187–217 window. DOI 10.1128/jvi.02003-17
 
 Recommended overlay core for a later rebuild: none.
 
@@ -46,6 +46,10 @@ No experimental vIRF-3 complex.
 | dis1 | 151–170 | Disordered stretch | uniprot |
 | mid | 171–175 | Short linker between disordered stretches | predicted |
 | dis2 | 176–236 | Second disordered stretch | uniprot |
+| usp7 | 181–223 | USP7-binding region 181–223 | literature |
+| egpswin | 187–217 | EGPS paper window 187–217 | literature |
+| egps187 | 187–190 | Catalog EGPS 187–190 | literature |
+| egps214 | 214–217 | Catalog EGPS 214–217 | literature |
 | cbody | 237–566 | C-terminal body | predicted |
 | irf240 | 240–280 | IRF7-binding window 240–280 | literature |
 | bind346 | 346–455 | c-Myc and Skp2 binding window 346–455 | literature |
@@ -71,7 +75,7 @@ homologNote: No homolog window.
 
 ### dis2 176–236 — Second disordered stretch
 
-function: UniProt disordered 176–236. Confidence `uniprot`.
+function: UniProt disordered 176–236. Nested literature rows usp7 181–223, egpswin 187–217, egps187 187–190, and egps214 214–217 are Xiang et al. 2018 USP7 / EGPS windows. Confidence of this covering row stays uniprot.
 
 homologNote: No homolog window.
 
@@ -107,7 +111,7 @@ vIRF-3 / LANA2 interferes with IRF3/IRF7 transactivation and MHC class II presen
 
 - Homolog call is none.
 - No experimental structure.
-- Baresova et al. 2012 named the c-Myc/Skp2 window 346–455. No USP7 residue map was read here.
+- Baresova et al. 2012 named the c-Myc/Skp2 window 346–455. Xiang et al. 2018 USP7 181–223 and EGPS windows are nested literature rows.
 - Muñoz-Fontela et al. 2003 paper numbers 367–384 are one residue later than the printed NLS sequence on catalog F5HIC6.
 - Thin residue literature.
 - Current trio JSON sections are UniProt seeds with empty function text.

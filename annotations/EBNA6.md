@@ -28,7 +28,9 @@ Published EBV cuts on P03204:
 - Robertson et al. 1996: EBNA3C aa 1–183 sufficient for RBPJ interaction. DOI 10.1128/jvi.70.5.3068-3074.1996
 - Sequence on P03204: 209–212 is TFGC; 227–229 is WTP.
 - Calderwood et al. 2011: RBP/CSL-interacting residues within EBNA3C aa 211–233; 227-WTP-229; W227S impaired RBP/CSL beta-trefoil-domain binding. Flag-tagged EBNA3C aa 11–992 matches catalog P03204 length 992. DOI 10.1016/j.virol.2011.02.018. PMID 21440926.
-- Touitou et al. 2001: CtBP interaction. DOI 10.1128/jvi.75.16.7749-7755.2001
+- Touitou et al. 2001: CtBP interaction. EBNA3C includes a PLDLS motif (aa 728 to 732). Printed mutant P728A/L731A (ALDAS). Catalog P03204 728–732 is PLDLS. Engineered 899–903 was not landed: catalog 899–903 is PLQDS. DOI 10.1128/jvi.75.16.7749-7755.2001
+- Knight et al. 2005: motif within amino acids 140–149; 141–145 (ILCFV) mutated to alanines; phenylalanine-144 to alanine. Catalog 140–149 is HILCFVMAAR; 141–145 is ILCFV; residue 144 is F. DOI 10.1073/pnas.0503886102
+- Bajaj et al. 2008: EBNA3C residues 130 to 190 associate with c-Myc. DOI 10.1128/jvi.02500-07
 - Banerjee et al. 2014: PIM1 interaction; UniProt region 130–159. DOI 10.1371/journal.ppat.1004304
 - Tomkinson et al. 1993: EBNA-3C essential for transformation. DOI 10.1128/jvi.67.4.2014-2025.1993
 
@@ -43,7 +45,12 @@ HLA peptide complexes only.
 | id | EBV | title | confidence |
 | --- | --- | --- | --- |
 | rbpj | 1–183 | RBPJ-interaction window | literature |
+| myc130 | 130–190 | c-Myc interaction window 130–190 | literature |
 | pim | 130–159 | PIM1 interaction window | literature |
+| rb140 | 140–149 | Rb motif 140–149 | literature |
+| ilcfv | 141–145 | ILCFV 141–145 | literature |
+| f144 | 144 | F144 Rb-associated residue | literature |
+| pldls | 728–732 | CtBP PLDLS motif 728–732 | literature |
 | tfgc | 209–212 | TFGC RBPJ motif | literature |
 | rbp211 | 211–233 | RBP/CSL-interacting window 211–233 | literature |
 | w227 | 227 | W227 RBPJ-associated residue | literature |
@@ -65,7 +72,7 @@ homologNote: Do not copy EBNA3A aa 128–204 onto EBNA6.
 
 ### pim 130–159 — PIM1 interaction window
 
-function: Banerjee et al. 2014: EBNA3C augments Pim-1 phosphorylation and degradation of p21. UniProt region 130–159 interaction with host PIM1.
+function: Banerjee et al. 2014: EBNA3C augments Pim-1 phosphorylation and degradation of p21. UniProt region 130–159 interaction with host PIM1. Nested literature rows rb140, ilcfv, f144, and myc130 sit inside or overlap 130–159.
 
 homologNote: No catalog homolog.
 
@@ -77,6 +84,7 @@ EBNA-3C is required for LCL outgrowth (Tomkinson 1993). It binds RBPJ (Robertson
 
 - No full-length structure.
 - Calderwood et al. 2011 names window 211–233. That window is now literature segment rbp211. W227 remains confirmed on P03204.
+- Touitou et al. 2001 PLDLS 728–732, Knight et al. 2005 Rb windows, and Bajaj et al. 2008 130–190 are nested literature rows. Engineered 899–903 PLDLS was refused because catalog 899–903 is PLQDS.
 - Trio JSON `fit` is null.
 - Distinct from EBNA3 and EBNA4.
 
