@@ -6974,6 +6974,102 @@ export const CITATIONS: Citation[] = [
     full: "Hew K, Veerappan S, Sim D, Cornvik T, Nordlund P, Dahlroth SL. Structure of the Open Reading Frame 49 Protein Encoded by Kaposi's Sarcoma-Associated Herpesvirus. J Virol. 2017;91:e01947-16.",
     doi: "10.1128/jvi.01947-16",
   },
+    {
+    id: "dai-2015-scp",
+    patterns: ["Dai, Gong, Xiao, Wu, Sun & Zhou 2015", "Dai et al. 2015", "Dai 2015"],
+    full: "Dai X, Gong D, Xiao Y, Wu TT, Sun R, Zhou ZH. CryoEM and mutagenesis reveal that the smallest capsid protein cements and stabilizes Kaposi's sarcoma-associated herpesvirus capsid. Proc Natl Acad Sci U S A. 2015;112:E649–E656.",
+    doi: "10.1073/pnas.1420317112",
+  },
+    {
+    id: "kreitler-2012-orf65",
+    patterns: ["Kreitler et al. 2012", "Kreitler 2012"],
+    full: "Kreitler D, Capuano CM, Henson BW, Pryce EN, Anacker D, McCaffery JM, Desai PJ. The assembly domain of the small capsid protein of Kaposi's sarcoma-associated herpesvirus. J Virol. 2012;86:11926–11930.",
+    doi: "10.1128/JVI.01430-12",
+  },
+    {
+    id: "capuano-2014-orf65",
+    patterns: ["Capuano et al. 2014", "Capuano 2014"],
+    full: "Capuano CM, Grzesik P, Kreitler D, Pryce EN, Desai KV, Coombs G, McCaffery JM, Desai PJ. A hydrophobic domain within the small capsid protein of Kaposi's sarcoma-associated herpesvirus is required for assembly. J Gen Virol. 2014;95:1755–1769.",
+    doi: "10.1099/vir.0.064303-0",
+  },
+    {
+    id: "covarrubias-2011-sox",
+    patterns: ["Covarrubias et al. 2011", "Covarrubias 2011"],
+    full: "Covarrubias S, Gaglia MM, Kumar GR, Wong W, Jackson AO, Glaunsinger BA. Coordinated destruction of cellular messages in translation complexes by the gammaherpesvirus host shutoff factor and the mammalian exonuclease Xrn1. PLoS Pathog. 2011;7:e1002339.",
+    doi: "10.1371/journal.ppat.1002339",
+  },
+    {
+    id: "hartenian-2023-sox",
+    patterns: ["Hartenian et al. 2023", "Hartenian 2023"],
+    full: "Hartenian E, Mendez AS, Didychuk AL, Khosla S, Glaunsinger BA. DNA processing by the Kaposi's sarcoma-associated herpesvirus alkaline exonuclease SOX contributes to viral gene expression and infectious virion production. Nucleic Acids Res. 2023;51:182–197.",
+    doi: "10.1093/nar/gkac1190",
+  },
+    {
+    id: "zhang-2023-aim2",
+    patterns: ["Zhang et al. 2023", "Zhang 2023"],
+    full: "Zhang X, Lan Q, Zhang M, Wang F, Shi K, Li X, Kuang E. Inhibition of AIM2 inflammasome activation by SOX/ORF37 promotes lytic replication of Kaposi's sarcoma-associated herpesvirus. Proc Natl Acad Sci U S A. 2023;120:e2300204120.",
+    doi: "10.1073/pnas.2300204120",
+  },
+    {
+    id: "goldstein-weller-1998",
+    patterns: ["Goldstein and Weller 1998", "Goldstein & Weller 1998", "Goldstein 1998"],
+    full: "Goldstein JN, Weller SK. The exonuclease activity of HSV-1 UL12 is required for in vivo function. Virology. 1998;244:442–457.",
+    doi: "10.1006/viro.1998.9129",
+  },
+    {
+    id: "grady-2017-ul12",
+    patterns: ["Grady et al. 2017", "Grady 2017"],
+    full: "Grady LM, Szczepaniak R, Murelli RP, Masaoka T, Le Grice SFJ, Wright DL, Weller SK. The exonuclease activity of herpes simplex virus 1 UL12 is required for production of viral DNA that can be packaged to produce infectious virus. J Virol. 2017;91:e01380-17.",
+    doi: "10.1128/JVI.01380-17",
+  },
+    {
+    id: "henderson-1998-ul12",
+    patterns: ["Henderson, Ball-Goodrich & Parris 1998", "Henderson et al. 1998", "Henderson 1998"],
+    full: "Henderson JO, Ball-Goodrich LJ, Parris DS. Structure-function analysis of the herpes simplex virus type 1 UL12 gene: correlation of deoxyribonuclease activity in vitro with replication function. Virology. 1998;243:247–259.",
+    doi: "10.1006/viro.1998.9054",
+  },
+    {
+    id: "corcoran-2009-ul12",
+    patterns: ["Corcoran et al. 2009", "Corcoran 2009"],
+    full: "Corcoran JA, Saffran HA, Duguay BA, Smiley JR. Herpes simplex virus UL12.5 targets mitochondria through a mitochondrial localization sequence proximal to the N terminus. J Virol. 2009;83:2601–2610.",
+    doi: "10.1128/jvi.02087-08",
+  },
+    {
+    id: "cairns-2005-gl",
+    patterns: ["Cairns et al. 2005", "Cairns 2005"],
+    full: "Cairns TM, Landsburg DJ, Whitbeck JC, Eisenberg RJ, Cohen GH. Contribution of cysteine residues to the structure and function of herpes simplex virus gH/gL. Virology. 2005;332:550–562.",
+    doi: "10.1016/j.virol.2004.12.006",
+  },
+    {
+    id: "klyachkin-2006-gl",
+    patterns: ["Klyachkin, Stoops & Geraghty 2006", "Klyachkin et al. 2006", "Klyachkin 2006"],
+    full: "Klyachkin YM, Stoops KD, Geraghty RJ. Herpes simplex virus type 1 glycoprotein L mutants that fail to promote trafficking of glycoprotein H and fail to function in fusion can induce binding of glycoprotein L-dependent anti-glycoprotein H antibodies. J Gen Virol. 2006;87:759–767.",
+    doi: "10.1099/vir.0.81563-0",
+  },
+    {
+    id: "klyachkin-geraghty-2008",
+    patterns: ["Klyachkin & Geraghty 2008", "Klyachkin and Geraghty 2008", "Klyachkin et al. 2008"],
+    full: "Klyachkin YM, Geraghty RJ. Mutagenic analysis of herpes simplex virus type 1 glycoprotein L reveals the importance of an arginine-rich region for function. Virology. 2008;374:23–32.",
+    doi: "10.1016/j.virol.2007.11.014",
+  },
+    {
+    id: "calkwood-2026-nec",
+    patterns: ["Calkwood Calderon-Zavala et al. 2026", "Calkwood Calderon-Zavala 2026", "Calkwood et al. 2026"],
+    full: "Calkwood Calderon-Zavala AC, Adeyemi OA, García-Valenciano Rodríguez P, de Pablos Fernández A, Lavoie NR, Didychuk AL, Heldwein EE. Nuclear egress complex promotes capsid nuclear egress during Kaposi's Sarcoma-associated herpesvirus reactivation. PLoS Pathog. 2026;22:e1014793.",
+    doi: "10.1371/journal.ppat.1014793",
+  },
+    {
+    id: "iwaisako-2022-orf7",
+    patterns: ["Iwaisako et al. 2022", "Iwaisako 2022"],
+    full: "Iwaisako Y, Watanabe T, Futo M, Okabe R, Sekine Y, Suzuki Y, Nakano T, Fujimuro M. The contribution of Kaposi's sarcoma-associated herpesvirus ORF7 and its zinc-finger motif to viral genome cleavage and capsid formation. J Virol. 2022;96:e00684-22.",
+    doi: "10.1128/jvi.00684-22",
+  },
+    {
+    id: "iwaisako-2021-microorganisms",
+    patterns: ["Iwaisako et al. 2021 Microorganisms", "Iwaisako 2021 Microorganisms"],
+    full: "Iwaisako Y, Watanabe T, Hanajiri M, Sekine Y, Fujimuro M. Kaposi's sarcoma-associated herpesvirus ORF7 is essential for virus production. Microorganisms. 2021;9:1169.",
+    doi: "10.3390/microorganisms9061169",
+  },
 ];
 
 export function doiHref(doi: string): string {

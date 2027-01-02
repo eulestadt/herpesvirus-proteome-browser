@@ -3,6 +3,7 @@
 
 Never overwrites a locked trio's overlay PDBs (BXLF1). Use lock_bxlf1.py for that copy.
 Does not write function sentences.
+Never overwrites a literature annotation file under annotations/.
 """
 
 from __future__ import annotations

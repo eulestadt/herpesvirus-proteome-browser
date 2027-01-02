@@ -45,12 +45,15 @@ UniProt F5HHY1: lipidation Gly2 N-myristoyl glycine. Sequence starts MGFLLSIC. C
 | --- | --- | --- | --- |
 | nmyr | 1–8 | N-terminus, Gly2 myristoyl annotation | uniprot |
 | body | 9–61 | Remainder of the 61-aa chain | predicted |
+| gtg1 | 1 | Start codon ATG to GTG, literature null | literature |
+
+Wu et al. 2016 changed the ORF38 start codon ATG to GTG. Catalog residue 1 is M; residue 2 is G. Landed as a literature start-codon null.
 
 ## Function and homologNote drafts
 
 ### nmyr (1–8)
 
-Function: UniProt records Gly2 N-myristoyl glycine. Wu et al. 2016 localized ORF38 to vesicle membranes, Golgi, or early endosomes, without mapping a lipidated residue. No ORF38 G2A or cysteine mutant was found.
+Function: UniProt records Gly2 N-myristoyl glycine. Wu et al. 2016 localized ORF38 to vesicle membranes, Golgi, or early endosomes, without mapping a lipidated residue. Wu et al. 2016 changed the start codon ATG to GTG. No ORF38 G2A or cysteine mutant was found.
 
 HomologNote: Chiu et al. 2012 mapped EBV BBLF1 myristoylation and Cys8 palmitoylation. Loomis et al. 2001 mapped HSV-1 UL11 lipids. Those are homolog papers, not ORF38 mutants.
 
