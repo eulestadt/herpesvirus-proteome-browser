@@ -53,7 +53,7 @@ UniProt: disordered 1–20, 672–708, 1090–1239.
 
 Function: Masud et al. 2019 Virology knockout and BKRF4/BPLF1 interactions. Johannsen et al. 2004 detected BOLF1 in purified virions. Masud et al. 2019 Virology printed the B95-8 antiserum peptide NH2-DIDTAARAQKVETSC-COOH. Catalog P03189 1160–1174 is DIDTAARAQKVETSC. That window is an antibody-epitope print, not a functional domain mutant.
 
-HomologNote: Koenigsberg & Heldwein 2017 UL37N domains, Zhao et al. 2016 UL37 RIG-I deamidation, and Zhang et al. 2018 UL37 cGAS deamidation are HSV-1 papers. Gregory et al. 2011 ORF63 inflammasome inhibition is KSHV. Do not write UL37 deamidase Cys819/Cys850 or ORF63 NLRP1 binding onto BOLF1. Masud et al. 2019 Virology themselves compare BOLF1 with HSV UL37 and KSHV ORF63; that comparison is labeled.
+HomologNote: Koenigsberg & Heldwein 2017 UL37N domains, Zhao et al. 2016 UL37 RIG-I deamidation, and Zhang et al. 2018 CHOM UL37 cGAS deamidation are HSV-1 papers. Gregory et al. 2011 ORF63 inflammasome inhibition is KSHV. Do not write UL37 deamidase Cys819/Cys850 or ORF63 NLRP1 binding onto BOLF1. Masud et al. 2019 Virology themselves compare BOLF1 with HSV UL37 and KSHV ORF63; that comparison is labeled.
 
 ## Ligands
 

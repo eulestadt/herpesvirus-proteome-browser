@@ -237,7 +237,7 @@ homologNote: MSA pairs EBV 420–429 with KSHV 429–441 and HSV 507–516. KSHV
 
 ## Whole-protein EBV function (for the empty-state / gene card)
 
-BGLF4 is the sole EBV protein kinase (Chen, Chang, Huang & Chen 2000; Gershburg & Pagano 2002). It is an early nuclear protein that co-localizes with BMRF1/EA-D in replication compartments and is a virion component (Wang et al. 2005; Asai et al. 2006). Kinase activity is required for efficient infectious virus (Gershburg et al. 2007; Murata et al. 2009). Documented EBV substrates and jobs include BMRF1, BZLF1, EBNA2, lamin A/C and nuclear egress, condensin/TOP2A chromosome condensation, IRF3, Nup62/Nup153, and SAMHD1 (Lee et al. 2007, 2008; Wang et al. 2009; Chang et al. 2015; Zhang, Lv & Li 2019). Kuny et al. 2010: BGLF4 phosphorylates Rb and lamin A/C and complements yeast cdc28; HSV-1 UL13 does not; KSHV ORF36 phosphorylates Rb/lamin but did not complement cdc28 in that assay.
+BGLF4 is the sole EBV protein kinase (Chen, Chang, Huang & Chen 2000; Gershburg & Pagano 2002). It is an early nuclear protein that co-localizes with BMRF1/EA-D in replication compartments and is a virion component (Wang et al. 2005; Asai et al. 2006). Kinase activity is required for efficient infectious virus (Gershburg, Raffa, Torrisi & Pagano 2007; Murata et al. 2009). Documented EBV substrates and jobs include BMRF1, BZLF1, EBNA2, lamin A/C and nuclear egress, condensin/TOP2A chromosome condensation, IRF3, Nup62/Nup153, and SAMHD1 (Lee et al. 2007, 2008; Wang et al. 2009; Chang et al. 2015; Zhang, Lv & Li 2019). Kuny et al. 2010: BGLF4 phosphorylates Rb and lamin A/C and complements yeast cdc28; HSV-1 UL13 does not; KSHV ORF36 phosphorylates Rb/lamin but did not complement cdc28 in that assay.
 
 ## Gaps
 
