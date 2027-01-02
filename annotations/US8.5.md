@@ -41,6 +41,9 @@ Published experimental observations:
 - Sciortino et al. 2001: US8.5 RNA was among viral RNAs reproducibly detected in purified HSV-1 virions. DOI 10.1128/jvi.75.17.8105-8116.2001
 - Sciortino et al. 2002: US8.5 riboprobe bound virion proteins; packaged chimeric US8.5–GFP RNA could be expressed after infection. DOI 10.1073/pnas.122231699
 - Davison 2010: the 1993 tagged construct was frameshifted at the C-terminus; sequence properties of US8A resemble a tail-anchored type II membrane protein. DOI 10.1016/j.vetmic.2010.02.014. Comparative sequence, not a strain-17 topology experiment.
+- Kato et al. 2016: HSV-1(F). Null virus replaced Met-1 and Met-20 with threonine. S61A and S61E were built on the same BAC. Us3 mediated phosphorylation of Us8A Ser-61. The null virus increased CNS LD50 after intracranial infection. S61A had little effect on intracranial CNS virulence and reduced ocular-infection mortality and viral yields in trigeminal ganglia and brains. S61E restored wild-type yields and virulence. DOI 10.1128/jvi.00446-16. PMID 27030266.
+
+Catalog O09802 residue 1 is M, residue 20 is M, and residue 61 is S. Strain F UniProt Q86625 matches O09802 through residue 143, including residues 1, 20, and 61. The C-termini differ after residue 143. The strain F C-terminus was not copied onto O09802.
 
 Database cuts:
 
@@ -61,24 +64,32 @@ None. No US8.5 PDB.
 | dis | 27–107 | UniProt disordered window | uniprot |
 | mid | 108–129 | Body after the disordered window | predicted |
 | ctail | 130–159 | C-terminal stretch, including a hydrophobic segment | predicted |
+| m1 | 1 | Met-1, HSV-1(F) numbering matching strain 17 | literature |
+| m20 | 20 | Met-20, HSV-1(F) numbering matching strain 17 | literature |
+| s61 | 61 | Ser-61, HSV-1(F) numbering matching strain 17 | literature |
 
-### all sections
+### nterm, dis, mid, ctail
 
-function: No published US8.5 point mutant with a residue number was read. Georgopoulou 1993/1995 localization and phosphorylation are whole-protein observations. Davison 2010 questioned the 1993 tagged localization because of a C-terminal frameshift, and noted tail-anchor sequence properties. Those statements are recorded without converting them into a residue-level TM cut on O09802.
+function: Georgopoulou 1993/1995 localization and phosphorylation are whole-protein observations. Davison 2010 questioned the 1993 tagged localization because of a C-terminal frameshift, and noted tail-anchor sequence properties. Those statements are recorded without converting them into a residue-level TM cut on O09802. Nested Kato et al. 2016 residues record the printed HSV-1(F) changes.
 
 homologNote: none.
 
+### m1, m20, s61
+
+function: Kato et al. 2016 used HSV-1(F). Met-1 and Met-20 were replaced with threonine in the null virus. Ser-61 was replaced with alanine or glutamic acid. Catalog O09802 residues 1, 20, and 61 match. These rows are labeled as HSV-1(F) numbering that matches strain 17.
+
+homologNote: none. Strain F C-terminus after residue 143 was not copied onto O09802.
+
 ## Whole-protein HSV-1 function
 
-Georgopoulou et al. 1993 identified the gene and a nucleolar tagged product. Georgopoulou et al. 1995: authentic 19 kDa phosphoprotein, γ1, nucleolar by immunofluorescence with antiserum to a fusion protein. Sciortino et al. 2001/2002: US8.5 RNA is packaged in virions. Reviews state that US8.5 is dispensable in culture and of unknown function; the primary dispensability paper was not re-read in this pass. Function remains thin.
+Georgopoulou et al. 1993 identified the gene and a nucleolar tagged product. Georgopoulou et al. 1995: authentic 19 kDa phosphoprotein, γ1, nucleolar by immunofluorescence with antiserum to a fusion protein. Sciortino et al. 2001/2002: US8.5 RNA is packaged in virions. Kato et al. 2016: Us8A is a virulence factor whose Ser-61 phosphorylation is regulated by Us3.
 
 ## Gaps
 
 - No experimental structure and no experimental ligand.
 - Strain 17 is 159 aa; Georgopoulou 1993 predicted 151 aa; UniProt F Q86625 is 151 aa.
 - Davison 2010 flags the 1993 tagged localization.
-- No residue-level functional cut.
-- Thin literature.
+- Kato et al. 2016 numbering is HSV-1(F) and matches strain 17 at residues 1, 20, and 61.
 
 ## Citations (DOI or PubMed verified)
 
@@ -90,3 +101,4 @@ Georgopoulou et al. 1993 identified the gene and a nucleolar tagged product. Geo
 6. Sciortino, Suzuki, Taddeo & Roizman 2001. J Virol 75:8105–8116. DOI 10.1128/jvi.75.17.8105-8116.2001. PMID 11483756.
 7. Sciortino et al. 2002. PNAS 99:8318–8323. DOI 10.1073/pnas.122231699.
 8. Davison 2010. Vet Microbiol 143:52–69. DOI 10.1016/j.vetmic.2010.02.014. PMID 20346601.
+9. Kato et al. 2016. J Virol 90:5622–5635. DOI 10.1128/jvi.00446-16. PMID 27030266.
