@@ -32,8 +32,11 @@ None.
 | c29 | 29 | Active-site cysteine | uniprot |
 | mid | 234–2595 | Long central body | predicted |
 | catc | 2596–2635 | Capsid-vertex C-terminal stub | literature |
+| c29g | 29 | González 2009 C29G | literature |
+| cat29159161 | 29–161 | González 2009 catalytic 29/159/161 | literature |
+| n205 | 1–205 | González 2009 first 205 residues | literature |
 
-function cat: UniProt bounds. No ORF64 C29 mutant was read in this pass.
+function cat: UniProt bounds. Nested literature rows c29g, cat29159161, and n205 record González, Wang and Damania 2009 C29G, catalytic 29/159/161, and first 205 residues. Covering cat 1–233 and c29 stay uniprot. The 2,636-aa length sentence stays refused. EBV BPLF1 C61 was not copied. Residue 2220 was not ranked.
 
 homologNote: EBV catalytic cysteine is BPLF1 C61 (Whitehurst 2009). MSA pairs EBV C61 with KSHV C29.
 
@@ -50,4 +53,5 @@ The central body stays quiet: UniProt Q2HR64 has few KSHV-specific residue paper
 ## Citations
 
 - Gong et al. 2019. Cell. DOI 10.1016/j.cell.2019.07.035. PMID 31447177. PDB 6PPB / 6PPH.
+- González, Wang and Damania 2009. J Virol. DOI 10.1128/jvi.00589-09.
 - EBV papers: BPLF1.md.
