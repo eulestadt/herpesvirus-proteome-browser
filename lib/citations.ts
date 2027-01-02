@@ -704,6 +704,12 @@ export const CITATIONS: Citation[] = [
     doi: "10.1016/j.chembiol.2026.03.006",
   },
     {
+    id: "ravishankar-2026",
+    patterns: ["Ravishankar et al. 2026", "Ravishankar 2026"],
+    full: "Ravishankar S, Towlerton AMH, Tiamiyu IL, Miller CP, Mooka P, Nankoma J, Kafeero J, Mubiru D, Sekitene S, Aicher LD, Coffey DG, Okoche L, Atwinirembabazi P, Okonye J, Mubiru KR, White J, Jing L, Koelle DM, Phipps WT, Warren EH. Cytotoxic T cells targeting lytic KSHV gene products infiltrate Kaposi sarcoma tumors. PLoS Pathog. 2026;22:e1014352.",
+    doi: "10.1371/journal.ppat.1014352",
+  },
+    {
     id: "mclean-1994",
     patterns: ["McLean et al. 1994", "McLean 1994"],
     full: "McLean GW, Abbotts AP, Parry ME, Marsden HS, Stow ND. The herpes simplex virus type 1 origin-binding protein interacts specifically with the viral UL8 protein. J Gen Virol. 1994;75:2699–2706.",
