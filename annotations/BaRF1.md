@@ -57,8 +57,16 @@ None. No current RCSB complex. Do not seat iron, hydroxyurea, or a retracted cry
 | id | EBV | title | confidence |
 | --- | --- | --- | --- |
 | chain | 1–302 | BaRF1 RNR small subunit | literature |
+| tray111 | 111–129 | Traylen peptide 111–129 | literature |
+| tray172 | 172–186 | Traylen peptide 172–186 | literature |
+| tray194 | 194–205 | Traylen peptide 194–205 | literature |
+| tray211 | 211–219 | Traylen peptide 211–219 | literature |
+| tray220 | 220–232 | Traylen peptide 220–232 | literature |
+| tray233 | 233–242 | Traylen peptide 233–242 | literature |
+| tray255 | 255–271 | Traylen peptide 255–271 | literature |
 | ntip | 1–3 | N-terminal tip before the pLDDT island | predicted |
 | body-n | 4–60 | Core before Glu61 | predicted |
+| tray9 | 9–22 | Traylen peptide 9–22 | literature |
 | e61 | 61 | Glu61, named by Tomter et al. 2011 | literature |
 | fe1 | 91–94 | UniProt Fe ligands Glu91 and His94 | uniprot |
 | y98 | 98 | Tyr98, UniProt active site | uniprot |
@@ -69,7 +77,20 @@ None. No current RCSB complex. Do not seat iron, hydroxyurea, or a retracted cry
 
 ### chain 1–302
 
-function: Gibson, Stockwell, Ginsburg & Barrell 1984 paired the EBV gene with the HSV 38K ribonucleotide-reductase protein. Tomter et al. 2011 reconstituted a tyrosyl radical in recombinant EBV R2 and quenched it with hydroxyurea. Cheng et al. 2019 used BaRF1 as the BORF2 partner. No EBV paper read here measured CDP reduction by a purified BORF2–BaRF1 complex.
+function: Gibson, Stockwell, Ginsburg & Barrell 1984 paired the EBV gene with the HSV 38K ribonucleotide-reductase protein. Tomter et al. 2011 reconstituted a tyrosyl radical in recombinant EBV R2 and quenched it with hydroxyurea. Cheng et al. 2019 used BaRF1 as the BORF2 partner. No EBV paper read here measured CDP reduction by a purified BORF2–BaRF1 complex. Traylen et al. 2015 Table S1 printed catalog-matching BaRF1 peptides nested on this table. Those windows are mass-spectrometry prints, not functional domain mutants.
+
+### Nested Traylen et al. 2015 peptides
+
+Traylen et al. 2015 Table S1 printed peptide sequences and no residue-number column. Catalog positions below are unique sequence matches on P0CAP6. These windows are mass-spectrometry peptide prints, not functional domain mutants. Do not copy them onto ORF60 or UL40. DOI 10.3390/pathogens4040739.
+
+- tray9 9–22 `DHEGFACLTVETHR`
+- tray111 111–129 `AAMNAYAEAIMADEALQAK`
+- tray172 172–186 `GLMPGICLANNYISR`
+- tray194 194–205 `AASLLYNSMTAK`
+- tray211 211–219 `ATWIQELFR`
+- tray220 220–232 `TAVEVETAFIEAR`
+- tray233 233–242 `GEGVTLVDVR`
+- tray255 255–271 `ILGDIGQAPLYGTPPPK`
 
 ### e61 61
 
@@ -95,6 +116,7 @@ homologNote: The Gaudreau assay used the EBV peptide against HSV-1 reductase. Fi
 - Tomter et al. 2011 named Glu61 and did not name Tyr98.
 - Gaudreau et al. 1987 tested an EBV C-terminal nonapeptide; the abstract does not print the peptide sequence. Catalog residues 294–302 are YTMLVVDDL.
 - No published BaRF1 C-terminal truncation.
+- Traylen et al. 2015 peptides are detection prints; catalog positions are unique sequence matches.
 - Pipeline core 4–275 is a pLDDT island.
 
 ## Citations
@@ -108,4 +130,5 @@ homologNote: The Gaudreau assay used the EBV peptide against HSV-1 reductase. Fi
 - Shaban et al. 2022. DOI 10.1126/sciadv.abm2827. PMID 35476445.
 - Sjöberg et al. 1985. FEBS Lett 183:99–102. DOI 10.1016/0014-5793(85)80962-5. PMID 2984052. Alignment proposal only; no EBV residue number.
 - Tomter et al. 2011. PLoS One 6:e25022. DOI 10.1371/journal.pone.0025022. PMID 21980375.
+- Traylen et al. 2015. Pathogens 4:739–751. DOI 10.3390/pathogens4040739.
 - Zmasek et al. 2019. DOI 10.1016/j.virol.2019.01.005.
