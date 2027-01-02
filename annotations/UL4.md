@@ -86,7 +86,7 @@ Baines & Roizman 1991: UL4 is dispensable for replication in cell culture. Eide 
 ## Citations (DOI or PubMed verified)
 
 1. McGeoch et al. 1988. J Gen Virol 69:1531–1574. DOI 10.1099/0022-1317-69-7-1531. PMID 2839594.
-2. McGeoch et al. 1988. J Virol 62:444–453. DOI 10.1128/jvi.62.2.444-453.1988. PMID 2826807.
+2. McGeoch, Dalrymple, Dolan, McNab, Perry, Taylor & Challberg 1988. J Virol 62:444–453. DOI 10.1128/jvi.62.2.444-453.1988. PMID 2826807.
 3. Baines & Roizman 1991. J Virol 65:938–944. DOI 10.1128/jvi.65.2.938-944.1991.
 4. Eide et al. 1998. J Gen Virol 79:3033–3038. DOI 10.1099/0022-1317-79-12-3033. PMID 9880019.
 5. Jahedi, Markovitz, Filatov & Roizman 1999. J Virol 73:5132–5136. DOI 10.1128/jvi.73.6.5132-5136.1999.

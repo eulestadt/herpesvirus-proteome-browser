@@ -98,7 +98,7 @@ UniProt F5HID2: disordered 306–396 (MobiDB-lite).
 
 Function: Chan & Chandran 2000: ΔN1–9 was less efficient than full-length PF-8 in the processivity assay; residues 10–27 were essential for Pol-8 binding and processivity; residues 1–62 were involved in dsDNA binding. Chen et al. 2004 abstract: N-terminal 21 residues required for dimerization. Chen et al. 2005: PF-8Δ1–21 still localized to the nucleus; N-terminal residues participate in Pol-8 cotransport. Baltz et al. 2009: residues 1–3 disordered in 3HSL. These deletion windows overlap and are not the same experiment.
 
-HomologNote: Kiehl & Dorsky 1995 mapped EBV BMRF1 DNA-binding deletions; that is EBV numbering. Digard et al. 1993 found that HSV-1 UL42 N-terminal mutations altered DNA binding. Those papers stay on the homolog pages.
+HomologNote: Kiehl & Dorsky 1995 mapped EBV BMRF1 DNA-binding deletions; that is EBV numbering. Digard, Chow et al. 1993 found that HSV-1 UL42 N-terminal mutations altered DNA binding. Those papers stay on the homolog pages.
 
 ### ntd (4–112) and loop (113–122)
 
