@@ -20,7 +20,7 @@ Why the call is none:
 - Rebuild prompt lists BLLF1 as EBV-unique.
 - Spec §7.2: unique genes ship with one chain.
 
-Current trio JSON `BLLF1.json`: `fit` is null; one EBV chain; UniProt-seeded disorder and TM sections with empty function text. This pass does not rewrite that JSON or any PDB.
+Current trio JSON `BLLF1.json`: `fit` is null; one EBV chain; literature rows with non-empty function text, including the Tanner VE, amino-terminal 470, and codon-863 truncation rows. This pass does not rewrite that JSON or any PDB.
 
 ## Published domain / core cut
 

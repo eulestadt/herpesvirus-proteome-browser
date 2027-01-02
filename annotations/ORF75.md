@@ -2,7 +2,7 @@
 
 Priority chain: KSHV GK18 ORF75, UniProt Q9QR70, 1296 aa.
 Homolog call: **none**. Catalog `homologs` lists only `kshv: ORF75`. ViralZone and several papers call ORF75 the BNRF1 homolog; the catalog does not list that edge. This file writes ORF75 as a KSHV protein. ORF75 is not overlaid on BNRF1, and no homolog edge is added.
-Annotation confidence for this pass: `literature` for the Full 2014 and He 2015 claims; residue cuts remain `predicted`.
+Annotation confidence for this pass: `literature` for the Full 2014 and He 2015 claims and for the nested Zhu et al. 2005 and Nabiee et al. 2020 virion peptides; the full-chain row remains `predicted`.
 
 Numbering: Q9QR70 / GK18.
 

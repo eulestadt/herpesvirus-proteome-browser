@@ -87,7 +87,7 @@ ORF61 is the KSHV RNR large subunit (ICTV; Wang et al. 2010; UniProt Q2HR67). Lu
 - No ORF61 structure and no ligand.
 - Luoto et al. 2025 methods name IPAM 697–701 PFVDQ. Fig. 1A was not used as a second numbering source.
 - No KSHV catalytic-site mutant paper was read.
-- Pipeline core on the EBV-priority trio is BORF2 6–730. HSV-1 UL39 has no strain-17 model in this overlay yet.
+- Pipeline core on the EBV-priority trio is BORF2 6–730. HSV-1 UL39 strain-17 ColabFold model is `/structures/BORF2/homolog_hsv.pdb`.
 
 ## Citations
 
