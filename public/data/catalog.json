@@ -5449,7 +5449,8 @@
       "hasCore": false,
       "annotation": "literature",
       "ligands": [
-        "ikkg"
+        "ikkg",
+        "nemo"
       ],
       "locked": false,
       "trioId": "ORF71",
