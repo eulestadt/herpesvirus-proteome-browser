@@ -36,6 +36,8 @@ Liu et al. 2020: SCPs are the most divergent capsid proteins in 3D structure, le
 
 Pipeline `fit.json`: no shared globular core; models are not overlaid. Catalog `hasCore` is false.
 
+Displayed HSV-1 UL35 ribbon: strain-17 ColabFold 1.6.3 model UniProt P10219, length 112, mean Cα pLDDT 61.00, folded on a Tesla T4 with `colabfold_batch --num-models 1 --num-recycle 1`. The trio has no shared globular core, so the ribbon is unfitted. The previous displayed ribbon matched P10219 but had no recorded source; this land replaces those coordinates with the documented fold.
+
 ## Domain / core cut
 
 Liu et al. 2020: 176-residue SCP consists of an N-terminal MCP-binding loop domain (NTD), a stem helix, a bridging helix, and an intrinsically disordered C-terminal domain (residues 78–176). Density for residues 77 and beyond degrades. Stem helix inserts into a major MCP groove; bridging helix inserts into a minor groove of the neighbouring MCP. Hexon SCP and penton SCP are two conformers. DOI 10.1038/s41564-020-0758-1. PMID 32719506.
