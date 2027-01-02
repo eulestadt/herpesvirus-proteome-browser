@@ -15,7 +15,7 @@ MSA identity / similarity:
 
 ## Domain / core cut
 
-No deposited ORF60 structure. UniProt F5HAW0 has no PDB cross-reference. Gurmu, Dahlroth, Haas, Nordlund & Erlandsen 2010 crystallized ORF60 after in situ chymotrypsin proteolysis; crystals diffracted to 2.0 Å, space group P21, two molecules in the asymmetric unit. DOI 10.1107/S1744309110016052. PMID 20516613. No released model was found. Crystallization is not a coordinate set and is not a residue cut.
+No deposited ORF60 structure. UniProt F5HAW0 has no PDB cross-reference. Gurmu, Dahlroth, Haas, Nordlund & Erlandsen 2010 crystallized ORF60 after in situ chymotrypsin proteolysis; crystals diffracted to 2.0 Å, space group P21, two molecules in the asymmetric unit. DOI 10.1107/S1744309110016052. PMID 20516613. No released model was found. The same paper names Glu64 in the position usually occupied by a metal-coordinating aspartate. Catalog residue 64 is E. That named residue is live as `e64`. Crystallization is not a coordinate set. The paper cloned ORF60 residues 1–305 and does not name strain GK18.
 
 Wang, Chen, Chen et al. 2010: ORF50 activates the ORF60 promoter through a 40-bp region; YY1 and Sp1/Sp3 binding may contribute to repression or activation. That paper measures transcription, not enzyme chemistry.
 
@@ -32,12 +32,19 @@ None.
 | id | KSHV | title | confidence |
 | --- | --- | --- | --- |
 | chain | 1–305 | ORF60 RNR small subunit | literature |
+| e64 | 64 | Glu64, named metal-site glutamate | literature |
 | y101 | 101 | Tyr101, UniProt active site | uniprot |
 | ctail | 299–305 | C-terminal tail | predicted |
 
-function: Wang et al. 2010 identify ORF60 as the KSHV RNR small subunit and map ORF50-responsive transcription. Gurmu et al. 2010 crystallized the protein and did not deposit coordinates. UniProt lists Tyr101 as the active site. No KSHV radical paper was read.
+function: Wang et al. 2010 identify ORF60 as the KSHV RNR small subunit and map ORF50-responsive transcription. Gurmu, Dahlroth, Haas, Nordlund & Erlandsen 2010 crystallized the protein, did not deposit coordinates, and named Glu64. Catalog residue 64 is E. UniProt lists Tyr101 as the active site. No KSHV radical paper was read. Tyr101 stays UniProt.
 
-homologNote: MSA pairs KSHV Tyr101 with EBV Tyr98 and HSV Tyr131. Filatov et al. 1992 C-terminal GAVVNDL result is HSV. Tomter et al. 2011 Glu61 result is EBV.
+homologNote: MSA pairs KSHV Tyr101 with EBV Tyr98 and HSV Tyr131. Filatov et al. 1992 C-terminal GAVVNDL result is HSV. Tomter et al. 2011 Glu61 result is EBV. Do not copy EBV Glu61 or HSV Tyr131 onto ORF60.
+
+### e64 64
+
+function: Gurmu, Dahlroth, Haas, Nordlund & Erlandsen 2010: Glu64 occupies the position usually held by a metal-coordinating aspartate in other R2s. Catalog F5HAW0 residue 64 is E. Named residue only; no ORF60 Glu64 mutant was read.
+
+homologNote: MSA pairs KSHV Glu64 with EBV Glu61. Do not copy EBV Glu61 onto ORF60 as a KSHV measurement.
 
 ## Gaps
 

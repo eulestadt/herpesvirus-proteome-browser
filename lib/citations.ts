@@ -8,6 +8,42 @@ export type Citation = {
 
 export const CITATIONS: Citation[] = [
     {
+    id: "gianni-martelli-2005",
+    patterns: ["Gianni, Martelli, Casadio & Campadelli-Fiume 2005", "Gianni, Martelli, Casadio and Campadelli-Fiume 2005"],
+    full: "Gianni T, Martelli PL, Casadio R, Campadelli-Fiume G. The ectodomain of herpes simplex virus glycoprotein H contains a membrane α-helix with attributes of an internal fusion peptide, positionally conserved in the Herpesviridae family. J Virol. 2005;79:2931–2940.",
+    doi: "10.1128/jvi.79.5.2931-2940.2005",
+  },
+    {
+    id: "gianni-menotti-2005",
+    patterns: ["Gianni, Menotti & Campadelli-Fiume 2005", "Gianni, Menotti and Campadelli-Fiume 2005"],
+    full: "Gianni T, Menotti L, Campadelli-Fiume G. A heptad repeat in herpes simplex virus 1 gH, located downstream of the α-helix with attributes of a fusion peptide, is critical for virus entry and fusion. J Virol. 2005;79:7042–7049.",
+    doi: "10.1128/jvi.79.11.7042-7049.2005",
+  },
+    {
+    id: "gianni-piccoli-2006",
+    patterns: ["Gianni, Piccoli, Bertucci & Campadelli-Fiume 2006", "Gianni, Piccoli, Bertucci and Campadelli-Fiume 2006"],
+    full: "Gianni T, Piccoli A, Bertucci C, Campadelli-Fiume G. Heptad repeat 2 in herpes simplex virus 1 gH interacts with heptad repeat 1 and is critical for virus entry and fusion. J Virol. 2006;80:2216–2224.",
+    doi: "10.1128/jvi.80.5.2216-2224.2006",
+  },
+    {
+    id: "beitia-2007",
+    patterns: ["Beitia Ortiz de Zarate et al. 2007", "Beitia Ortiz de Zarate 2007", "Beitia et al. 2007"],
+    full: "Beitia Ortiz de Zarate I, Cantero-Aguilar L, Longo M, Berlioz-Torrent C, Rozenberg F. Contribution of endocytic motifs in the cytoplasmic tail of herpes simplex virus type 1 glycoprotein B to virus replication and cell-cell fusion. J Virol. 2007;81:13889–13903.",
+    doi: "10.1128/jvi.01231-07",
+  },
+    {
+    id: "sun-conner-2000",
+    patterns: ["Sun & Conner 2000", "Sun and Conner 2000", "Sun et al. 2000"],
+    full: "Sun Y, Conner J. Characterization of heterosubunit complexes formed by the R1 and R2 subunits of herpes simplex virus 1 and equine herpes virus 4 ribonucleotide reductase. Biochem J. 2000;347:97–104.",
+    doi: "10.1042/bj3470097",
+  },
+    {
+    id: "tanner-1988",
+    patterns: ["Tanner, Whang, Sample, Sears & Kieff 1988", "Tanner, Whang, Sample, Sears and Kieff 1988", "Tanner et al. 1988", "Tanner 1988"],
+    full: "Tanner J, Whang Y, Sample J, Sears A, Kieff E. Soluble gp350/220 and deletion mutant glycoproteins block Epstein-Barr virus adsorption to lymphocytes. J Virol. 1988;62:4452–4464.",
+    doi: "10.1128/jvi.62.12.4452-4464.1988",
+  },
+    {
     id: "borozan-2018-bblf4",
     patterns: ["Borozan, Zapatka, Frappier & Ferretti 2018", "Borozan, Zapatka, Frappier and Ferretti 2018", "Borozan et al. 2018", "Borozan 2018"],
     full: "Borozan I, Zapatka M, Frappier L, Ferretti V. Analysis of Epstein-Barr Virus Genomes and Expression Profiles in Gastric Adenocarcinoma. J Virol. 2018;92:e01239-17.",

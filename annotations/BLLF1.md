@@ -59,7 +59,9 @@ Ranges are inclusive on P03200. Homolog windows: none.
 
 | id | EBV | title | confidence |
 | --- | --- | --- | --- |
+| n470 | 1–470 | Amino-terminal 470 ligand window | literature |
 | d1 | 4–153 | β-barrel domain 1 | literature |
+| ve | 28–29 | VE deletion 28–29 | literature |
 | cr2 | 21–296 | CR2-binding surface residues spanning D1–D2 | literature |
 | link1 | 154–164 | Linker 1 | literature |
 | d2 | 165–305 | β-barrel domain 2 | literature |
@@ -68,7 +70,14 @@ Ranges are inclusive on P03200. Homolog windows: none.
 | stalk | 427–860 | Membrane-proximal ectodomain / disordered stalk | uniprot |
 | gp220 | 502–750 | Segment absent from gp220 | literature |
 | tm | 861–881 | Transmembrane helix | uniprot |
+| a863 | 863 | Truncation after codon 863 | literature |
 | ctail | 882–907 | Intravirion C-terminus | uniprot |
+
+### n470 1–470, ve 28–29, and a863
+
+function: Tanner, Whang, Sample, Sears & Kieff 1988, B95-8: deletion of amino acids 28 and 29 (VE) inactivated CR2 ligand activity. Catalog 28–29 is VE. The amino-terminal 470 amino acids contain the key ligand domain; 72A1 and Bos-1 epitopes lie in 1–470. gp350A terminates after codon 863, the second codon of the transmembrane domain; the 863-aa protein is secreted and still binds CR2. Catalog residue 863 is V; length is 907. UniProt TM 861–881 is not a Tanner cut.
+
+homologNote: No homolog window.
 
 ### d1 4–153 — β-barrel domain 1
 
@@ -141,7 +150,7 @@ gp350 is the major EBV envelope glycoprotein that attaches virions to B cells by
 - 8ZNI maps to UniProt Q3KST4, not P03200.
 - 9MA0 and 9MA7 have no DOI or PMID on the RCSB records used here.
 - 2H6O has no modeled glycans on the RCSB record, although the paper discusses glycan shielding.
-- Current trio JSON sections are UniProt seeds with empty function text. This file does not rewrite `public/data/trios/BLLF1.json`.
+- Live trio JSON now carries the Tanner VE, amino-terminal 470, and codon-863 truncation rows.
 - Stalk 427–860 has no experimental structure in this pass.
 
 ## Citations
@@ -153,6 +162,7 @@ gp350 is the major EBV envelope glycoprotein that attaches virions to B cells by
 - Morgan et al. 1984. J Gen Virol 65:397–. DOI 10.1099/0022-1317-65-2-397. PMID 6319581.
 - Sun et al. 2025. Cell Rep. DOI 10.1016/j.celrep.2024.115168. PMID 39792550. PDB 8ZNI.
 - Szakonyi et al. 2006. Nat Struct Mol Biol 13:996–1001. DOI 10.1038/nsmb1161. PMID 17072314. PDB 2H6O.
+- Tanner, Whang, Sample, Sears & Kieff 1988. J Virol 62:4452–4464. DOI 10.1128/jvi.62.12.4452-4464.1988. PMID 2460635.
 - Young et al. 2008. J Virol. DOI 10.1128/jvi.01673-08. PMID 18786993.
 
 PDB DOIs: 10.2210/pdb2H6O/pdb; 10.2210/pdb8SGN/pdb; 10.2210/pdb8SIC/pdb; 10.2210/pdb8SM0/pdb; 10.2210/pdb8SM1/pdb; 10.2210/pdb8ZNI/pdb; 10.2210/pdb9MA0/pdb; 10.2210/pdb9MA7/pdb.
