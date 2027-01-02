@@ -42,7 +42,7 @@ Published EBV cuts on Q04360:
 
 - Hiriart et al. 2003: CRM1-independent transferable NES and two NLS motifs in the N terminus, aa 61–146; KR1 126–130 and KR2 143–145; previously described double NES 213–236 is a REF-interaction domain, not a shuttling signal. DOI 10.1074/jbc.m208656200
 - Juillard et al. 2009: NES B 61–140 contains arginine-rich TAP/NXF1-binding stretches; a second NES lies in the first 60 aa. DOI 10.1128/jvi.01276-09
-- Hiriart et al. 2003 (RNA binding): an arginine-rich region mediates direct RNA binding. DOI 10.1074/jbc.m305925200
+- Hiriart et al. 2003 RNA paper: an arginine-rich region mediates direct RNA binding. DOI 10.1074/jbc.m305925200
 - UniProt: zinc finger CHC2-type 354–454, by similarity to HSV-1 P10238; NLS 127–130 and 143–145; NES/NXF1 region 61–146.
 
 Sequence on Q04360: KR1 is KRRR at 127–130; KR2 is KRR at 143–145.
@@ -107,7 +107,7 @@ BMLF1 / SM / EB2 exports unspliced viral mRNA (Farjot et al. 2000; Ruvolo et al.
 - CHC2 zinc-finger bounds and zinc ligands are UniProt similarity to HSV-1 ICP27.
 - Current pipeline core 207–478 is the homolog-map of the crystallized ICP27-family C-terminal body. HSV overlay n = 92, RMSD 2.12 Å.
 - Chen 2001 NES assignment and Hiriart 2003 REF reassignment are both recorded.
-- Exact RNA-binding arginine residues from Hiriart 2003 were not remapped residue-by-residue in this pass.
+- Exact RNA-binding arginine residues from Hiriart 2003 RNA paper were not remapped residue-by-residue in this pass.
 
 ## Citations
 
@@ -119,7 +119,7 @@ Every Author-year token above resolves here. DOIs were checked against Crossref 
 - Farjot, Buisson, Duc Dodon & Gazzolo 2000. Epstein-Barr virus EB2 protein exports unspliced RNA via a Crm-1-independent pathway. J Virol 74:6068–6076. DOI 10.1128/jvi.74.13.6068-6076.2000
 - Fu, Verma, Burton & Swaminathan 2019. Cellular RNA helicase DHX9 interacts with the essential Epstein-Barr virus (EBV) protein SM and restricts EBV lytic replication. J Virol 93:e01244-18. DOI 10.1128/jvi.01244-18
 - Hiriart, Farjot, Gruffat, Nguyen, Sergeant & Manet 2003. A novel nuclear export signal and a REF interaction domain both promote mRNA export by the Epstein-Barr virus EB2 protein. J Biol Chem 278:335–342. DOI 10.1074/jbc.m208656200
-- Hiriart et al. 2003. A region of the Epstein-Barr virus (EBV) mRNA export factor EB2 containing an arginine-rich motif mediates direct binding to RNA. J Biol Chem 278:37790–37798. DOI 10.1074/jbc.m305925200
+- Hiriart et al. 2003 RNA paper. A region of the Epstein-Barr virus (EBV) mRNA export factor EB2 containing an arginine-rich motif mediates direct binding to RNA. J Biol Chem 278:37790–37798. DOI 10.1074/jbc.m305925200
 - Juillard, Hiriart, Sergeant, Vingtdeux-Didier, Delsert & Manet 2009. Epstein-Barr virus protein EB2 contains an N-terminal transferable nuclear export signal that promotes nucleocytoplasmic export by directly binding TAP/NXF1. J Virol 83:12759–12768. DOI 10.1128/jvi.01276-09
 - Juillard et al. 2012. Epstein-Barr virus protein EB2 stimulates cytoplasmic mRNA accumulation by counteracting the deleterious effects of SRp20 on viral mRNAs. Nucleic Acids Res 40:6834–6849. DOI 10.1093/nar/gks319
 - Malik, Blackbourn & Clements 2004. J Biol Chem 279:33001–33011. DOI 10.1074/jbc.m313008200. KSHV comparator only.

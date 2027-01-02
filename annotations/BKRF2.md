@@ -21,7 +21,7 @@ Sources for the pairing:
 - Catalog `homologs` for BKRF2 lists `ebv: BKRF2`, `kshv: ORF47`, `hsv: UL1`. `homologSource`: UniProt recommended name identity: envelope glycoprotein l.
 - ViralZone glycoprotein table: gL is UL1 (HHV-1) · BKRF2 (EBV) · ORF47 (KSHV), function “Fusion (gH chaperone)”, conservation “All”. https://viralzone.expasy.org/5816
 - Li et al. 1995: BKRF2 product gp25 is the EBV gL homolog and a positional homolog of HSV UL1. DOI 10.1128/jvi.69.7.3987-3994.1995
-- Li et al. 1997: EBV gL and VZV gL share chaperone function despite low sequence homology. DOI 10.1128/jvi.71.2.1667-1670.1997
+- Li, Buranathai, Grose & Hutt-Fletcher 1997: EBV gL and VZV gL share chaperone function despite low sequence homology. DOI 10.1128/jvi.71.2.1667-1670.1997
 
 Pairwise identity / similarity on `pipeline/work/BKRF2/msa.afa` (ungapped columns; BLOSUM62 > 0):
 
@@ -51,7 +51,7 @@ No small-molecule ligand of free gL. Experimental complexes:
 | 5T1D | X-ray 3.10 Å | gH, gp42, E1D1 | gL P03212 24–135. gp42 chain is P0C6Z5. |
 | 5W0K | X-ray 3.10 Å | gH, gp42 N-domain, CL40 | gL P03212. |
 | 7CZE | X-ray 3.00 Å | gH, EphA2; NAG | Su 2020. |
-| 7S07 / 7S1B | X-ray | gH, gp42, Fabs; NAG | Chen 2022. |
+| 7S07 / 7S1B | X-ray | gH, gp42, Fabs; NAG | Chen 2022 Immunity. |
 | 7YP1 | cryo-EM 3.54 Å | gH, 10E4 Fab | gL UniProt 40–127. Hong 2023. |
 | 8TNN / 8TNT | X-ray | gH, gp42, Fabs; NAG | Bu 2024. |
 | 6C5V | EM 4.8 Å | gH, gp42, AMMO1; NAG | gL chain is Q1HVF6, not P03212. |
@@ -141,11 +141,11 @@ EBV gL (gp25) chaperones gH to the cell surface and forms the gH/gL complex requ
 
 - Baer et al. 1984. Nature 310:207–211. DOI 10.1038/310207a0.
 - Bu et al. 2024. Immunity. DOI 10.1016/j.immuni.2024.02.008. PDB 8TNN / 8TNT.
-- Chen et al. 2022. Immunity. DOI 10.1016/j.immuni.2022.10.003. PDB 7S07 / 7S1B.
+- Chen et al. 2022 Immunity. DOI 10.1016/j.immuni.2022.10.003. PDB 7S07 / 7S1B.
 - Chowdary et al. 2010. Crystal structure of the conserved herpesvirus fusion regulator complex gH–gL. Nat Struct Mol Biol. DOI 10.1038/nsmb.1837. PMID 20601960. PDB 3M1C. HSV-2 comparator only.
 - Hong et al. 2023. Cell Rep Med. DOI 10.1016/j.xcrm.2023.101296. PDB 7YP1.
 - Li, Turk & Hutt-Fletcher 1995. J Virol 69:3987–3994. DOI 10.1128/jvi.69.7.3987-3994.1995.
-- Li et al. 1997. Chaperone functions common to nonhomologous Epstein-Barr virus gL and Varicella-Zoster virus gL proteins. J Virol. DOI 10.1128/jvi.71.2.1667-1670.1997.
+- Li, Buranathai, Grose & Hutt-Fletcher 1997. Chaperone functions common to nonhomologous Epstein-Barr virus gL and Varicella-Zoster virus gL proteins. J Virol. DOI 10.1128/jvi.71.2.1667-1670.1997.
 - Light et al. 2021. Human herpesvirus 8 molecular mimicry of ephrin ligands facilitates cell entry and triggers EphA2 signaling. PLoS Biol. DOI 10.1371/journal.pbio.3001392. PMID 34499637. PDB 7B7N. KSHV comparator only.
 - Matsuura et al. 2010. Crystal structure of the Epstein-Barr virus (EBV) glycoprotein H/glycoprotein L (gH/gL) complex. Proc Natl Acad Sci USA. DOI 10.1073/pnas.1011806108. PMID 21149717. PDB 3PHF.
 - Sathiyamoorthy et al. 2016. Nat Commun. DOI 10.1038/ncomms13557. PDB 5T1D.

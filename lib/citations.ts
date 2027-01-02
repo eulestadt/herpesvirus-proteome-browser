@@ -261,7 +261,7 @@ export const CITATIONS: Citation[] = [
   },
     {
     id: "tsurumi-1993-pol",
-    patterns: ["Tsurumi 1993", "Tsurumi, Daikoku, Kurachi & Nishiyama 1993", "Tsurumi et al. 1993"],
+    patterns: ["Tsurumi, Kobayashi, Tamai, Daikoku, Kurachi & Nishiyama 1993", "Tsurumi, Kobayashi, Tamai, Daikoku, Kurachi and Nishiyama 1993", "Tsurumi et al. 1993"],
     full: "Tsurumi T. et al. Functional expression and characterization of the Epstein-Barr virus DNA polymerase catalytic subunit. J Virol. 1993;67:4651–4658.",
     doi: "10.1128/jvi.67.8.4651-4658.1993",
   },
@@ -459,7 +459,7 @@ export const CITATIONS: Citation[] = [
   },
     {
     id: "cheng-2019-natmicro",
-    patterns: ["Cheng, Moraes, Attarian, Yockteng-Melgar, Jarvis, Biolatti, Galitska, Dell’Oste, Frappier, Bierle, Rice & Harris 2019", "Cheng, Yockteng-Melgar, Jarvis, Malik-Soni, Borozan, Carpenter, McCann, Ebrahimi, Shaban, Marcon, Greenblatt, Brown, Frappier & Harris 2019", "Cheng et al. 2019", "Cheng 2019"],
+    patterns: ["Cheng, Yockteng-Melgar, Jarvis, Malik-Soni, Borozan, Carpenter, McCann, Ebrahimi, Shaban, Marcon, Greenblatt, Brown, Frappier & Harris 2019", "Cheng et al. 2019 Nat Microbiol", "Cheng 2019 Nat Microbiol", "Cheng et al. 2019", "Cheng 2019"],
     full: "Cheng AZ, Yockteng-Melgar J, Jarvis MC, Malik-Soni N, Borozan I, Carpenter MA, McCann JL, Ebrahimi D, Shaban NM, Marcon E, Greenblatt J, Brown WL, Frappier L, Harris RS. Epstein–Barr virus BORF2 inhibits cellular APOBEC3B to preserve viral genome integrity. Nat Microbiol. 2019;4:78–88.",
     doi: "10.1038/s41564-018-0284-6",
   },
@@ -6754,7 +6754,7 @@ export const CITATIONS: Citation[] = [
   },
   {
     id: "cheng-2019",
-    patterns: ["Cheng et al. 2019 JVI"],
+    patterns: ["Cheng, Moraes, Attarian, Yockteng-Melgar, Jarvis, Biolatti, Galitska, Dell’Oste, Frappier, Bierle, Rice & Harris 2019", "Cheng et al. 2019 J Virol", "Cheng et al. 2019 JVI", "Cheng 2019 J Virol", "Cheng 2019 JVI"],
     full: "Cheng AZ, Moraes SN, Attarian C, Yockteng-Melgar J. A Conserved Mechanism of APOBEC3 Relocalization by Herpesviral Ribonucleotide Reductase Large Subunits. J Virol. 2019;93:e01539-19.",
     doi: "10.1128/JVI.01539-19",
   },
@@ -6889,6 +6889,30 @@ export const CITATIONS: Citation[] = [
     patterns: ["Ohta, Yamauchi, Muto, Kimura & Nishiyama 2011", "Ohta et al. 2011", "Ohta 2011"],
     full: "Ohta A, Yamauchi Y, Muto Y, Kimura H, Nishiyama Y. Herpes simplex virus type 1 UL14 tegument protein regulates intracellular compartmentalization of major tegument protein VP16. Virol J. 2011;8:365.",
     doi: "10.1186/1743-422X-8-365",
+  },
+  {
+    id: "suraweera-2022-bhrf1",
+    patterns: ["Suraweera, Hinds & Kvansakul 2022 BHRF1", "Suraweera, Hinds and Kvansakul 2022 BHRF1", "Suraweera et al. 2022 BHRF1", "Suraweera 2022 BHRF1"],
+    full: "Suraweera CD, Hinds MG, Kvansakul M. Crystal Structures of Epstein-Barr Virus Bcl-2 Homolog BHRF1 Bound to Bid and Puma BH3 Motif Peptides. Viruses. 2022;14:2222.",
+    doi: "10.3390/v14102222",
+  },
+  {
+    id: "li-1997-gl",
+    patterns: ["Li, Buranathai, Grose & Hutt-Fletcher 1997", "Li, Buranathai, Grose and Hutt-Fletcher 1997", "Li et al. 1997 gL", "Li 1997 gL"],
+    full: "Li Q, Buranathai C, Grose C, Hutt-Fletcher LM. Chaperone functions common to nonhomologous Epstein-Barr virus gL and Varicella-Zoster virus gL proteins. J Virol. 1997;71:1667–1670.",
+    doi: "10.1128/jvi.71.2.1667-1670.1997",
+  },
+  {
+    id: "chen-2022-immunity",
+    patterns: ["Chen, Kim, Bu, Board, Tsybovsky, Wang, Hostal, Andrews, Gillespie, Choe, Stephens, Yang, Pegu, Peterson, Fisher, Mascola, Pittaluga, McDermott, Kanekiyo, Joyce & Cohen 2022", "Chen et al. 2022 Immunity", "Chen 2022 Immunity"],
+    full: "Chen WH, Kim J, Bu W, Board NL, Tsybovsky Y, Wang Y, Hostal A, Andrews SF, Gillespie RA, Choe M, Stephens T, Yang ES, Pegu A, Peterson CE, Fisher BE, Mascola JR, Pittaluga S, McDermott AB, Kanekiyo M, Joyce MG, Cohen JI. Epstein-Barr virus gH/gL has multiple sites of vulnerability for virus neutralization and fusion inhibition. Immunity. 2022;55:2135–2148.e6.",
+    doi: "10.1016/j.immuni.2022.10.003",
+  },
+  {
+    id: "tsurumi-1993-processivity",
+    patterns: ["Tsurumi, Daikoku, Kurachi & Nishiyama 1993", "Tsurumi, Daikoku, Kurachi and Nishiyama 1993", "Tsurumi et al. 1993 processivity", "Tsurumi 1993 processivity"],
+    full: "Tsurumi T, Daikoku T, Kurachi R, Nishiyama Y. Functional interaction between Epstein-Barr virus DNA polymerase catalytic subunit and its accessory subunit in vitro. J Virol. 1993;67:7648–7653.",
+    doi: "10.1128/jvi.67.12.7648-7653.1993",
   },
 ];
 

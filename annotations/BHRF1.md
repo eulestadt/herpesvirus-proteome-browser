@@ -45,7 +45,7 @@ Experimental complexes only. Do not seat a docked pose. Ethanediol, nitrate, pho
 | --- | --- | --- | --- |
 | 1Q59 | NMR | none | Huang 2003. UniProt 1–160. |
 | 2XPX | X-ray 2.05 Å | Bak BH3 peptide | Kvansakul 2010. |
-| 7P33 | X-ray 2.79 Å | Bid BH3 peptide | Suraweera, Hinds & Kvansakul 2022. DOI 10.3390/v14102222. |
+| 7P33 | X-ray 2.79 Å | Bid BH3 peptide | Suraweera, Hinds & Kvansakul 2022 BHRF1. DOI 10.3390/v14102222. |
 | 7P9W | X-ray 2.00 Å | Puma BH3 peptide | Same 2022 paper. |
 | 8SM5 | X-ray 2.61 Å | Bid BH3 peptide | Wyatt 2023. UniProt 2–157. |
 
@@ -128,7 +128,7 @@ BHRF1 is the EBV Bcl-2 homolog that sequesters BH3 ligands and blocks apoptosis 
 - Homolog call is none. KSHV Bcl-2 is an analog comparison only.
 - Trio JSON `fit` is null. Models are not overlaid.
 - 2XPX BHRF1 chain carries an N-terminal His tag.
-- 7P33 / 7P9W: Suraweera, Hinds & Kvansakul 2022.
+- 7P33 / 7P9W: Suraweera, Hinds & Kvansakul 2022 BHRF1.
 - Current trio JSON sections are UniProt seeds with empty function text. This file does not rewrite `public/data/trios/BHRF1.json`.
 
 ## Citations
@@ -142,7 +142,7 @@ Every Author-year token above resolves here. DOIs were checked against Crossref 
 - Huang et al. 2003. Solution structure of the BHRF1 protein from Epstein-Barr virus, a homolog of human Bcl-2. J Mol Biol 332:1123–1130. DOI 10.1016/j.jmb.2003.08.007. PMID 14499614. PDB 1Q59.
 - Kvansakul et al. 2010. Structural basis for apoptosis inhibition by Epstein-Barr virus BHRF1. PLoS Pathog 6:e1001236. DOI 10.1371/journal.ppat.1001236. PMID 21203485. PDB 2XPX.
 - Li et al. 2006. Human cellular protein VRK2 interacts specifically with Epstein-Barr virus BHRF1, a homologue of Bcl-2, and enhances cell survival. J Gen Virol 87:2869–2878. DOI 10.1099/vir.0.81953-0. PMID 16963744.
-- Suraweera, Hinds & Kvansakul 2022. Crystal structures of Epstein-Barr virus Bcl-2 homolog BHRF1 bound to Bid and Puma BH3 motif peptides. Viruses 14:2222. DOI 10.3390/v14102222. PDB 7P33, 7P9W.
+- Suraweera, Hinds & Kvansakul 2022 BHRF1. Crystal structures of Epstein-Barr virus Bcl-2 homolog BHRF1 bound to Bid and Puma BH3 motif peptides. Viruses 14:2222. DOI 10.3390/v14102222. PDB 7P33, 7P9W.
 - Wyatt et al. 2023. Epstein-Barr virus encoded BCL2, BHRF1, downregulates autophagy by noncanonical binding of BECN1. Biochemistry 62:2934–2951. DOI 10.1021/acs.biochem.3c00225. PMID 37776275. PDB 8SM5.
 
 PDB DOIs: 10.2210/pdb1Q59/pdb; 10.2210/pdb2XPX/pdb; 10.2210/pdb7P33/pdb; 10.2210/pdb7P9W/pdb; 10.2210/pdb8SM5/pdb.
