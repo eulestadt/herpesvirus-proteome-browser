@@ -8,6 +8,60 @@ export type Citation = {
 
 export const CITATIONS: Citation[] = [
     {
+    id: "gupte-olson-ruyechan-1991",
+    patterns: ["Gupte, Olson & Ruyechan 1991", "Gupte, Olson and Ruyechan 1991", "Gupte et al. 1991", "Gupte 1991"],
+    full: "Gupte SS, Olson JW, Ruyechan WT. The major herpes simplex virus type-1 DNA-binding protein is a zinc metalloprotein. J Biol Chem. 1991;266:11413–11416.",
+    doi: "10.1016/s0021-9258(18)98971-4",
+  },
+    {
+    id: "gao-knipe-1992",
+    patterns: ["Gao and Knipe 1992", "Gao & Knipe 1992", "Gao, Knipe 1992"],
+    full: "Gao M, Knipe DM. Distal protein sequences can affect the function of a nuclear localization signal. Mol Cell Biol. 1992;12:1330–1339.",
+    doi: "10.1128/mcb.12.3.1330-1339.1992",
+  },
+    {
+    id: "gao-knipe-1993",
+    patterns: ["Gao and Knipe 1993", "Gao & Knipe 1993", "Gao, Knipe 1993"],
+    full: "Gao M, Knipe DM. Intragenic complementation of herpes simplex virus ICP8 DNA-binding protein mutants. J Virol. 1993;67:876–885.",
+    doi: "10.1128/jvi.67.2.876-885.1993",
+  },
+    {
+    id: "taylor-knipe-2003",
+    patterns: ["Taylor and Knipe 2003", "Taylor & Knipe 2003", "Taylor, Knipe 2003"],
+    full: "Taylor TJ, Knipe DM. C-terminal region of herpes simplex virus ICP8 protein needed for intranuclear localization. Virology. 2003;309:219–231.",
+    doi: "10.1016/s0042-6822(03)00108-9",
+  },
+    {
+    id: "nellissery-2007",
+    patterns: ["Nellissery, Szczepaniak, Lamberti & Weller 2007", "Nellissery et al. 2007", "Nellissery 2007"],
+    full: "Nellissery JK, Szczepaniak R, Lamberti C, Weller SK. A putative leucine zipper within the herpes simplex virus type 1 UL6 protein is required for portal ring formation. J Virol. 2007;81:8868–8877.",
+    doi: "10.1128/JVI.00739-07",
+  },
+    {
+    id: "albright-2015-ul32",
+    patterns: ["Albright, Kosinski, Szczepaniak, Cook, Stow, Conway & Weller 2015", "Albright et al. 2015", "Albright 2015"],
+    full: "Albright BS, Kosinski A, Szczepaniak R, Cook EA, Stow ND, Conway JF, Weller SK. The putative herpes simplex virus 1 chaperone protein UL32 modulates disulfide bond formation during infection. J Virol. 2015;89:443–453.",
+    doi: "10.1128/jvi.01913-14",
+  },
+    {
+    id: "roller-2010-ul34",
+    patterns: ["Roller, Bjerke, Haugo & Hanson 2010", "Roller et al. 2010", "Roller 2010"],
+    full: "Roller RJ, Bjerke SL, Haugo AC, Hanson S. Analysis of a charge cluster mutation of herpes simplex virus type 1 UL34 and its extragenic suppressor suggests a novel interaction between pUL34 and pUL31 that is necessary for membrane curvature around capsids. J Virol. 2010;84:3921–3934.",
+    doi: "10.1128/jvi.01638-09",
+  },
+    {
+    id: "funk-2021-ul34",
+    patterns: ["Funk, Marques da Silveira e Santos, Ott, Raschbichler & Bailer 2021", "Funk et al. 2021", "Funk 2021"],
+    full: "Funk C, Marques da Silveira e Santos D, Ott M, Raschbichler V, Bailer SM. The HSV1 tail-anchored membrane protein pUL34 contains a basic motif that supports active transport to the inner nuclear membrane prior to formation of the nuclear egress complex. Viruses. 2021;13:1544.",
+    doi: "10.3390/v13081544",
+  },
+    {
+    id: "gonzalez-wang-damania-2009",
+    patterns: ["González, Wang & Damania 2009", "González, Wang and Damania 2009", "Gonzalez, Wang & Damania 2009", "Gonzalez, Wang and Damania 2009", "González et al. 2009", "Gonzalez et al. 2009"],
+    full: "González CM, Wang L, Damania B. Kaposi's sarcoma-associated herpesvirus encodes a viral deubiquitinase. J Virol. 2009;83:10224–10233.",
+    doi: "10.1128/jvi.00589-09",
+  },
+    {
     id: "kato-et-al-2008",
     patterns: ["Kato, Tanaka, Yamamoto, Asai, Sata, Nishiyama & Kawaguchi 2008", "Kato et al. 2008", "Kato 2008"],
     full: "Kato A, Tanaka M, Yamamoto M, Asai R, Sata T, Nishiyama Y, Kawaguchi Y. Identification of a physiological phosphorylation site of the herpes simplex virus 1-encoded protein kinase Us3 which regulates its optimal catalytic activity in vitro and influences its function in infected cells. J Virol. 2008;82:6172–6189.",
