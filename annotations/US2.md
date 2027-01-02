@@ -47,6 +47,7 @@ No experimental HSV-1 US2 complex.
 | nterm | 1–250 | Body before the disordered C-terminus | predicted |
 | cdis | 251–270 | Disordered C-terminal stretch | uniprot |
 | ctail | 271–291 | C-terminal tail | predicted |
+| e267k | 267 | Intrastrain variant E267K | literature |
 
 ### nterm 1–250 — Body before the disordered C-terminus
 
@@ -62,9 +63,15 @@ homologNote: No homolog window.
 
 ### ctail 271–291 — C-terminal tail
 
-function: Chain ends at 291. No published HSV-1 point mutant of 271–291 was read here.
+function: Chain ends at 291. Nested Jones et al. 2019 E267K is a Glasgow strain 17 syn+ intrastrain sequence variant, not a functional domain mutant.
 
 homologNote: No homolog window. Confidence `predicted`.
+
+### e267k 267 — Intrastrain variant E267K
+
+function: Jones et al. 2019 printed US2 E267K on a Glasgow strain 17 syn+ isolate versus reference JN555585.1. Catalog P06485 residue 267 is E. This is an intrastrain sequence variant, not a functional domain mutant. Goshima et al. 2001 HSV-2 US2 42–77 was not remapped onto P06485.
+
+homologNote: No homolog window.
 
 ## Whole-protein HSV-1 function
 
@@ -88,3 +95,4 @@ Displayed HSV-1 US2 ribbon: strain-17 ColabFold model UniProt P06485, length 291
 - Jiang et al. 1998. Characterization of the herpes simplex virus type 2 (HSV-2) US2 gene product and a US2-deficient HSV-2 mutant. J Gen Virol 79:2777–2784. DOI 10.1099/0022-1317-79-11-2777. PMID 9820154. HSV-2 paper.
 - Lyman et al. 2006. Localization of ERK/MAP kinase is regulated by the alphaherpesvirus tegument protein Us2. J Virol 80:7159–7168. DOI 10.1128/jvi.00592-06. PMID 16809321. PRV paper.
 - McGeoch et al. 1985. Sequence determination and genetic content of the short unique region in the genome of herpes simplex virus type 1. J Mol Biol 181:1–13. DOI 10.1016/0022-2836(85)90320-1. PMID 2984429.
+- Jones et al. 2019. Genetic and phenotypic intrastrain variation in herpes simplex virus type 1 Glasgow strain 17 syn+-derived viruses. J Gen Virol 100:1701–1713. DOI 10.1099/jgv.0.001343. PMID 31661047.

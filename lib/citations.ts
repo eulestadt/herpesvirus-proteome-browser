@@ -7076,6 +7076,12 @@ export const CITATIONS: Citation[] = [
     full: "Iwaisako Y, Watanabe T, Hanajiri M, Sekine Y, Fujimuro M. Kaposi's sarcoma-associated herpesvirus ORF7 is essential for virus production. Microorganisms. 2021;9:1169.",
     doi: "10.3390/microorganisms9061169",
   },
+    {
+    id: "jones-2019-s17",
+    patterns: ["Jones et al. 2019", "Jones 2019"],
+    full: "Jones J, Depledge DP, Breuer J, Ebert-Keel K, Elliott G. Genetic and phenotypic intrastrain variation in herpes simplex virus type 1 Glasgow strain 17 syn+-derived viruses. J Gen Virol. 2019;100:1701–1713.",
+    doi: "10.1099/jgv.0.001343",
+  },
 ];
 
 export function doiHref(doi: string): string {
