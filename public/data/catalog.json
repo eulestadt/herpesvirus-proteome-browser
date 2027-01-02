@@ -1381,7 +1381,7 @@
         "kshv": "ORF64",
         "hsv": "UL36"
       },
-      "hasCore": false,
+      "hasCore": true,
       "annotation": "literature",
       "ligands": [],
       "locked": false,
@@ -2942,7 +2942,7 @@
         "kshv": "ORF64",
         "hsv": "UL36"
       },
-      "hasCore": false,
+      "hasCore": true,
       "annotation": "literature",
       "ligands": [],
       "locked": false,
@@ -5242,7 +5242,7 @@
         "kshv": "ORF64",
         "hsv": "UL36"
       },
-      "hasCore": false,
+      "hasCore": true,
       "annotation": "literature",
       "ligands": [],
       "locked": false,
@@ -6316,7 +6316,7 @@
         "hsv": "UL36"
       },
       "locked": false,
-      "hasCore": false,
+      "hasCore": true,
       "group": "tegument",
       "source": "UniProt recommended name identity: large tegument protein deneddylase"
     },

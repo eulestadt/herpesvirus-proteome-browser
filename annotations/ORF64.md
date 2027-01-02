@@ -18,7 +18,7 @@ Gong et al. 2019: KSHV capsid cryo-EM 6PPB / 6PPH models ORF64 at the vertex. Mo
 
 No ORF64 catalytic-domain crystal. EBV BPLF1 C61S and D86/D90 are EBV mutants.
 
-Current EBV-priority pipeline fit for this trio is null.
+Current EBV-priority pipeline fit for this trio is BPLF1 41–258: KSHV ORF64 203 Cα / 1.03 Å, HSV-1 UL36 105 Cα / 1.35 Å. Displayed ORF64 chain is full-length UniProt Q2HR64 1–2635.
 
 ## Ligands
 
@@ -45,7 +45,7 @@ The central body stays quiet: UniProt Q2HR64 has few KSHV-specific residue paper
 
 - No ORF64 catalytic crystal.
 - UniProt entry is sparsely referenced.
-- Live BPLF1 `fit.core` is 41–258; overlay n is 0. HSV-1 UL36 strain-17 ColabFold model P10220 is shown as an unfitted homolog ribbon because the literature-core overlay failed.
+- Live BPLF1 `fit.core` is 41–258; KSHV overlay 203 Cα / 1.03 Å, HSV overlay 105 Cα / 1.35 Å. HSV-1 UL36 strain-17 ColabFold model P10220 is shown as a fitted homolog ribbon on that literature core.
 
 ## Citations
 

@@ -29,7 +29,7 @@ Pairwise identity / similarity on `pipeline/work/BPLF1/msa.afa` (ungapped column
 - EBV–HSV-1: 24.2% id / 38.3% sim, n=2706
 - KSHV–HSV-1: 18.1% id / 32.6% sim, n=2332
 
-Catalog `hasCore` is false. Live `fit.core` is `[41, 258]`, the UniProt peptidase C76 domain. The fit on that window left 0 MSA-paired Cα within the 3.5 Å cutoff, so models are shown without a successful core overlay. HSV-1 UL36 strain-17 ColabFold model P10220 is present as an unfitted homolog ribbon (mean Cα pLDDT 43.23). The literature-core overlay failed (138 Cα / 39.13 Å).
+Catalog `hasCore` is true. Live `fit.core` is `[41, 258]`, the UniProt peptidase C76 domain. Iterative 3.5 Å Kabsch on that window superimposed KSHV ORF64 at 203 Cα / 1.03 Å and HSV-1 UL36 at 105 Cα / 1.35 Å. HSV-1 UL36 strain-17 ColabFold model P10220 is the fitted homolog ribbon (mean Cα pLDDT 43.23). Displayed EBV chain is full-length UniProt P03186 1–3149. Displayed KSHV ORF64 chain is full-length UniProt Q2HR64 1–2635. Displayed HSV UL36 chain is UniProt P10220 1–3164.
 
 ## Published domain / core cut
 
@@ -143,7 +143,7 @@ BPLF1 is the EBV large tegument protein. Whitehurst et al. 2009: N-terminal DUB 
 ## Gaps
 
 - No crystal of the BPLF1 catalytic domain.
-- Catalog `hasCore` false. Live `fit.core` is 41–258; overlay n is 0.
+- Catalog `hasCore` true. Live `fit.core` is 41–258; KSHV overlay 203 Cα / 1.03 Å, HSV overlay 105 Cα / 1.35 Å.
 - UniProt inner-tegument window 554–584 was not rewritten from the primary paper in this pass.
 - Most of residues 585–3112 have no published EBV point mutant in the papers read here.
 - 8X9Z / 8XA0 are VZV capsid entries that map P10220; they are not HSV-1 strain 17 structures.
