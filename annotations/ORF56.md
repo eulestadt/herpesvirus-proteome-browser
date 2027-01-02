@@ -30,7 +30,7 @@ None.
 | id | KSHV | title | confidence |
 | --- | --- | --- | --- |
 | chain | 1–843 | ORF56 primase subunit | literature |
-| dxd | 500–502 | DLD, UniProt essential sites | uniprot |
+| dxd | 500–502 | DFD, UniProt essential sites | uniprot |
 | zf | 785–824 | Zinc finger, UniProt | uniprot |
 
 function: Chen et al. 2023: ORF56 nuclear transport requires ORF44 and ORF40/41. Wu et al. 2001: ORF56 is the primase subunit. UniProt marks D500, D502, and the zinc finger. No KSHV catalytic mutant was read.
