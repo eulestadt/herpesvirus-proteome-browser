@@ -91,7 +91,9 @@
       "annotation": "literature",
       "ligands": [
         "zinc",
-        "ssdna"
+        "ssdna",
+        "hsv_zn",
+        "hsv_ssdna"
       ],
       "locked": false,
       "trioId": "BALF2",
@@ -290,7 +292,9 @@
       },
       "hasCore": true,
       "annotation": "literature",
-      "ligands": [],
+      "ligands": [
+        "hsv_dna"
+      ],
       "locked": false,
       "trioId": "BBLF4",
       "homologSource": "UniProt recommended name identity: dna replication helicase",
@@ -1161,7 +1165,8 @@
       "hasCore": true,
       "annotation": "literature",
       "ligands": [
-        "orf57_zn"
+        "orf57_zn",
+        "hsv_zn"
       ],
       "locked": false,
       "trioId": "BMLF1",
@@ -2535,7 +2540,16 @@
       },
       "hasCore": true,
       "annotation": "literature",
-      "ligands": [],
+      "ligands": [
+        "ugi",
+        "saugi",
+        "orf46_dna",
+        "orf46_saugi",
+        "hsv_ura",
+        "hsv_dna",
+        "hsv_saugi",
+        "hsv_p56"
+      ],
       "locked": false,
       "trioId": "BKRF3",
       "homologSource": "UniProt recommended name identity: uracil-dna glycosylase"
@@ -2623,7 +2637,10 @@
       },
       "hasCore": true,
       "annotation": "literature",
-      "ligands": [],
+      "ligands": [
+        "thymidine",
+        "atp"
+      ],
       "locked": false,
       "trioId": "BXLF1",
       "homologSource": "UniProt recommended name identity: thymidine kinase",
@@ -2693,7 +2710,9 @@
       },
       "hasCore": true,
       "annotation": "literature",
-      "ligands": [],
+      "ligands": [
+        "isp"
+      ],
       "locked": false,
       "trioId": "BVRF2",
       "homologSource": "UniProt recommended name identity: capsid scaffolding protein"
@@ -2762,7 +2781,12 @@
       },
       "hasCore": true,
       "annotation": "literature",
-      "ligands": [],
+      "ligands": [
+        "zinc",
+        "ssdna",
+        "hsv_zn",
+        "hsv_ssdna"
+      ],
       "locked": false,
       "trioId": "BALF2",
       "homologSource": "UniProt recommended name identity: major dna-binding protein"
@@ -2829,7 +2853,9 @@
       },
       "hasCore": true,
       "annotation": "literature",
-      "ligands": [],
+      "ligands": [
+        "zinc"
+      ],
       "locked": false,
       "trioId": "BFLF2",
       "homologSource": "UniProt recommended name identity: nuclear egress protein 1"
@@ -2852,7 +2878,9 @@
       },
       "hasCore": true,
       "annotation": "literature",
-      "ligands": [],
+      "ligands": [
+        "zinc"
+      ],
       "locked": false,
       "trioId": "BFLF1",
       "homologSource": "UniProt packaging protein UL32 homolog"
@@ -3013,7 +3041,9 @@
       },
       "hasCore": true,
       "annotation": "literature",
-      "ligands": [],
+      "ligands": [
+        "a3b"
+      ],
       "locked": false,
       "trioId": "BORF2",
       "homologSource": "UniProt recommended name identity: ribonucleoside-diphosphate reductase large subunit"
@@ -3294,7 +3324,9 @@
       },
       "hasCore": true,
       "annotation": "literature",
-      "ligands": [],
+      "ligands": [
+        "hsv_dna"
+      ],
       "locked": false,
       "trioId": "BBLF4",
       "homologSource": "UniProt recommended name identity: dna replication helicase"
@@ -3317,7 +3349,10 @@
       },
       "hasCore": true,
       "annotation": "literature",
-      "ligands": [],
+      "ligands": [
+        "dump",
+        "iminodutp"
+      ],
       "locked": false,
       "trioId": "BLLF3",
       "homologSource": "dUTPase (UniProt DUT); ViralZone marks UL50 alpha-wide, gammas keep DUT"
@@ -3405,7 +3440,10 @@
       },
       "hasCore": true,
       "annotation": "literature",
-      "ligands": [],
+      "ligands": [
+        "orf57_zn",
+        "hsv_zn"
+      ],
       "locked": false,
       "trioId": "BMLF1",
       "homologSource": "UniProt ICP27 homolog / MTA"
@@ -3493,7 +3531,9 @@
       },
       "hasCore": true,
       "annotation": "literature",
-      "ligands": [],
+      "ligands": [
+        "bsrf1"
+      ],
       "locked": false,
       "trioId": "BBRF2",
       "homologSource": "UniProt recommended name identity: cytoplasmic envelopment protein 1"
@@ -4174,7 +4214,9 @@
       },
       "hasCore": true,
       "annotation": "literature",
-      "ligands": [],
+      "ligands": [
+        "isp"
+      ],
       "locked": false,
       "trioId": "BVRF2",
       "homologSource": "UniProt recommended name identity: capsid scaffolding protein"
@@ -4285,7 +4327,10 @@
       },
       "hasCore": true,
       "annotation": "literature",
-      "ligands": [],
+      "ligands": [
+        "thymidine",
+        "atp"
+      ],
       "locked": false,
       "trioId": "BXLF1",
       "homologSource": "UniProt recommended name identity: thymidine kinase",
@@ -4751,7 +4796,9 @@
       },
       "hasCore": true,
       "annotation": "literature",
-      "ligands": [],
+      "ligands": [
+        "bsrf1"
+      ],
       "locked": false,
       "trioId": "BBRF2",
       "homologSource": "UniProt recommended name identity: cytoplasmic envelopment protein 1"
@@ -4797,7 +4844,9 @@
       },
       "hasCore": true,
       "annotation": "literature",
-      "ligands": [],
+      "ligands": [
+        "hsv_dna"
+      ],
       "locked": false,
       "trioId": "BBLF4",
       "homologSource": "UniProt recommended name identity: dna replication helicase"
@@ -4841,7 +4890,16 @@
       },
       "hasCore": true,
       "annotation": "literature",
-      "ligands": [],
+      "ligands": [
+        "ugi",
+        "saugi",
+        "orf46_dna",
+        "orf46_saugi",
+        "hsv_ura",
+        "hsv_dna",
+        "hsv_saugi",
+        "hsv_p56"
+      ],
       "locked": false,
       "trioId": "BKRF3",
       "homologSource": "UniProt recommended name identity: uracil-dna glycosylase"
@@ -4995,7 +5053,10 @@
       },
       "hasCore": true,
       "annotation": "literature",
-      "ligands": [],
+      "ligands": [
+        "dump",
+        "iminodutp"
+      ],
       "locked": false,
       "trioId": "BLLF3",
       "homologSource": "dUTPase (UniProt DUT); ViralZone marks UL50 alpha-wide, gammas keep DUT"
@@ -5062,7 +5123,10 @@
       },
       "hasCore": true,
       "annotation": "literature",
-      "ligands": [],
+      "ligands": [
+        "orf57_zn",
+        "hsv_zn"
+      ],
       "locked": false,
       "trioId": "BMLF1",
       "homologSource": "UniProt ICP27 homolog / MTA"
@@ -5129,7 +5193,12 @@
       },
       "hasCore": true,
       "annotation": "literature",
-      "ligands": [],
+      "ligands": [
+        "zinc",
+        "ssdna",
+        "hsv_zn",
+        "hsv_ssdna"
+      ],
       "locked": false,
       "trioId": "BALF2",
       "homologSource": "UniProt recommended name identity: major dna-binding protein"
@@ -5175,7 +5244,9 @@
       },
       "hasCore": true,
       "annotation": "literature",
-      "ligands": [],
+      "ligands": [
+        "a3b"
+      ],
       "locked": false,
       "trioId": "BORF2",
       "homologSource": "UniProt recommended name identity: ribonucleoside-diphosphate reductase large subunit"
@@ -5357,7 +5428,9 @@
       },
       "hasCore": true,
       "annotation": "literature",
-      "ligands": [],
+      "ligands": [
+        "zinc"
+      ],
       "locked": false,
       "trioId": "BFLF1",
       "homologSource": "UniProt packaging protein UL32 homolog"
@@ -5380,7 +5453,9 @@
       },
       "hasCore": true,
       "annotation": "literature",
-      "ligands": [],
+      "ligands": [
+        "zinc"
+      ],
       "locked": false,
       "trioId": "BFLF2",
       "homologSource": "UniProt recommended name identity: nuclear egress protein 1"

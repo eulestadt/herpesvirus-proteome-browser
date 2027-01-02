@@ -94,28 +94,57 @@ LITERATURE_CORES: dict[str, list[int]] = {
 
 LOCKED = {"BXLF1"}
 
+# Seated toggle ids from public/data/trios/*.json. Homolog genes list the same
+# seated ids they display from the shared trio JSON. Homolog-virus complexes keep
+# the existing seated id (hsv_zn, hsv_dna, orf46_dna, ...); this dict does not
+# invent a homolog-specific crystal.
 LIGANDS: dict[str, list[str]] = {
     "BXLF1": ["thymidine", "atp"],
+    "ORF21": ["thymidine", "atp"],
+    "UL23": ["thymidine", "atp"],
     "BLLF3": ["dump", "iminodutp"],
+    "ORF54": ["dump", "iminodutp"],
+    "UL50": ["dump", "iminodutp"],
     "BALF2": ["zinc", "ssdna", "hsv_zn", "hsv_ssdna"],
+    "ORF6": ["zinc", "ssdna", "hsv_zn", "hsv_ssdna"],
+    "UL29": ["zinc", "ssdna", "hsv_zn", "hsv_ssdna"],
     "BVRF2": ["isp"],
+    "ORF17": ["isp"],
+    "UL26": ["isp"],
     "ORF70": ["dump", "raltitrexed"],
     "BFLF1": ["zinc"],
+    "ORF68": ["zinc"],
+    "UL32": ["zinc"],
     "BFLF2": ["zinc"],
+    "ORF69": ["zinc"],
+    "UL31": ["zinc"],
     "BKRF3": ["ugi", "saugi", "orf46_dna", "orf46_saugi", "hsv_ura", "hsv_dna", "hsv_saugi", "hsv_p56"],
+    "ORF46": ["ugi", "saugi", "orf46_dna", "orf46_saugi", "hsv_ura", "hsv_dna", "hsv_saugi", "hsv_p56"],
+    "UL2": ["ugi", "saugi", "orf46_dna", "orf46_saugi", "hsv_ura", "hsv_dna", "hsv_saugi", "hsv_p56"],
     "BORF2": ["a3b"],
+    "ORF61": ["a3b"],
+    "UL39": ["a3b"],
     "BHRF1": ["bak", "bid", "puma"],
     "EBNA1": ["dna", "qx4"],
     "BZLF1": ["dna"],
     "ORF73": ["dna"],
     "BARF1": ["csf1"],
     "BBRF2": ["bsrf1"],
+    "ORF42": ["bsrf1"],
+    "UL7": ["bsrf1"],
     "ORF74": ["cxcl1"],
     "BLLF1": ["cr2"],
     "BMLF1": ["orf57_zn", "hsv_zn"],
+    "ORF57": ["orf57_zn", "hsv_zn"],
+    "UL54": ["orf57_zn", "hsv_zn"],
     "BZLF2": ["hladr1"],
     "BBLF4": ["hsv_dna"],
+    "ORF44": ["hsv_dna"],
+    "UL5": ["hsv_dna"],
     "ORF71": ["ikkg", "nemo"],
+    "K3": ["zn"],
+    "ORF16": ["bid", "puma"],
+    "vIRF-1": ["dna"],
 }
 
 GROUP_KEYWORDS: list[tuple[str, tuple[str, ...]]] = [
