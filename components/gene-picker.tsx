@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { Button } from "@/components/ui/button";
 import {
   Popover,
@@ -13,7 +13,12 @@ import {
   TooltipTrigger,
 } from "@/components/ui/tooltip";
 import { PROTEIN_COLORS } from "@/lib/colors";
-import { homologChip, searchGenes, VIRUS_LABEL } from "@/lib/catalog";
+import {
+  homologChip,
+  normalizeFunctionSearchIndex,
+  searchGenes,
+  VIRUS_LABEL,
+} from "@/lib/catalog";
 import type { Catalog, CatalogGene, VirusId } from "@/lib/types";
 
 const VIRUSES: VirusId[] = ["ebv", "kshv", "hsv"];
@@ -43,16 +48,40 @@ export function GenePicker({
   const [open, setOpen] = useState(false);
   const [query, setQuery] = useState("");
   const [active, setActive] = useState(0);
+  const [functionTextByTrio, setFunctionTextByTrio] = useState<Record<string, string>>({});
+  const [functionIndexReady, setFunctionIndexReady] = useState(false);
+
+  useEffect(() => {
+    if (!open || functionIndexReady) return;
+    let cancelled = false;
+    fetch("/data/function-search.json")
+      .then((res) => {
+        if (!res.ok) throw new Error("Could not load /data/function-search.json");
+        return res.json();
+      })
+      .then((json) => {
+        if (cancelled) return;
+        setFunctionTextByTrio(normalizeFunctionSearchIndex(json));
+        setFunctionIndexReady(true);
+      })
+      .catch(() => {
+        // Keep catalog matches if the compact search index cannot be read.
+        if (!cancelled) setFunctionIndexReady(true);
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, [open, functionIndexReady]);
 
   const rows = useMemo(() => {
-    const filtered = searchGenes(catalog, query, priority);
+    const filtered = searchGenes(catalog, query, priority, functionTextByTrio);
     return catalog.groups
       .map((group) => ({
         group,
         genes: filtered.filter((g) => g.group === group.id),
       }))
       .filter((row) => row.genes.length > 0);
-  }, [catalog, priority, query]);
+  }, [catalog, functionTextByTrio, priority, query]);
   const flat = useMemo(() => rows.flatMap((row) => row.genes), [rows]);
 
   return (
@@ -112,7 +141,9 @@ export function GenePicker({
           <div className="max-h-72 overflow-auto">
             {rows.length === 0 ? (
               <p className="px-1 py-2 text-xs text-muted-foreground">
-                No matching gene.
+                {query.trim() && !functionIndexReady
+                  ? "Searching cited function text…"
+                  : "No matching gene."}
               </p>
             ) : (
               rows.map(({ group, genes }) => (

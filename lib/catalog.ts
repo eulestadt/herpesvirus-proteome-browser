@@ -90,8 +90,9 @@ export function trioFunctionText(trio: unknown): string {
     if (!Array.isArray(rows)) return;
     for (const row of rows) {
       if (!row || typeof row !== "object") continue;
-      const fn = (row as { function?: unknown }).function;
-      if (typeof fn === "string" && fn) chunks.push(fn);
+      const rec = row as { function?: unknown; homologNote?: unknown };
+      if (typeof rec.function === "string" && rec.function) chunks.push(rec.function);
+      if (typeof rec.homologNote === "string" && rec.homologNote) chunks.push(rec.homologNote);
     }
   };
   take(obj.segments);
@@ -100,6 +101,18 @@ export function trioFunctionText(trio: unknown): string {
     for (const rows of Object.values(byPriority as Record<string, unknown>)) take(rows);
   }
   return chunks.join("\n");
+}
+
+/** Compact picker index: trioId → cited function and homolog-note text. */
+export function normalizeFunctionSearchIndex(raw: unknown): Record<string, string> {
+  if (!raw || typeof raw !== "object" || Array.isArray(raw)) {
+    throw new Error("function-search.json must be an object of trio search text");
+  }
+  const index: Record<string, string> = {};
+  for (const [trioId, text] of Object.entries(raw as Record<string, unknown>)) {
+    if (typeof text === "string" && text) index[trioId] = text;
+  }
+  return index;
 }
 
 function normalizeGene(raw: Record<string, unknown>): CatalogGene | null {
