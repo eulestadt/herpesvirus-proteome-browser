@@ -177,7 +177,7 @@ export const CITATIONS: Citation[] = [
   },
     {
     id: "gonzalez-wang-damania-2009",
-    patterns: ["González, Wang & Damania 2009", "González, Wang and Damania 2009", "Gonzalez, Wang & Damania 2009", "Gonzalez, Wang and Damania 2009", "González et al. 2009", "Gonzalez et al. 2009"],
+    patterns: ["González, Wang & Damania 2009", "González, Wang and Damania 2009", "Gonzalez, Wang & Damania 2009", "Gonzalez, Wang and Damania 2009", "González et al. 2009", "Gonzalez et al. 2009", "González 2009", "Gonzalez 2009"],
     full: "González CM, Wang L, Damania B. Kaposi's sarcoma-associated herpesvirus encodes a viral deubiquitinase. J Virol. 2009;83:10224–10233.",
     doi: "10.1128/jvi.00589-09",
   },
