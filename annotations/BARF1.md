@@ -55,6 +55,7 @@ Ranges are inclusive on P03228. Homolog windows: none.
 | id | EBV | title | confidence |
 | --- | --- | --- | --- |
 | sig | 1–20 | Signal peptide | uniprot |
+| mature | 21–221 | Mature secreted chain 21–221 (nested) | literature |
 | ig1 | 21–120 | Ig-like domain 1 | literature |
 | link | 121–123 | Linker between Ig-like domains | literature |
 | ig2 | 124–220 | Ig-like domain 2 | literature |
@@ -69,7 +70,7 @@ homologNote: No homolog window.
 
 ### ig1 21–120 — Ig-like domain 1
 
-function: UniProt Ig-like 1 21–120. Tarbouriech et al. 2006: N-terminal Ig-like domain of the hexamer. Asn95 is the UniProt N-glycan. Live trio JSON `fit` is null.
+function: UniProt Ig-like 1 21–120. Tarbouriech et al. 2006: N-terminal Ig-like domain of the hexamer. Asn95 is the UniProt N-glycan. Nested literature row mature 21–221 covers this Ig-like domain. Live trio JSON `fit` is null.
 
 homologNote: No homolog window. Human CSF1R Ig domains are host-receptor analogs, not an overlay.
 
@@ -93,7 +94,7 @@ homologNote: No homolog window. Confidence `uniprot`.
 
 ### ctail 221 — C-terminal residue after Ig-like 2
 
-function: UniProt Ig-like 2 ends at 220. Residue 221 is Gln. No published point mutant of Gln221 was read here.
+function: UniProt Ig-like 2 ends at 220. Residue 221 is Gln. Nested literature row mature 21–221 is the Tarbouriech et al. 2006 / PDB 2CH8 secreted chain and includes Gln221. No published point mutant of Gln221 was read here.
 
 homologNote: No homolog window. Confidence `predicted`.
 

@@ -8,6 +8,24 @@ export type Citation = {
 
 export const CITATIONS: Citation[] = [
     {
+    id: "kato-et-al-2008",
+    patterns: ["Kato, Tanaka, Yamamoto, Asai, Sata, Nishiyama & Kawaguchi 2008", "Kato et al. 2008", "Kato 2008"],
+    full: "Kato A, Tanaka M, Yamamoto M, Asai R, Sata T, Nishiyama Y, Kawaguchi Y. Identification of a physiological phosphorylation site of the herpes simplex virus 1-encoded protein kinase Us3 which regulates its optimal catalytic activity in vitro and influences its function in infected cells. J Virol. 2008;82:6172–6189.",
+    doi: "10.1128/jvi.00044-08",
+  },
+    {
+    id: "lam-pau-2002",
+    patterns: ["Lam, Pau, Dollard, Pellett & Spira 2002", "Lam et al. 2002", "Lam 2002"],
+    full: "Lam LL, Pau CP, Dollard SC, Pellett PE, Spira TJ. Highly sensitive assay for human herpesvirus 8 antibodies that uses a multiple antigenic peptide derived from open reading frame K8.1. J Clin Microbiol. 2002;40:325–329.",
+    doi: "10.1128/jcm.40.02.325-329.2002",
+  },
+    {
+    id: "schmelter-1996",
+    patterns: ["Schmelter, Knez, Smiley & Capone 1996", "Schmelter et al. 1996", "Schmelter 1996"],
+    full: "Schmelter J, Knez J, Smiley JR, Capone JP. Identification and characterization of a small modular domain in the herpes simplex virus host shutoff protein sufficient for interaction with VP16. J Virol. 1996;70:2124–2131.",
+    doi: "10.1128/jvi.70.4.2124-2131.1996",
+  },
+    {
     id: "gianni-martelli-2005",
     patterns: ["Gianni, Martelli, Casadio & Campadelli-Fiume 2005", "Gianni, Martelli, Casadio and Campadelli-Fiume 2005"],
     full: "Gianni T, Martelli PL, Casadio R, Campadelli-Fiume G. The ectodomain of herpes simplex virus glycoprotein H contains a membrane α-helix with attributes of an internal fusion peptide, positionally conserved in the Herpesviridae family. J Virol. 2005;79:2931–2940.",
