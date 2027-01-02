@@ -54,6 +54,10 @@ gJ inhibits apoptosis induced by Fas or granzyme B (Jerome et al. 2001) and loca
 - Literature is too thin for experimental section cuts.
 - No published residue mutant or structure.
 
+## Displayed model
+
+Displayed HSV-1 US5 ribbon: strain-17 ColabFold model UniProt P06480, length 92, mean Cα pLDDT 65.16, path `public/structures/US5/priority.pdb`. AlphaFold DB prediction API for P06480 returns HTTP 404. Overlay PDBs were not rewritten.
+
 ## Citations
 
 - Aubert et al. 2008. J Virol. DOI 10.1128/jvi.01341-07. PMID 17959661.

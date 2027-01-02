@@ -78,6 +78,10 @@ HSV-1 US2 is a tegument protein with thin HSV-1-specific functional literature. 
 - No experimental structure.
 - Current trio JSON sections are UniProt seeds with empty function text.
 
+## Displayed model
+
+Displayed HSV-1 US2 ribbon: strain-17 ColabFold model UniProt P06485, length 291, mean Cα pLDDT 69.15, path `public/structures/US2/priority.pdb`. AlphaFold DB prediction API for P06485 returns HTTP 404, and `AF-P06485-F1-model_v4.pdb` / `v6.pdb` return HTTP 404. UniProt P06485 still lists an AlphaFoldDB xref; that xref is not a live strain-17 model. Overlay PDBs were not rewritten.
+
 ## Citations
 
 - Goshima et al. 2001. The US2 gene product of herpes simplex virus type 2 interacts with cytokeratin 18. Arch Virol 146:2201–2209. DOI 10.1007/s007050170030. PMID 11765921. HSV-2 paper.
