@@ -38,13 +38,36 @@ No experimental ORF23 complex was found.
 
 | id | KSHV | title | confidence |
 | --- | --- | --- | --- |
-| chain | 1–404 | Full chain; no published residue cut | predicted |
+| chain | 1–404 | Full chain; nested virion peptides | predicted |
+| nab30 | 30–67 | Nabiee virion peptide 30–67 | literature |
+| nab193 | 193–215 | Nabiee virion peptide 193–215 | literature |
+| nab225 | 225–251 | Nabiee virion peptide 225–251 | literature |
+| nab269 | 269–291 | Nabiee virion peptide 269–291 | literature |
+| nab356 | 356–389 | Nabiee virion peptide 356–389 | literature |
+| nab354 | 354–360 | Nabiee virion peptide 354–360 | literature |
+| nab103 | 103–124 | Nabiee virion peptide 103–124 | literature |
+| nab169 | 169–190 | Nabiee virion peptide 169–190 | literature |
+| nab325 | 325–338 | Nabiee virion peptide 325–338 | literature |
 
-### chain 1–404 — Full chain; no published residue cut
+### chain 1–404 — Full chain; nested virion peptides
 
-function: Nishimura et al. 2017 detect ORF23–ORF34 binding and leave ORF23 function unresolved. Davis et al. 2015 supply the PP1A interaction cited by Nishimura. Live `fit.core` is 58–149. Models are not overlaid.
+function: Nishimura et al. 2017 detect ORF23–ORF34 binding and leave ORF23 function unresolved. Davis et al. 2015 supply the PP1A interaction cited by Nishimura. Nabiee et al. 2020 print catalog-matching peptides nested below. Those windows are virion-detection prints, not functional domain mutants. Live `fit.core` is 58–149. Models are not overlaid.
 
 homologNote: No homolog window. Confidence `predicted`.
+
+### Nested Nabiee et al. 2020 peptides
+
+Nabiee et al. 2020 used iSLK / BAC16 virions. Each printed sequence matches catalog F5HIM6. These windows are virion-detection prints, not functional domain mutants. DOI 10.3390/v12121382.
+
+- nab30 30–67 `SPAVAAMVGVSNPEVPMPLLFEKFGTPDSSTLPLYAAR`
+- nab103 103–124 `HSKPVVRGHEFEDTQILPECRL`
+- nab169 169–190 `DPESPLPRHPITPRAGQTRSIL`
+- nab193 193–215 `NIAQVCERDIVSLNTDNEAASMF`
+- nab225 225–251 `LGESPVCDFNTVTIMERANNSITFLPK`
+- nab269 269–291 `SMGLENIVSCFSSLYGAELAPAK`
+- nab325 325–338 `REPIRQPPDCSKVL`
+- nab354 354–360 `RQSAAWL`
+- nab356 356–389 `SAAWLGAGVVELICDGNPLSEVLGFLAKYMPIQK`
 
 ## Whole-protein KSHV function
 

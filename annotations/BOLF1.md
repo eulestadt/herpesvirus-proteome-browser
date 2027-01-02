@@ -47,10 +47,11 @@ UniProt: disordered 1–20, 672–708, 1090–1239.
 | nterm | 1–617 | N-terminal body before the UniProt LTP-interaction region | uniprot |
 | ltp | 618–1239 | UniProt LTP-interaction region | uniprot |
 | cdis | 1090–1239 | Disordered C-terminus nested in the LTP region | uniprot |
+| pep1160 | 1160–1174 | BOLF1 antiserum peptide | literature |
 
 ## Function and homologNote drafts
 
-Function: Masud et al. 2019 Virology knockout and BKRF4/BPLF1 interactions. Johannsen et al. 2004 detected BOLF1 in purified virions.
+Function: Masud et al. 2019 Virology knockout and BKRF4/BPLF1 interactions. Johannsen et al. 2004 detected BOLF1 in purified virions. Masud et al. 2019 Virology printed the B95-8 antiserum peptide NH2-DIDTAARAQKVETSC-COOH. Catalog P03189 1160–1174 is DIDTAARAQKVETSC. That window is an antibody-epitope print, not a functional domain mutant.
 
 HomologNote: Koenigsberg & Heldwein 2017 UL37N domains, Zhao et al. 2016 UL37 RIG-I deamidation, and Zhang et al. 2018 UL37 cGAS deamidation are HSV-1 papers. Gregory et al. 2011 ORF63 inflammasome inhibition is KSHV. Do not write UL37 deamidase Cys819/Cys850 or ORF63 NLRP1 binding onto BOLF1. Masud et al. 2019 Virology themselves compare BOLF1 with HSV UL37 and KSHV ORF63; that comparison is labeled.
 
@@ -60,7 +61,7 @@ None. No PDB.
 
 ## Honest gaps
 
-- Thin EBV residue-level literature. No BOLF1 crystal, no published BOLF1 domain deletion series.
+- Nested literature row pep1160 is the Masud et al. 2019 Virology antiserum peptide. No BOLF1 crystal, no published BOLF1 domain deletion series.
 - UniProt 618–1239 LTP contact was not re-derived from an EBV truncation table in this pass.
 - Pipeline core is homolog-map envelope 18–544. HSV fit n = 44, RMSD 2.07 Å.
 

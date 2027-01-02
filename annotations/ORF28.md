@@ -39,6 +39,8 @@ No experimental ORF28 complex was found.
 | ecto | 1–27 | Predicted N-terminal ectodomain | uniprot |
 | tm | 28–48 | Transmembrane helix | uniprot |
 | cyto | 49–102 | Predicted C-terminal cytoplasmic tail | uniprot |
+| zhu6573 | 65–73 | Zhu virion peptide 65–73 | literature |
+| zhu7496 | 74–96 | Zhu virion peptide 74–96 | literature |
 
 ### ecto 1–27 — Predicted N-terminal ectodomain
 
@@ -54,9 +56,21 @@ homologNote: No homolog window. Confidence `uniprot`.
 
 ### cyto 49–102 — Predicted C-terminal cytoplasmic tail
 
-function: Residues after the UniProt TM. No published point mutant of 49–102 was read here.
+function: Residues after the UniProt TM. Nested Zhu et al. 2005 peptides 65–73 and 74–96 are virion-detection prints, not functional domain mutants.
 
 homologNote: No homolog window. Confidence `uniprot`.
+
+### zhu6573 65–73 — Zhu virion peptide 65–73
+
+function: Zhu et al. 2005 printed residues 65–73 `ATVAYQVLR` from BCBL-1 KSHV virions. Catalog F5HI25 65–73 is `ATVAYQVLR`. This window is a virion-detection print, not a functional domain mutant. Nabiee et al. 2020 Table S1 prints ORF28 `63-73: ATVAYQVLR`; catalog 63–73 is `GRATVAYQVLR`, so that printed range was not landed.
+
+homologNote: No homolog window.
+
+### zhu7496 74–96 — Zhu virion peptide 74–96
+
+function: Zhu et al. 2005 printed residues 74–96 `TLGPQAGSHAPPTVGIATQEPYR` from BCBL-1 KSHV virions. Catalog F5HI25 74–96 is `TLGPQAGSHAPPTVGIATQEPYR`. This window is a virion-detection print, not a functional domain mutant.
+
+homologNote: No homolog window.
 
 ## Whole-protein KSHV function
 

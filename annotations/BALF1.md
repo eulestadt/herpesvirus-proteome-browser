@@ -50,16 +50,23 @@ Ranges are inclusive on P0CK58. Homolog windows: none.
 | --- | --- | --- | --- |
 | nterm | 1–121 | N-terminal half before the pLDDT island | predicted |
 | island | 122–220 | C-terminal pLDDT island | predicted |
+| m39g | 39 | BALF0 M39G start-methionine replacement | literature |
 
 ### nterm 1–121 — N-terminal half before the pLDDT island
 
-function: No published point mutant names a residue in 1–121 in the papers read here. Marshall et al. 1999 and Bellows et al. 2002 assay full-length BALF1. Holds the N-terminus relative to the C-terminal island. AlphaFold pLDDT is the pipeline reason for the 122 cut; pLDDT is not used to name a motif.
+function: Nested Bellows et al. 2002 BALF0 M39G replaces catalog residue 39 M. Marshall et al. 1999 and Bellows et al. 2002 otherwise assay full-length BALF1. Holds the N-terminus relative to the C-terminal island. AlphaFold pLDDT is the pipeline reason for the 122 cut; pLDDT is not used to name a motif.
 
 homologNote: No KSHV or HSV-1 homolog. Do not map BALF1 1–121 onto BHRF1 BH motifs.
 
 ### island 122–220 — C-terminal pLDDT island
 
 function: Live trio JSON `fit` is null. No published BALF1 crystal, NMR, or BH3-groove map was found. Bellows et al. 2002: BALF1 antagonizes BHRF1 survival function. Marshall et al. 1999: BALF1 associates with Bax and Bak. Those are whole-protein results, not residue cuts inside 122–220.
+
+homologNote: No homolog window.
+
+### m39g 39 — BALF0 M39G start-methionine replacement
+
+function: Bellows et al. 2002 cloned BALF1 from M-ABA and stated the sequence is identical to B958. They replaced the BALF1 start methionine at amino acid 39 with glycine to force BALF0 expression; Figure 7 labels that construct BALF0 (M39G). Catalog P0CK58 residue 39 is M. ΔN50 is numbered on the 182-aa BALF1 that starts at catalog Met39 and is not landed on catalog residues 2–50. Marshall et al. 1999 S149 is an alignment position; catalog residue 149 is L.
 
 homologNote: No homolog window.
 
@@ -73,7 +80,7 @@ BALF1 is the second EBV Bcl-2 homolog. Marshall et al. 1999 report antiapoptotic
 - No experimental BALF1 structure. UniProt lists no BH motifs.
 - Marshall 1999 antiapoptotic reading versus Bellows 2002 antagonist reading remains unresolved in this pass.
 - Trio JSON `fit` is null. Models are not overlaid.
-- Current trio JSON sections are a single predicted island with empty function text. This file does not rewrite `public/data/trios/BALF1.json`.
+- Nested literature row m39g is the Bellows et al. 2002 M39G replacement on catalog residue 39.
 - Cabras 2005 is expression evidence, not a residue map.
 
 ## Citations
