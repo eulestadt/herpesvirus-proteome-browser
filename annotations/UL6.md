@@ -45,10 +45,15 @@ No small-molecule ligand. 9OP4–9OPV nonpolymer counts are 0.
 | zipper | 255–443 | Including putative leucine zipper 422–443 | uniprot |
 | zip422 | 422–443 | Yang 2009 UL6 deletion 422–443 | literature |
 | ctail | 444–676 | C-terminal including disordered 627–676 | uniprot |
+| c145a | 145 | Albright 2011 C145A | literature |
+| nell_d198 | 198–295 | Nellissery 2007 Δ198–295 | literature |
+| nell_d322 | 322–416 | Nellissery 2007 Δ322–416 | literature |
+| nell_d409 | 409–473 | Nellissery 2007 Δ409–473 | literature |
+| nell_lz | 429–436 | Nellissery 2007 L429E/L436E | literature |
 
 ### nls 1–145 — N-terminal including nuclear-localization mutant
 
-function: UniProt mutagenesis 145: complete loss of nuclear localization. No paper residue table was re-read for this window.
+function: UniProt mutagenesis 145: complete loss of nuclear localization. Nested literature row c145a records Albright et al. 2011 KOS C145A. This 1–145 window stays uniprot.
 
 homologNote: EBV Li et al. 2020 N-terminus 1–15 is unresolved; wing starts at 16.
 
@@ -88,6 +93,8 @@ function: UniProt disordered 627–676. Chain ends at 676.
 
 homologNote: EBV chain ends at 613; KSHV chain ends at 605.
 
+Live `BBRF1.json` `segmentsByPriority.hsv` now also carries nested literature rows c145a, nell_d198, nell_d322, nell_d409, and nell_lz. Covering nls, zipper, and zip422 rows stay.
+
 ## Whole-protein HSV-1 function
 
 Newcomb et al. 2001: UL6 is the portal. UniProt FUNCTION is family portal text. 2025 PDBs show UL6 in A-, B-, C-, and D-capsid portal reconstructions.
@@ -103,7 +110,8 @@ Newcomb et al. 2001: UL6 is the portal. UniProt FUNCTION is family portal text. 
 - 2001. The UL6 gene product forms the portal for entry of DNA into the herpes simplex virus capsid. J Virol 75:10923–10932. DOI 10.1128/jvi.75.22.10923-10932.2001. PMID 11602732.
 - 2003. Herpes simplex virus type 1 portal protein UL6 interacts with the putative terminase subunits UL15 and UL28. J Virol 77:6351–6358. DOI 10.1128/jvi.77.11.6351-6358.2003. PMID 12743292.
 - Yang, Wills & Baines 2009. The putative leucine zipper of the UL6-encoded portal protein of herpes simplex virus 1 is necessary for interaction with pUL15 and pUL28 and their association with capsids. J Virol 83:4557–4564. DOI 10.1128/jvi.00026-09. PMID 19224991.
-- 2011. Disulfide bond formation in the herpes simplex virus 1 UL6 protein is required for portal ring formation and genome encapsidation. J Virol. DOI 10.1128/jvi.00123-11. PMID 21593161.
+- Albright et al. 2011. Disulfide bond formation in the herpes simplex virus 1 UL6 protein is required for portal ring formation and genome encapsidation. J Virol. DOI 10.1128/jvi.00123-11. PMID 21593161.
+- Nellissery et al. 2007. A putative leucine zipper within the herpes simplex virus type 1 UL6 protein is required for portal ring formation. J Virol. DOI 10.1128/JVI.00739-07.
 - 2025. Structure of a new capsid form and comparison with A-, B-, and C-capsids. J Virol. DOI 10.1128/jvi.00504-25. PMID 40607812.
 - Machón et al. 2019. Nat Commun. DOI 10.1038/s41467-019-11706-8. PMID 31467275.
 - McGeoch et al. 1988. J Gen Virol 69:1531–1574. DOI 10.1099/0022-1317-69-7-1531. PMID 2839594.
