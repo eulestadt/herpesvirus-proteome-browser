@@ -6926,6 +6926,54 @@ export const CITATIONS: Citation[] = [
     full: "Chen J, Schaller S, Jardetzky TS, Longnecker R. Epstein-Barr Virus gH/gL and Kaposi’s Sarcoma-Associated Herpesvirus gH/gL Bind to Different Sites on EphA2 To Trigger Fusion. J Virol. 2020;94:e01454-20.",
     doi: "10.1128/jvi.01454-20",
   },
+    {
+    id: "kato-2016-us8a",
+    patterns: ["Kato, Ando, Oda, Watanabe, Koyanagi, Arii & Kawaguchi 2016", "Kato, Ando, Oda, Watanabe, Koyanagi, Arii and Kawaguchi 2016", "Kato et al. 2016", "Kato 2016"],
+    full: "Kato A, Ando T, Oda S, Watanabe M, Koyanagi N, Arii J, Kawaguchi Y. Roles of Us8A and Its Phosphorylation Mediated by Us3 in Herpes Simplex Virus 1 Pathogenesis. J Virol. 2016;90:5622–5635.",
+    doi: "10.1128/jvi.00446-16",
+  },
+    {
+    id: "iwaisako-2025-orf29",
+    patterns: ["Iwaisako, Shimizu, Suzuki, Nakano & Fujimuro 2025", "Iwaisako, Shimizu, Suzuki, Nakano and Fujimuro 2025", "Iwaisako et al. 2025", "Iwaisako 2025"],
+    full: "Iwaisako Y, Shimizu K, Suzuki Y, Nakano T, Fujimuro M. Characterization of the Kaposi's sarcoma-associated herpesvirus terminase complex component ORF29. Microbiol Spectr. 2025;13:e03308-24.",
+    doi: "10.1128/spectrum.03308-24",
+  },
+    {
+    id: "mccollum-2023-orf29",
+    patterns: ["McCollum, Didychuk, Liu, Murray-Nerger, Cristea & Glaunsinger 2023", "McCollum et al. 2023", "McCollum 2023"],
+    full: "McCollum CO, Didychuk AL, Liu D, Murray-Nerger LA, Cristea IM, Glaunsinger BA. The viral packaging motor potentiates Kaposi’s sarcoma-associated herpesvirus gene expression late in infection. PLoS Pathog. 2023;19:e1011163.",
+    doi: "10.1371/journal.ppat.1011163",
+  },
+    {
+    id: "iwaisako-2023-orf67a",
+    patterns: ["Iwaisako, Watanabe, Suzuki, Nakano & Fujimuro 2023", "Iwaisako, Watanabe, Suzuki, Nakano and Fujimuro 2023", "Iwaisako et al. 2023", "Iwaisako 2023"],
+    full: "Iwaisako Y, Watanabe T, Suzuki Y, Nakano T, Fujimuro M. Kaposi's Sarcoma-Associated Herpesvirus ORF67.5 Functions as a Component of the Terminase Complex. J Virol. 2023;97:e00475-23.",
+    doi: "10.1128/jvi.00475-23",
+  },
+    {
+    id: "bussey-2018-orf20",
+    patterns: ["Bussey, Lau, Schumann, Gallo, Osbelt, Stempel, Arnold, Wissing, Gad, Hartmann, Brune, Jänsch, Whitehouse & Brinkmann 2018", "Bussey et al. 2018", "Bussey 2018"],
+    full: "Bussey KA, Lau U, Schumann S, Gallo A, Osbelt L, Stempel M, Arnold C, Wissing J, Gad HH, Hartmann R, Brune W, Jänsch L, Whitehouse A, Brinkmann MM. The interferon-stimulated gene product oligoadenylate synthetase-like protein enhances replication of Kaposi's sarcoma-associated herpesvirus (KSHV) and interacts with the KSHV ORF20 protein. PLoS Pathog. 2018;14:e1006937.",
+    doi: "10.1371/journal.ppat.1006937",
+  },
+    {
+    id: "vo-2026-bfrf1a",
+    patterns: ["Vo, Chang, Ho, Huang, Poirey, Wu, Lim, Delecluse & Tsai 2026", "Vo, Chang, Ho, Huang, Poirey, Wu, Lim, Delecluse and Tsai 2026", "Vo et al. 2026", "Vo 2026"],
+    full: "Vo DNK, Chang CT, Ho HPT, Huang HH, Poirey R, Wu LS, Lim YY, Delecluse HJ, Tsai MH. Spontaneous lytic reactivation drives a persistent B cell-vector pathway for epithelial dissemination of the Epstein-Barr virus. Cell Rep. 2026;45:118018.",
+    doi: "10.1016/j.celrep.2026.118018",
+  },
+    {
+    id: "chung-2018-orf49",
+    patterns: ["Chung, Kim, Kim, Kang, Son, Ki, Hwang & Song 2018", "Chung, Kim, Kim, Kang, Son, Ki, Hwang and Song 2018", "Chung et al. 2018", "Chung 2018"],
+    full: "Chung WC, Kim J, Kim BC, Kang HR, Son J, Ki H, Hwang KY, Song MJ. Structure-based mechanism of action of a viral poly(ADP-ribose) polymerase 1-interacting protein facilitating virus replication. IUCrJ. 2018;5:866–879.",
+    doi: "10.1107/S2052252518013854",
+  },
+    {
+    id: "hew-2017-orf49",
+    patterns: ["Hew, Veerappan, Sim, Cornvik, Nordlund & Dahlroth 2017", "Hew et al. 2017", "Hew 2017"],
+    full: "Hew K, Veerappan S, Sim D, Cornvik T, Nordlund P, Dahlroth SL. Structure of the Open Reading Frame 49 Protein Encoded by Kaposi's Sarcoma-Associated Herpesvirus. J Virol. 2017;91:e01947-16.",
+    doi: "10.1128/jvi.01947-16",
+  },
 ];
 
 export function doiHref(doi: string): string {
