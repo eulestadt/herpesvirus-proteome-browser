@@ -69,7 +69,7 @@ ICP4 is the major HSV-1 transcription factor. It dimerizes (Metzler 1985), binds
 ## Citations
 
 - Carrozza & DeLuca 1996. Mol Cell Biol 16:3085–3093. DOI 10.1128/mcb.16.6.3085
-- McGeoch et al. 1986. Nucleic Acids Res 14:1727–1745. DOI 10.1093/nar/14.4.1727
+- McGeoch, Dolan, Donald & Brauer 1986. Nucleic Acids Res 14:1727–1745. DOI 10.1093/nar/14.4.1727
 - Metzler & Wilcox 1985. J Virol 55:329–337. DOI 10.1128/jvi.55.2.329-337.1985
 - Panagiotidis, Lium & Silverstein 1997. J Virol 71:1547–1557. DOI 10.1128/jvi.71.2.1547-1557.1997
 - Sampath & DeLuca 2008. J Virol 82:2339–2349. DOI 10.1128/jvi.02459-07

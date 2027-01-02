@@ -39,7 +39,7 @@ No shared globular core. Overlay core: none.
 Published observations:
 
 - Djavadian et al. 2016: ΔBVLF1 retains DNA replication and loses late-gene expression. DOI 10.1371/journal.ppat.1005718. PMID 27348612.
-- Li et al. 2019: BVLF1 is part of the BGLF3–BFRF2–BVLF1 trimer; T42 phosphorylation of BGLF3 is required for that trimer. DOI 10.1371/journal.ppat.1007980. PMID 31461506.
+- Li, Walsh et al. 2019: BVLF1 is part of the BGLF3–BFRF2–BVLF1 trimer; T42 phosphorylation of BGLF3 is required for that trimer. DOI 10.1371/journal.ppat.1007980. PMID 31461506.
 - Sato et al. 2019 list BVLF1 as a vPIC component. DOI 10.1128/JVI.01707-18. PMID 30700607.
 - UniProt transmembrane helix 185–201. No paper read here remeasures that helix.
 
@@ -61,7 +61,7 @@ No experimental structure. RCSB UniProt search for Q2MG95 returned no entry.
 
 ### nterm 1–184 — Chain before the UniProt helix
 
-function: Djavadian et al. 2016 and Li et al. 2019 establish the late-gene and trimer roles of BVLF1. No published point mutant names a residue in 1–184 in the papers read here.
+function: Djavadian et al. 2016 and Li, Walsh et al. 2019 establish the late-gene and trimer roles of BVLF1. No published point mutant names a residue in 1–184 in the papers read here.
 
 homologNote: No catalog homolog.
 
@@ -91,6 +91,6 @@ PubMed `BVLF1` with Epstein-Barr or EBV returned Li 2019 and Sato 2019. Djavadia
 
 - Aubry et al. 2014. J Virol 88:12825–12838. DOI 10.1128/JVI.02139-14. PMID 25165108.
 - Djavadian et al. 2016. PLoS Pathog 12:e1005718. DOI 10.1371/journal.ppat.1005718. PMID 27348612.
-- Li et al. 2019. PLoS Pathog 15:e1007980. DOI 10.1371/journal.ppat.1007980. PMID 31461506.
+- Li, Walsh et al. 2019. PLoS Pathog 15:e1007980. DOI 10.1371/journal.ppat.1007980. PMID 31461506.
 - Sato et al. 2019. J Virol 93:e01707-18. DOI 10.1128/JVI.01707-18. PMID 30700607.
 - Hara et al. 2022. J Virol 96:e00518-22. DOI 10.1128/jvi.00518-22. PMID 35862711. Cited by UniProt; interaction table not re-read here.

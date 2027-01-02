@@ -63,7 +63,7 @@ HomologNote: Chadha et al. 2017 mapped HSV-1 UL16 NTD 1–155 as the membrane-pa
 
 ### IFN / RISC sentences
 
-Function: Liu et al. 2020, Jangra et al. 2021, Campbell et al. 2022 are UniProt-cited EBV papers. Full mutational tables were not re-read, so no residue cuts are named from those papers.
+Function: Liu et al. 2020 JVI, Jangra et al. 2021, Campbell et al. 2022 are UniProt-cited EBV papers. Full mutational tables were not re-read, so no residue cuts are named from those papers.
 
 HomologNote: HSV-1 UL16 MAVS/mitophagy is Wang et al. 2026, an HSV-1 paper. Do not write that job onto BGLF2.
 
@@ -85,7 +85,7 @@ None. No PDB.
 4. Masud et al. 2017. DOI 10.1128/JVI.00975-17. PubMed 28904200.
 5. Konishi et al. 2018. mSphere 3:e00138-18. DOI 10.1128/mSphere.00138-18. PubMed 29695622.
 6. Hung et al. 2020. DOI 10.3389/fmicb.2019.03021. PubMed 32038519.
-7. Liu et al. 2020. DOI 10.1128/JVI.00258-20. PubMed 32213613.
+7. Liu et al. 2020 JVI. DOI 10.1128/JVI.00258-20. PubMed 32213613.
 8. Jangra et al. 2021. DOI 10.1128/JVI.01027-21. PubMed 34319780.
 9. Campbell et al. 2022. DOI 10.1371/journal.ppat.1010235. PubMed 35007297.
 10. Paladino et al. 2014. DOI 10.1128/JVI.00059-14. PubMed 24501404. UniProt citation.

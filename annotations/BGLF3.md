@@ -44,8 +44,8 @@ Published observations:
 
 - El-Guindy et al. 2014: knockdown of BGLF3 reduced late-gene expression without changing BGLF4 levels or DNA replication. BGLF3 and BGLF4 sit in one late-control locus. DOI 10.1371/journal.ppat.1004307. PMID 25166506.
 - Djavadian et al. 2016: ΔBGLF3 retains DNA replication and loses late-gene expression. DOI 10.1371/journal.ppat.1005718. PMID 27348612.
-- Li et al. 2019: BGLF3 is phosphorylated in vivo at threonine 42. The phosphopeptide spans amino acids 39–45. T42A reduces vPIC-dependent late transcripts and particles. T42S restores late expression; T42D and T42E do not. Wild-type BGLF3, not T42A, forms the BFRF2–BGLF3–BVLF1 trimer. DOI 10.1371/journal.ppat.1007980. PMID 31461506.
-- Li et al. 2019 also state that BGLF3 connects the viral TATT-binding protein BcRF1 to other vPIC components. That is the paper’s model of the complex.
+- Li, Walsh et al. 2019: BGLF3 is phosphorylated in vivo at threonine 42. The phosphopeptide spans amino acids 39–45. T42A reduces vPIC-dependent late transcripts and particles. T42S restores late expression; T42D and T42E do not. Wild-type BGLF3, not T42A, forms the BFRF2–BGLF3–BVLF1 trimer. DOI 10.1371/journal.ppat.1007980. PMID 31461506.
+- Li, Walsh et al. 2019 also state that BGLF3 connects the viral TATT-binding protein BcRF1 to other vPIC components. That is the paper’s model of the complex.
 
 AlphaFold pLDDT on the local model: mean 73.0. Longest island ≥ 70 is 157–227. pLDDT is not used to name a motif.
 
@@ -72,9 +72,9 @@ homologNote: No catalog homolog.
 
 ### t42 39–45 — T42 phosphopeptide window
 
-function: Li et al. 2019 mapped phosphorylation to Thr42 and reported the MS/MS peptide as residues 39–45. T42A abolishes the BFRF2/BVLF1 complex and vPIC-dependent late expression. Catalog P03220 residue 42 is Thr.
+function: Li, Walsh et al. 2019 mapped phosphorylation to Thr42 and reported the MS/MS peptide as residues 39–45. T42A abolishes the BFRF2/BVLF1 complex and vPIC-dependent late expression. Catalog P03220 residue 42 is Thr.
 
-homologNote: No homolog window. Li et al. 2019 state that T42 is conserved in BGLF3 orthologs of other gammaherpesviruses. Those orthologs are not catalog overlay partners.
+homologNote: No homolog window. Li, Walsh et al. 2019 state that T42 is conserved in BGLF3 orthologs of other gammaherpesviruses. Those orthologs are not catalog overlay partners.
 
 ### body 46–332 — Chain after the T42 peptide
 
@@ -98,4 +98,4 @@ homologNote: No homolog window.
 - Johannsen et al. 2004. Proc Natl Acad Sci USA 101:16286–16291. DOI 10.1073/pnas.0407320101. PMID 15534216.
 - El-Guindy et al. 2014. A locus encompassing the Epstein-Barr virus bglf4 kinase regulates expression of genes encoding viral structural proteins. PLoS Pathog 10:e1004307. DOI 10.1371/journal.ppat.1004307. PMID 25166506.
 - Djavadian et al. 2016. PLoS Pathog 12:e1005718. DOI 10.1371/journal.ppat.1005718. PMID 27348612.
-- Li et al. 2019. PLoS Pathog 15:e1007980. DOI 10.1371/journal.ppat.1007980. PMID 31461506.
+- Li, Walsh et al. 2019. PLoS Pathog 15:e1007980. DOI 10.1371/journal.ppat.1007980. PMID 31461506.
