@@ -24,13 +24,13 @@ No full-length EBNA-LP structure. PDB 5X8N is mouse importin-alpha1 bound to an 
 
 Published EBV cuts, mostly on a 2-W-repeat protein:
 
-- Peng et al. 2000: CR1–CR3 in the repeats are required for EBNA2 cooperativity; CR2 aa 43–50 is a strong NLS; CR1c 29–36 plus CR2 form a bipartite NLS; S35 and CR3 affect activity. DOI 10.1128/jvi.74.21.9953-9963.2000
+- Peng, Tan & Ling 2000: CR1–CR3 in the repeats are required for EBNA2 cooperativity; CR2 aa 43–50 is a strong NLS; CR1c 29–36 plus CR2 form a bipartite NLS; S35 and CR3 affect activity. DOI 10.1128/jvi.74.21.9953-9963.2000
 - Peng et al. 2000 (J Virol 74:379): five conserved regions CR1–CR5 across primate lymphocryptovirus EBNA-LP. DOI 10.1128/jvi.74.1.379-389.2000
 - Tanaka et al. 2002: CR2 mediates self-association and nuclear-matrix association. DOI 10.1128/jvi.76.3.1025-1032.2002
 - Kato et al. 2003: phosphorylation; UniProt phosphoserine 35. DOI 10.1099/vir.0.19454-0
 - Ling et al. 2005: Sp100 mediates EBNA-LP coactivation. DOI 10.1038/sj.emboj.7600820
 
-Peng 2000 CR numbers are 2-repeat coordinates. They recur in each W copy of Q8AZK7. Do not treat 43–50 as the only NLS on the 506-aa chain.
+Peng, Tan & Ling 2000 CR numbers are 2-repeat coordinates. They recur in each W copy of Q8AZK7. Do not treat 43–50 as the only NLS on the 506-aa chain.
 
 **Recommended overlay core:** none. UniProt disordered 1–470 and 485–506. Current trio JSON has `fit` null.
 
@@ -43,7 +43,7 @@ PDB 5X8N is an NLS peptide on host importin, not a full-chain ligand.
 | id | EBV | title | confidence |
 | --- | --- | --- | --- |
 | wrep | 1–461 | W1/W2 repeat cassette | literature |
-| nls | 43–50 | CR2 NLS on the first W copy (Peng 2000 2-repeat numbering) | literature |
+| nls | 43–50 | CR2 NLS on the first W copy (Peng, Tan & Ling 2000 2-repeat numbering) | literature |
 | yuniq | 462–506 | Unique Y-encoded C-terminus | literature |
 | pep | 425–446 | Importin-bound peptide in PDB 5X8N | literature |
 
@@ -51,13 +51,13 @@ On Q8AZK7 the unique Y-encoded sequence begins at residue 462 (PLRPRPRPP...). Re
 
 ### wrep 1–461 — W1/W2 repeat cassette
 
-function: Peng et al. 2000: at least two W repeats are required for EBNA2 cooperation; a single-repeat protein is cytoplasmic and inactive. CR1–CR3 mutations map inside the repeats. Repeat count on Q8AZK7 is seven.
+function: Peng, Tan & Ling 2000: at least two W repeats are required for EBNA2 cooperation; a single-repeat protein is cytoplasmic and inactive. CR1–CR3 mutations map inside the repeats. Repeat count on Q8AZK7 is seven.
 
 homologNote: No catalog homolog.
 
 ### nls 43–50 — CR2 NLS on the first W copy
 
-function: Peng et al. 2000: strong NLS at aa 43–50 of the 2-repeat protein (PRRVRRRV); the same motif recurs at 109–117 in the second repeat of that construct. On Q8AZK7 the first-copy CR2 is residues 43–50. Later copies repeat the motif. Nakada 2017 crystallized a later-copy peptide 425–446.
+function: Peng, Tan & Ling 2000: strong NLS at aa 43–50 of the 2-repeat protein (PRRVRRRV); the same motif recurs at 109–117 in the second repeat of that construct. On Q8AZK7 the first-copy CR2 is residues 43–50. Later copies repeat the motif. Nakada 2017 crystallized a later-copy peptide 425–446.
 
 homologNote: No catalog homolog.
 
@@ -69,7 +69,7 @@ homologNote: No catalog homolog.
 
 ## Gaps
 
-- Repeat-number and isoform differences: Peng 2000 numbering is not 1:1 with 506-aa Q8AZK7 except inside each W copy.
+- Repeat-number and isoform differences: Peng, Tan & Ling 2000 numbering is not 1:1 with 506-aa Q8AZK7 except inside each W copy.
 - No full-length structure.
 - Catalog has no homolog.
 
@@ -79,7 +79,7 @@ homologNote: No catalog homolog.
 - Han et al. 2001. J Virol 75:2475–2481. DOI 10.1128/jvi.75.5.2475-2481.2001
 - Kato et al. 2003. J Gen Virol 84:3381–3392. DOI 10.1099/vir.0.19454-0
 - Ling et al. 2005. EMBO J 24:3565–3575. DOI 10.1038/sj.emboj.7600820
-- Nakada, Hirano & Matsuura 2017. Protein Sci 26:1231–1235. DOI 10.1002/pro.3173. PDB 5X8N.
+- Nakada & Matsuura 2017. Protein Sci 26:1231–1235. DOI 10.1002/pro.3173. PDB 5X8N.
 - Peng, Tan & Ling 2000. J Virol 74:9953–9963. DOI 10.1128/jvi.74.21.9953-9963.2000
 - Peng et al. 2000. J Virol 74:379–389. DOI 10.1128/jvi.74.1.379-389.2000
 - Peng et al. 2007. Blood 109:5447–5454. DOI 10.1182/blood-2006-08-040634

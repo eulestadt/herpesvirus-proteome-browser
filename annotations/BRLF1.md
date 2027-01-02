@@ -145,7 +145,7 @@ homologNote: No homolog window.
 
 ## Whole-protein EBV function
 
-BRLF1 / Rta is an EBV immediate-early transcription factor that binds RRE DNA as a dimer and activates lytic promoters (Manet et al. 1991). Rta and Zta cooperate to drive the lytic cascade (Feederle et al. 2000). Rta can act indirectly at some promoters, including Sp1/Sp3 sites at Rp (Ragoczy & Miller 2001). UniProt also records DCR3 promoter binding (Ho et al. 2007), epithelial senescence (Chen et al. 2009 Cell Cycle), SUMO depletion (De La Cruz-Herrera et al. 2018), tegument association with BORF1 (Huang et al. 2020), and RNA Pol III / inflammasome effects (Long et al. 2021).
+BRLF1 / Rta is an EBV immediate-early transcription factor that binds RRE DNA as a dimer and activates lytic promoters (Manet et al. 1991). Rta and Zta cooperate to drive the lytic cascade (Feederle et al. 2000). Rta can act indirectly at some promoters, including Sp1/Sp3 sites at Rp (Ragoczy & Miller 2001). UniProt also records DCR3 promoter binding (Ho et al. 2007), epithelial senescence (Chen, Chen, Tsai et al. 2009 Cell Cycle), SUMO depletion (De La Cruz-Herrera et al. 2018), tegument association with BORF1 (Huang et al. 2020), and RNA Pol III / inflammasome effects (Long et al. 2021).
 
 ## Gaps
 

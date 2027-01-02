@@ -63,7 +63,7 @@ Experimental complexes only. Do not seat a docked pose.
 | 6NPP / 6NPI / 6NPM | X-ray | fragment KWG on 6NPP | Messick 2019. 6NPP ligand: 3-(phenylethynyl)-2-(1H-pyrrol-1-yl)benzoic acid. |
 | 6VH6 | X-ray 1.30 Å | fragment QX4 | Messick 2020. Ligand: 4-hydroxy-6-methyl-2H-1-benzopyran-2-one. |
 | 1YY6 | X-ray 1.70 Å | EBNA1 peptide 441–450 on USP7 | Saridakis 2005. Host USP7 is the protein partner, not a viral ligand toggle. |
-| 5WUM / 5WUN | X-ray | EBNA1 NLS peptide 378–386 on importin | Nakada 2017. |
+| 5WUM / 5WUN | X-ray | EBNA1 NLS peptide 378–386 on importin | Nakada, Hirano & Matsuura 2017. |
 | 2FYY and related CK2 structures | X-ray | EBNA1 peptide 407–417 | Cao 2014 UniProt cross-refs. Peptide complexes, not a full-chain ligand. |
 
 DNA is the physiological ligand of the DBD. Fragment inhibitors are experimental crystal ligands of the DBD, not oriP DNA.
@@ -141,7 +141,7 @@ homologNote: No homolog window. LANA C-terminal chromosome association via BRD p
 
 ### nls 379–386 — Nuclear localization signal
 
-function: Ceccarelli & Frappier 2000 cite the basic NLS as residues 379–386. Sequence KRPRSPSS. UniProt NLS 379–386; phosphorylation at Ser-385 increases nuclear import efficiency. Nakada et al. 2017: crystal structures of the EBNA1 NLS peptide with importin (PDB 5WUM, 5WUN). Fischer et al. 1997 and Ito et al. 2000: EBNA1 binds karyopherin alpha2 and alpha1.
+function: Ceccarelli & Frappier 2000 cite the basic NLS as residues 379–386. Sequence KRPRSPSS. UniProt NLS 379–386; phosphorylation at Ser-385 increases nuclear import efficiency. Nakada, Hirano & Matsuura 2017: crystal structures of the EBNA1 NLS peptide with importin (PDB 5WUM, 5WUN). Fischer et al. 1997 and Ito et al. 2000: EBNA1 binds karyopherin alpha2 and alpha1.
 
 homologNote: No homolog window. LANA NLS is a separate N-terminal motif (Piolot et al. 2001), not this EBNA1 peptide.
 

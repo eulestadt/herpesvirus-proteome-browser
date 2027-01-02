@@ -167,13 +167,13 @@ homologNote: MSA pairs KSHV 353–444 with EBV 344–429 and HSV 433–518. EBV 
 
 ## Whole-protein KSHV function
 
-ORF36 / vPK is a nuclear serine kinase (Park et al. 2000). It activates JNK signaling (Hamza et al. 2004), binds and phosphorylates K-bZIP T111 (Izumiya et al. 2007), phosphorylates ORF59 and changes ORF59–RTA/oriLyt association (McDowell et al. 2013), induces chromosome condensation and H3 phosphorylation (Kim et al. 2013; abstract-level for this pass), inhibits Wnt by binding β-catenin without requiring kinase activity for that block (Cha, Kang & Seo 2018), phosphorylates SAMHD1 (Zhang, Lv & Li 2019), mimics S6KB1 toward S6 (Bhatt et al. 2016), binds ORF45 (Avey et al. 2016), and binds Hsp90 through ORF36 215–257 (Wang, Wang, Guo, Long, Wang & Sun 2016). Kuny et al. 2010: Rb/lamin phosphorylation without yeast Cdk complementation.
+ORF36 / vPK is a nuclear serine kinase (Park et al. 2000). It activates JNK signaling (Hamza et al. 2004), binds and phosphorylates K-bZIP T111 (Izumiya et al. 2007), phosphorylates ORF59 and changes ORF59–RTA/oriLyt association (McDowell et al. 2013), induces chromosome condensation and H3 phosphorylation (Kim, Cha, Jang, Kim & Seo 2013; abstract-level for this pass), inhibits Wnt by binding β-catenin without requiring kinase activity for that block (Cha, Kang & Seo 2018), phosphorylates SAMHD1 (Zhang, Lv & Li 2019), mimics S6KB1 toward S6 (Bhatt et al. 2016), binds ORF45 (Avey et al. 2016), and binds Hsp90 through ORF36 215–257 (Wang, Wang, Guo, Long, Wang & Sun 2016). Kuny et al. 2010: Rb/lamin phosphorylation without yeast Cdk complementation.
 
 ## Gaps
 
 - No experimental structure or ligand.
 - Park 2000 full text not re-read (abstract + UniProt).
-- Kim 2013 Acta Virol full text not re-read (UniProt cites chromosome condensation / H3).
+- Kim, Cha, Jang, Kim & Seo 2013 Acta Virol full text not re-read (UniProt cites chromosome condensation / H3).
 - No published ORF36 NLS, SIM, or NES residue map.
 - VIa on ORF36 remains an MSA pair of the EBV cluster. No ORF36 VIa mutant was read.
 - D225A and F226A were scored for Hsp90 binding, not for kinase activity. No ORF36 D201 mutant was read.
