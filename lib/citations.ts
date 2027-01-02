@@ -25,6 +25,108 @@ export const CITATIONS: Citation[] = [
     full: "Kuny CV, Bowen CD, Renner DW, Johnston CM, Szpara ML. In vitro evolution of herpes simplex virus 1 (HSV-1) reveals selection for syncytia and other minor variants in cell culture. Virus Evol. 2020;6:veaa013.",
     doi: "10.1093/ve/veaa013",
   },
+  {
+    id: "gershburg-2007-bglf4",
+    patterns: ["Gershburg, Raffa, Torrisi & Pagano 2007", "Gershburg, Raffa, Torrisi and Pagano 2007"],
+    full: "Gershburg E, Raffa S, Torrisi MR, Pagano JS. Epstein-Barr virus-encoded protein kinase (BGLF4) is involved in production of infectious virus. J Virol. 2007;81:5407–5412.",
+    doi: "10.1128/JVI.02398-06",
+  },
+  {
+    id: "chen-2009-cell-cycle",
+    patterns: ["Chen, Chen, Tsai et al. 2009", "Chen, Chen, Tsai, Ko, Chen & Lin 2009"],
+    full: "Chen YL, Chen YJ, Tsai WH, Ko YC, Chen JY, Lin SF. The Epstein-Barr virus replication and transcription activator, Rta/BRLF1, induces cellular senescence in epithelial cells. Cell Cycle. 2009;8:58–65.",
+    doi: "10.4161/cc.8.1.7411",
+  },
+  {
+    id: "peng-tan-ling-2000",
+    patterns: ["Peng, Tan & Ling 2000", "Peng, Tan and Ling 2000"],
+    full: "Peng R, Tan J, Ling PD. Conserved regions in the Epstein-Barr virus leader protein define distinct domains required for nuclear localization and transcriptional cooperation with EBNA2. J Virol. 2000;74:9953–9963.",
+    doi: "10.1128/jvi.74.21.9953-9963.2000",
+  },
+  {
+    id: "holowaty-2003-usp7",
+    patterns: ["Holowaty, Sheng, Nguyen, Arrowsmith & Frappier 2003", "Holowaty, Sheng, Nguyen, Arrowsmith and Frappier 2003"],
+    full: "Holowaty MN, Sheng Y, Nguyen T, Arrowsmith C, Frappier L. Protein interaction domains of the ubiquitin-specific protease, USP7/HAUSP. J Biol Chem. 2003;278:47753–47761.",
+    doi: "10.1074/jbc.M307200200",
+  },
+  {
+    id: "coscoy-ganem-2001-jci",
+    patterns: ["Coscoy & Ganem 2001", "Coscoy and Ganem 2001"],
+    full: "Coscoy L, Ganem D. A viral protein that selectively downregulates ICAM-1 and B7-2 and modulates T cell costimulation. J Clin Invest. 2001;107:1599–1606.",
+    doi: "10.1172/jci12432",
+  },
+  {
+    id: "kim-seo-2013-orf36",
+    patterns: ["Kim, Cha, Jang, Kim & Seo 2013", "Kim, Cha, Jang, Kim and Seo 2013"],
+    full: "Kim S, Cha S, Jang JH, Kim Y, Seo T. Kaposi's sarcoma-associated herpesvirus ORF36 protein induces chromosome condensation and phosphorylation of histone H3. Acta Virol. 2013;57:75–79.",
+    doi: "10.4149/av_2013_01_75",
+  },
+  {
+    id: "malik-2004-jgv",
+    patterns: ["Malik, Blackbourn, Cheng, Hayward & Clements 2004", "Malik, Blackbourn et al. 2004"],
+    full: "Malik P, Blackbourn DJ, Cheng MF, Hayward GS, Clements JB. Functional co-operation between the Kaposi's sarcoma-associated herpesvirus ORF57 and ORF50 regulatory proteins. J Gen Virol. 2004;85:2155–2166.",
+    doi: "10.1099/vir.0.79784-0",
+  },
+  {
+    id: "cannon-2004-oncogene",
+    patterns: ["Cannon & Cesarman 2004", "Cannon and Cesarman 2004", "Cannon et al. 2004", "Cannon 2004"],
+    full: "Cannon M, Cesarman E. The KSHV G protein-coupled receptor signals via multiple pathways to induce transcription factor activation in primary effusion lymphoma cells. Oncogene. 2004;23:514–523.",
+    doi: "10.1038/sj.onc.1207021",
+  },
+  {
+    id: "gao-1997-virf",
+    patterns: ["Gao, Boshoff, Jayachandra, Weiss, Chang & Moore 1997", "Gao, Boshoff et al. 1997"],
+    full: "Gao SJ, Boshoff C, Jayachandra S, Weiss RA, Chang Y, Moore PS. KSHV ORF K9 (vIRF) is an oncogene which inhibits the interferon signaling pathway. Oncogene. 1997;15:1979–1985.",
+    doi: "10.1038/sj.onc.1201571",
+  },
+  {
+    id: "kirkitadze-1998-vp23",
+    patterns: ["Kirkitadze, Barlow, Price, Kelly, Boutell, Rixon & McClelland 1998", "Kirkitadze et al. 1998"],
+    full: "Kirkitadze MD, Barlow PN, Price NC, Kelly SM, Boutell CJ, Rixon FJ, McClelland DA. The herpes simplex virus triplex protein, VP23, exists as a molten globule. J Virol. 1998;72:10066–10072.",
+    doi: "10.1128/jvi.72.12.10066-10072.1998",
+  },
+  {
+    id: "crute-lehman-1989-jbc",
+    patterns: ["Crute & Lehman 1989", "Crute and Lehman 1989"],
+    full: "Crute JJ, Lehman IR. Herpes simplex-1 DNA polymerase. Identification of an intrinsic 5'-3' exonuclease with ribonuclease H activity. J Biol Chem. 1989;264:19266–19270.",
+    doi: "10.1016/S0021-9258(19)47296-7",
+  },
+  {
+    id: "krusong-2006-jbc",
+    patterns: ["Krusong, Carpenter, Bellamy, Savva & Baldwin 2006", "Krusong, Carpenter, Bellamy, Savva and Baldwin 2006"],
+    full: "Krusong K, Carpenter EP, Bellamy SRW, Savva R, Baldwin GS. A comparative study of uracil-DNA glycosylases from human and herpes simplex virus type 1. J Biol Chem. 2006;281:4983–4992.",
+    doi: "10.1074/jbc.M509137200",
+  },
+  {
+    id: "cole-2013-nar",
+    patterns: ["Cole, Ofer, Ryzhenkova, Baltulionis, Hornyak & Savva 2013", "Cole, Ofer et al. 2013"],
+    full: "Cole AR, Ofer S, Ryzhenkova K, Baltulionis G, Hornyak P, Savva R. Architecturally diverse proteins converge on an analogous mechanism to inactivate uracil-DNA glycosylase. Nucleic Acids Res. 2013;41:8760–8775.",
+    doi: "10.1093/nar/gkt633",
+  },
+  {
+    id: "wang-2016-nar",
+    patterns: ["Wang, Ho, Chou, Ko, Huang, Hsu & Wang 2016", "Wang, Ho et al. 2016"],
+    full: "Wang HC, Ho CH, Chou CC, Ko TP, Huang MF, Hsu KC, Wang AHJ. Using structural-based protein engineering to modulate the differential inhibition effects of SAUGI on human and HSV uracil DNA glycosylase. Nucleic Acids Res. 2016;44:4440–4449.",
+    doi: "10.1093/nar/gkw185",
+  },
+  {
+    id: "li-fimmu-2019-gd",
+    patterns: ["Li, Liao, Xu, Zou, Wang, Peng, Li, Ou, Deng, Guo, Gan, Peng, Chen & Cai 2019", "Li, Liao et al. 2019"],
+    full: "Li M, Liao Z, Xu Z, Zou X, Wang Y, Peng H, Li Y, Ou X, Deng Y, Guo Y, Gan W, Peng T, Chen D, Cai M. The interaction mechanism between herpes simplex virus 1 glycoprotein D and host antiviral protein viperin. Front Immunol. 2019;10:2810.",
+    doi: "10.3389/fimmu.2019.02810",
+  },
+  {
+    id: "taddeo-zhang-roizman-2006",
+    patterns: ["Taddeo, Zhang & Roizman 2006", "Taddeo, Zhang and Roizman 2006"],
+    full: "Taddeo B, Zhang W, Roizman B. The UL41 protein of herpes simplex virus 1 degrades RNA by endonucleolytic cleavage in absence of other cellular or viral proteins. Proc Natl Acad Sci U S A. 2006;103:2827–2832.",
+    doi: "10.1073/pnas.0510712103",
+  },
+  {
+    id: "nakada-hirano-matsuura-2017-bbrc",
+    patterns: ["Nakada, Hirano & Matsuura 2017", "Nakada, Hirano and Matsuura 2017"],
+    full: "Nakada R, Hirano H, Matsuura Y. Structural basis for the regulation of nuclear import of Epstein-Barr virus nuclear antigen 1 (EBNA1) by phosphorylation of the nuclear localization signal. Biochem Biophys Res Commun. 2017;484:113–117.",
+    doi: "10.1016/j.bbrc.2017.01.063",
+  },
     {
     id: "gupte-olson-ruyechan-1991",
     patterns: ["Gupte, Olson & Ruyechan 1991", "Gupte, Olson and Ruyechan 1991", "Gupte et al. 1991", "Gupte 1991"],
@@ -819,7 +921,7 @@ export const CITATIONS: Citation[] = [
   },
     {
     id: "crute-1989",
-    patterns: ["Crute & Lehman 1989", "Crute et al. 1989", "Crute 1989"],
+    patterns: ["Crute et al. 1989", "Crute 1989"],
     full: "Crute JJ, Tsurumi T, Zhu LA, Weller SK, Olivo PD, Challberg MD, Mocarski ES, Lehman IR. Herpes simplex virus 1 helicase-primase: a complex of three herpes-encoded gene products. Proc Natl Acad Sci U S A. 1989;86:2186–2189.",
     doi: "10.1073/pnas.86.7.2186",
   },
@@ -1161,7 +1263,7 @@ export const CITATIONS: Citation[] = [
   },
     {
     id: "chen-2009-rta",
-    patterns: ["Chen, Chen, Tsai et al. 2009", "Chen et al. 2009", "Chen 2009"],
+    patterns: ["Chen et al. 2009", "Chen 2009"],
     full: "Chen LW, Raghavan V, Chang PJ, Shedd D, Heston L, Delecluse HJ, Miller G. Two phenylalanines in the C-terminus of Epstein–Barr virus Rta protein reciprocally modulate its DNA binding and transactivation function. Virology. 2009;386:448-461.",
     doi: "10.1016/j.virol.2009.01.022",
   },
@@ -2067,7 +2169,7 @@ export const CITATIONS: Citation[] = [
   },
     {
     id: "coscoy-sanchez-ganem-2001",
-    patterns: ["Coscoy & Ganem 2001", "Coscoy, Sanchez & Ganem 2001", "Coscoy et al. 2001", "Coscoy 2001"],
+    patterns: ["Coscoy, Sanchez & Ganem 2001", "Coscoy et al. 2001", "Coscoy 2001"],
     full: "Coscoy, Sanchez & Ganem 2001. A novel class of herpesvirus-encoded membrane-bound E3 ubiquitin ligases regulates endocytosis of proteins involved in immune recognition. J Cell Biol 155:1265–1274.",
     doi: "10.1083/jcb.200111010",
   },
@@ -2325,7 +2427,7 @@ export const CITATIONS: Citation[] = [
   },
     {
     id: "taddeo-roizman-2006",
-    patterns: ["Taddeo, Zhang & Roizman 2006", "Taddeo & Roizman 2006", "Taddeo et al. 2006", "Taddeo 2006"],
+    patterns: ["Taddeo & Roizman 2006", "Taddeo et al. 2006", "Taddeo 2006"],
     full: "Taddeo & Roizman 2006. The virion host shutoff protein (UL41) of herpes simplex virus 1 is an endoribonuclease with a substrate specificity similar to that of RNase A. J Virol 80:9341–9345.",
     doi: "10.1128/jvi.01008-06",
   },
@@ -2535,7 +2637,7 @@ export const CITATIONS: Citation[] = [
   },
     {
     id: "kim-kousoulas-2013",
-    patterns: ["Kim, Cha, Jang, Kim & Seo 2013", "Kim et al. 2013", "Kim 2013"],
+    patterns: ["Kim et al. 2013", "Kim 2013"],
     full: "Kim IJ, Chouljenko VN, Walker JD, Kousoulas KG. Herpes simplex virus 1 glycoprotein M and the membrane-associated protein UL11 are required for virus-induced cell fusion and efficient virus entry. J Virol. 2013;87:8029–8037.",
     doi: "10.1128/jvi.01181-13",
   },
@@ -3778,7 +3880,7 @@ export const CITATIONS: Citation[] = [
   },
     {
     id: "nakada-hirano-matsuura-2017",
-    patterns: ["Nakada, Hirano & Matsuura 2017", "Nakada 2017", "Nakada et al. 2017"],
+    patterns: ["Nakada & Matsuura 2017", "Nakada and Matsuura 2017", "Nakada et al. 2017", "Nakada 2017"],
     full: "Nakada R, Matsuura Y. Crystal structure of importin‐α bound to the nuclear localization signal of Epstein‐Barr virus EBNA‐LP protein. Protein Science. 2017; 26: 1231-1235.",
     doi: "10.1002/pro.3173",
   },
@@ -4114,7 +4216,7 @@ export const CITATIONS: Citation[] = [
   },
     {
     id: "peng-et-al-2000",
-    patterns: ["Peng, Tan & Ling 2000", "Peng et al. 2000", "Peng 2000"],
+    patterns: ["Peng et al. 2000", "Peng 2000"],
     full: "Peng R, Gordadze AV, Fuentes Pananá EM, Wang F, Zong J, Hayward GS, Tan J, Ling PD. Sequence and Functional Analysis of EBNA-LP and EBNA2 Proteins from Nonhuman Primate Lymphocryptoviruses. Journal of Virology. 2000; 74: 379-389.",
     doi: "10.1128/jvi.74.1.379-389.2000",
   },
@@ -4768,7 +4870,7 @@ export const CITATIONS: Citation[] = [
   },
     {
     id: "holowaty-2003-ebna1",
-    patterns: ["Holowaty, Sheng, Nguyen, Arrowsmith & Frappier 2003", "Holowaty et al. 2003", "Holowaty 2003"],
+    patterns: ["Holowaty et al. 2003", "Holowaty 2003"],
     full: "Holowaty MN, Zeghouf M, Wu H, Tellam J, Athanasopoulos V, Greenblatt J, Frappier L. Protein profiling with Epstein-Barr nuclear antigen-1 reveals an interaction with the herpesvirus-associated ubiquitin-specific protease HAUSP/USP7. J Biol Chem. 2003;278:29987–94.",
     doi: "10.1074/jbc.M303977200",
   },
@@ -5434,7 +5536,7 @@ export const CITATIONS: Citation[] = [
   },
   {
     id: "cannon-2003",
-    patterns: ["Cannon et al. 2003/2004", "Cannon 2003", "Cannon et al. 2003", "Cannon & Cesarman 2004", "Cannon et al. 2004", "Cannon 2004"],
+    patterns: ["Cannon et al. 2003/2004", "Cannon 2003", "Cannon et al. 2003"],
     full: "Cannon, Philpott, Cesarman. The Kaposi's Sarcoma-Associated Herpesvirus G Protein-Coupled Receptor Has Broad Signaling Effects in Primary Effusion Lymphoma Cells Journal of Virology 2003;77:57-67.",
     doi: "10.1128/jvi.77.1.57-67.2003",
   },
@@ -5776,7 +5878,7 @@ export const CITATIONS: Citation[] = [
   },
   {
     id: "gershburg-2008",
-    patterns: ["Gershburg, Raffa, Torrisi & Pagano 2007", "Gershburg 2007", "Gershburg et al. 2007", "Gershburg & Pagano 2008", "Gershburg et al. 2008", "Gershburg 2008"],
+    patterns: ["Gershburg 2007", "Gershburg et al. 2007", "Gershburg & Pagano 2008", "Gershburg et al. 2008", "Gershburg 2008"],
     full: "Gershburg, Pagano. Conserved herpesvirus protein kinases Biochimica et Biophysica Acta (BBA) - Proteins and Proteomics 2008;1784:203-212.",
     doi: "10.1016/j.bbapap.2007.08.009",
   },
@@ -5980,7 +6082,7 @@ export const CITATIONS: Citation[] = [
   },
   {
     id: "krusong-2005",
-    patterns: ["Krusong, Carpenter, Bellamy, Savva & Baldwin 2006", "Krusong et al. 2006", "Krusong 2006"],
+    patterns: ["Krusong et al. 2006", "Krusong 2006"],
     full: "Krusong, Carpenter, Bellmy, Savva, Baldwin. A comparative study of uracil DNA glycosylases from human and herpes simplex virus type 1 Worldwide Protein Data Bank 2005.",
     doi: "10.2210/pdb2c53/pdb",
   },

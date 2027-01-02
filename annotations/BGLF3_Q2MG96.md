@@ -29,7 +29,7 @@ UniProt lists no FUNCTION comment, no features, and no PDB cross-reference.
 | KSHV | — | — | — | — | no homolog |
 | HSV-1 | — | — | — | — | no homolog |
 
-Catalog `homologs` lists only `ebv: BGLF3_Q2MG96`. `homologSource` is null. Watanabe et al. 2015 compare BGLF3.5 with an MHV-68 homolog that had been reported essential. That comparison is not a catalog edge.
+Catalog `homologs` lists only `ebv: BGLF3_Q2MG96`. `homologSource` is null. Watanabe, Fuse et al. 2015 compare BGLF3.5 with an MHV-68 homolog that had been reported essential. That comparison is not a catalog edge.
 
 Current trio JSON `BGLF3_Q2MG96.json`: `fit` is null; one EBV chain; predicted high-pLDDT island 3–78. This pass does not rewrite that JSON or any PDB.
 
@@ -59,7 +59,7 @@ No experimental structure. RCSB UniProt search for Q2MG96 returned no entry.
 
 ### chain 1–153 — Full BGLF3.5 chain
 
-function: Watanabe et al. 2015 find BGLF3.5 dispensable for lytic replication in HEK293 cells when the mutation does not disrupt neighboring BGLF4. No published point mutant names a residue inside the 153-aa product in the abstract read here.
+function: Watanabe, Fuse et al. 2015 find BGLF3.5 dispensable for lytic replication in HEK293 cells when the mutation does not disrupt neighboring BGLF4. No published point mutant names a residue inside the 153-aa product in the abstract read here.
 
 homologNote: No catalog homolog.
 
@@ -71,14 +71,14 @@ homologNote: No homolog window.
 
 ## Search note
 
-PubMed search `BGLF3.5` with Epstein-Barr or EBV returned Watanabe 2015 as the only title/abstract hit. RCSB searches used UniProt Q2MG96.
+PubMed search `BGLF3.5` with Epstein-Barr or EBV returned Watanabe, Fuse 2015 as the only title/abstract hit. RCSB searches used UniProt Q2MG96.
 
 ## Gaps
 
-- The only dedicated primary paper recovered is Watanabe 2015, read as an abstract.
+- The only dedicated primary paper recovered is Watanabe, Fuse 2015, read as an abstract.
 - No experimental structure.
 - No published residue cut.
 
 ## Citations
 
-- Watanabe et al. 2015. Roles of Epstein-Barr virus BGLF3.5 gene and two upstream open reading frames in lytic viral replication in HEK293 cells. Virology 483:44–53. DOI 10.1016/j.virol.2015.04.007. PMID 25965794.
+- Watanabe, Fuse et al. 2015. Roles of Epstein-Barr virus BGLF3.5 gene and two upstream open reading frames in lytic viral replication in HEK293 cells. Virology 483:44–53. DOI 10.1016/j.virol.2015.04.007. PMID 25965794.

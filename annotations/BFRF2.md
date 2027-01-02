@@ -60,7 +60,7 @@ No experimental structure. RCSB UniProt search for P14347 returned no entry.
 
 ### body 1–570 — Chain before the UniProt disordered C-terminus
 
-function: Djavadian et al. 2016 show that BFRF2 is required for late-gene expression. Li et al. 2019 place BFRF2 in the BGLF3–BFRF2–BVLF1 trimer. No published point mutant names a residue in this window in the papers read here.
+function: Djavadian et al. 2016 show that BFRF2 is required for late-gene expression. Li, Walsh et al. 2019 place BFRF2 in the BGLF3–BFRF2–BVLF1 trimer. No published point mutant names a residue in this window in the papers read here.
 
 homologNote: No catalog homolog.
 
@@ -79,5 +79,5 @@ homologNote: No homolog window.
 
 - Aubry et al. 2014. J Virol 88:12825–12838. DOI 10.1128/JVI.02139-14. PMID 25165108.
 - Djavadian et al. 2016. PLoS Pathog 12:e1005718. DOI 10.1371/journal.ppat.1005718. PMID 27348612.
-- Li et al. 2019. A single phosphoacceptor residue in BGLF3 is essential for transcription of Epstein-Barr virus late genes. PLoS Pathog 15:e1007980. DOI 10.1371/journal.ppat.1007980. PMID 31461506.
+- Li, Walsh et al. 2019. A single phosphoacceptor residue in BGLF3 is essential for transcription of Epstein-Barr virus late genes. PLoS Pathog 15:e1007980. DOI 10.1371/journal.ppat.1007980. PMID 31461506.
 - Sato et al. 2019. J Virol 93:e01707-18. DOI 10.1128/JVI.01707-18. PMID 30700607.

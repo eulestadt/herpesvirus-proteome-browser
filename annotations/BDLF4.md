@@ -16,7 +16,7 @@ This file is EBV-priority. The trio sequence matches UniProt P0CK56. Residue 91 
 | Protein | Late gene expression regulator BDLF4 |
 | Sequence source | UniProt P0CK56; proteome UP000153037 |
 
-UniProt FUNCTION: part of vPIC, citing Aubry 2014 and Watanabe 2015. SIMILARITY: herpesviridae UL92 family. That family comment is not a catalog homolog edge. Feature: Region 1–20 Disordered.
+UniProt FUNCTION: part of vPIC, citing Aubry 2014 and Watanabe, Narita 2015. SIMILARITY: herpesviridae UL92 family. That family comment is not a catalog homolog edge. Feature: Region 1–20 Disordered.
 
 ## Homolog call
 
@@ -67,7 +67,7 @@ homologNote: No homolog window.
 
 ### body 21–225 — Remainder of the chain
 
-function: Watanabe et al. 2015 and Djavadian et al. 2016 show that BDLF4 is required for efficient late-gene expression. Sato et al. 2019 place BDLF4 in vPIC and show that CDK activity stabilizes the protein.
+function: Watanabe, Narita et al. 2015 and Djavadian et al. 2016 show that BDLF4 is required for efficient late-gene expression. Sato et al. 2019 place BDLF4 in vPIC and show that CDK activity stabilizes the protein.
 
 homologNote: No catalog homolog.
 
@@ -85,6 +85,6 @@ homologNote: No homolog window.
 ## Citations
 
 - Aubry et al. 2014. J Virol 88:12825–12838. DOI 10.1128/JVI.02139-14. PMID 25165108.
-- Watanabe et al. 2015. The Epstein-Barr virus BDLF4 gene is required for efficient expression of viral late lytic genes. J Virol 89:10120–10124. DOI 10.1128/JVI.01604-15. PMID 26202235.
+- Watanabe, Narita et al. 2015. The Epstein-Barr virus BDLF4 gene is required for efficient expression of viral late lytic genes. J Virol 89:10120–10124. DOI 10.1128/JVI.01604-15. PMID 26202235.
 - Djavadian et al. 2016. PLoS Pathog 12:e1005718. DOI 10.1371/journal.ppat.1005718. PMID 27348612.
 - Sato et al. 2019. J Virol 93:e01707-18. DOI 10.1128/JVI.01707-18. PMID 30700607.
