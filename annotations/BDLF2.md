@@ -66,6 +66,9 @@ No experimental structure. RCSB UniProt search for P03225 returned no entry.
 | tm | 185–205 | Type II signal-anchor | uniprot |
 | lumen | 206–420 | Virion-surface ectodomain | uniprot |
 | abc | 213–420 | C-terminal antibody window | literature |
+| roy365 | 365–392 | Roy 2026 28-mer 365–392 | literature |
+| roy379 | 379–406 | Roy 2026 28-mer 379–406 | literature |
+| roy393 | 393–420 | Roy 2026 28-mer 393–420 | literature |
 | gly1 | 258–264 | N-linked sites 258 and 264 | uniprot |
 | gly2 | 300–304 | N-linked sites 300 and 304 | uniprot |
 
@@ -99,6 +102,17 @@ function: Gore & Hutt-Fletcher 2009 raised αBDLF2-C to GST fused to residues 21
 
 homologNote: No homolog window.
 
+
+### Nested Roy 28-mers
+
+Roy et al. 2026 Table S2 printed three BDLF2 28-mers and no residue numbers. Catalog positions are unique sequence matches.
+
+| id | EBV | catalog sequence |
+| --- | --- | --- |
+| roy365 | 365–392 | RPSLVTNCTAPLKTSVKGPNWSGAAGGM |
+| roy379 | 379–406 | SVKGPNWSGAAGGMKRKQCRVDRLTDRS |
+| roy393 | 393–420 | KRKQCRVDRLTDRSFPAYLEEVMYVMVQ |
+
 ### gly1 258–264 — N-linked sites 258 and 264
 
 function: UniProt N-linked glycosylation at Asn258 and Asn264. Gore et al. 2009 list these among six potential N-linked sites and suggest, as an interpretation of cleavage data, that sites 258 and 264 may be inaccessible.
@@ -125,3 +139,4 @@ homologNote: No homolog window.
 - Loesing et al. 2009. Epstein-Barr virus BDLF2-BMRF2 complex affects cellular morphology. J Gen Virol 90:1440–1449. DOI 10.1099/vir.0.009571-0. PMID 19264620.
 - Djavadian et al. 2018. CAGE-seq analysis of Epstein-Barr virus lytic gene transcription. PLoS Pathog 14:e1007114. DOI 10.1371/journal.ppat.1007114. PMID 29864140.
 - Walston et al. 2023. The Epstein-Barr virus glycoprotein BDLF2 is essential for efficient viral spread in stratified epithelium. J Virol 97:e01528-22. DOI 10.1128/jvi.01528-22. PMID 36688650.
+- Roy et al. 2026. Med 7:100925. DOI 10.1016/j.medj.2025.100925. PMID 41260224.

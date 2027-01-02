@@ -52,10 +52,26 @@ None.
 | ig | 19–125 | Predicted Ig-like domain | uniprot |
 | cys | 40–115 | Predicted disulfide | uniprot |
 | stalk | 126–209 | Ectodomain after the Ig-like window | predicted |
+| joh18 | 18–35 | Johannsen 2004 signal-cleavage peptide 18–35 | literature |
+| bie100 | 100–109 | Bieling 2017 HLA peptide 100–109 | literature |
+| bie105 | 105–113 | Bieling 2017 HLA peptide 105–113 | literature |
+| gu171 | 171–189 | Gu 2009 gp78 peptide 171–189 | literature |
 | pep173 | 173–190 | Mackett 1990 antibody peptide 173–190 | literature |
 | basic | 175–188 | Basic disordered stretch | uniprot |
 | tm | 210–230 | Transmembrane helix | uniprot |
 | ctail | 231–248 | Cytoplasmic tail | uniprot |
+
+
+### Nested Johannsen, Gu, and Bieling peptides
+
+Catalog positions for these peptides are unique sequence matches. The papers printed sequences and no residue numbers, except as noted. Mackett 173–190 stays a distinct printed window. No receptor or fusion function is assigned.
+
+| id | EBV | catalog sequence |
+| --- | --- | --- |
+| joh18 | 18–35 | FFSDLVKFENVTAHAGAR |
+| bie100 | 100–109 | LIIPNVTLAH |
+| bie105 | 105–113 | VTLAHAGYY |
+| gu171 | 171–189 | TSTSHRPHRRPVSKRPTHK |
 
 ### ig 19–125 and cys 40–115
 
@@ -85,3 +101,6 @@ BILF2 encodes gp78/55, a late virion glycoprotein with a ~28 kDa backbone after 
 - Baer et al. 1984. Nature 310:207–211. DOI 10.1038/310207a0. PMID 6087149.
 - Hutt-Fletcher 2015. Future Virol. DOI 10.2217/fvl.15.80. PMID 26843889.
 - Mackett, Conway, Arrand, Haddad & Hutt-Fletcher 1990. J Virol 64:2545–2552. DOI 10.1128/jvi.64.6.2545-2552.1990. PMID 2159529.
+- Johannsen et al. 2004. Proc Natl Acad Sci U S A 101:16286–16291. DOI 10.1073/pnas.0407320101. PMID 15534216.
+- Gu, Lu, Xie, Chen, Feng, Kang, Jia & Zeng 2009. J Transl Med 7:73. DOI 10.1186/1479-5876-7-73. PMID 19698162.
+- Bieling et al. 2017. Oncotarget 9:4737–4757. DOI 10.18632/oncotarget.23531. PMID 29435138.

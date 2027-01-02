@@ -58,9 +58,11 @@ None.
 | --- | --- | --- | --- |
 | signal | 1–32 | Signal peptide | uniprot |
 | ecto | 33–69 | Virion-surface ectodomain | uniprot |
+| joh33 | 33–53 | Johannsen 2004 gN peptide S33–Y53 | literature |
 | pep44 | 44–55 | Anti-gN peptide 44–55 | literature |
 | cys55 | 55 | Cys55, predicted interchain disulfide with gM | uniprot |
 | pep55 | 55–69 | Anti-gN peptide 55–69 | literature |
+| lake44 | 44–69 | Lake 2000 combined immunogen 44–69 | literature |
 | tm | 70–90 | Transmembrane helix | uniprot |
 | ctail | 91–102 | Cytoplasmic tail | uniprot |
 
@@ -70,7 +72,7 @@ function: Lake et al. 1998: mature gN is 15 kDa and carries alpha 2,6-sialic aci
 
 ### pep44 44–55 and pep55 55–69
 
-function: Lake et al. 1998 raised anti-gN to synthetic peptides corresponding to predicted BLRF1 residues 44–55 and 55–69. Catalog P03196 44–55 is TEAQDQFYSYTC and 55–69 is CNADTFSPSLTSFAS. Lake & Hutt-Fletcher 2000 later described the combined immunogen as residues 44–69.
+function: Lake et al. 1998 raised anti-gN to synthetic peptides corresponding to predicted BLRF1 residues 44–55 and 55–69. Catalog P03196 44–55 is TEAQDQFYSYTC and 55–69 is CNADTFSPSLTSFAS. Lake & Hutt-Fletcher 2000 later described the combined immunogen as residues 44–69. Nested lake44 is now its own literature row for that combined window. Nested joh33 records Johannsen et al. 2004 S33–Y53.
 
 homologNote: No KSHV or HSV-1 peptide of this EBV sequence was used in the papers read here.
 
