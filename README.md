@@ -25,6 +25,7 @@ Paste both files into a coding agent.
 The Next.js app lazy-loads pipeline artifacts. It does not rebuild them.
 
 - `/data/catalog.json` — every catalog gene, homolog chips, `trioId`
+- `/data/function-search.json` — compact picker index of cited trio `function` and `homologNote` text
 - `/data/trios/{id}.json` — one trio (or singleton) at a time
 - `/structures/{id}/priority.pdb`, `homolog_kshv.pdb`, and `homolog_hsv.pdb` when those models exist
 
@@ -162,7 +163,7 @@ If a catalog gene has no trio JSON yet, the picker still works and the canvas re
 
 ## Use the browser
 
-- Search a gene, UniProt accession, or function. Priority **EBV | KSHV | HSV-1** sets numbering and function prose.
+- Search a gene, UniProt accession, or cited trio function and homolog-note text. The picker loads `/data/catalog.json` and `/data/function-search.json`. It does not fetch every trio JSON when it opens. Opening a gene still lazy-loads that one trio. Priority **EBV | KSHV | HSV-1** sets numbering and function prose.
 - URL state: `/?gene=BXLF1&priority=ebv`
 - **Homolog sequences** adds MSA-aligned rows under the priority strip (gaps as `·`).
 - Hover or click a residue. Click pins; it does not zoom the camera. Esc clears the pin.

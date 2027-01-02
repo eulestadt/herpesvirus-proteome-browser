@@ -7,9 +7,12 @@
   },
   "scripts": {
     "dev": "next dev -H 127.0.0.1 -p 4327",
+    "prebuild": "node scripts/build-function-search.mjs",
     "build": "next build",
+    "predev": "node scripts/build-function-search.mjs",
     "start": "next start -H 0.0.0.0 -p ${PORT:-4327}",
-    "lint": "eslint"
+    "lint": "eslint",
+    "function-search": "node scripts/build-function-search.mjs"
   },
   "dependencies": {
     "@base-ui/react": "^1.10.0",

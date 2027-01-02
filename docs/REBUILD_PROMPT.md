@@ -267,7 +267,8 @@ The header title is the most valuable 200px in the app. It must answer: **which 
 - Placeholder: `Search gene, function, UniProt…`
 - Groups (in this order): Latency · Immune modulation · Immediate-early / RTA-like · Nucleotide metabolism · Replication enzymes · Capsid / portal / terminase · Tegument · Envelope glycoproteins · Other / uncharacterized.
 - Each row shows: **priority gene name**, short function (`thymidine kinase`), UniProt, length, and two homolog chips (`ORF21`, `UL23`) or a muted `—`.
-- Typeahead matches: BXLF1, TK, P03177, “thymidine”, “centriole”.
+- Typeahead matches: BXLF1, TK, P03177, “thymidine”, “centriole”, and cited trio function / homolog-note text from `/data/function-search.json`. Queries `oriP` and `AT hook` find EBNA1.
+- Opening the picker fetches `catalog.json` (already loaded) plus that one compact search index. Do not fetch every `/data/trios/*.json` when the picker opens. Selecting a gene still lazy-loads that one trio.
 - Keyboard: type, arrows, enter.
 
 **C. Trio identity chips** (always visible next to the combobox)
@@ -432,13 +433,14 @@ On disk:
 
 ```
 public/data/catalog.json          # all genes, homolog graph, groups
+public/data/function-search.json  # compact picker index of cited function and homologNote text
 public/data/trios/{id}.json       # e.g. BXLF1.json  (id = priority gene or trio key)
 public/structures/{id}/*.pdb
 pipeline/                         # python + Colab
 annotations/{gene}.md             # literature notes + citation list
 ```
 
-Lazy load: combobox reads `catalog.json` (~tens of KB). Selecting a gene fetches `trios/{id}.json` + PDBs.
+Lazy load: combobox reads `catalog.json` (~tens of KB) and `function-search.json`. Do not fetch every trio JSON when the picker opens. Selecting a gene fetches `trios/{id}.json` + PDBs. Rebuild the search index from existing trio `function` and `homologNote` strings with `npm run function-search`; do not invent function sentences.
 
 ---
 
