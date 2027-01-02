@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useMemo, useState } from "react";
 import { Button } from "@/components/ui/button";
 import {
   Popover,
@@ -13,7 +13,7 @@ import {
   TooltipTrigger,
 } from "@/components/ui/tooltip";
 import { PROTEIN_COLORS } from "@/lib/colors";
-import { homologChip, searchGenes, trioFunctionText, VIRUS_LABEL } from "@/lib/catalog";
+import { homologChip, searchGenes, VIRUS_LABEL } from "@/lib/catalog";
 import type { Catalog, CatalogGene, VirusId } from "@/lib/types";
 
 const VIRUSES: VirusId[] = ["ebv", "kshv", "hsv"];
@@ -43,46 +43,16 @@ export function GenePicker({
   const [open, setOpen] = useState(false);
   const [query, setQuery] = useState("");
   const [active, setActive] = useState(0);
-  const [functionTextByTrio, setFunctionTextByTrio] = useState<Record<string, string>>({});
-  const [functionIndexReady, setFunctionIndexReady] = useState(false);
-
-  useEffect(() => {
-    if (!open) return;
-    let cancelled = false;
-    const trioIds = [...new Set(catalog.genes.map((row) => row.trioId))];
-    setFunctionIndexReady(false);
-    (async () => {
-      const next: Record<string, string> = {};
-      await Promise.all(
-        trioIds.map(async (trioId) => {
-          try {
-            const res = await fetch(`/data/trios/${trioId}.json`);
-            if (!res.ok) return;
-            next[trioId] = trioFunctionText(await res.json());
-          } catch {
-            // Keep catalog matches if one trio JSON cannot be read.
-          }
-        }),
-      );
-      if (!cancelled) {
-        setFunctionTextByTrio(next);
-        setFunctionIndexReady(true);
-      }
-    })();
-    return () => {
-      cancelled = true;
-    };
-  }, [catalog, open]);
 
   const rows = useMemo(() => {
-    const filtered = searchGenes(catalog, query, priority, functionTextByTrio);
+    const filtered = searchGenes(catalog, query, priority);
     return catalog.groups
       .map((group) => ({
         group,
         genes: filtered.filter((g) => g.group === group.id),
       }))
       .filter((row) => row.genes.length > 0);
-  }, [catalog, functionTextByTrio, priority, query]);
+  }, [catalog, priority, query]);
   const flat = useMemo(() => rows.flatMap((row) => row.genes), [rows]);
 
   return (
@@ -142,9 +112,7 @@ export function GenePicker({
           <div className="max-h-72 overflow-auto">
             {rows.length === 0 ? (
               <p className="px-1 py-2 text-xs text-muted-foreground">
-                {query.trim() && !functionIndexReady
-                  ? "Searching cited function text…"
-                  : "No matching gene."}
+                No matching gene.
               </p>
             ) : (
               rows.map(({ group, genes }) => (

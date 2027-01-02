@@ -63,9 +63,10 @@ export function SectionPanel({
           </Button>
         </div>
       </div>
-      {data.annotation !== "literature" ? (
+      {data.annotation ? (
         <p className="text-[10px] text-muted-foreground">
-          Annotation confidence: {data.annotation}. Not a literature pass.
+          Annotation confidence: {data.annotation}.
+          {data.annotation !== "literature" ? " Not a literature pass." : ""}
         </p>
       ) : null}
       <div className="min-h-0 flex-1 space-y-4 overflow-auto pr-1">
@@ -175,9 +176,7 @@ function SectionCard({
               <p className="mt-0.5 pl-5 font-mono text-[10px] text-muted-foreground">
                 {VIRUS_LABEL[data.priority]} {formatRange(seg.range)}
                 {nested ? " · includes nested motif" : ""}
-                {seg.confidence && seg.confidence !== "literature"
-                  ? ` · ${seg.confidence}`
-                  : ""}
+                {seg.confidence ? ` · ${seg.confidence}` : ""}
               </p>
             </button>
             <Button
