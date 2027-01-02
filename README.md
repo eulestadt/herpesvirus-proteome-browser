@@ -33,7 +33,7 @@ BXLF1 is locked: overlay coordinates are copied from the TK browser, including `
 
 `catalog.json` has 250 genes (EBV 92, KSHV 85, HSV-1 73) and 171 trios. Every trio JSON has non-empty segment function text. Trio annotation badges: 165 `literature`, 6 `uniprot`. The six uniprot-badged trios are the BWRF1 duplicate ids BWRF1_A0ACM8RH28, BWRF1_A0ACM8RH29, BWRF1_A0ACM8RH30, BWRF1_A0ACM8RH31, BWRF1_A0ACM8RH32, and BWRF1_A0ACM8RH33. Catalog gene badges: 244 `literature`, 6 `uniprot` (those same BWRF1 ids).
 
-Primary segment confidence across all trios: 872 `literature`, 208 `predicted`, 283 `uniprot` (1363 segments). `segmentsByPriority` confidence: 582 `literature`, 83 `predicted`, 145 `uniprot` (810 segments on 39 trios). A literature trio badge does not mean every section is a literature cut.
+Primary segment confidence across all trios: 880 `literature`, 208 `predicted`, 283 `uniprot` (1371 segments). `segmentsByPriority` confidence: 608 `literature`, 83 `predicted`, 145 `uniprot` (836 segments on 39 trios). A literature trio badge does not mean every section is a literature cut.
 
 Live overlay cores, Kabsch n, and RMSD below are copied from [`docs/PIPELINE_RUN.md`](docs/PIPELINE_RUN.md) after confirming that table matches current trio JSON `fit`. Envelope windows that store one contiguous `fit.core` pair are marked. BDLF1 Kabsch set is 1–191 and 282–299. BMRF1 HSV n is 0 because the UL42 literature-core overlay failed; the displayed HSV chain is the unfitted ribbon. Locked BXLF1 remains KSHV 263 Cα / 0.93 Å and HSV 170 Cα / 1.44 Å.
 
