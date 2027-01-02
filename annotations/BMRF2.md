@@ -30,7 +30,7 @@ UniProt FUNCTION: facilitates attachment to oral epithelial cells by binding hos
 
 Catalog `homologs` lists only `ebv: BMRF2`. `homologSource` is null. Gill et al. 2008 treat MHV-68 ORF58 as the positional counterpart of BMRF2. That is an analog note, not a catalog edge.
 
-Current trio JSON `BMRF2.json`: `fit` is null; one EBV chain. This pass does not rewrite that JSON or any PDB.
+Current trio JSON `BMRF2.json`: `fit` is null; one EBV chain. Nested Xiao / Gore immunogen and immunization windows are literature rows on that JSON. Overlay PDBs were not rewritten.
 
 ## Published domain / core cut
 
@@ -63,6 +63,11 @@ No experimental structure. RCSB UniProt search for P03192 returned no entry. Int
 | ecto | 170–213 | Extracellular window used as antigen, including RGD | literature |
 | rgd | 199–201 | RGD integrin motif | literature |
 | yllv | 349–352 | YLLV basolateral sorting signal | literature |
+| xiao2 | 2–73 | Xiao, Sunshine 2009 N-terminus immunization 2–73 | literature |
+| xiao171 | 171–218 | Xiao 2008 / Xiao, Sunshine 2009 immunogen 171–218 | literature |
+| gore173 | 173–217 | Gore 2009 immunogen 173–217 | literature |
+| xiao178 | 178–218 | Xiao, Sunshine 2009 immunogen 178–218 | literature |
+| xiao315 | 315–354 | Xiao, Sunshine 2009 C-terminus immunization 315–354 | literature |
 | tm | 12–356 | UniProt multi-span transmembrane topology | uniprot |
 
 The UniProt topology lists transmembrane helices at 12–32, 47–67, 71–91, 99–121, 134–154, 159–179, 218–238, 241–261, 268–288, 299–319, and 336–356. Those bounds stay `uniprot` until a paper remeasures them.
@@ -85,6 +90,19 @@ function: Xiao, Berline et al. 2009: mutation of YLLV blocked TGN accumulation a
 
 homologNote: No homolog window.
 
+
+### Nested Xiao / Gore windows
+
+These windows are immunogen or immunization prints, not crystal topology.
+
+| id | EBV | catalog sequence |
+| --- | --- | --- |
+| xiao2 | 2–73 | FSCKQHLSLGACVFCLGLLASTPFIWCFVFANLLSLEIFSPWQTHVYRLGFPTACLMAVLWTLVPAKHAVRA |
+| xiao171 | 171–218 | LGSGSLAGARRNQIYTSGLERRRSIFCARGDHSVASLKETLHKCPWDL |
+| gore173 | 173–217 | SGSLAGARRNQIYTSGLERRRSIFCARGDHSVASLKETLHKCPWD |
+| xiao178 | 178–218 | GARRNQIYTSGLERRRSIFCARGDHSVASLKETLHKCPWDL |
+| xiao315 | 315–354 | LSAAMRYKLKKFVNGPLVHLRVVYMCCFVFTFCEYLLVTF |
+
 ### tm 12–356 — UniProt multi-span transmembrane topology
 
 function: UniProt annotates a multi-span virion and plasma-membrane topology. Xiao et al. 2007 place the C-terminal tail in the cytoplasm. The helix bounds themselves remain UniProt.
@@ -94,6 +112,7 @@ homologNote: No homolog window.
 ## Gaps
 
 - Transmembrane bounds are UniProt, not a crystal topology.
+- Nested Xiao / Gore windows are immunogen or immunization prints, not crystal topology.
 - No experimental structure.
 
 ## Citations

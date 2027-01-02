@@ -80,6 +80,8 @@ None. No experimental gM structure and no seated glycan.
 | ctail | 321–405 | Predicted cytoplasmic tail | uniprot |
 | tail327 | 327–405 | Predicted cytoplasmic tail cloned as residues 327–405 | literature |
 | ab346 | 346–364 | Anti-gM peptide window | literature |
+| vir337 | 337–398 | McCutcheon 2026 VirScan tile 337–398 | literature |
+| gm353 | 353–382 | McCutcheon 2026 gM 30-mer, catalog 353–382 | literature |
 | disorder | 346–405 | Disordered C-terminus | uniprot |
 
 ### ecto1 39–76 and cys44
@@ -106,6 +108,11 @@ homologNote: HSV-1 UL10 C-terminal trafficking motifs are HSV-1 results and are 
 
 homologNote: HSV-1 Striebinger et al. 2015 found the UL10 C-terminal trafficking motifs 423–473 dispensable for TGN targeting and viral growth. DOI 10.1099/jgv.0.000262. PMID 26265177. That is an HSV-1 result.
 
+
+### Nested McCutcheon windows
+
+McCutcheon et al. 2026 Table 1 printed EBV ENV gM peptide `RPSRTPSPGRNRRRSSTSSSSSRSTRRQRP` and no residue numbers. Catalog P03215 unique match is 353–382. Those catalog positions are a unique sequence match. Figure 2A printed B95-8 gM amino acids 337-398. HSV-1 UL10 numbers were not copied onto BBRF3.
+
 ### tm and loop sections
 
 function: UniProt HAMAP topology only. No published EBV mutant or structure was found for these windows. HSV-1 gM is described as an eight-TM type III protein (Baines et al. 2007, DOI 10.1128/jvi.01756-06); that topology paper is HSV-1, not EBV.
@@ -129,6 +136,7 @@ UniProt P03215 FUNCTION: assembly and egress; incorporation of gH–gL; directs 
 
 - Baines, Wills, Jacob, Pennington & Roizman 2007. J Virol. DOI 10.1128/jvi.01756-06. PMID 17079321.
 - Johannsen et al. 2004. Proc Natl Acad Sci U S A 101:16286–16291. DOI 10.1073/pnas.0407320101. PMID 15534216.
+- McCutcheon et al. 2026. Neurol Neuroimmunol Neuroinflamm 13:e200551. DOI 10.1212/NXI.0000000000200551. PMID 41824923.
 - Lake, Molesworth & Hutt-Fletcher 1998. J Virol 72:5559–5564. DOI 10.1128/jvi.72.7.5559-5564.1998. PMID 9621013.
 - Lake & Hutt-Fletcher 2000. J Virol 74:11162–11172. DOI 10.1128/jvi.74.23.11162-11172.2000. PMID 11070013.
 - Striebinger et al. 2015. J Gen Virol. DOI 10.1099/jgv.0.000262. PMID 26265177.
