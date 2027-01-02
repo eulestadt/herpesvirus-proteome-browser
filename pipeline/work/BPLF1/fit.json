@@ -8,15 +8,13 @@
   "coreSource": "literature",
   "homologs": {
     "kshv": {
-      "n": 0,
-      "rmsd": null,
-      "error": "0 paired C\u03b1 within 3.5 \u00c5; failed transform discarded"
+      "n": 203,
+      "rmsd": 1.03
     },
     "hsv": {
-      "n": 0,
-      "rmsd": null,
-      "error": "MSA-paired iterative fit on literature core 41-258 gave 138 C\u03b1 / 39.13 \u00c5 with 0 pairs under 3.5 \u00c5; failed transform discarded; unfitted ribbon written"
+      "n": 105,
+      "rmsd": 1.35
     }
   },
-  "note": "Literature core is the UniProt peptidase C76 domain, EBV BPLF1 41\u2013258, with Whitehurst et al. 2009 N-terminal DUB activity; this is not a crystal cut. The existing pipeline fit on that window left 0 MSA-paired C\u03b1 within the 3.5 \u00c5 cutoff (KSHV n=150, RMSD 35.46 \u00c5 before the failed transform was discarded). Median pLDDT on BPLF1 41\u2013258 is 56.9. Models are shown without a successful core overlay. HSV-1 UL36 strain-17 ColabFold 1.6.3 model P10220 is present (3164 aa, mean C\u03b1 pLDDT 43.23, rank-001 log pLDDT 43.2, pTM 0.408). The model was kept despite modest confidence. The MSA-paired iterative 3.5 \u00c5 C\u03b1 Kabsch on literature core 41\u2013258 paired 138 C\u03b1 and still failed a usable overlay (138 C\u03b1 / 39.13 \u00c5, with 0 pairs under 3.5 \u00c5). The literature core was not replaced. HSV UL36 residue numbers were not copied onto EBV BPLF1. The failed transform was discarded. The displayed HSV chain is the unfitted ColabFold ribbon, not a core overlay. KSHV ORF64 remains in its AlphaFold frame. UL36 crystal ligands were not seated."
+  "note": "Literature core is the UniProt peptidase C76 domain, EBV BPLF1 41\u2013258, with Whitehurst et al. 2009 N-terminal DUB activity; this is not a crystal cut. Displayed EBV chain is AlphaFold DB AF-0000000211971385, UniProt P03186 1\u20133149, mean C\u03b1 pLDDT 31.99. Displayed KSHV ORF64 chain is AlphaFold DB AF-0000000211984665, UniProt Q2HR64 1\u20132635, mean C\u03b1 pLDDT 61.52. The existing pipeline MSA plus iterative 3.5 \u00c5 C\u03b1 Kabsch on that window produced KSHV 203 C\u03b1 / 1.03 \u00c5 and HSV 105 C\u03b1 / 1.35 \u00c5. Median pLDDT on BPLF1 41\u2013258 is 85.7. HSV-1 UL36 strain-17 ColabFold 1.6.3 model P10220 is present (3164 aa, mean C\u03b1 pLDDT 43.23). HSV UL36 residue numbers were not copied onto EBV BPLF1. CATC is not a homolog-wide catalytic core. Homolog AlphaFold / ColabFold models are superimposed on EBV BPLF1 core 41\u2013258 (C\u03b1 of MSA-paired residues, iterative 3.5 \u00c5 cutoff). Residues outside that window ride along."
 }
