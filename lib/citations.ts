@@ -8,6 +8,24 @@ export type Citation = {
 
 export const CITATIONS: Citation[] = [
     {
+    id: "kato-tsuda-2014",
+    patterns: ["Kato, Tsuda, Liu, Kozuka-Hata, Oyama & Kawaguchi 2014", "Kato, Tsuda, Liu, Kozuka-Hata, Oyama and Kawaguchi 2014", "Kato et al. 2014", "Kato 2014"],
+    full: "Kato A, Tsuda S, Liu Z, Kozuka-Hata H, Oyama M, Kawaguchi Y. Herpes simplex virus 1 protein kinase Us3 phosphorylates viral dUTPase and regulates its catalytic activity in infected cells. J Virol. 2014;88:655–666.",
+    doi: "10.1128/jvi.02710-13",
+  },
+    {
+    id: "kitabatake-2026",
+    patterns: ["Kitabatake, Ishioka, Suzuki, Miyazaki & Suzutani 2026", "Kitabatake, Ishioka, Suzuki, Miyazaki and Suzutani 2026", "Kitabatake, Ishioka, Suzuki, Miyazaki & Suzutani 2025", "Kitabatake, Ishioka, Suzuki, Miyazaki and Suzutani 2025", "Kitabatake et al. 2026", "Kitabatake et al. 2025", "Kitabatake 2026", "Kitabatake 2025"],
+    full: "Kitabatake T, Ishioka K, Suzuki T, Miyazaki N, Suzutani T. Attenuated neurovirulence of dUTPase-deficient herpes simplex virus type 1 in suckling mice but not in newborn mice. Fukushima J Med Sci. 2026;72:131–140.",
+    doi: "10.5387/fms.24-00050",
+  },
+    {
+    id: "kuny-bowen-2020",
+    patterns: ["Kuny, Bowen, Renner, Johnston & Szpara 2020", "Kuny, Bowen, Renner, Johnston and Szpara 2020", "Kuny et al. 2020", "Kuny 2020"],
+    full: "Kuny CV, Bowen CD, Renner DW, Johnston CM, Szpara ML. In vitro evolution of herpes simplex virus 1 (HSV-1) reveals selection for syncytia and other minor variants in cell culture. Virus Evol. 2020;6:veaa013.",
+    doi: "10.1093/ve/veaa013",
+  },
+    {
     id: "gupte-olson-ruyechan-1991",
     patterns: ["Gupte, Olson & Ruyechan 1991", "Gupte, Olson and Ruyechan 1991", "Gupte et al. 1991", "Gupte 1991"],
     full: "Gupte SS, Olson JW, Ruyechan WT. The major herpes simplex virus type-1 DNA-binding protein is a zinc metalloprotein. J Biol Chem. 1991;266:11413–11416.",
