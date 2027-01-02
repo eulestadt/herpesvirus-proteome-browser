@@ -57,16 +57,23 @@ No experimental structure. RCSB UniProt search for P0C727 returned no entry.
 | --- | --- | --- | --- |
 | repeats | 1–862 | UniProt disordered repeat-rich body | uniprot |
 | ctail | 863–924 | C-terminus after the disordered window | predicted |
+| pr2255 | 22–55 | Antipeptide PR 22–55 | literature |
 
 ### repeats 1–862 — UniProt disordered repeat-rich body
 
-function: Xue et al. 2003 describe LF3 as mostly 102-bp repeats with frameshift-prone pyrimidine runs. UniProt marks 1–862 disordered. Gao et al. 1997 found the related D-HIT RNA mainly untranslated in Daudi. No published point mutant names a residue on P0C727 in the papers read here.
+function: Xue et al. 2003 describe LF3 as mostly 102-bp repeats with frameshift-prone pyrimidine runs. UniProt marks 1–862 disordered. Gao et al. 1997 found the related D-HIT RNA mainly untranslated in Daudi. Nested Xue et al. 2003 peptide PR 22–55 is an antibody-epitope print, not a functional domain mutant.
 
 homologNote: No homolog window.
 
 ### ctail 863–924 — C-terminus after the disordered window
 
 function: No published function. Confidence `predicted`.
+
+homologNote: No homolog window.
+
+### pr2255 22–55 — Antipeptide PR 22–55
+
+function: Xue et al. 2003 printed peptide PR H2N-PRRSGAADPADPVGHPAAPRAPGPEPRTRLQPAT-COOH and raised an antiserum that detected LF3 immunoreactive polypeptides. Catalog P0C727 22–55 is PRRSGAADPADPVGHPAAPRAPGPEPRTRLQPAT. Catalog P0C727 is the Raji-restored LF3 translation. This window is an antibody-epitope print, not a functional domain mutant. Printed peptides PP and PA are absent from catalog P0C727 and were not remapped.
 
 homologNote: No homolog window.
 

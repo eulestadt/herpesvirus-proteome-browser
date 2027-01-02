@@ -54,6 +54,12 @@ UniProt TM bounds are used as `uniprot` cuts. Loops between TM helices are `pred
 | tm10 | 300–320 | TM helix 10 | uniprot |
 | tm11 | 333–353 | TM helix 11 | uniprot |
 | c | 354–357 | C-terminal residues | predicted |
+| nab65 | 65–74 | Nabiee virion peptide 65–74 | literature |
+| nab101 | 101–120 | Nabiee virion peptide 101–120 | literature |
+| nab116 | 116–130 | Nabiee virion peptide 116–130 | literature |
+| nab172 | 172–178 | Nabiee virion peptide 172–178 | literature |
+| nab215 | 215–222 | Nabiee virion peptide 215–222 | literature |
+| nab350 | 350–357 | Nabiee virion peptide 350–357 | literature |
 
 Short connectors between TM helices are omitted from this table and remain part of the membrane span.
 
@@ -64,6 +70,19 @@ function for tm helices: UniProt predicted helical transmembrane segments. No pu
 function for loop 178–218: longest UniProt inter-TM stretch. No published KSHV extracellular-loop binding assay was read here. EBV BMRF2 RGD biology is analog only and is not transferred.
 
 homologNote: No homolog window.
+
+### Nested Nabiee et al. 2020 peptides
+
+Nabiee et al. 2020 used iSLK / BAC16 virions. Each printed sequence matches catalog F5HAD1. These windows are virion-detection prints, not functional domain mutants. DOI 10.3390/v12121382.
+
+- nab65 65–74 `CPAAQKQLDR`
+- nab101 101–120 `VPFIPGLCVLNCLLLLPYPL`
+- nab116 116–130 `LPYPLATATAVYQAP`
+- nab172 172–178 `GGLLAFR`
+- nab215 215–222 `CRREVVVF`
+- nab350 350–357 `SVINKVVG`
+
+Mismatched printed ranges 30–42, 32–38, and 54–66 were not landed. Table S3 ORF72 peptides `IESGLYDR` and `TEAVLATDV` are not ORF58 sequences.
 
 ## Whole-protein KSHV function
 

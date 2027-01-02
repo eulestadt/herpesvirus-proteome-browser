@@ -38,13 +38,43 @@ No experimental ORF27 complex was found.
 
 | id | KSHV | title | confidence |
 | --- | --- | --- | --- |
-| chain | 1–290 | Full chain; no published KSHV residue cut | predicted |
+| chain | 1–290 | Full chain; nested virion peptides | predicted |
+| nab1 | 1–26 | Nabiee virion peptide 1–26 | literature |
+| nab35 | 35–60 | Nabiee virion peptide 35–60 | literature |
+| nab44 | 44–60 | Nabiee virion peptide 44–60 | literature |
+| nab104 | 104–110 | Nabiee virion peptide 104–110 | literature |
+| nab169 | 169–189 | Nabiee virion peptide 169–189 | literature |
+| nab179 | 179–191 | Nabiee virion peptide 179–191 | literature |
+| zhu48 | 48–60 | Zhu virion peptide 48–60 | literature |
+| zhu65 | 65–76 | Zhu virion peptide 65–76 | literature |
+| zhu238 | 238–247 | Zhu virion peptide 238–247 | literature |
 
-### chain 1–290 — Full chain; no published KSHV residue cut
+### chain 1–290 — Full chain; nested virion peptides
 
-function: Zhu et al. 2005 and Nabiee et al. 2020 detect ORF27 in KSHV virions. No KSHV ORF27-null or point-mutant paper was read in this pass.
+function: Zhu et al. 2005 and Nabiee et al. 2020 detect ORF27 in KSHV virions and print catalog-matching peptides nested below. Those windows are virion-detection prints, not functional domain mutants. No KSHV ORF27-null or point-mutant paper was read in this pass.
 
 homologNote: No homolog window. Confidence `predicted`.
+
+### Nested virion peptides
+
+Each printed sequence matches catalog F5HDY6. These windows are virion-detection prints, not functional domain mutants.
+
+Nabiee et al. 2020, iSLK / BAC16, DOI 10.3390/v12121382:
+
+- nab1 1–26 `MASSDILSVARTDDGSVCEVSLRGGR`
+- nab35 35–60 `DTEPWVVETDAIKDAFLSDGIVDMAR`
+- nab44 44–60 `DAIKDAFLSDGIVDMAR`
+- nab104 104–110 `TPSSIEF`
+- nab169 169–189 `SMALRRAFAVMVNTSCAGVTL`
+- nab179 179–191 `MVNTSCAGVTLCR`
+
+Zhu et al. 2005, BCBL-1, DOI 10.1128/jvi.79.2.800-811.2005:
+
+- zhu48 48–60 `DAFLSDGIVDMAR`
+- zhu65 65–76 `GALPSNSHNGLR`
+- zhu238 238–247 `DYGLFISQPR`
+
+Zhu et al. 2005 peptide 29–47 `TTVYLPDTEPWVVETDATK` does not match catalog 29–47 `TTVYLPDTEPWVVETDAIK` and was not landed.
 
 ## Whole-protein KSHV function
 

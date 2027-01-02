@@ -39,13 +39,46 @@ No experimental ORF75 complex was found on RCSB for Q9QR70.
 
 | id | KSHV | title | confidence |
 | --- | --- | --- | --- |
-| chain | 1–1296 | Full chain; no published KSHV residue cut | predicted |
+| chain | 1–1296 | Full chain; nested virion peptides | predicted |
+| zhu139 | 139–153 | Zhu virion peptide 139–153 | literature |
+| zhu154 | 154–178 | Zhu virion peptide 154–178 | literature |
+| zhu216 | 216–222 | Zhu virion peptide 216–222 | literature |
+| zhu325 | 325–345 | Zhu virion peptide 325–345 | literature |
+| zhu353 | 353–364 | Zhu virion peptide 353–364 | literature |
+| zhu365 | 365–379 | Zhu virion peptide 365–379 | literature |
+| zhu401 | 401–409 | Zhu virion peptide 401–409 | literature |
+| zhu419 | 419–426 | Zhu virion peptide 419–426 | literature |
+| zhu427 | 427–435 | Zhu virion peptide 427–435 | literature |
+| zhu499 | 499–509 | Zhu virion peptide 499–509 | literature |
+| zhu630 | 630–647 | Zhu virion peptide 630–647 | literature |
+| zhu648 | 648–654 | Zhu virion peptide 648–654 | literature |
+| zhu655 | 655–667 | Zhu virion peptide 655–667 | literature |
+| zhu1127 | 1127–1141 | Zhu virion peptide 1127–1141 | literature |
+| zhu1153 | 1153–1168 | Zhu virion peptide 1153–1168 | literature |
+| zhu1177 | 1177–1192 | Zhu virion peptide 1177–1192 | literature |
+| zhu1193 | 1193–1203 | Zhu virion peptide 1193–1203 | literature |
+| zhu1229 | 1229–1245 | Zhu virion peptide 1229–1245 | literature |
+| nab63 | 63–84 | Nabiee virion peptide 63–84 | literature |
+| nab442 | 442–495 | Nabiee virion peptide 442–495 | literature |
+| nab552 | 552–575 | Nabiee virion peptide 552–575 | literature |
+| nab792 | 792–799 | Nabiee virion peptide 792–799 | literature |
+| nab1206 | 1206–1224 | Nabiee virion peptide 1206–1224 | literature |
 
-### chain 1–1296 — Full chain; no published KSHV residue cut
+### chain 1–1296 — Full chain; nested virion peptides
 
-function: Full et al. 2014 use a stop codon at the start of ORF75 and tagged full-length viruses. No ORF75 domain deletion or point mutant was read here. Live `fit.core` is 792–1128. Models are not overlaid.
+function: Full et al. 2014 use a stop codon at the start of ORF75 and tagged full-length viruses. Zhu et al. 2005 and Nabiee et al. 2020 print catalog-matching virion peptides nested below. Those windows are virion-detection prints, not functional domain mutants. Live `fit.core` is 792–1128. Models are not overlaid.
 
 homologNote: No homolog window. BNRF1 is not superimposed. Confidence `predicted`.
+
+### Nested virion peptides
+
+Each landed sequence matches catalog Q9QR70. These windows are virion-detection prints, not functional domain mutants.
+
+Zhu et al. 2005, BCBL-1, DOI 10.1128/jvi.79.2.800-811.2005, matching peptides: 139–153, 154–178, 216–222, 325–345, 353–364, 365–379, 401–409, 419–426, 427–435, 499–509, 630–647, 648–654, 655–667, 1127–1141, 1153–1168, 1177–1192, 1193–1203, 1229–1245. Nabiee et al. 2020 also printed matching 139–153 and 1229–1245.
+
+Nabiee et al. 2020, iSLK / BAC16, DOI 10.3390/v12121382, additional matching peptides: 63–84 `DVEIQTVLAVLSPLLGYPHVIR`; 442–495; 552–575 `VSGHPEDVDWGLFATGSTIHQLLR`; 792–799 `YRVTPDVK`; 1206–1224 `GEITLTYHGNAADETLPAR`.
+
+Refused: Zhu 301–321 `GVQQAEMLGGAGVPTLGGFLK` versus catalog `GVQQAEMLQGAGVPTLGGFLK`. Zhu 1206–1224 `GEITLYHGNAADETLPAR` versus catalog `GEITLTYHGNAADETLPAR`. Nabiee Table S1 line `630-647` reprints the 552–575 sequence; catalog 630–647 is `VPDTVEAITPSMANLLHK`.
 
 ## Whole-protein KSHV function
 
@@ -65,3 +98,5 @@ ORF75 is a KSHV tegument protein required for lytic replication and immediate-ea
 - He et al. 2015. Viral pseudo-enzymes activate RIG-I via deamidation to evade cytokine production. Mol Cell 58:134–146. DOI 10.1016/j.molcel.2015.01.036. PMID 25752576.
 - Nair et al. 2025. The elevated expression of ORF75, a KSHV lytic gene, in Kaposi sarcoma lesions is driven by a GC-rich DNA cis element in its promoter region. PLoS Pathog 21:e1012984. DOI 10.1371/journal.ppat.1012984.
 - Tsai, Messick & Lieberman 2015. Disruption of host antiviral resistances by gammaherpesvirus tegument proteins with homology to the FGARAT purine biosynthesis enzyme. Curr Opin Virol 14:30–40. DOI 10.1016/j.coviro.2015.07.008. PMID 26256000. Review; analog comparison only.
+- Zhu et al. 2005. Virion proteins of Kaposi's sarcoma-associated herpesvirus. J Virol 79:800–811. DOI 10.1128/jvi.79.2.800-811.2005.
+- Nabiee et al. 2020. An update of the virion proteome of Kaposi sarcoma-associated herpesvirus. Viruses 12:1382. DOI 10.3390/v12121382.
