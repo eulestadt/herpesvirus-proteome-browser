@@ -18,7 +18,7 @@ Numbering: F5HDY6 / GK18.
 
 Analog notes, not homolog edges: EBV BDLF2 and MHV-68 ORF27 / gp48. May et al. 2005 and Gill et al. 2008 measure MHV-68 gp48, not KSHV ORF27. Catalog does not list those edges.
 
-Current trio JSON `ORF27.json`: `fit` is null; one unannotated stretch. This pass does not rewrite that JSON or any PDB.
+Current trio JSON `ORF27.json`: `fit` is null; parent `chain` 1–290 remains `predicted`; nine nested Zhu et al. 2005 and Nabiee et al. 2020 literature peptide rows are already on the live table. Overlay PDBs were not edited.
 
 ## Published domain / core cut
 
@@ -85,7 +85,7 @@ KSHV ORF27 is a 290-aa virion protein classified as a glycoprotein by virion pro
 - Thin KSHV functional literature.
 - No UniProt transmembrane annotation on F5HDY6.
 - No experimental structure.
-- This file does not rewrite `public/data/trios/ORF27.json`.
+- Live `ORF27.json` already carries the nested virion peptide rows listed above. `fit` is null.
 
 ## Citations
 

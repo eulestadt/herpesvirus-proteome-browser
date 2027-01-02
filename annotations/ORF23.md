@@ -18,7 +18,7 @@ Numbering: F5HIM6 / GK18.
 
 Analog notes, not homolog edges: EBV BTRF1 and MHV-68 ORF23. Nishimura et al. 2017 note that MHV-68 ORF23 is dispensable for virus production. Catalog does not list those edges.
 
-Current trio JSON `ORF23.json`: pipeline `fit.core` `[58, 149]` with note “No shared globular core — models are not overlaid.” This pass does not rewrite that JSON or any PDB.
+Current trio JSON `ORF23.json`: pipeline `fit.core` `[58, 149]` with note “No shared globular core — models are not overlaid.” Live table has parent `chain` 1–404 `predicted` and nine nested Nabiee et al. 2020 literature peptide rows. Overlay PDBs were not edited.
 
 ## Published domain / core cut
 
@@ -79,7 +79,7 @@ ORF23 is a KSHV protein that binds ORF34 and PP1A (Davis et al. 2015; Nishimura 
 - No residue map of the ORF34 or PP1A interfaces.
 - No experimental structure.
 - Pipeline `fit.core` is `[58, 149]`. Models are not overlaid.
-- This file does not rewrite `public/data/trios/ORF23.json`.
+- Pipeline `fit.core` is `[58, 149]`. Models are not overlaid. Live `ORF23.json` already carries the nested Nabiee peptide rows listed above.
 
 ## Citations
 
