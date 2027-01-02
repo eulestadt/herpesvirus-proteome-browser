@@ -33,7 +33,7 @@ Catalog `hasCore` is true on the BBRF2 trio. Current EBV-priority fit superimpos
 
 No ORF42 crystal. RCSB search for F5HAI6 returned no hit.
 
-Butnaru & Gaglia 2019: ORF42 is a late cytoplasmic protein incorporated into virions; dispensable for reactivation and DNA replication; required for efficient particle production; also required for efficient expression of at least some viral proteins, unlike the homolog phenotype they cite. No ORF42 residue map was reported.
+Butnaru & Gaglia 2019: ORF42 is a late cytoplasmic protein incorporated into virions; dispensable for reactivation and DNA replication; required for efficient particle production; also required for efficient expression of at least some viral proteins, unlike the homolog phenotype they cite. Nested literature row s25stop records the BAC16 serine-to-stop mutation at ORF42 Ser25. Catalog F5HAI6 residue 25 is Ser.
 
 Zhou et al. 2024: ORF55 recruits ORF42 to the Golgi and raises ORF42 protein level. That paper’s residue map is on ORF55 C10/C11, not on ORF42.
 
@@ -51,12 +51,13 @@ BAC16 / JSC-1 ORF42 ACY00440.1 is 278 aa. Residue 136 is Arg on both ACY00440.1 
 | --- | --- | --- | --- |
 | chain | 1–278 | Full chain; no published ORF42 domain cut | predicted |
 | r136 | 136 | Arg136, Miyako R136Q substitution | literature |
+| s25stop | 25 | Butnaru 2019 stop at Ser25 | literature |
 
 This table is written to `segmentsByPriority.kshv` on `BBRF2.json`. The EBV primary table is unchanged.
 
 ## Function and homologNote drafts
 
-Function: Butnaru & Gaglia 2019 knockout phenotype as above. Kuriyama et al. 2024 R136Q phenotype as above. No published ORF42 domain deletion series was used as a section cut.
+Function: Butnaru & Gaglia 2019 knockout phenotype as above, plus nested literature stop at Ser25. Kuriyama et al. 2024 R136Q phenotype as above. Covering chain 1–278 stays predicted. Live `BBRF2.json` `segmentsByPriority.kshv` carries r136 and s25stop.
 
 HomologNote: He et al. 2020 BBRF2 Arg100 / Met205 / Phe209 contacts are EBV structure residues. Butt et al. 2020 UL7 CUSTARD fold is HSV-1. Do not paste those residues onto ORF42.
 
@@ -66,7 +67,7 @@ None. No PDB.
 
 ## Honest gaps
 
-- Thin residue-level literature. No ORF42 crystal, no published ORF42 domain deletion series.
+- No ORF42 crystal and no published ORF42 domain deletion series. Nested literature row s25stop records the Butnaru BAC16 Ser25 stop.
 - UniProt FUNCTION is family-level.
 - Pipeline HSV fit n = 114, RMSD 1.78 Å.
 - Kuriyama et al. 2024 journal full text is paywalled; R136Q is taken from the published abstract, Awazawa et al. 2017 GK18 numbering, and the first-author dissertation BAC16 codon record.
