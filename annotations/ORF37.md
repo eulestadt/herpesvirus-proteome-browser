@@ -69,7 +69,7 @@ No GK18 ORF37 ligand. 3POV DNA is a type M SOX complex, not a Q2HR95 crystal.
 
 function sites: UniProt Q2HR95 mutagenesis. EBV D203/E225/K227 are BGLF5 numbers (Liu 2003; Buisson 2009). MSA pairs EBV D203 with KSHV D221.
 
-homologNote: Do not copy BGLF5 P158 onto ORF37 without a KSHV mutant. MSA pairs EBV P158 with KSHV P176.
+homologNote: Do not copy EBV BGLF5 P158 onto ORF37. MSA pairs EBV P158 with KSHV P176. P176S is a KSHV shutoff mutant already on this table (Hartenian et al. 2023; Covarrubias et al. 2011). Nested literature rows use KSHV numbering.
 
 function aim2: UniProt Q2HR95 mutagenesis 443–444. That AIM2 result is KSHV, not EBV BGLF5.
 
