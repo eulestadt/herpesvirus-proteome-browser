@@ -41,7 +41,7 @@ Later crystals:
 
 - Krusong et al. 2006: inactive D88N/H210N in their fragment numbering; PubMed abstract says the structure of HSV-1 D88N/H210N UNG in complex with uracil. RCSB 2C53 starts at UniProt 91 and the deposited sequence has Asn at the positions that are Asp178 and His300 in P10186. Fragment D88 is UniProt 178; fragment H210 is UniProt 300.
 - Cole et al. 2013: complex with Bacillus phage PZA protein p56, PDB 4L5N, UniProt 96–334.
-- Wang et al. 2016: SAUGI complex, PDB 5AYS, UniProt 91–334.
+- Wang, Ho et al. 2016: SAUGI complex, PDB 5AYS, UniProt 91–334.
 
 Kato et al. 2025, strain F: S302 phosphorylation is required for activity; Q177L/D178N loses UNG activity. Strain 17 P10186 has Gln177, Asp178, His300, and Ser302.
 
@@ -62,7 +62,7 @@ Verified on RCSB. Do not seat sulfate, glycerol, or acetate. PDB 1UDH and 1UDI a
 | 2C53 | X-ray 1.80 Å | 2′-deoxyuridine (CCD DUR) | D178N/H300N on strain 17 numbering. Glycerol also present. Krusong et al. 2006. PDB DOI 10.2210/pdb2C53/pdb. |
 | 2C56 | X-ray 2.10 Å | none | Same mutant series, no ligand in the RCSB nonpolymer list. Krusong et al. 2006. PDB DOI 10.2210/pdb2C56/pdb. |
 | 4L5N | X-ray 2.16 Å | phage PZA p56 | Acetate present. Cole et al. 2013. PDB DOI 10.2210/pdb4L5N/pdb. |
-| 5AYS | X-ray 2.09 Å | SAUGI | Wang et al. 2016. PDB DOI 10.2210/pdb5AYS/pdb. |
+| 5AYS | X-ray 2.09 Å | SAUGI | Wang, Ho et al. 2016. PDB DOI 10.2210/pdb5AYS/pdb. |
 
 RCSB UniProt search for P10186 returned those eight entries. No HSV-1 UL2–dsDNA duplex crystal was in that hit list. 1LAU is a trinucleotide, not a duplex.
 
@@ -133,8 +133,8 @@ Mullaney et al. 1989: UL2 insertion mutant in1601 grows like wild type in tissue
 7. Savva & Pearl 1995. Nat Struct Biol 2:752–757. DOI 10.1038/nsb0995-752. PubMed 7552746. PDB 1UDI.
 8. Krusong, Carpenter, Bellamy, Savva & Baldwin 2006. J Biol Chem 281:4983–4992. DOI 10.1074/jbc.M509137200. PubMed 16306042. PDB 2C53, 2C56.
 9. Bogani et al. 2010. J Biol Chem 285:27664–27672. DOI 10.1074/jbc.M110.131235. PubMed 20601642.
-10. Cole et al. 2013. Nucleic Acids Res 41:8760–8775. DOI 10.1093/nar/gkt633. PubMed 23892286. PDB 4L5N.
-11. Wang et al. 2016. Nucleic Acids Res 44:4440–4449. DOI 10.1093/nar/gkw185. PubMed 26980279. PDB 5AYS.
+10. Cole, Ofer et al. 2013. Nucleic Acids Res 41:8760–8775. DOI 10.1093/nar/gkt633. PubMed 23892286. PDB 4L5N.
+11. Wang, Ho et al. 2016. Nucleic Acids Res 44:4440–4449. DOI 10.1093/nar/gkw185. PubMed 26980279. PDB 5AYS.
 12. Cai et al. 2020. Front Immunol 11:549. DOI 10.3389/fimmu.2020.00549. PubMed 32477319.
 13. Kato et al. 2025. Nat Microbiol. DOI 10.1038/s41564-025-02026-3. PubMed 40461648. Strain F.
 14. Li et al. 2026. Int J Med Microbiol 323:151720. DOI 10.1016/j.ijmm.2026.151720. PubMed 42285021.

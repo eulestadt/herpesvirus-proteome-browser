@@ -50,7 +50,7 @@ Published cuts, converted to UniProt Q69091 where the paper used mature numberin
 - Zhang et al. 2011: strain 17 gD–nectin-1 complex 3U82.
 - Long et al. 1992: disulfide map. DOI 10.1128/jvi.66.11.6668-6685.1992.
 - Avitabile et al. 2007: gD–gB–gH complexes. DOI 10.1128/jvi.01343-07. PMID 17670828.
-- Li et al. 2020: gD–viperin interaction. DOI 10.3389/fimmu.2019.02810. PMID 31921110.
+- Li, Liao et al. 2019: gD–viperin interaction. DOI 10.3389/fimmu.2019.02810. PMID 31921110.
 
 ## Ligands
 
@@ -118,6 +118,6 @@ gD binds HVEM, nectin-1, and 3-O-sulfated heparan sulfate and triggers fusion wi
 - Cocchi et al. 2004. PNAS 101:7445–7450. DOI 10.1073/pnas.0401883101. PMID 15123804.
 - Fusco, Forghieri & Campadelli-Fiume 2005. PNAS 102:9323–9328. DOI 10.1073/pnas.0503907102. PMID 15972328.
 - Krummenacher et al. 2005. EMBO J. DOI 10.1038/sj.emboj.7600875. PMID 16292345. PDB 2C36, 2C3A.
-- Li et al. 2020. Front Immunol. DOI 10.3389/fimmu.2019.02810. PMID 31921110.
+- Li, Liao et al. 2019. Front Immunol. DOI 10.3389/fimmu.2019.02810. PMID 31921110.
 - Long et al. 1992. J Virol 66:6668–6685. DOI 10.1128/jvi.66.11.6668-6685.1992. PMID 1328685.
 - Zhang et al. 2011. Nat Commun 2:577. DOI 10.1038/ncomms1571. PMID 22146396. PDB 3U82, Q69091.
