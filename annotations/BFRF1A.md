@@ -38,6 +38,8 @@ No published EBV BFRF1A domain table was read. No experimental PDB maps to A0A1P
 
 Pavlova et al. 2013: a double deletion of BFLF1/BFRF1A produced DNA-free VLPs/LPs. The deletion impaired both ORFs. The paper does not isolate a BFRF1A-only phenotype. Capsids in the mutant were A- or B-type.
 
+Vo et al. 2026 built M81-ΔBFRF1a by replacing codons encoding amino acids 29–30 with stop codons (CAAGGT to TAATGA). M81 BFRF1A translated from KF373730 matches catalog residues 1–30, including 29–30 `QG`. M81 differs from catalog A0A1P7U110 at residues 45 (M81 F, catalog L) and 59 (M81 I, catalog L). Those M81 residues were not treated as catalog residues. The M81-ΔBFRF1a virus produced gp350-positive virus-like particles and failed to mediate epithelial cell infection. DOI 10.1016/j.celrep.2026.118018.
+
 UniProt A0A1P7U110: Region 1–35 Disordered (MobiDB-lite). FUNCTION is HAMAP family text. No chain feature on the TrEMBL record used here.
 
 Pipeline: no core.
@@ -54,12 +56,13 @@ No experimental BFRF1A complex. RCSB search for A0A1P7U110 returned no entries. 
 | --- | --- | --- | --- |
 | nflex | 1–35 | Disordered N-terminus | uniprot |
 | body | 36–135 | Remainder of the chain | predicted |
+| stop2930 | 29–30 | Codons 29–30 stop replacement | literature |
 
 ### nflex 1–35 — Disordered N-terminus
 
-function: UniProt disordered 1–35. No EBV mutant was read.
+function: UniProt disordered 1–35. Vo et al. 2026 nested the named stop after residue 28.
 
-homologNote: MSA pairs EBV 1–35 with KSHV 1–4 (n=4) and HSV 1–33. Yang et al. 2020 HSV-1 UL33 threads through UL28; modeled UL33 starts at residue 12 in 6M5R.
+homologNote: MSA pairs EBV 1–35 with KSHV 1–4 (n=4) and HSV 1–33. Yang et al. 2020 HSV-1 UL33 threads through UL28; modeled UL33 starts at residue 12 in 6M5R. KSHV ORF67A alanine blocks were not copied onto BFRF1A.
 
 ### body 36–135 — Remainder of the chain
 
@@ -67,20 +70,28 @@ function: No published EBV cut. Chain ends at 135.
 
 homologNote: KSHV ORF67A ends at 80. HSV-1 UL33 ends at 130. Yang et al. 2020 UL33 is five helices and contributes C101 and H103 to the intermolecular Zn finger with UL28.
 
+### stop2930 29–30 — Codons 29–30 stop replacement
+
+function: Vo et al. 2026 replaced codons 29–30 with stop codons on M81. Catalog A0A1P7U110 residues 29–30 are QG.
+
+homologNote: This is an M81 BFRF1a cut whose residues 1–30 match catalog A0A1P7U110. KSHV ORF67A and HSV-1 UL33 numbering were not copied onto BFRF1A.
+
 ## Whole-protein EBV function
 
-Pavlova et al. 2013: BFLF1/BFRF1A double deletion blocked packaging. UniProt FUNCTION is HAMAP terminase subunit 2 text. No BFRF1A-only EBV paper was read.
+Pavlova et al. 2013: BFLF1/BFRF1A double deletion blocked packaging. Vo et al. 2026: selective loss of BFRF1a on M81 produced gp350-positive virus-like particles and blocked B-cell-mediated epithelial infection. UniProt FUNCTION is HAMAP terminase subunit 2 text.
 
 ## Gaps
 
 - Catalog accession is unreviewed TrEMBL A0A1P7U110.
 - Pavlova 2013 deletion is BFLF1/BFRF1A, not BFRF1A alone.
-- No EBV domain cut or PDB.
+- Vo et al. 2026 used M81. Residues 45 and 59 differ from catalog A0A1P7U110 and were not treated as catalog residues.
+- No EBV domain table or PDB.
 - No ligand.
 
 ## Citations
 
 - Baer et al. 1984. Nature 310:207–211. DOI 10.1038/310207a0. PMID 6087149.
 - Pavlova et al. 2013. J Virol 87:2011–2022. DOI 10.1128/jvi.02533-12. PMID 23236073.
-- 2020. Architecture of the herpesvirus genome-packaging complex and implications for DNA translocation. Cell Res. DOI 10.1007/s13238-020-00710-0. PMID 32328903.
+- Vo et al. 2026. Cell Rep 45:118018. DOI 10.1016/j.celrep.2026.118018.
+- Yang et al. 2020. Architecture of the herpesvirus genome-packaging complex and implications for DNA translocation. DOI 10.1007/s13238-020-00710-0. PMID 32328903.
 - Zmasek et al. 2019. Virology 529:29–42. DOI 10.1016/j.virol.2019.01.005. PMID 30660046.
