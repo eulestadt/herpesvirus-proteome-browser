@@ -83,7 +83,7 @@ homologNote: EBV Asp76 is the published catalytic aspartate. HSV-1 UL50 has no p
 
 ### mid (90–177) and hamap (178–180)
 
-function: UniProt Q2HR78 BINDING 178–180 is HAMAP substrate binding, sequence GRS. No published KSHV mutant in 90–180 was confirmed on the GK18 sequence in this pass. Kremmer et al. 1999 activity is a full-length measurement.
+function: UniProt Q2HR78 BINDING 178–180 is HAMAP substrate binding, sequence RSG. No published KSHV mutant in 90–180 was confirmed on the GK18 sequence in this pass. Kremmer et al. 1999 activity is a full-length measurement.
 
 homologNote: MSA pairs KSHV 178–180 with EBV 171–173, the EBV HAMAP window. EBV Arg171/Ser172 conformational notes are Tarbouriech 2005, not KSHV data.
 
