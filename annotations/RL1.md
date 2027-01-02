@@ -147,6 +147,10 @@ ICP34.5 is a neurovirulence factor (Chou et al. 1990) that redirects PP1 to deph
 - No experimental ICP34.5 structure.
 - Orvedahl et al. 2007 flanking deletions 48–67 and 88–107 were recorded as strain 17 bounds that kept Beclin 1 binding. Those strain F peptides were not pasted onto P36313.
 
+## Displayed model
+
+Displayed HSV-1 RL1 ribbon: strain-17 ColabFold model UniProt P36313, length 248, mean Cα pLDDT 60.23, path `public/structures/RL1/priority.pdb`. AlphaFold DB prediction API for P36313 returns HTTP 404. Overlay PDBs were not rewritten.
+
 ## Citations
 
 - Cheng et al. 2001. AlaArg motif in the carboxyl terminus of the γ134.5 protein of herpes simplex virus type 1 is required for the formation of a high-molecular-weight complex that dephosphorylates eIF-2α. J Virol 75:3666–3674. DOI 10.1128/jvi.75.8.3666-3674.2001. PMID 11264356.
