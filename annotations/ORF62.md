@@ -59,16 +59,20 @@ Dai et al. 2018 name the N-anchor and report truncation phenotypes without a ful
 | --- | --- | --- | --- |
 | nanchor | 1–65 | N-anchor truncation window | literature |
 | body | 66–331 | Trunk and third-wheel, uncut | predicted |
+| tri1_dn20 | 1–20 | Dai 2018 Tri1ΔN20 | literature |
+| tri1_dn40 | 1–40 | Dai 2018 Tri1ΔN40 | literature |
+| i280r | 280 | Gong 2019 Tri1-I280R | literature |
+| groove_triple | 278–283 | Gong 2019 Tri1-L278R/I280R/L283E | literature |
 
 ### nanchor 1–65 — N-anchor truncation window
 
-function: Dai et al. 2018 Tri1ΔN65 removes this window. Titre undetectable; empty capsid-like particles accumulate. Tri1ΔN20 retained titre. No published KSHV ORF62 point mutant inside 1–65 was read.
+function: Dai et al. 2018 Tri1ΔN65 removes this window. Titre undetectable; empty capsid-like particles accumulate. Nested literature rows tri1_dn20 and tri1_dn40 record Tri1ΔN20 and Tri1ΔN40. Covering nanchor 1–65 stays literature.
 
 homologNote: EBV Liu et al. 2020 N-anchor is BORF1 1–88. HSV-1 Dai & Zhou 2018 names a VP19C N-anchor without an EBV-style numbered table in the main text used here.
 
 ### body 66–331 — Trunk and third-wheel, uncut
 
-function: Dai et al. 2018 models Tri1 third-wheel and trunk but does not print residue bounds in the main text used here. Gong et al. 2019 mutated Tri1-I280R and related groove residues. UniProt chain ends at 331.
+function: Dai et al. 2018 models Tri1 third-wheel and trunk but does not print residue bounds in the main text used here. Nested literature rows i280r and groove_triple record Gong et al. 2019 Tri1-I280R and Tri1-L278R/I280R/L283E. Covering body 66–331 stays predicted. UniProt chain ends at 331.
 
 homologNote: EBV Liu et al. 2020 trunk 89–228 and third-wheel 229–364 are EBV paper cuts.
 
