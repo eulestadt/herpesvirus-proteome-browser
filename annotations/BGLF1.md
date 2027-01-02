@@ -33,7 +33,7 @@ Current trio JSON `BGLF1.json`: `fit.core` is `[1, 504]`, KSHV n=196 RMSD 2.17 �
 EBV capsid cryo-EM:
 
 - Liu et al. 2020: PDB 6W2D (4.00 Å) and 6W2E (4.40 Å); BGLF1 chain v = 1–507. RCSB maps entity 2 to P03222. DOI 10.1038/s41564-020-0758-1
-- Li et al. 2020: PDB 7BQX (4.20 Å) and 7BR7 (4.30 Å); BGLF1 chain C = 1–507. RCSB maps to P03222. DOI 10.1038/s41422-020-0363-0
+- Li et al. 2020: PDB 7BQX (4.20 Å) and 7BR7 (4.30 Å); BGLF1 chain C = 1–507. RCSB maps to P03222. Printed domain pieces a.a. 1–125, 275–288, 333–396, 397–504, and N-terminal helix 1–10. Paper also printed 289–315; that piece was not ranked by the re-verify and was not landed. DOI 10.1038/s41422-020-0363-0
 
 Johannsen et al. 2004 detected BGLF1 in purified EBV particles. DOI 10.1073/pnas.0407320101
 
@@ -50,7 +50,12 @@ None on the BGLF1 chains.
 | id | EBV | title | confidence |
 | --- | --- | --- | --- |
 | full | 1–507 | Full-length capsid chain | literature |
+| nhelix | 1–10 | N-terminal helix 1–10 (nested) | literature |
+| n125 | 1–125 | N-terminal β-strand-rich domain 1–125 (nested) | literature |
 | gly | 219–257 | Glycine-rich disordered stretch | uniprot |
+| anchor | 275–288 | Triplex Ta anchor domain 275–288 (nested) | literature |
+| helix | 333–396 | Central helix-rich domain 333–396 (nested) | literature |
+| cstrand | 397–504 | C-terminal β-strand-rich domain 397–504 (nested) | literature |
 
 ### Whole-protein EBV function
 
@@ -59,8 +64,9 @@ BGLF1 is the EBV CVC1 / UL17 homolog, present at capsid vertices in the 2020 cry
 ## Gaps
 
 - Thin EBV-specific functional literature beyond capsid structures and virion proteomics.
-- Live overlay core envelope 1–504. HSV overlay n = 68, RMSD 1.16 Å.
+- Live overlay core envelope 1–504. HSV overlay n = 68, RMSD 1.16 Å. Nested Li et al. 2020 rows did not change that core.
 - HSV-1 UL17 domain language (front barrel, extended helix 241–266) is HSV numbering and is not copied onto BGLF1.
+- Li et al. 2020 also printed BGLF1 a.a. 289–315. That piece was not ranked by the independent re-verify and was not landed.
 
 ## Citations
 

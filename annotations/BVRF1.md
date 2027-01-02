@@ -31,7 +31,7 @@ Current trio JSON `BVRF1.json`: `fit.core` `[10, 93]`, KSHV n=64 RMSD 1.05 Å, H
 ## Published domain / core cut
 
 - Liu et al. 2020: PDB 6W2D / 6W2E; BVRF1 chains w/x = 1–570. RCSB maps to P03233. DOI 10.1038/s41564-020-0758-1
-- Li et al. 2020: PDB 7BQX / 7BR7; BVRF1 chains G/K = 1–570. RCSB maps to P03233. DOI 10.1038/s41422-020-0363-0
+- Li et al. 2020: PDB 7BQX / 7BR7; BVRF1 chains G/K = 1–570. RCSB maps to P03233. Printed N-terminal copies a.a. 10–93 and a.a. 20–87, and head-domain MCP contact 291–314. DOI 10.1038/s41422-020-0363-0
 
 No dedicated EBV BVRF1 crystal of an isolated domain was found. HSV-1 UL25 2F5U is a homolog crystal of UL25 134–580.
 
@@ -46,19 +46,23 @@ None on the BVRF1 chains.
 | id | EBV | title | confidence |
 | --- | --- | --- | --- |
 | mcp | 1–54 | MCP-interaction window | uniprot |
+| n1093 | 10–93 | Upper N-terminal CATC copy 10–93 (nested) | literature |
+| n2087 | 20–87 | Lower N-terminal CATC copy 20–87 (nested) | literature |
 | full | 1–570 | Full-length capsid chain | literature |
 | dis | 102–123 | Disordered stretch | uniprot |
+| mcp291 | 291–314 | Head-domain MCP contact 291–314 (nested) | literature |
 
 ### mcp 1–54 — MCP-interaction window
 
-function: UniProt region 1–54 interaction with MCP, HAMAP. The 2020 EBV capsid maps place BVRF1 at vertices. No EBV point-mutant paper for 1–54 was read here.
+function: UniProt region 1–54 interaction with MCP, HAMAP. The 2020 EBV capsid maps place BVRF1 at vertices. Nested literature rows n1093 10–93 and n2087 20–87 sit inside or overlap UniProt 1–54. No EBV point-mutant paper for 1–54 was read here.
 
 homologNote: HSV-1 UL25 N-terminal 1–47 contacts UL17 and the capsid in Dai & Zhou 2018. That is HSV numbering.
 
 ## Gaps
 
 - Thin EBV-specific mutagenesis literature.
-- Pipeline core 10–93 is the N-terminal CATC fragment. HSV overlay n = 37, RMSD 1.51 Å.
+- Pipeline core 10–93 is the N-terminal CATC fragment. HSV overlay n = 37, RMSD 1.51 Å. Nested literature rows did not change that overlay core.
+- HSV-1 UL25 numbers were not copied onto BVRF1.
 
 ## Citations
 

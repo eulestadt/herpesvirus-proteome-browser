@@ -39,6 +39,7 @@ Published experimental cuts on BPLF1:
 - UniProt P03186: Peptidase C76 domain 41–258; active sites 61, 193, 195; site 48 important for catalysis; mutagenesis C61 complete loss of ubiquitin and NEDD8 binding and DUB activity; region 1–268 deubiquitination activity.
 - Gastaldello et al. 2012: helix-2 Asp86 and Asp90 mediate cullin binding; mutation of those aspartates does not kill enzyme activity but abolishes cullin binding. DOI 10.1093/jmcb/mjs012
 - Liu et al. 2020 and Li et al. 2020: EBV capsid cryo-EM models a short C-terminal BPLF1 segment at the capsid vertex, not the catalytic domain.
+- He et al. 2020: N-terminal BPLF1 residues 1–1027 co-precipitated with BBRF2. Catalog P03186 residue 1027 is S. DOI 10.1038/s41467-020-19259-x
 
 Modeled Cα: 6W2D chain y 3113–3149; 7BQX chain B 3115–3149. UniProt lists the full chain 1–3149 on those entries; the coordinates cover only the C-terminal CATC stub.
 
@@ -57,6 +58,7 @@ HSV-1 UL36 fragment crystal 4TT0 / 4TT1 maps to catalog P10220 1625–1750 after
 | id | EBV | title | confidence |
 | --- | --- | --- | --- |
 | nterm | 1–40 | N-terminus before peptidase C76 | uniprot |
+| n1027 | 1–1027 | He 2020 truncation 1–1027 (nested) | literature |
 | c76 | 41–258 | Peptidase C76 / catalytic domain | literature |
 | c61 | 61 | Active-site cysteine C61 (nested) | literature |
 | helix2 | 86–90 | Cullin-binding helix-2 aspartates (nested) | literature |
@@ -72,7 +74,7 @@ Long unstudied stretches stay quiet on purpose: BPLF1 is 3149 aa, and the papers
 
 ### nterm 1–40 — N-terminus before peptidase C76
 
-function: UniProt disordered 1–30. Whitehurst et al. 2009 place DUB activity in the N-terminal 205 aa, so this slice is inside that activity window. No published point mutant in 1–40.
+function: UniProt disordered 1–30. Whitehurst et al. 2009 place DUB activity in the N-terminal 205 aa, so this slice is inside that activity window. No published point mutant in 1–40. Nested literature row n1027 is He et al. 2020 truncation 1–1027, which includes 1–40.
 
 homologNote: MSA pairs EBV 1–40 with KSHV 1–8 and HSV 1–27. The short KSHV span reflects ORF64 being 2635 aa and starting its peptidase domain at UniProt 9. Do not treat KSHV 1–8 as the EBV 1–40 biology.
 
@@ -143,8 +145,9 @@ BPLF1 is the EBV large tegument protein. Whitehurst et al. 2009: N-terminal DUB 
 ## Gaps
 
 - No crystal of the BPLF1 catalytic domain.
-- Catalog `hasCore` true. Live `fit.core` is 41–258; KSHV overlay 203 Cα / 1.03 Å, HSV overlay 105 Cα / 1.35 Å.
-- UniProt inner-tegument window 554–584 was not rewritten from the primary paper in this pass.
+- Catalog `hasCore` true. Live `fit.core` is 41–258; KSHV overlay 203 Cα / 1.03 Å, HSV overlay 105 Cα / 1.35 Å. Nested 1–1027 did not change that overlay core.
+- UniProt inner-tegument window 554–584 was kept. He et al. 2020 did not print 554–584.
+- HSV-1 UL36 numbers were not copied onto BPLF1.
 - Most of residues 585–3112 have no published EBV point mutant in the papers read here.
 - 8X9Z / 8XA0 are VZV capsid entries that map P10220; they are not HSV-1 strain 17 structures.
 - KSHV ORF64 UniProt lists only two references; ORF64 catalytic biology is mostly family copy plus the Gong 2019 CATC stub.
@@ -162,5 +165,6 @@ BPLF1 is the EBV large tegument protein. Whitehurst et al. 2009: N-terminal DUB 
 - Whitehurst et al. 2012. Epstein-Barr Virus BPLF1 Deubiquitinates PCNA and Attenuates Polymerase η Recruitment to DNA Damage Sites. J Virol. DOI 10.1128/jvi.00588-12.
 
 - Gastaldello et al. 2012. Herpes virus deneddylases interrupt the cullin-RING ligase neddylation cycle by inhibiting the binding of CAND1. J Mol Cell Biol 4:242–251. DOI 10.1093/jmcb/mjs012. PMID 22474075.
+- He et al. 2020. Structure of Epstein-Barr virus tegument protein complex BBRF2-BSRF1 reveals its potential role in viral envelopment. Nat Commun 11:5405. DOI 10.1038/s41467-020-19259-x.
 
 PDB DOIs: 10.2210/pdb6W2D/pdb; 10.2210/pdb7BQX/pdb; 10.2210/pdb6PPB/pdb; 10.2210/pdb4TT0/pdb.

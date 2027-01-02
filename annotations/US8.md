@@ -33,7 +33,7 @@ Published cuts (precursor / strain 17 numbering unless noted):
 - Rizvi & Raghavan 2001: protease boundary near mature residue 188 = UniProt 208. NgE binds gI; CgE is the Fc domain in Sprague 2006. DOI 10.1128/jvi.75.23.11897-11901.2001.
 - Sprague et al. 2006: CgE residues 213–390, precursor numbering with residue 1 as the leader start. CgE binds Fc at the CH2–CH3 interface. 2GIY 1.78 Å; 2GJ7 5 Å. DOI 10.1371/journal.pbio.0040148. PMID 16646632.
 - Johnson et al. 1988 and Johnson et al. 2001; Sprague 2004; Farnsworth 2006: Fc receptor and junction sorting with gI.
-- Farnsworth, Wisner & Johnson 2007: cytoplasmic residues required for secondary envelopment and VP22 / UL11 binding. DOI 10.1128/jvi.01842-06. PMID 17035313.
+- Farnsworth, Wisner & Johnson 2007: cytoplasmic residues required for secondary envelopment and VP22 / UL11 binding. Binding depended primarily on residues 495 to 550. Farnsworth & Johnson 2006 stated gE numbering includes the signal sequence and is based on HSV-1 strain 17. Catalog P04488 495–550 starts PDSPSTNGSG and ends SSVFW. DOI 10.1128/jvi.01842-06. PMID 17035313.
 - O'Regan et al. 2007: VP22 interaction with gE tail. DOI 10.1016/j.virol.2006.08.024. PMID 16997344.
 - Stylianou et al. 2009: VP22 recruitment via gE. DOI 10.1128/jvi.00069-09. PMID 19279114.
 - Miriagou et al. 2000: cytoplasmic tail phosphorylated. DOI 10.1099/0022-1317-81-4-1027. PMID 10725429.
@@ -59,6 +59,7 @@ UniProt gI-interaction window 63–88 is a similarity call. Basu 1995 and Rizvi 
 | tm | 420–440 | Transmembrane helix | uniprot |
 | ctail | 441–550 | Cytoplasmic tail | uniprot |
 | tegument | 470–495 | VP22 and UL11 interaction window | literature |
+| ct495550 | 495–550 | C-terminal VP22/UL11 window 495–550 (nested) | literature |
 | acid | 476–484 | Acidic cluster | uniprot |
 
 ### nge and cge
@@ -69,7 +70,7 @@ homologNote: none.
 
 ### ctail and tegument
 
-function: Farnsworth, Wisner & Johnson 2007 cytoplasmic requirements. UniProt 470–495. Miriagou 2000 phosphorylation.
+function: Farnsworth, Wisner & Johnson 2007 cytoplasmic requirements. UniProt 470–495. Nested literature row ct495550 is Farnsworth, Wisner & Johnson 2007 residues 495–550 on strain-17 numbering stated by Farnsworth & Johnson 2006. Miriagou 2000 phosphorylation.
 
 ## Whole-protein HSV-1 function
 
