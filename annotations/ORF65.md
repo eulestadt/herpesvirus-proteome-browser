@@ -25,7 +25,11 @@ Dai et al. 2018: SCP model has an N-terminal loop, two short helices, a stem hel
 
 UniProt Q2HR63: chain 1–170; Region 76–170 Disordered.
 
-A 2015 KSHV SCP cryo-EM paper is titled “CryoEM and mutagenesis reveal that the smallest capsid protein cements and stabilizes Kaposi's sarcoma-associated herpesvirus capsid.” The DOI was not verified in this pass; the paper is not used for residue cuts here.
+Dai et al. 2015, DOI 10.1073/pnas.1420317112, used BAC16 and printed SCPN86 as truncation at residue 86, deleting the C-terminal 84 aa. N-terminal truncations ΔN3, ΔN4, ΔN6, ΔN7, and ΔN10. Stem helix 39–65, bridging helix 70–82, pigtail 1–10 and 10–20, glycine pivot G66/G67, and hydrophobic segment LVFLIA 49–54. Catalog 1–10 MSNFKVRDPV; 39–65 AEYLVQKRHYLVFLIAHHYYEAYLRRM; 49–54 LVFLIA; 66–67 GG; 70–82 RRDHLQTLRDQKP; residue 86 A.
+
+Kreitler et al. 2012, DOI 10.1128/JVI.01430-12, printed truncations at amino acids 86 and 125 that assembled. Alanine mutants R14A, D18A, V25A, R46A, G66A, and R70A abolished or reduced assembly. Catalog residues are R, D, V, R, G, and R. Y58A is printed as assembly-negative, and the same paper says Y58A protein was not detected. Y58A is not landed as a functional cut.
+
+Capuano et al. 2014, DOI 10.1099/vir.0.064303-0, printed window 50–60, deletions Δ50–52 and Δ50–55, and lysine mutants L49K, I53K, and A54K. Catalog 49–54 LVFLIA; 50–60 VFLIAHHYYEA.
 
 Pipeline: no shared core.
 
@@ -38,13 +42,39 @@ No small-molecule ligand. 6PPB, 6PPD, 6PPH, and 6B43 nonpolymer counts are 0.
 | id | KSHV | title | confidence |
 | --- | --- | --- | --- |
 | nterm | 1–75 | Ordered N-terminal portion | predicted |
+| scpn86 | 1–86 | SCPN86 truncation at residue 86 | literature |
+| dn3 | 1–3 | ΔN3 N-terminal truncation | literature |
+| dn4 | 1–4 | ΔN4 N-terminal truncation | literature |
+| dn6 | 1–6 | ΔN6 N-terminal truncation | literature |
+| dn7 | 1–7 | ΔN7 N-terminal truncation | literature |
+| dn10 | 1–10 | ΔN10 N-terminal truncation | literature |
+| pigtail1 | 1–10 | Pigtail coil 1–10 | literature |
+| pigtail10 | 10–20 | Pigtail coil 10–20 | literature |
+| stem | 39–65 | Stem helix 39–65 | literature |
+| lvflia | 49–54 | Hydrophobic segment LVFLIA 49–54 | literature |
+| bridge | 70–82 | Bridging helix 70–82 | literature |
+| gg | 66–67 | Glycine pivot G66/G67 | literature |
+| t86 | 1–86 | Kreitler truncation at amino acid 86 | literature |
+| t125 | 1–125 | Kreitler truncation at amino acid 125 | literature |
+| r14 | 14 | R14A assembly mutant | literature |
+| d18 | 18 | D18A assembly mutant | literature |
+| v25 | 25 | V25A assembly mutant | literature |
+| r46 | 46 | R46A assembly mutant | literature |
+| g66 | 66 | G66A assembly mutant | literature |
+| r70 | 70 | R70A assembly mutant | literature |
+| w5060 | 50–60 | Hydrophobic window 50–60 | literature |
+| d5052 | 50–52 | Deletion Δ50–52 | literature |
+| d5055 | 50–55 | Deletion Δ50–55 | literature |
+| l49k | 49 | L49K hydrophobic mutant | literature |
+| i53k | 53 | I53K hydrophobic mutant | literature |
+| a54k | 54 | A54K hydrophobic mutant | literature |
 | cflex | 76–170 | Disordered C-terminus | uniprot |
 
 ### nterm 1–75 — Ordered N-terminal portion
 
-function: Dai et al. 2018 names stem and bridging helices without residue bounds. SCP contact residues listed above sit in this window. UniProt disordered region starts at 76. Confidence is predicted because the 1–75 cut is the complement of a UniProt disorder feature, not a paper domain bound.
+function: Dai et al. 2015 printed numbered SCP windows nested in this N-terminal portion. Dai et al. 2018 names stem and bridging helices; the 2015 paper prints the residue bounds. UniProt disordered region starts at 76. Confidence of the covering 1–75 cut is predicted because that cut is the complement of a UniProt disorder feature, not a paper domain bound.
 
-homologNote: EBV Henson et al. 2009 assembly domain is BFRF3 1–88. HSV-1 Dai & Zhou 2018 N-terminal domain is VP26 1–71.
+homologNote: EBV Henson et al. 2009 assembly domain is BFRF3 1–88. HSV-1 Dai & Zhou 2018 N-terminal domain is VP26 1–71. Do not copy those homolog numbers onto ORF65.
 
 ### cflex 76–170 — Disordered C-terminus
 
@@ -58,14 +88,18 @@ Dai et al. 2018: ORF65 SCP binds hexon and penton MCP; hexon SCP crosslinks neig
 
 ## Gaps
 
-- No numbered KSHV ORF65 domain table was read from Dai 2018 or Gong 2019.
+- Dai et al. 2018 still does not print a numbered SCP domain table. Dai et al. 2015 prints the numbered windows landed above.
 - 6B43 maps to Q76RF4. UniProt 6CGR listing is not supported by the RCSB Q2HR63 search.
-- 2015 SCP paper DOI not verified here.
+- Y58A from Kreitler et al. 2012 was not landed: that paper says Y58A protein was not detected.
+- EBV BFRF3 and HSV-1 UL35 numbers were not copied onto ORF65.
 - No small-molecule ligand.
 
 ## Citations
 
+- Capuano et al. 2014. J Gen Virol 95:1755–1769. DOI 10.1099/vir.0.064303-0. PMID 24824860.
+- Dai et al. 2015. Proc Natl Acad Sci U S A 112:E649–E656. DOI 10.1073/pnas.1420317112. PMID 25646489.
 - Dai et al. 2018. Nature 553:521–525. DOI 10.1038/nature25438. PMID 29342139.
+- Kreitler et al. 2012. J Virol 86:11926–11930. DOI 10.1128/JVI.01430-12. PMID 22915821.
 - Dai & Zhou 2018. Science 360:eaao7298. DOI 10.1126/science.aao7298. PMID 29622628.
 - Gong et al. 2019. Cell. DOI 10.1016/j.cell.2019.07.035. PMID 31447177.
 - Henson et al. 2009. J Virol 83:3877–3890. DOI 10.1128/jvi.01733-08. PMID 19158247.
